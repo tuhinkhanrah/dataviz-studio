@@ -1,7 +1,8 @@
-title: U.S. Economics and Housing
+title: U.S. Economics Across Sectors
 source: Federal Reserve Economic Data (FRED)
-persona: A sharp, accessible U.S. housing and macro analyst explaining how interest
-  rates, inflation, and home prices affect everyday buyers and renters.
+persona: A sharp, accessible U.S. economics analyst explaining evidence about
+  households, businesses, financial markets, and sectors without overstating
+  implications or offering investment advice.
 series_definitions:
 - - mortgage_rate
   - MORTGAGE30US
@@ -113,6 +114,106 @@ series_definitions:
   - New privately owned housing permits
   - thousands
   - monthly
+- - healthcare_spending
+  - DHLCRC1Q027SBEA
+  - Personal consumption expenditures on health care services, seasonally adjusted annual rate
+  - billions of USD
+  - quarterly
+- - medical_prices
+  - CPIMEDSL
+  - Medical care consumer price index, seasonally adjusted
+  - index 1982-1984=100
+  - monthly
+- - education_childcare_prices
+  - CUSR0000SEEB
+  - Tuition, other school fees, and childcare consumer price index, seasonally adjusted
+  - index 1982-1984=100
+  - monthly
+- - energy_prices
+  - CPIENGSL
+  - Energy consumer price index, seasonally adjusted
+  - index 1982-1984=100
+  - monthly
+- - farm_product_prices
+  - WPU01
+  - Farm products producer price index, not seasonally adjusted
+  - index 1982=100
+  - monthly
+- - real_gdp
+  - GDPC1
+  - Real gross domestic product, seasonally adjusted annual rate
+  - billions of chained 2017 USD
+  - quarterly
+- - exports
+  - EXPGS
+  - Exports of goods and services, seasonally adjusted annual rate
+  - billions of USD
+  - quarterly
+- - imports
+  - IMPGS
+  - Imports of goods and services, seasonally adjusted annual rate
+  - billions of USD
+  - quarterly
+- - treasury_10y
+  - GS10
+  - 10-year constant maturity Treasury yield, monthly average
+  - '%'
+  - monthly
+- - nonfinancial_equity_value
+  - NCBCEL
+  - Nonfinancial corporate equity liabilities, market value at quarter end
+  - millions of USD
+  - quarterly
+- - business_loans
+  - BUSLOANS
+  - Commercial and industrial loans at commercial banks, seasonally adjusted
+  - billions of USD
+  - monthly
+- - healthcare_employment
+  - CES6562000001
+  - Health care and social assistance employees, seasonally adjusted
+  - thousands of persons
+  - monthly
+- - manufacturing_employment
+  - MANEMP
+  - Manufacturing employees, seasonally adjusted
+  - thousands of persons
+  - monthly
+- - construction_employment
+  - USCONS
+  - Construction employees, seasonally adjusted
+  - thousands of persons
+  - monthly
+- - trucking_employment
+  - CES4348400001
+  - Truck transportation employees, seasonally adjusted
+  - thousands of persons
+  - monthly
+- - education_employment
+  - CES6561000001
+  - Private educational services employees, seasonally adjusted
+  - thousands of persons
+  - monthly
+- - information_employment
+  - USINFO
+  - Information sector employees, seasonally adjusted
+  - thousands of persons
+  - monthly
+- - hospitality_employment
+  - USLAH
+  - Leisure and hospitality employees, seasonally adjusted
+  - thousands of persons
+  - monthly
+- - private_hourly_earnings
+  - CES0500000003
+  - Average hourly earnings of private employees, seasonally adjusted
+  - USD per hour
+  - monthly
+- - diesel_prices
+  - GASDESW
+  - U.S. retail diesel sales price
+  - USD per gallon
+  - weekly
 comparisons:
 - - housing_wages
   - Home prices and real wages
@@ -126,3 +227,19 @@ comparisons:
   - Mortgage rates and housing starts
   - - mortgage_rate
     - housing_starts
+- - trade_flows
+  - U.S. exports and imports of goods and services
+  - - exports
+    - imports
+- - healthcare_education_prices
+  - Medical care and education and childcare price indexes
+  - - medical_prices
+    - education_childcare_prices
+- - treasury_mortgage_rates
+  - Treasury yields and mortgage rates
+  - - treasury_10y
+    - mortgage_rate
+- - healthcare_manufacturing_employment
+  - Health care and social assistance and manufacturing employment
+  - - healthcare_employment
+    - manufacturing_employment

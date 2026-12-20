@@ -8,12 +8,31 @@ topic_specs:
 - [quarterly_research, Research and development spending, [research_development, revenue], quarterly]
 - [annual_cash_debt, Cash and long-term debt, [cash, long_term_debt], annual]
 - [annual_revenue_income, Annual revenue and net income, [revenue, net_income], annual]
+- [quarterly_profitability, Gross profit and operating income, [gross_profit, operating_income], quarterly]
+- [annual_profitability, Annual gross profit and operating income, [gross_profit, operating_income], annual]
+- [quarterly_margins, Gross and operating margins, [gross_margin, operating_margin], quarterly]
+- [annual_margins, Annual gross and operating margins, [gross_margin, operating_margin], annual]
+- [quarterly_operating_cash_flow, Operating cash flow, [operating_cash_flow], quarterly]
+- [annual_operating_cash_flow, Annual operating cash flow, [operating_cash_flow], annual]
+- [quarterly_capital_expenditures, Property and equipment purchases, [capital_expenditures], quarterly]
+- [annual_capital_expenditures, Annual property and equipment purchases, [capital_expenditures], annual]
+- [quarterly_cash_flow, Operating cash flow and property and equipment purchases, [operating_cash_flow, capital_expenditures], quarterly]
+- [annual_cash_flow, Annual operating cash flow and property and equipment purchases, [operating_cash_flow, capital_expenditures], annual]
+- [quarterly_free_cash_flow, Free cash flow, [free_cash_flow], quarterly]
+- [annual_free_cash_flow, Annual free cash flow, [free_cash_flow], annual]
 comparisons:
 - [NVDA, AMD]
 - [MSFT, GOOGL]
 - [META, AMZN]
 - [INTC, QCOM]
 - [CRM, ORCL]
+- [AMZN, MSFT]
+- [GOOGL, META]
+- [PANW, CRWD]
+comparison_specs:
+- [revenue, Revenue, [revenue], quarterly]
+- [operating_margin, Operating margin, [operating_margin], quarterly]
+- [free_cash_flow, Free cash flow, [free_cash_flow], quarterly]
 companies:
   AAPL:
   - Apple
@@ -92,6 +111,30 @@ tickers:
 - HPE
 - HPQ
 - STX
+- VRT
+- SMCI
+- EQIX
+- DLR
+- MPWR
+- COHR
+- LITE
+- WDC
+- ADSK
+- OKTA
+- DOCU
+- TWLO
+- HUBS
+- ZM
+- V
+- MA
+- XYZ
+- AFRM
+- DUOL
+- TTD
+- U
+- ISRG
+- DXCM
+- MSI
 metrics:
   revenue:
   - Revenue
@@ -113,3 +156,19 @@ metrics:
   - Long-term debt
   - - LongTermDebtNoncurrent
     - LongTermDebt
+  gross_profit:
+  - Gross profit
+  - - GrossProfit
+  operating_income:
+  - Operating income
+  - - OperatingIncomeLoss
+  operating_cash_flow:
+  - Operating cash flow
+  - - NetCashProvidedByUsedInOperatingActivities
+  capital_expenditures:
+  - Property and equipment purchases
+  - - PaymentsToAcquirePropertyPlantAndEquipment
+derived_metrics:
+  free_cash_flow: [Free cash flow (operating cash flow less property and equipment purchases), operating_cash_flow, capital_expenditures, difference]
+  gross_margin: [Gross margin, gross_profit, revenue, percent]
+  operating_margin: [Operating margin, operating_income, revenue, percent]

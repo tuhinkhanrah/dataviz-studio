@@ -41,6 +41,7 @@ class Observation(BaseModel):
 
     observed_at: date
     value: float = Field(allow_inf_nan=False)
+    period_start: date | None = None
     form: str | None = None
     filed_at: date | None = None
 

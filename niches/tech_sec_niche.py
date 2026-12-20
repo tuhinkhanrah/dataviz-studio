@@ -2,7 +2,7 @@ from collections import OrderedDict
 from datetime import date, timedelta
 import logging
 import time
-from typing import Any
+from typing import Any, Literal
 
 import requests
 
@@ -26,6 +26,7 @@ class TechSECNiche(BaseNiche, Niche):
     _companies = _catalog.companies
     _tickers = _catalog.tickers
     _metrics = _catalog.metrics
+    _derived_metrics = _catalog.derived_metrics
 
     def __init__(
         self,
@@ -73,6 +74,20 @@ class TechSECNiche(BaseNiche, Niche):
                     companies=(first, second),
                 )
             )
+            for angle, title, metrics, frequency in self._catalog.comparison_specs:
+                topics.append(
+                    Topic(
+                        id=f"{first.lower()}_{second.lower()}_{angle}_comparison",
+                        title=f"{first} vs. {second}: {title}",
+                        angle=f"company_{angle}_comparison",
+                        datasets=tuple(
+                            f"{ticker.lower()}_{metric}_{frequency}"
+                            for ticker in (first, second)
+                            for metric in metrics
+                        ),
+                        companies=(first, second),
+                    )
+                )
         return topics
 
     def fetch_dataset(self, topic: Topic | None = None) -> DatasetSummary:
@@ -199,12 +214,13 @@ class TechSECNiche(BaseNiche, Niche):
                     self._facts_cache.popitem(last=False)
             facts = self._facts_cache[ticker]
             self._facts_cache.move_to_end(ticker)
-            for metric_key, (metric_label, tags) in self._metrics.items():
-                raw_facts = self._find_metric_facts(facts, tags)
-                for frequency in ("quarterly", "annual"):
-                    key = f"{ticker.lower()}_{metric_key}_{frequency}"
-                    if key not in topic.datasets:
-                        continue
+            normalized: dict[tuple[str, str], list[Observation]] = {}
+
+            def raw_observations(metric_key: str, frequency: str) -> list[Observation]:
+                cache_key = (metric_key, frequency)
+                if cache_key not in normalized:
+                    metric_label, tags = self._metrics[metric_key]
+                    raw_facts = self._find_metric_facts(facts, tags)
                     if not raw_facts:
                         raise TopicUnavailableError(f"SEC has no {metric_label} facts for {ticker}.")
                     if metric_key in ("cash", "long_term_debt"):
@@ -212,17 +228,36 @@ class TechSECNiche(BaseNiche, Niche):
                     else:
                         quarterly, annual = self._normalize_periods(raw_facts)
                         observations = quarterly if frequency == "quarterly" else annual
-                    observations = [
+                    normalized[cache_key] = [
                         observation for observation in observations
                         if observation.observed_at >= window_start
                     ]
+                return normalized[cache_key]
+
+            for metric_key in (*self._metrics, *self._derived_metrics):
+                for frequency in ("quarterly", "annual"):
+                    key = f"{ticker.lower()}_{metric_key}_{frequency}"
+                    if key not in topic.datasets:
+                        continue
+                    if metric_key in self._derived_metrics:
+                        metric_label, first, second, operation = self._derived_metrics[metric_key]
+                        observations = self._combine_observations(
+                            raw_observations(first, frequency),
+                            raw_observations(second, frequency),
+                            operation,
+                        )
+                        unit = "%" if operation == "percent" else "USD"
+                    else:
+                        metric_label = self._metrics[metric_key][0]
+                        observations = raw_observations(metric_key, frequency)
+                        unit = "USD"
                     if not observations:
                         raise TopicUnavailableError(f"SEC has no usable {key} observations.")
                     series.append(
                         MetricSeries(
                             key=key,
                             label=f"{company} {metric_label} ({frequency})",
-                            unit="USD",
+                            unit=unit,
                             frequency=frequency,
                             observations=observations,
                             source=f"https://www.sec.gov/edgar/browse/?CIK={cik}",
@@ -230,7 +265,61 @@ class TechSECNiche(BaseNiche, Niche):
                     )
         if {item.key for item in series} != set(topic.datasets):
             raise TopicUnavailableError(f"SEC topic {topic.id} is missing required series.")
+        if len(series) > 1 and all(
+            all(item.period_start is not None for item in metric.observations)
+            for metric in series
+        ):
+            periods = [
+                {(item.period_start, item.observed_at) for item in metric.observations
+                 if item.period_start is not None}
+                for metric in series
+            ]
+            common = set.intersection(*periods)
+            if not common:
+                raise TopicUnavailableError(f"SEC topic {topic.id} has no matching reporting periods.")
+            series = [
+                metric.model_copy(update={
+                    "observations": [item for item in metric.observations
+                                     if (item.period_start, item.observed_at) in common],
+                })
+                for metric in series
+            ]
         return self._make_dataset(series)
+
+    @staticmethod
+    def _combine_observations(
+        first: list[Observation],
+        second: list[Observation],
+        operation: Literal["difference", "percent"],
+    ) -> list[Observation]:
+        by_period = {
+            (item.period_start, item.observed_at): item
+            for item in second if item.period_start is not None
+        }
+        combined = []
+        for item in first:
+            if item.period_start is None:
+                continue
+            other = by_period.get((item.period_start, item.observed_at))
+            if other is None or (operation == "percent" and other.value <= 0):
+                continue
+            if item.filed_at is None or other.filed_at is None:
+                raise ValueError("SEC derived metrics require filing dates.")
+            if operation == "difference":
+                value = item.value - other.value
+            elif operation == "percent":
+                value = item.value / other.value * 100
+            else:
+                raise ValueError(f"Unknown SEC metric operation: {operation}")
+            latest = item if item.filed_at >= other.filed_at else other
+            combined.append(Observation(
+                observed_at=item.observed_at,
+                period_start=item.period_start,
+                value=value,
+                form=latest.form,
+                filed_at=latest.filed_at,
+            ))
+        return combined
 
     @staticmethod
     def _annual_balance_observations(entries: list[dict[str, Any]]) -> list[Observation]:
@@ -322,6 +411,7 @@ class TechSECNiche(BaseNiche, Niche):
                     quarterly.append(
                         Observation(
                             observed_at=period["end"],
+                            period_start=period["start"],
                             value=period["value"],
                             form=period["form"],
                             filed_at=period["filed_at"],
@@ -338,6 +428,7 @@ class TechSECNiche(BaseNiche, Niche):
                 for prior in preceding_periods
                 if prior["fy"] == current["fy"]
                 and prior["start"] == current["start"]
+                and prior["filed_at"] <= current["filed_at"]
                 and 60 <= (current["end"] - prior["end"]).days <= 120
             ]
             if not prior_candidates:
@@ -347,12 +438,14 @@ class TechSECNiche(BaseNiche, Niche):
                 key=lambda item: (item["end"], item["filed_at"]),
             )
             value = current["value"] - prior["value"]
+            latest = max((current, prior), key=lambda period: period["filed_at"])
             quarterly.append(
                 Observation(
                     observed_at=current["end"],
+                    period_start=prior["end"] + timedelta(days=1),
                     value=value,
-                    form=current["form"],
-                    filed_at=current["filed_at"],
+                    form=latest["form"],
+                    filed_at=latest["filed_at"],
                 )
             )
 
@@ -362,6 +455,7 @@ class TechSECNiche(BaseNiche, Niche):
                 for period in cumulative
                 if period["fy"] == yearly["fy"]
                 and period["start"] == yearly["start"]
+                and period["filed_at"] <= yearly["filed_at"]
                 and 60 <= (yearly["end"] - period["end"]).days <= 120
             ]
             if prior_year_to_date:
@@ -370,12 +464,14 @@ class TechSECNiche(BaseNiche, Niche):
                     key=lambda item: (item["end"], item["filed_at"]),
                 )
                 value = yearly["value"] - last_quarter["value"]
+                latest = max((yearly, last_quarter), key=lambda period: period["filed_at"])
                 quarterly.append(
                     Observation(
                         observed_at=yearly["end"],
+                        period_start=last_quarter["end"] + timedelta(days=1),
                         value=value,
-                        form=yearly["form"],
-                        filed_at=yearly["filed_at"],
+                        form=latest["form"],
+                        filed_at=latest["filed_at"],
                     )
                 )
 
@@ -383,6 +479,7 @@ class TechSECNiche(BaseNiche, Niche):
         annual_observations = [
             Observation(
                 observed_at=period["end"],
+                period_start=period["start"],
                 value=period["value"],
                 form=period["form"],
                 filed_at=period["filed_at"],

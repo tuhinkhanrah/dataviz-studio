@@ -50,8 +50,10 @@ class TechCatalog(NicheInfo):
     companies: dict[str, tuple[str, str]]
     tickers: tuple[str, ...]
     metrics: dict[str, tuple[str, tuple[str, ...]]]
+    derived_metrics: dict[str, tuple[str, str, str, Literal["difference", "percent"]]] = Field(default_factory=dict)
     topic_specs: tuple[tuple[str, str, tuple[str, ...], Frequency], ...]
     comparisons: tuple[tuple[str, str], ...]
+    comparison_specs: tuple[tuple[str, str, tuple[str, ...], Frequency], ...] = ()
 
     @model_validator(mode="after")
     def validate_tech(self) -> "TechCatalog":
@@ -59,10 +61,14 @@ class TechCatalog(NicheInfo):
                 or any(not name or len(cik) != 10 or not cik.isdigit()
                        for name, cik in self.companies.values())):
             raise ValueError("SEC tickers must be distinct and CIKs must have ten digits.")
+        metric_keys = self.metrics.keys() | self.derived_metrics.keys()
         if (not self.metrics or not self.topic_specs
                 or any(not tags for _, tags in self.metrics.values())
-                or any(not metrics or set(metrics) - self.metrics.keys()
-                       for _, _, metrics, _ in self.topic_specs)
+                or self.metrics.keys() & self.derived_metrics.keys()
+                or any(first not in self.metrics or second not in self.metrics
+                       for _, first, second, _ in self.derived_metrics.values())
+                or any(not metrics or set(metrics) - metric_keys
+                       for _, _, metrics, _ in (*self.topic_specs, *self.comparison_specs))
                 or any(first not in self.tickers or second not in self.tickers
                        for first, second in self.comparisons)):
             raise ValueError("SEC topics must reference configured tickers and metrics.")

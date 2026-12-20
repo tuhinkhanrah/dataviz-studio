@@ -9,15 +9,16 @@ FFmpeg builds a landscape video, subtitles, and a vertical Short.
 
 ## Channel name ideas
 
-Econ Charted is the chosen economics channel name. **The Beautiful Days**
-(`@TheBeautifulDays`) is the chosen name for the US and European 1950s–1990s
-nostalgia channel. Its handle availability is unverified. The other names are
-ideas, not confirmed channels; check handle availability before choosing one.
+Econ Charted is the chosen economics channel name. **BigTechLedger** is the
+created `tech_sec` channel. **The Beautiful Days** (`@TheBeautifulDays`) is the
+chosen name for the US and European 1950s–1990s nostalgia channel. Its handle
+availability is unverified. The other names are ideas, not confirmed channels;
+check handle availability before choosing one.
 
 | Niche | Possible names |
 | --- | --- |
 | `economics` | Econ Charted, US Macro Pulse, Rate & Rent, America by the Numbers |
-| `tech_sec` | Tech Ledger, SEC Decoded, Filing Signals, Tech by the Numbers |
+| `tech_sec` | BigTechLedger, Tech Ledger, SEC Decoded, Filing Signals, Tech by the Numbers |
 | `science_space` | Cosmos Charted, Exoplanets Charted, Orbital Data, Space by Numbers, Deep Space Ledger, Worlds by the Numbers |
 | `nostalgia` | The Beautiful Days, The Analog Years, Days We Forgot, Old Town Days, Faded Decades, Main Street Memories, Front Porch Stories, Back Then Stories, Simple Times Atlas |
 | `mythology` | Mythos Atlas, World of Myths, Legends Unbound, Pantheon Stories |
@@ -32,7 +33,7 @@ ideas, not confirmed channels; check handle availability before choosing one.
 Original AI-generated icon concepts for these niches are in
 [`branding/channel-logos/`](branding/channel-logos/). Review each at avatar size
 and check for conflicting branding before uploading it in YouTube Studio.
-Channel names and handles other than the two chosen above remain suggestions.
+Channel names and handles other than those chosen above remain suggestions.
 Matching AI-generated banner concepts are in
 [`branding/channel-banners/`](branding/channel-banners/). The 2560×1440 JPEGs
 were upscaled from smaller images; preview their crops on different devices and
@@ -198,7 +199,7 @@ resumed only as `all` and must include the vertical highlight chart.
 
 The three data-driven niches are:
 
-- `economics`: FRED economic and housing data.
+- `economics`: U.S. macroeconomic, housing, financial and sector data via FRED.
 - `tech_sec`: SEC financial data and comparisons for technology companies;
   this is not yet a general software/product case-study research tool.
 - `science_space`: NASA Exoplanet Archive counts grouped by discovery year and
@@ -245,11 +246,33 @@ reconstructions, not actual telescope imagery or mission footage.
 ### Data topic rotation
 
 Each run selects a topic before requesting a script. The economics catalog
-contains over 20 FRED series and comparison topics, including Census-derived
-housing data available through FRED.
-The SEC catalog covers over 50 tickers, with quarterly and annual revenue/income,
-R&D, annual cash/debt, and selected company-comparison angles. Tickers are resolved through
-the SEC's company directory. Topics without the required facts are skipped.
+covers U.S. housing, healthcare spending and prices, education and childcare,
+energy, agriculture, employment across industries, business lending, trade,
+GDP and financial conditions using curated FRED series and comparisons.
+Quarterly healthcare spending, GDP, exports and imports are seasonally adjusted
+annual rates, not quarterly totals. The quarterly market value of nonfinancial
+corporate equity liabilities is a financial-accounts measure, **not** a stock
+index or investment return; no S&P 500 series is included. This is a selection
+of indicators, not coverage of every industry.
+
+Each dataset links to its FRED series and underlying source. Check the
+[FRED terms](https://fred.stlouisfed.org/legal/) and individual series'
+rights, attribution and permitted uses before generation or publication,
+including commercial and AI-related use; source rights can change.
+The SEC catalog covers over 80 tickers, with revenue, income, R&D, cash and
+debt, gross profit, operating income, cash flow and profitability margins. It
+includes quarterly and annual topics and selected company comparisons. Free
+cash flow is calculated as operating cash flow minus purchases of property and
+equipment; it is a non-GAAP measure and other definitions can differ. Gross
+and operating margins divide the corresponding profit or income by revenue.
+Derived metrics require the underlying facts for the same reporting period,
+and margins require positive revenue. Multi-series flow topics, including
+company comparisons, use only observations with identical period start and end
+dates; companies with different fiscal calendars may have no eligible
+comparisons. The latest available facts may come from different filings.
+Tickers are resolved through the SEC's company directory; topics without
+required facts or sufficient matching history are skipped. These company-wide
+facts do not themselves provide product breakdowns or stock prices.
 
 The selector expands these curated topics into 1-, 5-, 10-, and 20-year
 economic histories and 1-, 5-, and 10-year SEC histories, where enough data
