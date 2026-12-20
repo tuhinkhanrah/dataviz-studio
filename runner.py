@@ -29,7 +29,7 @@ def notify_failure(settings: Settings, event: str) -> bool:
         if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password or parsed.fragment:
             raise ValueError("Invalid webhook URL")
         response = requests.post(
-            url, json={"event": event, "service": "dataviz-studio"},
+            url, json={"event": event, "service": "yt-studio"},
             timeout=10, allow_redirects=False,
         )
         if not 200 <= response.status_code < 300:

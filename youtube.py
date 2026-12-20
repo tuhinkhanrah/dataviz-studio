@@ -5,7 +5,7 @@ import math
 import re
 from datetime import datetime
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
@@ -14,6 +14,7 @@ from config.settings import Settings
 from core.models import DatasetSummary, ScriptBlueprint, StoryContext
 from niches.factory import NicheFactory
 from niches.story_niche import NATURE_NICHE_NAMES
+from services.thumbnail import create_thumbnail
 from services.youtube_publisher import (
     EASTERN,
     INDIA,
@@ -81,7 +82,12 @@ def build_parser() -> argparse.ArgumentParser:
     upload = actions.add_parser("upload", help="Upload a video; private unless explicitly changed.")
     upload.add_argument("--file", type=Path, required=True)
     upload.add_argument("--from-run", type=Path, help="Use a saved run's title and source details.")
-    upload.add_argument("--thumbnail", type=Path)
+    thumbnails = upload.add_mutually_exclusive_group()
+    thumbnails.add_argument("--thumbnail", type=Path)
+    thumbnails.add_argument(
+        "--generate-thumbnail", action="store_true",
+        help="Create a thumbnail from the saved run; requires --from-run.",
+    )
     upload.add_argument("--captions", type=Path, help="Timed SRT; uploaded as a draft by default.")
     upload.add_argument("--publish-captions", action="store_true", help="Make uploaded captions public.")
     upload.add_argument("--processing-timeout", type=float, default=1800)
@@ -101,7 +107,17 @@ def build_parser() -> argparse.ArgumentParser:
 
     thumbnail = actions.add_parser("thumbnail", help="Set a thumbnail after video processing.")
     thumbnail.add_argument("video_id")
-    thumbnail.add_argument("--file", type=Path, required=True)
+    thumbnail_source = thumbnail.add_mutually_exclusive_group(required=True)
+    thumbnail_source.add_argument("--file", type=Path)
+    thumbnail_source.add_argument(
+        "--generate-thumbnail", action="store_true",
+        help="Create a thumbnail from a local run's video; requires --from-run.",
+    )
+    thumbnail.add_argument("--from-run", type=Path, help="Saved run used to generate the thumbnail.")
+    thumbnail.add_argument(
+        "--video", type=Path,
+        help="Local video to use when the run contains more than one output.",
+    )
     thumbnail.add_argument("--processing-timeout", type=float, default=1800)
 
     banner = actions.add_parser("banner", help="Add or replace the configured channel's banner.")
@@ -328,6 +344,63 @@ def _upload_metadata(args: argparse.Namespace) -> VideoMetadata:
     )
 
 
+def _generate_run_thumbnail(
+    run_dir: Path, video: Path, title: str, *, from_video: bool = False,
+) -> Path:
+    metadata = json.loads((run_dir / "run_metadata.json").read_text(encoding="utf-8"))
+    if not isinstance(metadata, dict):
+        raise ValueError("Saved run metadata must be an object.")
+    run_format = metadata.get("video_format")
+    if run_format not in ("short", "long", "all"):
+        raise ValueError("Saved run has an invalid video format.")
+    output_format: Literal["short", "long"]
+    if video.name == "final_short.mp4":
+        output_format = "short"
+    elif video.name == "final_longform.mp4":
+        output_format = "long"
+    elif run_format == "short":
+        output_format = "short"
+    elif run_format == "long":
+        output_format = "long"
+    else:
+        raise ValueError(
+            "For an all-format run, use final_short.mp4 or final_longform.mp4 "
+            "to identify the thumbnail format."
+        )
+    if run_format not in (output_format, "all"):
+        raise ValueError("Video file does not match the saved run format.")
+
+    if (run_dir / "story_context.json").is_file():
+        video_source = video
+    elif metadata.get("visual_mode") == "ai_video":
+        video_source = video
+    elif metadata.get("visual_mode") == "charts":
+        if not from_video and run_format == "all" and output_format == "short":
+            short_chart = run_dir / "charts" / "short.png"
+            if not short_chart.is_file():
+                raise FileNotFoundError(f"Cannot create thumbnail: chart not found: {short_chart}")
+        video_source = video if from_video else None
+    else:
+        raise ValueError("Saved run has an invalid or missing visual mode.")
+    thumbnail = create_thumbnail(
+        run_dir, output_format, video_path=video_source, overwrite=False, title=title,
+    )
+    logging.info("Generated thumbnail: %s", thumbnail)
+    return thumbnail
+
+
+def _find_run_video(run_dir: Path) -> Path:
+    videos = [
+        path for path in (run_dir / "final_short.mp4", run_dir / "final_longform.mp4")
+        if path.is_file()
+    ]
+    if not videos:
+        raise FileNotFoundError(f"No rendered video found in {run_dir}; specify --video.")
+    if len(videos) > 1:
+        raise ValueError("Run contains both Short and long-form videos; specify --video.")
+    return videos[0]
+
+
 def main() -> int:
     args = build_parser().parse_args()
     logging.basicConfig(
@@ -346,21 +419,35 @@ def main() -> int:
     metadata = _upload_metadata(args) if args.action == "upload" else None
     if args.action == "upload":
         validate_video_file(args.file)
-        if args.thumbnail:
-            validate_thumbnail_file(args.thumbnail)
         if args.captions:
             validate_caption_file(args.captions)
         if args.publish_captions and not args.captions:
             raise ValueError("--publish-captions requires --captions.")
-        if args.thumbnail or args.captions:
+        if args.generate_thumbnail and not args.from_run:
+            raise ValueError("--generate-thumbnail requires --from-run.")
+        if args.thumbnail or args.generate_thumbnail or args.captions:
             if not math.isfinite(args.processing_timeout) or args.processing_timeout <= 0:
                 raise ValueError("Processing timeout must be positive.")
+        if args.generate_thumbnail:
+            assert args.from_run is not None and metadata is not None
+            args.thumbnail = _generate_run_thumbnail(args.from_run, args.file, metadata.title)
+        if args.thumbnail:
+            validate_thumbnail_file(args.thumbnail)
     if args.action == "captions":
         validate_caption_file(args.file)
     if args.action == "thumbnail":
-        validate_thumbnail_file(args.file)
         if not math.isfinite(args.processing_timeout) or args.processing_timeout <= 0:
             raise ValueError("Processing timeout must be positive.")
+        if args.generate_thumbnail:
+            if not args.from_run:
+                raise ValueError("--generate-thumbnail requires --from-run.")
+            video = args.video if args.video is not None else _find_run_video(args.from_run)
+            validate_video_file(video)
+            title, _ = _run_metadata(args.from_run, args.niche)
+            args.file = _generate_run_thumbnail(args.from_run, video, title, from_video=True)
+        elif args.from_run or args.video:
+            raise ValueError("--from-run and --video require --generate-thumbnail.")
+        validate_thumbnail_file(args.file)
     if args.action == "banner":
         validate_banner_file(args.file)
     if args.action == "delete" and args.confirm != args.video_id:

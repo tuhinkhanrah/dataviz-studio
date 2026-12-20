@@ -1,4 +1,4 @@
-# dataviz-studio
+# yt-studio
 
 Generate data-led YouTube videos from economic indicators, SEC filings, and NASA
 exoplanet data. Story channels cover mythology, world
@@ -66,10 +66,8 @@ it, install `uv` and run
 then run the tests. CI tests Python 3.11 and 3.14 with FFmpeg; it does not
 perform paid generation or verify live integrations.
 
-The CI image-publishing job is disabled for the repository move. To enable it,
-remove `false &&` from the `publish-image` job's condition in
-`.github/workflows/ci.yml`. After both test jobs pass, a default-branch push or
-manual CI run will build the Docker image and publish `latest` and
+After both test jobs pass, a default-branch push or manual CI run on the default
+branch will build the Docker image and publish `latest` and
 `sha-<full-commit-sha>` tags to `ghcr.io/<owner>/<repository>` (lowercase).
 Pull requests do not publish images. Publishing uses `GITHUB_TOKEN` with
 package-write permission; check repository and package settings if it fails.
@@ -899,6 +897,12 @@ python youtube.py --niche economics upload \
   --from-run output/economics/RUN_DIRECTORY \
   --tag economics --tag housing
 
+# Upload with an automatically generated thumbnail
+python youtube.py --niche economics upload \
+  --file output/economics/RUN_DIRECTORY/final_short.mp4 \
+  --from-run output/economics/RUN_DIRECTORY \
+  --generate-thumbnail
+
 # Read, update, and explicitly delete a video
 python youtube.py --niche economics get VIDEO_ID
 python youtube.py --niche economics update VIDEO_ID --description "Updated description"
@@ -907,6 +911,10 @@ python youtube.py --niche economics delete VIDEO_ID --confirm VIDEO_ID
 # Upload a thumbnail and timed captions separately
 python youtube.py --niche economics thumbnail VIDEO_ID --file path/to/thumbnail.png
 python youtube.py --niche economics captions VIDEO_ID --file output/economics/RUN_DIRECTORY/subtitles.srt
+
+# Generate a thumbnail from a local video and set it on an existing upload
+python youtube.py --niche economics thumbnail VIDEO_ID \
+  --generate-thumbnail --from-run output/economics/RUN_DIRECTORY
 ```
 
 The `banner` command immediately replaces the configured channel's current
@@ -927,7 +935,24 @@ private videos that have never been published. Use the `update` command with
 `--cancel-schedule` to cancel a schedule.
 
 You can add `--thumbnail path/to/thumbnail.png` and/or `--captions path/to/subtitles.srt`
-to `upload`. The publisher waits for YouTube processing; the video ID is
+to `upload`. Alternatively, `--generate-thumbnail` requires `--from-run` and
+its `run_metadata.json`; it creates `thumbnail.png` in the run directory before
+upload, using the highlight chart for chart videos or a rendered frame for AI
+and story videos. It uses the upload title and the appropriate Short or
+long-form dimensions. For an `all` run, use the original `final_short.mp4` or
+`final_longform.mp4` filename to select the format. This option cannot be
+combined with `--thumbnail` and will not overwrite an existing `thumbnail.png`;
+pass that file with `--thumbnail` if you want to reuse it.
+
+For an existing upload, `thumbnail VIDEO_ID --generate-thumbnail --from-run ...`
+extracts a frame at one second from the local rendered video, adds the saved run
+title, and uploads the generated image; it does not upload the video again or use
+YouTube Studio's native frame selector. If the run contains both Short and
+long-form outputs, add `--video path/to/final_short.mp4` or the long-form path to
+choose the matching video. An existing
+`thumbnail.png` is not overwritten; reuse it with `thumbnail VIDEO_ID --file ...`.
+
+The publisher waits for YouTube processing; the video ID is
 printed immediately after upload, even if a later action fails. If that
 happens, check YouTube Studio and retry the failed action rather than
 re-uploading. Caption tracks are drafts unless `--publish-captions` (or
@@ -1080,7 +1105,7 @@ risks are unacceptable.
    replace the path below and add this line with `crontab -e`:
 
    ```cron
-   */15 * * * * cd /absolute/path/to/dataviz-studio && ./.venv/bin/python schedule.py --config config/schedule.yaml >> "$HOME/dataviz-scheduler.log" 2>&1
+   */15 * * * * cd /absolute/path/to/yt-studio && ./.venv/bin/python schedule.py --config config/schedule.yaml >> "$HOME/dataviz-scheduler.log" 2>&1
    ```
 
    Nothing is installed or started automatically. The machine must be awake

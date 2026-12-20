@@ -1,5 +1,7 @@
 import json
 from pathlib import Path
+import shutil
+import subprocess
 from types import SimpleNamespace
 from unittest.mock import MagicMock
 
@@ -78,6 +80,357 @@ def test_upload_reports_video_id_when_thumbnail_fails(
     with pytest.raises(RuntimeError, match="Do not upload again"):
         youtube.main()
     assert json.loads(capsys.readouterr().out)["video_id"] == "video-one"
+
+
+def _saved_data_run(path: Path, video_format: str, visual_mode: str) -> None:
+    dataset = DatasetSummary(
+        niche="economics", title="Rates", source="fixture",
+        series=[MetricSeries(
+            key="rates", label="Mortgage rate", unit="%", frequency="weekly",
+            source="https://example.org",
+            observations=[Observation(observed_at="2029-01-01", value=5)],
+        )],
+        metrics=[],
+    )
+    blueprint = ScriptBlueprint(
+        title="Saved title", hook="A factual hook.",
+        scenes=[ScriptScene(title="Scene", narration="Narration.", is_short_highlight=True)],
+    )
+    (path / "dataset_summary.json").write_text(dataset.model_dump_json())
+    (path / "script_blueprint.json").write_text(blueprint.model_dump_json())
+    (path / "run_metadata.json").write_text(json.dumps({
+        "video_format": video_format, "visual_mode": visual_mode,
+    }))
+
+
+@pytest.mark.parametrize(
+    ("filename", "expected_size", "expected_color"),
+    [("final_short.mp4", (1080, 1920), "blue"),
+     ("final_longform.mp4", (1280, 720), "red")],
+)
+def test_upload_generates_chart_thumbnail_before_upload(
+    tmp_path, monkeypatch, capsys, filename, expected_size, expected_color,
+) -> None:
+    _saved_data_run(tmp_path, "all", "charts")
+    charts = tmp_path / "charts"
+    charts.mkdir()
+    Image.new("RGB", (20, 20), "red").save(charts / "scene_01.png")
+    Image.new("RGB", (20, 20), "blue").save(charts / "short.png")
+    video = tmp_path / filename
+    video.write_bytes(b"video")
+    thumbnail = tmp_path / "thumbnail.png"
+    publisher = MagicMock()
+    publisher.create_video.return_value = {"id": "video-one", "status": {"privacyStatus": "private"}}
+    generator = MagicMock(wraps=youtube.create_thumbnail)
+    monkeypatch.setattr(youtube, "create_thumbnail", generator)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+
+    def authorize(*args):
+        assert thumbnail.is_file()
+        return publisher
+
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "--from-run", str(tmp_path), "--title", "Custom title", "--generate-thumbnail",
+    ])
+
+    assert youtube.main() == 0
+
+    with Image.open(thumbnail) as image:
+        assert image.size == expected_size
+        red, _, blue = image.convert("RGB").getpixel(
+            (expected_size[0] // 2, int(expected_size[1] * 0.62))
+        )
+        assert red > blue if expected_color == "red" else blue > red
+    assert generator.call_args.kwargs["title"] == "Custom title"
+    assert generator.call_args.kwargs["video_path"] is None
+    publisher.wait_for_processing.assert_called_once_with("video-one", timeout=1800)
+    publisher.set_thumbnail.assert_called_once_with("video-one", thumbnail)
+    assert json.loads(capsys.readouterr().out)["video_id"] == "video-one"
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="FFmpeg is required for video thumbnails")
+def test_upload_generates_thumbnail_from_ai_video(tmp_path, monkeypatch) -> None:
+    _saved_data_run(tmp_path, "short", "ai_video")
+    video = tmp_path / "final_short.mp4"
+    subprocess.run([
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i",
+        "color=c=red:s=64x64:r=10:d=2", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(video),
+    ], check=True)
+    publisher = MagicMock()
+    publisher.create_video.return_value = {"id": "video-one", "status": {"privacyStatus": "private"}}
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "--from-run", str(tmp_path), "--generate-thumbnail",
+    ])
+
+    assert youtube.main() == 0
+
+    thumbnail = tmp_path / "thumbnail.png"
+    with Image.open(thumbnail) as image:
+        assert image.size == (1080, 1920)
+        red, green, blue = image.convert("RGB").getpixel((540, 1190))
+        assert red > 200 and green < 50 and blue < 50
+    publisher.set_thumbnail.assert_called_once_with("video-one", thumbnail)
+
+
+def test_story_thumbnail_uses_video_frame(tmp_path, monkeypatch) -> None:
+    (tmp_path / "run_metadata.json").write_text(json.dumps({"video_format": "short"}))
+    (tmp_path / "story_context.json").touch()
+    video = tmp_path / "final_short.mp4"
+    create = MagicMock(return_value=tmp_path / "thumbnail.png")
+    monkeypatch.setattr(youtube, "create_thumbnail", create)
+
+    youtube._generate_run_thumbnail(tmp_path, video, "Story title")
+
+    create.assert_called_once_with(
+        tmp_path, "short", video_path=video, overwrite=False, title="Story title",
+    )
+
+
+def test_generated_thumbnail_does_not_overwrite_existing_file(tmp_path, monkeypatch) -> None:
+    _saved_data_run(tmp_path, "short", "charts")
+    video = tmp_path / "final_short.mp4"
+    video.write_bytes(b"video")
+    thumbnail = tmp_path / "thumbnail.png"
+    thumbnail.write_bytes(b"existing image")
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "--from-run", str(tmp_path), "--generate-thumbnail",
+    ])
+
+    with pytest.raises(FileExistsError, match="Thumbnail already exists"):
+        youtube.main()
+    assert thumbnail.read_bytes() == b"existing image"
+    authorize.assert_not_called()
+
+
+def test_generated_thumbnail_requires_saved_run_before_authorization(tmp_path, monkeypatch) -> None:
+    video = tmp_path / "video.mp4"
+    video.write_bytes(b"video")
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "--title", "Title", "--generate-thumbnail",
+    ])
+
+    with pytest.raises(ValueError, match="requires --from-run"):
+        youtube.main()
+    authorize.assert_not_called()
+
+
+def test_generated_thumbnail_requires_unambiguous_all_format_video(tmp_path, monkeypatch) -> None:
+    _saved_data_run(tmp_path, "all", "charts")
+    video = tmp_path / "renamed.mp4"
+    video.write_bytes(b"video")
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "--from-run", str(tmp_path), "--generate-thumbnail",
+    ])
+
+    with pytest.raises(ValueError, match="all-format run"):
+        youtube.main()
+    authorize.assert_not_called()
+
+
+def test_generated_short_thumbnail_requires_vertical_chart_for_all_format_run(
+    tmp_path, monkeypatch,
+) -> None:
+    _saved_data_run(tmp_path, "all", "charts")
+    video = tmp_path / "final_short.mp4"
+    video.write_bytes(b"video")
+    charts = tmp_path / "charts"
+    charts.mkdir()
+    Image.new("RGB", (20, 20), "red").save(charts / "scene_01.png")
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "--from-run", str(tmp_path), "--generate-thumbnail",
+    ])
+
+    with pytest.raises(FileNotFoundError, match="short.png"):
+        youtube.main()
+    assert not (tmp_path / "thumbnail.png").exists()
+    authorize.assert_not_called()
+
+
+def test_generated_thumbnail_and_supplied_thumbnail_are_exclusive() -> None:
+    with pytest.raises(SystemExit):
+        youtube.build_parser().parse_args([
+            "--niche", "economics", "upload", "--file", "video.mp4",
+            "--thumbnail", "image.png", "--generate-thumbnail",
+        ])
+
+
+def test_generated_thumbnail_failure_after_upload_preserves_id_and_image(
+    tmp_path, monkeypatch, capsys,
+) -> None:
+    _saved_data_run(tmp_path, "short", "charts")
+    charts = tmp_path / "charts"
+    charts.mkdir()
+    Image.new("RGB", (20, 20), "red").save(charts / "scene_01.png")
+    video = tmp_path / "final_short.mp4"
+    video.write_bytes(b"video")
+    publisher = MagicMock()
+    publisher.create_video.return_value = {"id": "video-one", "status": {"privacyStatus": "private"}}
+    publisher.wait_for_processing.side_effect = TimeoutError("still processing")
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "--from-run", str(tmp_path), "--generate-thumbnail",
+    ])
+
+    with pytest.raises(RuntimeError, match="Do not upload again"):
+        youtube.main()
+    assert json.loads(capsys.readouterr().out)["video_id"] == "video-one"
+    assert (tmp_path / "thumbnail.png").is_file()
+    publisher.set_thumbnail.assert_not_called()
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="FFmpeg is required for video thumbnails")
+def test_existing_video_generates_and_sets_thumbnail_from_local_video(
+    tmp_path, monkeypatch, capsys,
+) -> None:
+    _saved_data_run(tmp_path, "short", "charts")
+    video = tmp_path / "final_short.mp4"
+    subprocess.run([
+        "ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i",
+        "color=c=red:s=64x64:r=10:d=2", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(video),
+    ], check=True)
+    publisher = MagicMock()
+    publisher.set_thumbnail.return_value = {"items": [{"kind": "thumbnail"}]}
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "--generate-thumbnail", "--from-run", str(tmp_path),
+    ])
+
+    assert youtube.main() == 0
+
+    thumbnail = tmp_path / "thumbnail.png"
+    with Image.open(thumbnail) as image:
+        assert image.size == (1080, 1920)
+        red, green, blue = image.convert("RGB").getpixel((540, 1190))
+        assert red > 200 and green < 50 and blue < 50
+    publisher.wait_for_processing.assert_called_once_with("video-one", timeout=1800)
+    publisher.set_thumbnail.assert_called_once_with("video-one", thumbnail)
+    publisher.create_video.assert_not_called()
+    assert json.loads(capsys.readouterr().out)["items"][0]["kind"] == "thumbnail"
+
+
+def test_existing_video_can_select_local_output_from_all_format_run(tmp_path, monkeypatch) -> None:
+    _saved_data_run(tmp_path, "all", "ai_video")
+    short = tmp_path / "final_short.mp4"
+    long = tmp_path / "final_longform.mp4"
+    short.write_bytes(b"short")
+    long.write_bytes(b"long")
+    thumbnail = tmp_path / "thumbnail.png"
+
+    def create(*args, **kwargs):
+        Image.new("RGB", (10, 10), "red").save(thumbnail)
+        return thumbnail
+
+    generator = MagicMock(side_effect=create)
+    publisher = MagicMock()
+    publisher.set_thumbnail.return_value = {"items": []}
+    monkeypatch.setattr(youtube, "create_thumbnail", generator)
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "--generate-thumbnail", "--from-run", str(tmp_path), "--video", str(short),
+    ])
+
+    assert youtube.main() == 0
+
+    generator.assert_called_once_with(
+        tmp_path, "short", video_path=short, overwrite=False, title="Saved title",
+    )
+    publisher.set_thumbnail.assert_called_once_with("video-one", thumbnail)
+    publisher.create_video.assert_not_called()
+
+
+def test_existing_video_requires_explicit_choice_if_run_has_two_outputs(tmp_path, monkeypatch) -> None:
+    _saved_data_run(tmp_path, "all", "ai_video")
+    (tmp_path / "final_short.mp4").write_bytes(b"short")
+    (tmp_path / "final_longform.mp4").write_bytes(b"long")
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "--generate-thumbnail", "--from-run", str(tmp_path),
+    ])
+
+    with pytest.raises(ValueError, match="specify --video"):
+        youtube.main()
+    assert not (tmp_path / "thumbnail.png").exists()
+    authorize.assert_not_called()
+
+
+def test_existing_video_generated_thumbnail_requires_run(tmp_path, monkeypatch) -> None:
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "--generate-thumbnail",
+    ])
+
+    with pytest.raises(ValueError, match="requires --from-run"):
+        youtube.main()
+    authorize.assert_not_called()
+
+
+def test_existing_video_generated_thumbnail_preserves_existing_image(tmp_path, monkeypatch) -> None:
+    _saved_data_run(tmp_path, "short", "ai_video")
+    (tmp_path / "final_short.mp4").write_bytes(b"video")
+    thumbnail = tmp_path / "thumbnail.png"
+    thumbnail.write_bytes(b"existing image")
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "--generate-thumbnail", "--from-run", str(tmp_path),
+    ])
+
+    with pytest.raises(FileExistsError, match="Thumbnail already exists"):
+        youtube.main()
+    assert thumbnail.read_bytes() == b"existing image"
+    authorize.assert_not_called()
+
+
+def test_existing_video_still_accepts_thumbnail_file(tmp_path, monkeypatch) -> None:
+    thumbnail = tmp_path / "existing.png"
+    Image.new("RGB", (10, 10), "red").save(thumbnail)
+    publisher = MagicMock()
+    publisher.set_thumbnail.return_value = {"items": []}
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "--file", str(thumbnail),
+    ])
+
+    assert youtube.main() == 0
+    publisher.set_thumbnail.assert_called_once_with("video-one", thumbnail)
+    publisher.create_video.assert_not_called()
 
 
 def test_delete_confirmation_is_checked_before_authorization(monkeypatch: pytest.MonkeyPatch) -> None:

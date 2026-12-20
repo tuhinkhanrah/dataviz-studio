@@ -1,4 +1,4 @@
-# Project: dataviz-studio (Automated Faceless YouTube Data Video Engine)
+# Project: yt-studio (Automated Faceless YouTube Data Video Engine)
 
 ## 1. Architecture & Division of Labor
 - Python 3.11+ OOP architecture using `abc.ABC`, Strategy/Factory patterns, Pydantic v2, and `pathlib.Path`.

@@ -39,4 +39,4 @@ source .venv/bin/activate
 python -m pip install --require-hashes -r requirements.txt
 mkdir -p output
 [ -f .env ] || cp .env.example .env
-echo "dataviz-studio setup complete!"
+echo "yt-studio setup complete!"

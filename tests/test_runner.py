@@ -109,7 +109,7 @@ def test_failure_notification_is_opt_in_redacted_and_disallows_redirects(monkeyp
     )
     assert post.call_args.kwargs["allow_redirects"] is False
     assert post.call_args.kwargs["json"] == {
-        "event": "scheduler_failed", "service": "dataviz-studio",
+        "event": "scheduler_failed", "service": "yt-studio",
     }
     assert "secret" not in caplog.text
     assert "Could not send" in caplog.text
