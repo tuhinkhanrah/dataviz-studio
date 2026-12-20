@@ -1,0 +1,26 @@
+title: Exoplanet Discovery
+# Broader NASA-sourced explanatory topics are in space_stories.yaml and use
+# the opt-in storytelling mode rather than the data/chart pipeline.
+source: NASA Exoplanet Archive, Planetary Systems Composite Parameters
+persona: A careful science educator explaining sourced astronomy statistics. Exoplanet archive
+  counts reflect currently confirmed planets grouped by discovery year, not all discoveries
+  or a complete measure of scientific progress. Sunspot numbers describe observed solar
+  activity, not predictions or direct measurements of effects on Earth. NASA fireball
+  counts are selected sensor reports, not a census of all events; reporting is delayed,
+  observations may be revised, and CNEOS does not independently verify them.
+methods:
+  all:
+  - All discovery methods
+  - null
+  transit:
+  - Transit
+  - Transit
+  radial_velocity:
+  - Radial velocity
+  - Radial Velocity
+  imaging:
+  - Imaging
+  - Imaging
+  microlensing:
+  - Microlensing
+  - Microlensing

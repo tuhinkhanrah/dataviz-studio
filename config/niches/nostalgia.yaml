@@ -1,0 +1,95 @@
+persona: >-
+  The Beautiful Days is a warm, thoughtful storyteller exploring everyday life
+  before smartphones. Treat history with care and do not copy source phrasing.
+length_profile: source_based
+topics:
+# Childhood games and outdoor life
+- {id: hopscotch, title: Hopscotch, categories: [childhood]}
+- {id: skipping_rope, title: Skipping rope, categories: [childhood]}
+- {id: marbles, title: Marble (toy), categories: [childhood]}
+- {id: hide_and_seek, title: Hide-and-seek, categories: [childhood]}
+- {id: yo_yo, title: Yo-yo, categories: [childhood]}
+- {id: playground, title: Playground, categories: [childhood]}
+- {id: kite_flying, title: Kite, categories: [childhood]}
+- {id: skateboarding, title: Skateboarding, categories: [childhood]}
+# Food and everyday meals
+- {id: diner, title: Diner, categories: [food]}
+- {id: fish_and_chips, title: Fish and chips, categories: [food]}
+- {id: sunday_roast, title: Sunday roast, categories: [food]}
+- {id: breakfast_cereal, title: Breakfast cereal, categories: [food]}
+- {id: ice_cream_van, title: Ice cream van, categories: [food]}
+- {id: tv_dinner, title: TV dinner, categories: [food]}
+- {id: school_meal, title: School meal, categories: [food]}
+- {id: milkman, title: Milkman, categories: [food]}
+# Shops and local work
+- {id: general_store, title: General store, categories: [shops]}
+- {id: grocery_store, title: Grocery store, categories: [shops]}
+- {id: department_store, title: Department store, categories: [shops]}
+- {id: convenience_store, title: Convenience store, categories: [shops]}
+- {id: newsagent, title: Newsagent's shop, categories: [shops]}
+- {id: bakery, title: Bakery, categories: [shops]}
+- {id: butcher, title: Butcher, categories: [shops]}
+- {id: high_street, title: High Street, categories: [shops]}
+# Fairs, holidays and celebrations
+- {id: fair, title: Fair, categories: [celebrations]}
+- {id: amusement_park, title: Amusement park, categories: [celebrations]}
+- {id: fete, title: Fête, categories: [celebrations]}
+- {id: may_day, title: May Day, categories: [celebrations]}
+- {id: christmas_market, title: Christmas market, categories: [celebrations]}
+- {id: bonfire_night, title: Guy Fawkes Night, categories: [celebrations]}
+- {id: halloween, title: Halloween, categories: [celebrations]}
+- {id: harvest_festival, title: Harvest festival, categories: [celebrations]}
+# Home routines and appliances
+- {id: washing_machine, title: Washing machine, categories: [home]}
+- {id: refrigerator, title: Refrigerator, categories: [home]}
+- {id: rotary_dial, title: Rotary dial, categories: [home]}
+- {id: vacuum_cleaner, title: Vacuum cleaner, categories: [home]}
+- {id: clothes_line, title: Clothes line, categories: [home]}
+- {id: ironing, title: Ironing, categories: [home]}
+- {id: television_set, title: Television set, categories: [home]}
+- {id: sewing_machine, title: Sewing machine, categories: [home]}
+# School and neighborhood friendships
+- {id: school_bus, title: School bus, categories: [school]}
+- {id: school_uniform, title: School uniform, categories: [school]}
+- {id: blackboard, title: Blackboard, categories: [school]}
+- {id: fountain_pen, title: Fountain pen, categories: [school]}
+- {id: classroom, title: Classroom, categories: [school]}
+- {id: school, title: School, categories: [school]}
+- {id: board_game, title: Board game, categories: [school]}
+- {id: pen_pal, title: Pen pal, categories: [school]}
+# Music, radio and television
+- {id: radio, title: Radio, categories: [media]}
+- {id: television, title: Television, categories: [media]}
+- {id: vcr, title: Videocassette recorder, categories: [media]}
+- {id: cassette, title: Compact Cassette, categories: [media]}
+- {id: vinyl_record, title: Phonograph record, categories: [media]}
+- {id: jukebox, title: Jukebox, categories: [media]}
+- {id: transistor_radio, title: Transistor radio, categories: [media]}
+- {id: record_shop, title: Record shop, categories: [media]}
+# Travel and holidays
+- {id: railway_station, title: Train station, categories: [travel]}
+- {id: passenger_train, title: Passenger train, categories: [travel]}
+- {id: bus_stop, title: Bus stop, categories: [travel]}
+- {id: road_trip, title: Road trip, categories: [travel]}
+- {id: caravan, title: Caravan (towed trailer), categories: [travel]}
+- {id: rest_area, title: Rest area, categories: [travel]}
+- {id: camping, title: Camping, categories: [travel]}
+- {id: seaside_resort, title: Seaside resort, categories: [travel]}
+# Crafts and repair
+- {id: shoemaking, title: Shoemaking, categories: [crafts]}
+- {id: dressmaker, title: Dressmaker, categories: [crafts]}
+- {id: blacksmith, title: Blacksmith, categories: [crafts]}
+- {id: watchmaker, title: Watchmaker, categories: [crafts]}
+- {id: sewing, title: Sewing, categories: [crafts]}
+- {id: knitting, title: Knitting, categories: [crafts]}
+- {id: woodworking, title: Woodworking, categories: [crafts]}
+- {id: tailoring, title: Tailor, categories: [crafts]}
+# Community and neighborhood life
+- {id: neighbourhood, title: Neighbourhood, categories: [community]}
+- {id: community_centre, title: Community centre, categories: [community]}
+- {id: post_office, title: Post office, categories: [community]}
+- {id: public_house, title: Pub, categories: [community]}
+- {id: village_hall, title: Village hall, categories: [community]}
+- {id: public_library, title: Public library, categories: [community]}
+- {id: town_square, title: Town square, categories: [community]}
+- {id: local_newspaper, title: Local newspaper, categories: [community]}

@@ -1,0 +1,115 @@
+title: U.S. Technology Company SEC Filings
+source: U.S. Securities and Exchange Commission EDGAR Company Facts API
+persona: A Silicon Valley equity and technology analyst explaining corporate growth,
+  research and development, and financial shifts from official SEC filings for U.S.
+  technology enthusiasts and investors.
+topic_specs:
+- [quarterly_revenue_income, Revenue and net income, [revenue, net_income], quarterly]
+- [quarterly_research, Research and development spending, [research_development, revenue], quarterly]
+- [annual_cash_debt, Cash and long-term debt, [cash, long_term_debt], annual]
+- [annual_revenue_income, Annual revenue and net income, [revenue, net_income], annual]
+comparisons:
+- [NVDA, AMD]
+- [MSFT, GOOGL]
+- [META, AMZN]
+- [INTC, QCOM]
+- [CRM, ORCL]
+companies:
+  AAPL:
+  - Apple
+  - 0000320193
+  MSFT:
+  - Microsoft
+  - 0000789019
+  NVDA:
+  - Nvidia
+  - 0001045810
+  AMZN:
+  - Amazon
+  - 0001018724
+tickers:
+- AAPL
+- MSFT
+- NVDA
+- AMZN
+- GOOGL
+- META
+- TSLA
+- PLTR
+- SNOW
+- AMD
+- CRWD
+- UBER
+- NFLX
+- ORCL
+- ADBE
+- CRM
+- CSCO
+- INTC
+- QCOM
+- AVGO
+- IBM
+- NOW
+- INTU
+- TXN
+- AMAT
+- MU
+- LRCX
+- KLAC
+- PANW
+- FTNT
+- ZS
+- DDOG
+- NET
+- MDB
+- TEAM
+- PYPL
+- COIN
+- HOOD
+- RBLX
+- ROKU
+- SNAP
+- PINS
+- ABNB
+- DASH
+- LYFT
+- EBAY
+- ETSY
+- WBD
+- DIS
+- CMCSA
+- EA
+- TTWO
+- APP
+- MCHP
+- ADI
+- 'ON'
+- MRVL
+- SNPS
+- CDNS
+- ANET
+- DELL
+- HPE
+- HPQ
+- STX
+metrics:
+  revenue:
+  - Revenue
+  - - RevenueFromContractWithCustomerExcludingAssessedTax
+    - RevenueFromContractWithCustomerIncludingAssessedTax
+    - Revenues
+    - SalesRevenueNet
+  net_income:
+  - Net income
+  - - NetIncomeLoss
+    - ProfitLoss
+  research_development:
+  - Research and development
+  - - ResearchAndDevelopmentExpense
+  cash:
+  - Cash and cash equivalents
+  - - CashAndCashEquivalentsAtCarryingValue
+  long_term_debt:
+  - Long-term debt
+  - - LongTermDebtNoncurrent
+    - LongTermDebt

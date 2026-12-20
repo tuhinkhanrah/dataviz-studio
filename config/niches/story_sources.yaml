@@ -1,0 +1,103 @@
+mythology:
+  queries:
+    - |
+      SELECT DISTINCT ?item ?article WHERE {
+        ?item wdt:P31/wdt:P279* wd:Q9134.
+        ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
+      }
+    - |
+      SELECT DISTINCT ?item ?article WHERE {
+        ?item wdt:P279+ wd:Q9134.
+        ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
+      }
+  exclude_titles:
+    - Mythology of Fringe
+    - Mythology of Lost
+    - Mythology of Stargate
+    - Mythology of The X-Files
+    - Cosmology of Tolkien's legendarium
+world_history:
+  queries:
+    - |
+      SELECT DISTINCT ?item ?article WHERE {
+        ?item wdt:P31/wdt:P279* wd:Q17544377.
+        ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
+      }
+    - |
+      SELECT DISTINCT ?item ?article WHERE {
+        ?item wdt:P31/wdt:P279* wd:Q63313685.
+        ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
+      }
+city_history:
+  queries:
+    - |
+      SELECT DISTINCT ?item ?article ?country WHERE {
+        ?item wdt:P31/wdt:P279* wd:Q515; wdt:P17 ?country.
+        ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
+      }
+  exclude_prefixes:
+    - 'History of '
+world_land_animals:
+  resolve_existing: true
+  # Mammals, reptiles, amphibians, and primarily terrestrial arthropod orders.
+  taxon_roots: [
+    Q7377, Q10811, Q10908, Q28319, Q1357, Q22651, Q167810, Q131250,
+    Q19125, Q25309, Q25375, Q188029
+  ]
+  # Exclude birds, marine mammals, and sea turtles.
+  exclude_taxon_roots: [Q5113, Q160, Q25431, Q30263, Q219329]
+world_aquatic_animals:
+  resolve_existing: true
+  # Fish, marine mammals, sea turtles, molluscs, corals, and other aquatic groups.
+  taxon_roots: [
+    Q127282, Q25371, Q128257, Q25368, Q44631, Q28524, Q272388, Q160,
+    Q25431, Q30263, Q219329, Q181989, Q102778, Q190090, Q29498, Q4610, Q18960
+  ]
+  exclude_taxon_roots: [Q1803051]
+world_birds:
+  resolve_existing: true
+  taxon_roots: [Q5113]
+world_trees:
+  resolve_existing: true
+  # Predominantly tree genera; some also include shrubs.
+  taxon_roots: [
+    Q128550, Q132419, Q132894, Q133290, Q1370281, Q1439250, Q146911, Q14707792,
+    Q149461, Q157017, Q157214, Q157991, Q158752, Q161807, Q165258, Q232722,
+    Q248582, Q25356, Q45669, Q59798, Q664945, Q81666, Q9250007, Q26782,
+    Q12004, Q12024, Q131113, Q25243, Q25350, Q42292
+  ]
+  tree_categories:
+    - 'Category:Trees of Africa'
+    - 'Category:Trees of Asia'
+    - 'Category:Trees of Europe'
+    - 'Category:Trees of Northern America'
+    - 'Category:Trees of South America'
+    - 'Category:Trees of Australia'
+    - 'Category:Trees of India'
+    - 'Category:Trees of Madagascar'
+    - 'Category:Trees of Brazil'
+    - 'Category:Trees of China'
+    - 'Category:Trees of Malesia'
+    - 'Category:Trees of Indo-China'
+    - 'Category:Trees of Central America'
+    - 'Category:Trees of South Africa'
+    - 'Category:Trees of Nepal'
+    - 'Category:Trees of New Zealand'
+    - 'Category:Trees of the Amazon rainforest'
+    - 'Category:Trees of the Caribbean'
+    - 'Category:Trees of Sri Lanka'
+    - 'Category:Trees of Pakistan'
+    - 'Category:Trees of Bangladesh'
+    - 'Category:Trees of Vietnam'
+    - 'Category:Trees of the United Kingdom'
+    - 'Category:Trees of Japan'
+world_flowers:
+  resolve_existing: true
+  # Selected flowering-plant families, including orchids and less familiar taxa.
+  taxon_roots: [
+    Q25308, Q25400, Q44448, Q46299, Q53480, Q155941, Q156551, Q975872,
+    Q156569, Q156888, Q145869, Q14560, Q53476, Q157228, Q48227, Q173756,
+    Q134172, Q25995, Q156686, Q648380, Q156584, Q14080, Q145977, Q148650,
+    Q157164, Q157019, Q26568, Q155945, Q120228, Q155802, Q155848, Q157115,
+    Q157167, Q1748235
+  ]

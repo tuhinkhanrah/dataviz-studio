@@ -1,0 +1,3421 @@
+topics:
+- id: wikidata_q19881613
+  title: Aai Mata
+  wikidata_id: Q19881613
+  death_year: 1561
+- id: wikidata_q307497
+  title: Abd al-Samad
+  wikidata_id: Q307497
+  death_year: 1593
+- id: wikidata_q307546
+  title: Abdagases I
+  wikidata_id: Q307546
+  death_year: 60
+- id: wikidata_q28419630
+  title: Abdallah (Ismaili missionary to Gujarat)
+  wikidata_id: Q28419630
+  eligible: false
+  death_year: 1141
+- id: wikidata_q4665612
+  title: Abdul Quddus Gangohi
+  wikidata_id: Q4665612
+  eligible: false
+  death_year: 1537
+- id: wikidata_q4667341
+  title: Abhaya Malla
+  wikidata_id: Q4667341
+  death_year: 1255
+- id: wikidata_q320619
+  title: Abhinavagupta
+  wikidata_id: Q320619
+  death_year: 1020
+- id: wikidata_q4667486
+  title: Abhiyaza
+  wikidata_id: Q4667486
+  death_year: 825
+- id: wikidata_q321446
+  title: Abisares
+  wikidata_id: Q321446
+  death_year: -324
+- id: wikidata_q2822165
+  title: Abu Bakr Shah
+  wikidata_id: Q2822165
+  eligible: false
+  death_year: 1390
+- id: wikidata_q94283117
+  title: Abu Tawwama
+  wikidata_id: Q94283117
+  death_year: 1300
+- id: wikidata_q131133751
+  title: Adam Sufi
+  wikidata_id: Q131133751
+  death_year: 1297
+- id: wikidata_q356542
+  title: Adham Khan
+  wikidata_id: Q356542
+  eligible: false
+  death_year: 1562
+- id: wikidata_q19881685
+  title: Adi Malla
+  wikidata_id: Q19881685
+  death_year: 710
+- id: wikidata_q180967
+  title: Adi Shankara
+  wikidata_id: Q180967
+  death_year: 820
+- id: wikidata_q1611385
+  title: Adikavi Pampa
+  wikidata_id: Q1611385
+  death_year: 975
+- id: wikidata_q3536705
+  title: Aditha Karikalan
+  wikidata_id: Q3536705
+  death_year: 969
+- id: wikidata_q3535800
+  title: Aditya I
+  wikidata_id: Q3535800
+  death_year: 907
+- id: wikidata_q1994479
+  title: Advaita Acharya
+  wikidata_id: Q1994479
+  death_year: 1539
+- id: wikidata_q24395
+  title: Agnimitra
+  wikidata_id: Q24395
+  death_year: -140
+- id: wikidata_q24950832
+  title: Ahmad Nizam Shah
+  wikidata_id: Q24950832
+  eligible: false
+  death_year: 1509
+- id: wikidata_q2723071
+  title: Ahmad Shah I
+  wikidata_id: Q2723071
+  eligible: false
+  death_year: 1442
+- id: wikidata_q3482078
+  title: Ahmad Shah I Wali
+  wikidata_id: Q3482078
+  death_year: 1436
+- id: wikidata_q31047793
+  title: Ahmad Shah II
+  wikidata_id: Q31047793
+  death_year: 1458
+- id: wikidata_q31743887
+  title: Ahmad Shah III
+  wikidata_id: Q31743887
+  eligible: false
+  death_year: 1561
+- id: wikidata_q23808503
+  title: Ajabde
+  wikidata_id: Q23808503
+  death_year: 1591
+- id: wikidata_q379242
+  title: Ajatashatru
+  wikidata_id: Q379242
+  death_year: -459
+- id: wikidata_q11684738
+  title: Akalanka
+  wikidata_id: Q11684738
+  death_year: 780
+- id: wikidata_q4701305
+  title: Akkadevi
+  wikidata_id: Q4701305
+  death_year: 1064
+- id: wikidata_q48730567
+  title: Akshobhya Tirtha
+  wikidata_id: Q48730567
+  death_year: 1365
+- id: wikidata_q15391471
+  title: Al-aman Mirza
+  wikidata_id: Q15391471
+  death_year: 1540
+- id: wikidata_q12192249
+  title: Al-Muttaqi al-Hindi
+  wikidata_id: Q12192249
+  eligible: false
+  death_year: 1567
+- id: wikidata_q17191893
+  title: Ala ud-din Sikandar Shah
+  wikidata_id: Q17191893
+  eligible: false
+  death_year: 1394
+- id: wikidata_q2749271
+  title: Ala-ud-Din Bahman Shah
+  wikidata_id: Q2749271
+  eligible: false
+  death_year: 1358
+- id: wikidata_q11904711
+  title: Aladdin Imad Shah
+  wikidata_id: Q11904711
+  eligible: false
+  death_year: 1530
+- id: wikidata_q121189946
+  title: Alau'd-din Ahmad Shah
+  wikidata_id: Q121189946
+  death_year: 1458
+- id: wikidata_q16914122
+  title: Alauddin Firuz Shah II
+  wikidata_id: Q16914122
+  eligible: false
+  death_year: 1533
+- id: wikidata_q4060542
+  title: Alauddin Husain Shah
+  wikidata_id: Q4060542
+  eligible: false
+  death_year: 1519
+- id: wikidata_q335362
+  title: Alauddin Khalji
+  wikidata_id: Q335362
+  eligible: false
+  death_year: 1316
+- id: wikidata_q4724557
+  title: Ali Adil Shah I
+  wikidata_id: Q4724557
+  eligible: false
+  death_year: 1579
+- id: wikidata_q20638757
+  title: Ali Barid Shah I
+  wikidata_id: Q20638757
+  death_year: 1580
+- id: wikidata_q39048262
+  title: Ali Shah Chak
+  wikidata_id: Q39048262
+  death_year: 1578
+- id: wikidata_q96656705
+  title: Amar Manikya
+  wikidata_id: Q96656705
+  death_year: 1586
+- id: wikidata_q69753725
+  title: Amir Barid I
+  wikidata_id: Q69753725
+  death_year: 1542
+- id: wikidata_q207817
+  title: Amir Khusrau
+  wikidata_id: Q207817
+  eligible: false
+  death_year: 1325
+- id: wikidata_q113821018
+  title: Amitagati
+  wikidata_id: Q113821018
+  death_year: 1050
+- id: wikidata_q3630862
+  title: Amoghavarsha
+  wikidata_id: Q3630862
+  death_year: 878
+- id: wikidata_q4747473
+  title: Amoghavarsha II
+  wikidata_id: Q4747473
+  death_year: 930
+- id: wikidata_q4747475
+  title: Amoghavarsha III
+  wikidata_id: Q4747475
+  death_year: 939
+- id: wikidata_q2551244
+  title: Anandavardhana
+  wikidata_id: Q2551244
+  death_year: 890
+- id: wikidata_q4751444
+  title: Ananta Kandali
+  wikidata_id: Q4751444
+  death_year: 1580
+- id: wikidata_q89131961
+  title: Ananta Manikya
+  wikidata_id: Q89131961
+  death_year: 1567
+- id: wikidata_q4751460
+  title: Anantavarman Chodaganga
+  wikidata_id: Q4751460
+  death_year: 1150
+- id: wikidata_q3536517
+  title: Annamacharya
+  wikidata_id: Q3536517
+  death_year: 1503
+- id: wikidata_q4779116
+  title: Aparaditya I
+  wikidata_id: Q4779116
+  death_year: 1197
+- id: wikidata_q3595162
+  title: Appayya Dikshita
+  wikidata_id: Q3595162
+  death_year: 1593
+- id: wikidata_q2349158
+  title: Aram Shah
+  wikidata_id: Q2349158
+  eligible: false
+  death_year: 1211
+- id: wikidata_q626019
+  title: Araniko
+  wikidata_id: Q626019
+  death_year: 1306
+- id: wikidata_q138189610
+  title: Aravidu Venkatadri
+  wikidata_id: Q138189610
+  death_year: 1565
+- id: wikidata_q4790633
+  title: Arikesarin
+  wikidata_id: Q4790633
+  death_year: 1022
+- id: wikidata_q4790682
+  title: Arimalla
+  wikidata_id: Q4790682
+  death_year: 1216
+- id: wikidata_q4790726
+  title: Arinjaya Chola
+  wikidata_id: Q4790726
+  death_year: 957
+- id: wikidata_q337819
+  title: Artemidoros Aniketos
+  wikidata_id: Q337819
+  death_year: -78
+- id: wikidata_q11359
+  title: Aryabhata
+  wikidata_id: Q11359
+  death_year: 550
+- id: wikidata_q404213
+  title: Aryabhata II
+  wikidata_id: Q404213
+  death_year: 1000
+- id: wikidata_q558275
+  title: Aryadeva
+  wikidata_id: Q558275
+  death_year: 250
+- id: wikidata_q130457599
+  title: Asad Khan (Bijapuri noble)
+  wikidata_id: Q130457599
+  death_year: 1549
+- id: wikidata_q19568876
+  title: Asandhimitra
+  wikidata_id: Q19568876
+  death_year: -239
+- id: wikidata_q8589
+  title: Ashoka
+  wikidata_id: Q8589
+  death_year: -231
+- id: wikidata_q74069762
+  title: Askaran
+  wikidata_id: Q74069762
+  death_year: 1599
+- id: wikidata_q4807138
+  title: Askari Mirza
+  wikidata_id: Q4807138
+  eligible: false
+  death_year: 1558
+- id: wikidata_q3536565
+  title: Athirajendra
+  wikidata_id: Q3536565
+  death_year: 1070
+- id: wikidata_q320150
+  title: Atiśa
+  wikidata_id: Q320150
+  death_year: 1054
+- id: wikidata_q6896292
+  title: Atukuri Molla
+  wikidata_id: Q6896292
+  death_year: 1530
+- id: wikidata_q95683579
+  title: Ayee Jananyacharya
+  wikidata_id: Q95683579
+  death_year: 1445
+- id: wikidata_q134599484
+  title: Ayn al-Mulk Mahru
+  wikidata_id: Q134599484
+  death_year: 1362
+- id: wikidata_q20557484
+  title: Ayyalaraju Ramabhadrudu
+  wikidata_id: Q20557484
+  death_year: 1580
+- id: wikidata_q718104
+  title: Azes II
+  wikidata_id: Q718104
+  death_year: -11
+- id: wikidata_q793770
+  title: Azilises
+  wikidata_id: Q793770
+  death_year: -30
+- id: wikidata_q312552
+  title: Aśvaghoṣa
+  wikidata_id: Q312552
+  death_year: 150
+- id: wikidata_q3244622
+  title: Baba Farid
+  wikidata_id: Q3244622
+  eligible: false
+  death_year: 1265
+- id: wikidata_q25539134
+  title: Baba Ratan Hindi
+  wikidata_id: Q25539134
+  death_year: 1234
+- id: wikidata_q797848
+  title: Babur
+  wikidata_id: Q797848
+  eligible: false
+  death_year: 1531
+- id: wikidata_q2879342
+  title: Bahadur Shah of Gujarat
+  wikidata_id: Q2879342
+  eligible: false
+  death_year: 1537
+- id: wikidata_q4842211
+  title: Bahauddin Zakariya
+  wikidata_id: Q4842211
+  eligible: false
+  death_year: 1268
+- id: wikidata_q2747189
+  title: Bahlul Khan Lodi
+  wikidata_id: Q2747189
+  eligible: false
+  death_year: 1489
+- id: wikidata_q455424
+  title: Bairam Khan
+  wikidata_id: Q455424
+  eligible: false
+  death_year: 1561
+- id: wikidata_q4849393
+  title: Bakht Mal
+  wikidata_id: Q4849393
+  death_year: 1558
+- id: wikidata_q15391578
+  title: Bakshi Banu Begum
+  wikidata_id: Q15391578
+  eligible: false
+  death_year: 1596
+- id: wikidata_q15724754
+  title: Balarama Dasa
+  wikidata_id: Q15724754
+  death_year: 1556
+- id: wikidata_q374288
+  title: Balban
+  wikidata_id: Q374288
+  eligible: false
+  death_year: 1287
+- id: wikidata_q111700856
+  title: Ballamahadevi
+  wikidata_id: Q111700856
+  death_year: 1285
+- id: wikidata_q106982411
+  title: Ballāla Sena
+  wikidata_id: Q106982411
+  death_year: 1179
+- id: wikidata_q3764289
+  title: Bande Nawaz
+  wikidata_id: Q3764289
+  eligible: false
+  death_year: 1422
+- id: wikidata_q29261508
+  title: Banvir
+  wikidata_id: Q29261508
+  death_year: 1540
+- id: wikidata_q4857563
+  title: Bappa Rawal
+  wikidata_id: Q4857563
+  death_year: 810
+- id: wikidata_q771686
+  title: Basava
+  wikidata_id: Q771686
+  death_year: 1196
+- id: wikidata_q4874370
+  title: Bayazid Khan Karrani
+  wikidata_id: Q4874370
+  eligible: false
+  death_year: 1572
+- id: wikidata_q4878308
+  title: Bebe Nanaki
+  wikidata_id: Q4878308
+  death_year: 1518
+- id: wikidata_q4880399
+  title: Bega Begum
+  wikidata_id: Q4880399
+  eligible: false
+  death_year: 1582
+- id: wikidata_q27693272
+  title: Bhadrabahu II
+  wikidata_id: Q27693272
+  death_year: -11
+- id: wikidata_q3524867
+  title: Bhadrabāhu
+  wikidata_id: Q3524867
+  death_year: -297
+- id: wikidata_q4900605
+  title: Bhagat Sain
+  wikidata_id: Q4900605
+  death_year: 1490
+- id: wikidata_q4900686
+  title: Bhagwant Das
+  wikidata_id: Q4900686
+  death_year: 1589
+- id: wikidata_q4900730
+  title: Bhai Bala
+  wikidata_id: Q4900730
+  death_year: 1544
+- id: wikidata_q3696391
+  title: Bhai Mardana
+  wikidata_id: Q3696391
+  death_year: 1534
+- id: wikidata_q4900894
+  title: Bhalan
+  wikidata_id: Q4900894
+  death_year: 1500
+- id: wikidata_q4901295
+  title: Bharmal
+  wikidata_id: Q4901295
+  death_year: 1574
+- id: wikidata_q335161
+  title: Bhartṛhari
+  wikidata_id: Q335161
+  death_year: 651
+- id: wikidata_q27925768
+  title: Bhasarvajna
+  wikidata_id: Q27925768
+  death_year: 950
+- id: wikidata_q1144153
+  title: Bhaskaravarman
+  wikidata_id: Q1144153
+  death_year: 650
+- id: wikidata_q107187665
+  title: Bhavivikta
+  wikidata_id: Q107187665
+  death_year: 580
+- id: wikidata_q12443344
+  title: Bhaṭṭanārāyaṇa
+  wikidata_id: Q12443344
+  death_year: 9
+- id: wikidata_q4901722
+  title: Bhil Pal
+  wikidata_id: Q4901722
+  death_year: 1513
+- id: wikidata_q2767321
+  title: Bhima I
+  wikidata_id: Q2767321
+  death_year: 1063
+- id: wikidata_q141144227
+  title: Bhimadeva Shahi
+  wikidata_id: Q141144227
+  death_year: 964
+- id: wikidata_q4901896
+  title: Bhoja II (Shilahara dynasty)
+  wikidata_id: Q4901896
+  death_year: 1212
+- id: wikidata_q4902141
+  title: Bhumaka
+  wikidata_id: Q4902141
+  death_year: 119
+- id: wikidata_q4902211
+  title: Bhusana Dvija
+  wikidata_id: Q4902211
+  death_year: 1577
+- id: wikidata_q4902303
+  title: Bhuvanekabahu VI
+  wikidata_id: Q4902303
+  death_year: 1480
+- id: wikidata_q2015247
+  title: Bhāsa
+  wikidata_id: Q2015247
+  death_year: 300
+- id: wikidata_q470902
+  title: Bhāskara I
+  wikidata_id: Q470902
+  death_year: 680
+- id: wikidata_q213385
+  title: Bhāskara II
+  wikidata_id: Q213385
+  death_year: 1185
+- id: wikidata_q2357245
+  title: Bhāviveka
+  wikidata_id: Q2357245
+  death_year: 578
+- id: wikidata_q317765
+  title: Bimbisara
+  wikidata_id: Q317765
+  death_year: -490
+- id: wikidata_q315526
+  title: Bindusara
+  wikidata_id: Q315526
+  death_year: -272
+- id: wikidata_q2605491
+  title: Birbal
+  wikidata_id: Q2605491
+  death_year: 1586
+- id: wikidata_q4918619
+  title: Biswa Singha
+  wikidata_id: Q4918619
+  death_year: 1540
+- id: wikidata_q187172
+  title: Bodhidharma
+  wikidata_id: Q187172
+  death_year: 540
+- id: wikidata_q2324914
+  title: Bodhiruci
+  wikidata_id: Q2324914
+  death_year: 535
+- id: wikidata_q2908369
+  title: Bodhisena
+  wikidata_id: Q2908369
+  death_year: 760
+- id: wikidata_q1107670
+  title: Brahma Pala
+  wikidata_id: Q1107670
+  death_year: 920
+- id: wikidata_q2357643
+  title: Brahmadeva
+  wikidata_id: Q2357643
+  death_year: 1130
+- id: wikidata_q202943
+  title: Brahmagupta
+  wikidata_id: Q202943
+  death_year: 670
+- id: wikidata_q24405
+  title: Brihadratha Maurya
+  wikidata_id: Q24405
+  death_year: -179
+- id: wikidata_q4982054
+  title: Bu Ali Shah Qalandar
+  wikidata_id: Q4982054
+  eligible: false
+  death_year: 1324
+- id: wikidata_q976112
+  title: Buddhapālita
+  wikidata_id: Q976112
+  death_year: 550
+- id: wikidata_q4689872
+  title: Budhagupta
+  wikidata_id: Q4689872
+  death_year: 480
+- id: wikidata_q2484694
+  title: Bukka Raya I
+  wikidata_id: Q2484694
+  death_year: 1377
+- id: wikidata_q2336290
+  title: Bukka Raya II
+  wikidata_id: Q2336290
+  death_year: 1406
+- id: wikidata_q6828229
+  title: Burhan Imad Shah
+  wikidata_id: Q6828229
+  death_year: 1574
+- id: wikidata_q4998758
+  title: Burhan Nizam Shah I
+  wikidata_id: Q4998758
+  death_year: 1553
+- id: wikidata_q5003157
+  title: Butuga II
+  wikidata_id: Q5003157
+  death_year: 961
+- id: wikidata_q5032506
+  title: Cankili I
+  wikidata_id: Q5032506
+  death_year: 1565
+- id: wikidata_q5066073
+  title: Chach of Aror
+  wikidata_id: Q5066073
+  death_year: 671
+- id: wikidata_q141555205
+  title: Chachak Dev II
+  wikidata_id: Q141555205
+  death_year: 1462
+- id: wikidata_q870262
+  title: Chaitanya Mahaprabhu
+  wikidata_id: Q870262
+  death_year: 1534
+- id: wikidata_q29221161
+  title: Chakradhwaj of Kamata
+  wikidata_id: Q29221161
+  death_year: 1480
+- id: wikidata_q15845068
+  title: Chamaraja Wodeyar II
+  wikidata_id: Q15845068
+  death_year: 1513
+- id: wikidata_q15901093
+  title: Chamaraja Wodeyar IV
+  wikidata_id: Q15901093
+  death_year: 1576
+- id: wikidata_q27658374
+  title: Chamundaraja (Chaulukya dynasty)
+  wikidata_id: Q27658374
+  death_year: 1008
+- id: wikidata_q9045
+  title: Chanakya
+  wikidata_id: Q9045
+  death_year: -282
+- id: wikidata_q3633648
+  title: Chand Bardai
+  wikidata_id: Q3633648
+  death_year: 1200
+- id: wikidata_q468192
+  title: Chand Bibi
+  wikidata_id: Q468192
+  eligible: false
+  death_year: 1599
+- id: wikidata_q5071266
+  title: Chandra Bharati
+  wikidata_id: Q5071266
+  death_year: 1578
+- id: wikidata_q1570421
+  title: Chandrabhanu
+  wikidata_id: Q1570421
+  death_year: 1262
+- id: wikidata_q3633933
+  title: Chandragomin
+  wikidata_id: Q3633933
+  death_year: 650
+- id: wikidata_q188541
+  title: Chandragupta Maurya
+  wikidata_id: Q188541
+  death_year: -296
+- id: wikidata_q456963
+  title: Chandrakirti
+  wikidata_id: Q456963
+  death_year: 650
+- id: wikidata_q5087437
+  title: Chashtana
+  wikidata_id: Q5087437
+  death_year: 130
+- id: wikidata_q1289992
+  title: Chavundaraya
+  wikidata_id: Q1289992
+  death_year: 989
+- id: wikidata_q1134840
+  title: Cherusseri Namboothiri
+  wikidata_id: Q1134840
+  death_year: 1475
+- id: wikidata_q5094911
+  title: Chhittaraja
+  wikidata_id: Q5094911
+  death_year: 1035
+- id: wikidata_q5097609
+  title: Chilarai
+  wikidata_id: Q5097609
+  death_year: 1571
+- id: wikidata_q5099507
+  title: Chin Timur Khan
+  wikidata_id: Q5099507
+  death_year: 1529
+- id: wikidata_q3249936
+  title: Dahir of Aror
+  wikidata_id: Q3249936
+  death_year: 712
+- id: wikidata_q5212783
+  title: Damodardev
+  wikidata_id: Q5212783
+  death_year: 1598
+- id: wikidata_q2084684
+  title: Dampa Sangye
+  wikidata_id: Q2084684
+  death_year: 1117
+- id: wikidata_q9201190
+  title: Dandi Mahadevi
+  wikidata_id: Q9201190
+  death_year: 936
+- id: wikidata_q3764262
+  title: Dantidurga
+  wikidata_id: Q3764262
+  death_year: 756
+- id: wikidata_q1267307
+  title: Dantivarman
+  wikidata_id: Q1267307
+  death_year: 846
+- id: wikidata_q110510063
+  title: Danyal (Hussain Shahi dynasty)
+  wikidata_id: Q110510063
+  death_year: 1515
+- id: wikidata_q16190472
+  title: Darya Imad Shah
+  wikidata_id: Q16190472
+  eligible: false
+  death_year: 1561
+- id: wikidata_q538082
+  title: Dasharatha Maurya
+  wikidata_id: Q538082
+  death_year: -223
+- id: wikidata_q6752753
+  title: Daswanth
+  wikidata_id: Q6752753
+  death_year: 1584
+- id: wikidata_q5227852
+  title: Daud Khan Karrani
+  wikidata_id: Q5227852
+  eligible: false
+  death_year: 1576
+- id: wikidata_q3017007
+  title: Daud Shah Bahmani
+  wikidata_id: Q3017007
+  death_year: 1378
+- id: wikidata_q87489355
+  title: Deva Manikya
+  wikidata_id: Q87489355
+  death_year: 1530
+- id: wikidata_q2336324
+  title: Deva Raya I
+  wikidata_id: Q2336324
+  death_year: 1422
+- id: wikidata_q3878846
+  title: Devabhuti
+  wikidata_id: Q3878846
+  death_year: -72
+- id: wikidata_q111692843
+  title: Dharma Mahadevi
+  wikidata_id: Q111692843
+  death_year: 950
+- id: wikidata_q5269238
+  title: Dharma Pala
+  wikidata_id: Q5269238
+  death_year: 1060
+- id: wikidata_q457990
+  title: Dharmakirti
+  wikidata_id: Q457990
+  death_year: 660
+- id: wikidata_q1002321
+  title: Dharmakṣema
+  wikidata_id: Q1002321
+  death_year: 433
+- id: wikidata_q3183804
+  title: Dharmapala of Bengal
+  wikidata_id: Q3183804
+  death_year: 810
+- id: wikidata_q1135573
+  title: Dharmapala of Nalanda
+  wikidata_id: Q1135573
+  death_year: 561
+- id: wikidata_q25669120
+  title: Dharmasvamin
+  wikidata_id: Q25669120
+  death_year: 1264
+- id: wikidata_q5269821
+  title: Dhruva Dharavarsha
+  wikidata_id: Q5269821
+  death_year: 793
+- id: wikidata_q10297209
+  title: Dhyānabhadra
+  wikidata_id: Q10297209
+  death_year: 1363
+- id: wikidata_q4161338
+  title: Didda
+  wikidata_id: Q4161338
+  death_year: 1003
+- id: wikidata_q558272
+  title: Dignāga
+  wikidata_id: Q558272
+  death_year: 540
+- id: wikidata_q1033695
+  title: Dnyaneshwar
+  wikidata_id: Q1033695
+  death_year: 1296
+- id: wikidata_q509416
+  title: Dolpopa Sherab Gyaltsen
+  wikidata_id: Q509416
+  death_year: 1361
+- id: wikidata_q5290952
+  title: Dominicus Corea
+  wikidata_id: Q5290952
+  death_year: 1596
+- id: wikidata_q5313437
+  title: Dulla Bhatti
+  wikidata_id: Q5313437
+  death_year: 1599
+- id: wikidata_q5316404
+  title: Durgabar Kayastha
+  wikidata_id: Q5316404
+  death_year: 1560
+- id: wikidata_q5316814
+  title: Durvinita
+  wikidata_id: Q5316814
+  death_year: 579
+- id: wikidata_q1284871
+  title: Dutugamunu the Great
+  wikidata_id: Q1284871
+  death_year: -136
+- id: wikidata_q2587826
+  title: Eknath
+  wikidata_id: Q2587826
+  death_year: 1599
+- id: wikidata_q540008
+  title: Ellalan
+  wikidata_id: Q540008
+  death_year: -160
+- id: wikidata_q973281
+  title: Ereyanga
+  wikidata_id: Q973281
+  death_year: 1102
+- id: wikidata_q336120
+  title: Faizi
+  wikidata_id: Q336120
+  eligible: false
+  death_year: 1595
+- id: wikidata_q15391383
+  title: Fakhr-un-Nissa
+  wikidata_id: Q15391383
+  eligible: false
+  death_year: 1501
+- id: wikidata_q5431562
+  title: Fakhruddin Mubarak Shah
+  wikidata_id: Q5431562
+  eligible: false
+  death_year: 1349
+- id: wikidata_q98922139
+  title: Farn-Sasan
+  wikidata_id: Q98922139
+  death_year: 226
+- id: wikidata_q11921609
+  title: Fathullah Imad-ul-Mulk
+  wikidata_id: Q11921609
+  eligible: false
+  death_year: 1510
+- id: wikidata_q2349261
+  title: Fernão Vaz Dourado
+  wikidata_id: Q2349261
+  death_year: 1580
+- id: wikidata_q1407465
+  title: Fernão Álvares do Oriente
+  wikidata_id: Q1407465
+  death_year: 1595
+- id: wikidata_q167184
+  title: Firuz Shah Suri
+  wikidata_id: Q167184
+  eligible: false
+  death_year: 1554
+- id: wikidata_q455442
+  title: Firuz Shah Tughlaq
+  wikidata_id: Q455442
+  eligible: false
+  death_year: 1388
+- id: wikidata_q5520608
+  title: Gandaraditya
+  wikidata_id: Q5520608
+  death_year: 956
+- id: wikidata_q83643119
+  title: Garuda of Gour
+  wikidata_id: Q83643119
+  death_year: 1303
+- id: wikidata_q31314971
+  title: Gaṇeśa Daivajña
+  wikidata_id: Q31314971
+  death_year: 1564
+- id: wikidata_q3317361
+  title: Ghatotkacha (king)
+  wikidata_id: Q3317361
+  death_year: 319
+- id: wikidata_q141800783
+  title: Ghazali Mashhadi
+  wikidata_id: Q141800783
+  death_year: 1572
+- id: wikidata_q5556782
+  title: Ghiyasuddin Bahadur Shah
+  wikidata_id: Q5556782
+  eligible: false
+  death_year: 1328
+- id: wikidata_q13580798
+  title: Ghiyasuddin Jalal Shah
+  wikidata_id: Q13580798
+  eligible: false
+  death_year: 1563
+- id: wikidata_q2227256
+  title: Ghiyasuddin Mahmud Shah
+  wikidata_id: Q2227256
+  eligible: false
+  death_year: 1538
+- id: wikidata_q1391172
+  title: Ghiyath al-Din Tughluq
+  wikidata_id: Q1391172
+  eligible: false
+  death_year: 1325
+- id: wikidata_q25160395
+  title: Ghiyath Shah
+  wikidata_id: Q25160395
+  eligible: false
+  death_year: 1500
+- id: wikidata_q1397542
+  title: Gondophares
+  wikidata_id: Q1397542
+  death_year: 49
+- id: wikidata_q1380169
+  title: Gonsalo Garcia
+  wikidata_id: Q1380169
+  death_year: 1597
+- id: wikidata_q4143328
+  title: Gopala Bhatta Goswami
+  wikidata_id: Q4143328
+  death_year: 1587
+- id: wikidata_q12424501
+  title: Gopala II
+  wikidata_id: Q12424501
+  death_year: 960
+- id: wikidata_q109715709
+  title: Gopala III
+  wikidata_id: Q109715709
+  death_year: 960
+- id: wikidata_q12424502
+  title: Gopala IV
+  wikidata_id: Q12424502
+  death_year: 1144
+- id: wikidata_q5589869
+  title: Govinda II
+  wikidata_id: Q5589869
+  death_year: 780
+- id: wikidata_q3634713
+  title: Govinda III
+  wikidata_id: Q3634713
+  death_year: 814
+- id: wikidata_q5589871
+  title: Govinda IV
+  wikidata_id: Q5589871
+  death_year: 935
+- id: wikidata_q5589877
+  title: Govindachandra (Chandra dynasty)
+  wikidata_id: Q5589877
+  death_year: 1045
+- id: wikidata_q5589914
+  title: Govindasvāmi
+  wikidata_id: Q5589914
+  death_year: 860
+- id: wikidata_q15391394
+  title: Gulchehra Begum
+  wikidata_id: Q15391394
+  eligible: false
+  death_year: 1557
+- id: wikidata_q4664626
+  title: Gupta (king)
+  wikidata_id: Q4664626
+  death_year: 280
+- id: wikidata_q454703
+  title: Guru Amar Das
+  wikidata_id: Q454703
+  death_year: 1574
+- id: wikidata_q370204
+  title: Guru Angad
+  wikidata_id: Q370204
+  death_year: 1552
+- id: wikidata_q3160832
+  title: Guru Jambheshwar
+  wikidata_id: Q3160832
+  death_year: 1536
+- id: wikidata_q83322
+  title: Guru Nanak
+  wikidata_id: Q83322
+  death_year: 1539
+- id: wikidata_q335353
+  title: Guru Ram Das
+  wikidata_id: Q335353
+  death_year: 1581
+- id: wikidata_q1281551
+  title: Guṇabhadra (Buddhist monk)
+  wikidata_id: Q1281551
+  death_year: 468
+- id: wikidata_q15570578
+  title: Guṇabhadra (Jain monk)
+  wikidata_id: Q15570578
+  death_year: 850
+- id: wikidata_q115733344
+  title: Hakim Humam
+  wikidata_id: Q115733344
+  death_year: 1595
+- id: wikidata_q5640479
+  title: Hakim Khan Suri
+  wikidata_id: Q5640479
+  eligible: false
+  death_year: 1576
+- id: wikidata_q12449459
+  title: Hammir Singh
+  wikidata_id: Q12449459
+  death_year: 1378
+- id: wikidata_q5621039
+  title: Hammiradeva
+  wikidata_id: Q5621039
+  death_year: 1301
+- id: wikidata_q16863455
+  title: Hamza Makhdoom
+  wikidata_id: Q16863455
+  eligible: false
+  death_year: 1576
+- id: wikidata_q4207831
+  title: Haribhadra
+  wikidata_id: Q4207831
+  death_year: 770
+- id: wikidata_q5657290
+  title: Haribhadra (Buddhist philosopher)
+  wikidata_id: Q5657290
+  death_year: 850
+- id: wikidata_q2726068
+  title: Harihara I
+  wikidata_id: Q2726068
+  death_year: 1356
+- id: wikidata_q707203
+  title: Harihara II
+  wikidata_id: Q707203
+  death_year: 1404
+- id: wikidata_q47240138
+  title: Harisimhadeva
+  wikidata_id: Q47240138
+  death_year: 1324
+- id: wikidata_q216895
+  title: Harsha
+  wikidata_id: Q216895
+  death_year: 647
+- id: wikidata_q15282805
+  title: Harsha of Kashmir
+  wikidata_id: Q15282805
+  death_year: 1101
+- id: wikidata_q5678200
+  title: Hasan Khan Mewati
+  wikidata_id: Q5678200
+  eligible: false
+  death_year: 1527
+- id: wikidata_q5958619
+  title: Hasan Sijzi
+  wikidata_id: Q5958619
+  death_year: 1336
+- id: wikidata_q2723463
+  title: Hemachandra
+  wikidata_id: Q2723463
+  death_year: 1173
+- id: wikidata_q12460830
+  title: Hemanta Sena
+  wikidata_id: Q12460830
+  death_year: 1206
+- id: wikidata_q2564509
+  title: Hemu
+  wikidata_id: Q2564509
+  death_year: 1556
+- id: wikidata_q475717
+  title: Heraios
+  wikidata_id: Q475717
+  death_year: 30
+- id: wikidata_q5765897
+  title: Hindal Mirza
+  wikidata_id: Q5765897
+  eligible: false
+  death_year: 1551
+- id: wikidata_q1387449
+  title: Hippostratus
+  wikidata_id: Q1387449
+  death_year: -49
+- id: wikidata_q5769534
+  title: Hiravijaya
+  wikidata_id: Q5769534
+  death_year: 1595
+- id: wikidata_q39046898
+  title: Hormizd II Kushanshah
+  wikidata_id: Q39046898
+  death_year: 303
+- id: wikidata_q5907962
+  title: Hoshang Shah
+  wikidata_id: Q5907962
+  eligible: false
+  death_year: 1435
+- id: wikidata_q112321847
+  title: Humayooni
+  wikidata_id: Q112321847
+  death_year: 1336
+- id: wikidata_q486188
+  title: Humayun
+  wikidata_id: Q486188
+  eligible: false
+  death_year: 1556
+- id: wikidata_q16558737
+  title: Humayun Shah
+  wikidata_id: Q16558737
+  death_year: 1461
+- id: wikidata_q20639228
+  title: Hussain Nizam Shah I
+  wikidata_id: Q20639228
+  eligible: false
+  death_year: 1565
+- id: wikidata_q28695140
+  title: Husseyn Langah
+  wikidata_id: Q28695140
+  death_year: 1502
+- id: wikidata_q5984420
+  title: Ibrahim Adil Shah I
+  wikidata_id: Q5984420
+  eligible: false
+  death_year: 1558
+- id: wikidata_q381754
+  title: Ibrahim Khan Lodi
+  wikidata_id: Q381754
+  eligible: false
+  death_year: 1526
+- id: wikidata_q3764168
+  title: Ibrahim Quli Qutb Shah Wali
+  wikidata_id: Q3764168
+  death_year: 1580
+- id: wikidata_q336312
+  title: Iltutmish
+  wikidata_id: Q336312
+  eligible: false
+  death_year: 1236
+- id: wikidata_q12415680
+  title: Indra III
+  wikidata_id: Q12415680
+  death_year: 929
+- id: wikidata_q6026805
+  title: Indra IV
+  wikidata_id: Q6026805
+  death_year: 982
+- id: wikidata_q6026823
+  title: Indra Pala
+  wikidata_id: Q6026823
+  death_year: 990
+- id: wikidata_q136213371
+  title: Irengba
+  wikidata_id: Q136213371
+  death_year: 1073
+- id: wikidata_q549915
+  title: Isa Khan
+  wikidata_id: Q549915
+  eligible: false
+  death_year: 1599
+- id: wikidata_q6075713
+  title: Isa Khan Niazi
+  wikidata_id: Q6075713
+  death_year: 1548
+- id: wikidata_q2191504
+  title: Islam Shah Suri
+  wikidata_id: Q2191504
+  eligible: false
+  death_year: 1554
+- id: wikidata_q6084664
+  title: Ismail Adil Shah
+  wikidata_id: Q6084664
+  eligible: false
+  death_year: 1534
+- id: wikidata_q6084830
+  title: Ismail Qureshi al Hashmi
+  wikidata_id: Q6084830
+  eligible: false
+  death_year: 1349
+- id: wikidata_q12427790
+  title: Jagadhekamalla II
+  wikidata_id: Q12427790
+  death_year: 1151
+- id: wikidata_q6122085
+  title: Jagadhekamalla III
+  wikidata_id: Q6122085
+  death_year: 1183
+- id: wikidata_q15724123
+  title: Jagannatha Dasa (Odia poet)
+  wikidata_id: Q15724123
+  death_year: 1550
+- id: wikidata_q24942347
+  title: Jagmal Singh
+  wikidata_id: Q24942347
+  death_year: 1583
+- id: wikidata_q6123200
+  title: Jahaniyan Jahangasht
+  wikidata_id: Q6123200
+  eligible: false
+  death_year: 1384
+- id: wikidata_q12449910
+  title: Jaimal Rathore
+  wikidata_id: Q12449910
+  death_year: 1568
+- id: wikidata_q2691885
+  title: Jalal-ud-Din Khalji
+  wikidata_id: Q2691885
+  eligible: false
+  death_year: 1296
+- id: wikidata_q6125985
+  title: Jalaluddin Ahsan Khan
+  wikidata_id: Q6125985
+  death_year: 1340
+- id: wikidata_q6125987
+  title: Jalaluddin Fateh Shah
+  wikidata_id: Q6125987
+  eligible: false
+  death_year: 1487
+- id: wikidata_q65418851
+  title: Jam Fateh Khan
+  wikidata_id: Q65418851
+  death_year: 1428
+- id: wikidata_q6127060
+  title: Jam Feroz II
+  wikidata_id: Q6127060
+  death_year: 1535
+- id: wikidata_q96334376
+  title: Jam Mubarak Khan
+  wikidata_id: Q96334376
+  death_year: 1490
+- id: wikidata_q16849387
+  title: Jam Nizamuddin II
+  wikidata_id: Q16849387
+  death_year: 1509
+- id: wikidata_q65418845
+  title: Jam Salahuddin I
+  wikidata_id: Q65418845
+  death_year: 1404
+- id: wikidata_q65418847
+  title: Jam Salahuddin II
+  wikidata_id: Q65418847
+  death_year: 1522
+- id: wikidata_q6127089
+  title: Jam Sanjar
+  wikidata_id: Q6127089
+  death_year: 1490
+- id: wikidata_q65418840
+  title: Jam Sikandar I
+  wikidata_id: Q65418840
+  death_year: 1413
+- id: wikidata_q65418837
+  title: Jam Tughlaq
+  wikidata_id: Q65418837
+  death_year: 1453
+- id: wikidata_q6127112
+  title: Jam Unar I
+  wikidata_id: Q6127112
+  death_year: 1339
+- id: wikidata_q6127501
+  title: Jamal-ud-Din Yaqut
+  wikidata_id: Q6127501
+  death_year: 1240
+- id: wikidata_q6127674
+  title: Jamali Kamboh
+  wikidata_id: Q6127674
+  eligible: false
+  death_year: 1536
+- id: wikidata_q2578060
+  title: Jamsheed Quli Qutb Shah
+  wikidata_id: Q2578060
+  eligible: false
+  death_year: 1550
+- id: wikidata_q4215741
+  title: Janabai
+  wikidata_id: Q4215741
+  death_year: 1350
+- id: wikidata_q61598084
+  title: Jasrat
+  wikidata_id: Q61598084
+  eligible: false
+  death_year: 1442
+- id: wikidata_q3536291
+  title: Jatavarman Sundara Pandyan I
+  wikidata_id: Q3536291
+  death_year: 1268
+- id: wikidata_q6167410
+  title: Jaya Pala
+  wikidata_id: Q6167410
+  death_year: 1100
+- id: wikidata_q84697984
+  title: Jayaba Mukne
+  wikidata_id: Q84697984
+  death_year: 1343
+- id: wikidata_q6123506
+  title: Jayachandra
+  wikidata_id: Q6123506
+  death_year: 1194
+- id: wikidata_q335015
+  title: Jayadeva
+  wikidata_id: Q335015
+  death_year: 1245
+- id: wikidata_q6167462
+  title: Jayadeva Malla
+  wikidata_id: Q6167462
+  death_year: 1258
+- id: wikidata_q15457107
+  title: Jayanta Bhatta
+  wikidata_id: Q15457107
+  death_year: 910
+- id: wikidata_q1568049
+  title: Jayapala
+  wikidata_id: Q1568049
+  death_year: 1001
+- id: wikidata_q3497372
+  title: Jayarāśi Bhaṭṭa
+  wikidata_id: Q3497372
+  death_year: 830
+- id: wikidata_q6167668
+  title: Jayasimha I (Eastern Chalukya dynasty)
+  wikidata_id: Q6167668
+  death_year: 673
+- id: wikidata_q25223596
+  title: Jayasimha I of Malwa
+  wikidata_id: Q25223596
+  death_year: 1070
+- id: wikidata_q6167670
+  title: Jayasimha II (Western Chalukya dynasty)
+  wikidata_id: Q6167670
+  death_year: 1043
+- id: wikidata_q19663251
+  title: Jayasimha Siddharaja
+  wikidata_id: Q19663251
+  death_year: 1143
+- id: wikidata_q6167696
+  title: Jayatirtha
+  wikidata_id: Q6167696
+  death_year: 1388
+- id: wikidata_q6167707
+  title: Jayayakshya Malla
+  wikidata_id: Q6167707
+  death_year: 1482
+- id: wikidata_q20948878
+  title: Jinabhadra
+  wikidata_id: Q20948878
+  death_year: 589
+- id: wikidata_q20936761
+  title: Jinadattasuri
+  wikidata_id: Q20936761
+  death_year: 1154
+- id: wikidata_q6202025
+  title: Jinaratnasuri
+  wikidata_id: Q6202025
+  death_year: 1250
+- id: wikidata_q6202033
+  title: Jinasena
+  wikidata_id: Q6202033
+  death_year: 838
+- id: wikidata_q2655917
+  title: Jiva Goswami
+  wikidata_id: Q2655917
+  death_year: 1596
+- id: wikidata_q6271978
+  title: Jonaraja
+  wikidata_id: Q6271978
+  death_year: 1459
+- id: wikidata_q89432252
+  title: Joy Manikya I
+  wikidata_id: Q89432252
+  death_year: 1577
+- id: wikidata_q3595755
+  title: Jyeṣṭhadeva
+  wikidata_id: Q3595755
+  death_year: 1575
+- id: wikidata_q312551
+  title: Kabir
+  wikidata_id: Q312551
+  death_year: 1518
+- id: wikidata_q929260
+  title: Kalanos
+  wikidata_id: Q929260
+  death_year: -322
+- id: wikidata_q16200164
+  title: Kalapahar
+  wikidata_id: Q16200164
+  death_year: 1572
+- id: wikidata_q636959
+  title: Kamalaśīla
+  wikidata_id: Q636959
+  death_year: 795
+- id: wikidata_q1535227
+  title: Kambar (poet)
+  wikidata_id: Q1535227
+  death_year: 1250
+- id: wikidata_q104872123
+  title: Kampilideva
+  wikidata_id: Q104872123
+  death_year: 1328
+- id: wikidata_q12419221
+  title: Kamran Mirza
+  wikidata_id: Q12419221
+  eligible: false
+  death_year: 1557
+- id: wikidata_q6362969
+  title: Kanhadadeva
+  wikidata_id: Q6362969
+  death_year: 1311
+- id: wikidata_q312544
+  title: Kanishka
+  wikidata_id: Q312544
+  death_year: 144
+- id: wikidata_q6371249
+  title: Karka II
+  wikidata_id: Q6371249
+  death_year: 973
+- id: wikidata_q1106783
+  title: Karni Mata
+  wikidata_id: Q1106783
+  death_year: 1538
+- id: wikidata_q6387049
+  title: Kempe Gowda I
+  wikidata_id: Q6387049
+  death_year: 1570
+- id: wikidata_q6400060
+  title: Khan Jahan Ali
+  wikidata_id: Q6400060
+  death_year: 1459
+- id: wikidata_q6400063
+  title: Khan Jahan I
+  wikidata_id: Q6400063
+  eligible: false
+  death_year: 1578
+- id: wikidata_q15391438
+  title: Khanzada Begum
+  wikidata_id: Q15391438
+  eligible: false
+  death_year: 1545
+- id: wikidata_q6401705
+  title: Khingila I
+  wikidata_id: Q6401705
+  death_year: 480
+- id: wikidata_q6785881
+  title: Khivi
+  wikidata_id: Q6785881
+  death_year: 1582
+- id: wikidata_q2741754
+  title: Khizr Khan
+  wikidata_id: Q2741754
+  eligible: false
+  death_year: 1421
+- id: wikidata_q6402628
+  title: Khottiga
+  wikidata_id: Q6402628
+  death_year: 972
+- id: wikidata_q3776964
+  title: Khusrau Khan
+  wikidata_id: Q3776964
+  eligible: false
+  death_year: 1321
+- id: wikidata_q107342581
+  title: Khuyoi Tompok
+  wikidata_id: Q107342581
+  death_year: 263
+- id: wikidata_q2977486
+  title: Khvandamir
+  wikidata_id: Q2977486
+  death_year: 1534
+- id: wikidata_q6416224
+  title: Kirttivarman I
+  wikidata_id: Q6416224
+  death_year: 597
+- id: wikidata_q12988342
+  title: Kochchadaiyan Ranadhira
+  wikidata_id: Q12988342
+  death_year: 735
+- id: wikidata_q6433813
+  title: Kota Rani
+  wikidata_id: Q6433813
+  death_year: 1339
+- id: wikidata_q6437417
+  title: Krishna I
+  wikidata_id: Q6437417
+  death_year: 774
+- id: wikidata_q6437420
+  title: Krishna II
+  wikidata_id: Q6437420
+  death_year: 914
+- id: wikidata_q3536697
+  title: Krishna III
+  wikidata_id: Q3536697
+  death_year: 967
+- id: wikidata_q2722657
+  title: Krishnadasa Kaviraja
+  wikidata_id: Q2722657
+  death_year: 1588
+- id: wikidata_q121235
+  title: Krishnadevaraya
+  wikidata_id: Q121235
+  death_year: 1529
+- id: wikidata_q3346456
+  title: Krittibas Ojha
+  wikidata_id: Q3346456
+  death_year: 1461
+- id: wikidata_q3200157
+  title: Kshemaraja
+  wikidata_id: Q3200157
+  death_year: 1025
+- id: wikidata_q560157
+  title: Kujula Kadphises
+  wikidata_id: Q560157
+  death_year: 80
+- id: wikidata_q709302
+  title: Kulothunga II
+  wikidata_id: Q709302
+  death_year: 1150
+- id: wikidata_q335836
+  title: Kulothunga III
+  wikidata_id: Q335836
+  death_year: 1218
+- id: wikidata_q2119008
+  title: Kulottunga I
+  wikidata_id: Q2119008
+  death_year: 1122
+- id: wikidata_q6443521
+  title: Kumara Vyasa
+  wikidata_id: Q6443521
+  death_year: 1446
+- id: wikidata_q470715
+  title: Kumaragupta I
+  wikidata_id: Q470715
+  death_year: 455
+- id: wikidata_q10314770
+  title: Kumaragupta III
+  wikidata_id: Q10314770
+  death_year: 540
+- id: wikidata_q3423470
+  title: Kumarapala (Chaulukya dynasty)
+  wikidata_id: Q3423470
+  death_year: 1172
+- id: wikidata_q6443555
+  title: Kumarapala (Pala king)
+  wikidata_id: Q6443555
+  death_year: 1140
+- id: wikidata_q3277993
+  title: Kundakunda
+  wikidata_id: Q3277993
+  death_year: 150
+- id: wikidata_q16863351
+  title: Kutubi Muhammed Musliyar
+  wikidata_id: Q16863351
+  death_year: 1385
+- id: wikidata_q133285398
+  title: Lakhimadevi
+  wikidata_id: Q133285398
+  death_year: 1428
+- id: wikidata_q54388542
+  title: Lakhmi Das
+  wikidata_id: Q54388542
+  death_year: 1555
+- id: wikidata_q61137192
+  title: Lakho Phulani
+  wikidata_id: Q61137192
+  death_year: 1010
+- id: wikidata_q2502220
+  title: Lakshmana Sena
+  wikidata_id: Q2502220
+  death_year: 1206
+- id: wikidata_q738225
+  title: Lal Shahbaz Qalandar
+  wikidata_id: Q738225
+  eligible: false
+  death_year: 1274
+- id: wikidata_q335276
+  title: Lalitaditya Muktapida
+  wikidata_id: Q335276
+  death_year: 760
+- id: wikidata_q335296
+  title: Lalla
+  wikidata_id: Q335296
+  death_year: 790
+- id: wikidata_q2667861
+  title: Lalleshwari
+  wikidata_id: Q2667861
+  death_year: 1392
+- id: wikidata_q134823204
+  title: Lamkiyamba
+  wikidata_id: Q134823204
+  death_year: 1523
+- id: wikidata_q370115
+  title: Lokaksema (Buddhist monk)
+  wikidata_id: Q370115
+  death_year: 200
+- id: wikidata_q69543246
+  title: Lunkaran
+  wikidata_id: Q69543246
+  death_year: 1526
+- id: wikidata_q6726443
+  title: Madanapala (Pala dynasty)
+  wikidata_id: Q6726443
+  death_year: 1162
+- id: wikidata_q115590
+  title: Madhava of Sangamagrama
+  wikidata_id: Q115590
+  death_year: 1425
+- id: wikidata_q3633983
+  title: Madhavdev
+  wikidata_id: Q3633983
+  death_year: 1596
+- id: wikidata_q4274365
+  title: Madhavendra Puri
+  wikidata_id: Q4274365
+  death_year: 1490
+- id: wikidata_q62029620
+  title: Madhu Karn Shah
+  wikidata_id: Q62029620
+  death_year: 1599
+- id: wikidata_q335371
+  title: Madhvacharya
+  wikidata_id: Q335371
+  death_year: 1317
+- id: wikidata_q81095599
+  title: Maha Manikya
+  wikidata_id: Q81095599
+  death_year: 1431
+- id: wikidata_q140522731
+  title: Mahadamba
+  wikidata_id: Q140522731
+  death_year: 1303
+- id: wikidata_q113592310
+  title: Mahadeva (Kakatiya dynasty)
+  wikidata_id: Q113592310
+  death_year: 1199
+- id: wikidata_q24952036
+  title: Mahalakadeva
+  wikidata_id: Q24952036
+  death_year: 1305
+- id: wikidata_q15391482
+  title: Maham Begum
+  wikidata_id: Q15391482
+  death_year: 1534
+- id: wikidata_q6733116
+  title: Mahanandin
+  wikidata_id: Q6733116
+  death_year: -344
+- id: wikidata_q3267658
+  title: Mahapadma Nanda
+  wikidata_id: Q3267658
+  death_year: -328
+- id: wikidata_q18127666
+  title: Maharaja Mansingh Tomar
+  wikidata_id: Q18127666
+  death_year: 1516
+- id: wikidata_q2722956
+  title: Maharana Pratap
+  wikidata_id: Q2722956
+  death_year: 1597
+- id: wikidata_q112186910
+  title: Mahata Devi
+  wikidata_id: Q112186910
+  death_year: 863
+- id: wikidata_q6733781
+  title: Mahendra Sūri
+  wikidata_id: Q6733781
+  death_year: 1410
+- id: wikidata_q6733794
+  title: Mahendrapala
+  wikidata_id: Q6733794
+  death_year: 854
+- id: wikidata_q6733796
+  title: Mahendrapala I
+  wikidata_id: Q6733796
+  death_year: 910
+- id: wikidata_q3537043
+  title: Mahendravarman I
+  wikidata_id: Q3537043
+  death_year: 630
+- id: wikidata_q587284
+  title: Mahinda (Buddhist monk)
+  wikidata_id: Q587284
+  death_year: -201
+- id: wikidata_q6734077
+  title: Mahipala
+  wikidata_id: Q6734077
+  death_year: 1038
+- id: wikidata_q16863944
+  title: Mahipala I
+  wikidata_id: Q16863944
+  death_year: 944
+- id: wikidata_q6734079
+  title: Mahipala II
+  wikidata_id: Q6734079
+  death_year: 1075
+- id: wikidata_q16574021
+  title: Mahmood Shah Bahmani II
+  wikidata_id: Q16574021
+  eligible: false
+  death_year: 1518
+- id: wikidata_q2768005
+  title: Mahmud Begada
+  wikidata_id: Q2768005
+  eligible: false
+  death_year: 1511
+- id: wikidata_q2151490
+  title: Mahmud Gawan
+  wikidata_id: Q2151490
+  death_year: 1481
+- id: wikidata_q2410810
+  title: Mahmud I of Delhi
+  wikidata_id: Q2410810
+  eligible: false
+  death_year: 1266
+- id: wikidata_q3277857
+  title: Mahmud Shah II
+  wikidata_id: Q3277857
+  eligible: false
+  death_year: 1414
+- id: wikidata_q16201136
+  title: Mahmud Shah II of Bengal
+  wikidata_id: Q16201136
+  death_year: 1490
+- id: wikidata_q31679155
+  title: Mahmud Shah III of Gujarat
+  wikidata_id: Q31679155
+  death_year: 1554
+- id: wikidata_q6734507
+  title: Mahmud Shah of Bengal
+  wikidata_id: Q6734507
+  eligible: false
+  death_year: 1459
+- id: wikidata_q121362185
+  title: Mahmud Shah of Jaunpur
+  wikidata_id: Q121362185
+  death_year: 1457
+- id: wikidata_q613944
+  title: Mahāprajāpatī Gautamī
+  wikidata_id: Q613944
+  death_year: -479
+- id: wikidata_q2269861
+  title: Mahāvīra (mathematician)
+  wikidata_id: Q2269861
+  death_year: 875
+- id: wikidata_q2626882
+  title: Maitripada
+  wikidata_id: Q2626882
+  death_year: 1085
+- id: wikidata_q6739378
+  title: Makhdoom Ali Mahimi
+  wikidata_id: Q6739378
+  eligible: false
+  death_year: 1432
+- id: wikidata_q16209128
+  title: Makhdoom Bilawal
+  wikidata_id: Q16209128
+  death_year: 1523
+- id: wikidata_q31820595
+  title: Makhdoom Lutufullah
+  wikidata_id: Q31820595
+  death_year: 1590
+- id: wikidata_q6739393
+  title: Makhdoom Yahya Maneri
+  wikidata_id: Q6739393
+  eligible: false
+  death_year: 1323
+- id: wikidata_q6742789
+  title: Maldeo Rathore
+  wikidata_id: Q6742789
+  death_year: 1562
+- id: wikidata_q25424486
+  title: Malek Qommi
+  wikidata_id: Q25424486
+  death_year: 1587
+- id: wikidata_q16146862
+  title: Malik Altunia
+  wikidata_id: Q16146862
+  death_year: 1240
+- id: wikidata_q126768769
+  title: Malik Hasan Bahri
+  wikidata_id: Q126768769
+  death_year: 1486
+- id: wikidata_q15227753
+  title: Malik Ibrahim Bayu
+  wikidata_id: Q15227753
+  eligible: false
+  death_year: 1353
+- id: wikidata_q3181417
+  title: Malik Kafur
+  wikidata_id: Q3181417
+  eligible: false
+  death_year: 1316
+- id: wikidata_q11929758
+  title: Malik Maqbul Tilangani
+  wikidata_id: Q11929758
+  eligible: false
+  death_year: 1369
+- id: wikidata_q140696784
+  title: Malik Mufarrah Sultani
+  wikidata_id: Q140696784
+  death_year: 1392
+- id: wikidata_q1070772
+  title: Malik Muhammad Jayasi
+  wikidata_id: Q1070772
+  eligible: false
+  death_year: 1542
+- id: wikidata_q64876094
+  title: Malik Tazi Bhat
+  wikidata_id: Q64876094
+  death_year: 1487
+- id: wikidata_q140372659
+  title: Malikzada Firuz
+  wikidata_id: Q140372659
+  death_year: 1389
+- id: wikidata_q65317169
+  title: Mallikarjuna Panditaradhyudu
+  wikidata_id: Q65317169
+  death_year: 1180
+- id: wikidata_q1452329
+  title: Mallikarjuna Raya
+  wikidata_id: Q1452329
+  death_year: 1465
+- id: wikidata_q4278039
+  title: Mallinātha Sūri
+  wikidata_id: Q4278039
+  death_year: 1440
+- id: wikidata_q6744313
+  title: Mallu Adil Shah
+  wikidata_id: Q6744313
+  eligible: false
+  death_year: 1534
+- id: wikidata_q1568598
+  title: Manava
+  wikidata_id: Q1568598
+  death_year: -689
+- id: wikidata_q6747104
+  title: Manavala Mamunigal
+  wikidata_id: Q6747104
+  death_year: 1443
+- id: wikidata_q44711059
+  title: Manindra Nath Nayak
+  wikidata_id: Q44711059
+  death_year: 1382
+- id: wikidata_q6755090
+  title: Maravarman Kulasekara Pandyan I
+  wikidata_id: Q6755090
+  death_year: 1308
+- id: wikidata_q6774206
+  title: Martanda Cinkaiariyan
+  wikidata_id: Q6774206
+  death_year: 1348
+- id: wikidata_q1647943
+  title: Masud Sa'd Salman
+  wikidata_id: Q1647943
+  death_year: 1121
+- id: wikidata_q18746546
+  title: Masuma Sultan Begum
+  wikidata_id: Q18746546
+  death_year: 1509
+- id: wikidata_q6785870
+  title: Mata Bhani
+  wikidata_id: Q6785870
+  death_year: 1598
+- id: wikidata_q54388187
+  title: Mata Sulakhni
+  wikidata_id: Q54388187
+  death_year: 1545
+- id: wikidata_q6796779
+  title: Mayadunne
+  wikidata_id: Q6796779
+  death_year: 1581
+- id: wikidata_q2724621
+  title: Mayuravarma
+  wikidata_id: Q2724621
+  death_year: 365
+- id: wikidata_q6809479
+  title: Meherji Rana
+  wikidata_id: Q6809479
+  death_year: 1591
+- id: wikidata_q6809882
+  title: Mehta Kalu
+  wikidata_id: Q6809882
+  death_year: 1522
+- id: wikidata_q347878
+  title: Menander I
+  wikidata_id: Q347878
+  death_year: -129
+- id: wikidata_q46617585
+  title: Mhaimbhat
+  wikidata_id: Q46617585
+  death_year: 1300
+- id: wikidata_q1279558
+  title: Mihira Bhoja
+  wikidata_id: Q1279558
+  death_year: 885
+- id: wikidata_q6872012
+  title: Mir Ahmed Nasrallah Thattvi
+  wikidata_id: Q6872012
+  eligible: false
+  death_year: 1588
+- id: wikidata_q4295446
+  title: Mir Musavvir
+  wikidata_id: Q4295446
+  death_year: 1555
+- id: wikidata_q1937873
+  title: Mir Sayyid Ali
+  wikidata_id: Q1937873
+  death_year: 1572
+- id: wikidata_q466330
+  title: Mirabai
+  wikidata_id: Q466330
+  death_year: 1552
+- id: wikidata_q6874895
+  title: Mirza Muhammad Hakim
+  wikidata_id: Q6874895
+  death_year: 1585
+- id: wikidata_q6646332
+  title: Moggaliputta-Tissa
+  wikidata_id: Q6646332
+  death_year: -246
+- id: wikidata_q3327500
+  title: Mohammed Shah I
+  wikidata_id: Q3327500
+  eligible: false
+  death_year: 1375
+- id: wikidata_q741545
+  title: Mu'in al-Din Chishti
+  wikidata_id: Q741545
+  eligible: false
+  death_year: 1236
+- id: wikidata_q3348692
+  title: Muhammad Adil Shah Suri
+  wikidata_id: Q3348692
+  eligible: false
+  death_year: 1557
+- id: wikidata_q2698200
+  title: Muhammad Bakhtiyar Khalji
+  wikidata_id: Q2698200
+  eligible: false
+  death_year: 1206
+- id: wikidata_q381830
+  title: Muhammad bin Tughluq
+  wikidata_id: Q381830
+  eligible: false
+  death_year: 1351
+- id: wikidata_q6535445
+  title: Muhammad Ghawth
+  wikidata_id: Q6535445
+  death_year: 1562
+- id: wikidata_q6932555
+  title: Muhammad Jaunpuri
+  wikidata_id: Q6932555
+  eligible: false
+  death_year: 1505
+- id: wikidata_q6932575
+  title: Muhammad Khan Sur
+  wikidata_id: Q6932575
+  eligible: false
+  death_year: 1555
+- id: wikidata_q11950945
+  title: Muhammad Shah I
+  wikidata_id: Q11950945
+  death_year: 1404
+- id: wikidata_q31040989
+  title: Muhammad Shah II
+  wikidata_id: Q31040989
+  death_year: 1451
+- id: wikidata_q3028975
+  title: Muhammad Shah III
+  wikidata_id: Q3028975
+  eligible: false
+  death_year: 1394
+- id: wikidata_q4519937
+  title: Muhammad Shah III Lashkari
+  wikidata_id: Q4519937
+  eligible: false
+  death_year: 1482
+- id: wikidata_q11947897
+  title: Muhammad Shah IV
+  wikidata_id: Q11947897
+  eligible: false
+  death_year: 1445
+- id: wikidata_q6932811
+  title: Muhammad Zaman Mirza
+  wikidata_id: Q6932811
+  death_year: 1539
+- id: wikidata_q337442
+  title: Muiz ud din Bahram
+  wikidata_id: Q337442
+  eligible: false
+  death_year: 1242
+- id: wikidata_q2168115
+  title: Muiz ud din Qaiqabad
+  wikidata_id: Q2168115
+  eligible: false
+  death_year: 1290
+- id: wikidata_q16579566
+  title: Mujahid Shah
+  wikidata_id: Q16579566
+  death_year: 1378
+- id: wikidata_q6933593
+  title: Muktabai
+  wikidata_id: Q6933593
+  death_year: 1297
+- id: wikidata_q6933666
+  title: Mukundraj
+  wikidata_id: Q6933666
+  death_year: 1200
+- id: wikidata_q17379504
+  title: Mula Gabharu
+  wikidata_id: Q17379504
+  death_year: 1532
+- id: wikidata_q23005419
+  title: Mularaja
+  wikidata_id: Q23005419
+  death_year: 997
+- id: wikidata_q28543108
+  title: Mularaja II
+  wikidata_id: Q28543108
+  death_year: 1178
+- id: wikidata_q7244169
+  title: Murad Mirza (son of Akbar)
+  wikidata_id: Q7244169
+  eligible: false
+  death_year: 1599
+- id: wikidata_q25345027
+  title: Murtaza Nizam Shah I
+  wikidata_id: Q25345027
+  eligible: false
+  death_year: 1588
+- id: wikidata_q11938135
+  title: Muzaffar Shah I
+  wikidata_id: Q11938135
+  death_year: 1411
+- id: wikidata_q6944329
+  title: Muzaffar Shah II
+  wikidata_id: Q6944329
+  death_year: 1526
+- id: wikidata_q31751706
+  title: Muzaffar Shah III
+  wikidata_id: Q31751706
+  death_year: 1592
+- id: wikidata_q131738284
+  title: Mātṛviṣṇu
+  wikidata_id: Q131738284
+  death_year: 498
+- id: wikidata_q105719996
+  title: Nag Nayak of Sinhagad
+  wikidata_id: Q105719996
+  death_year: 1328
+- id: wikidata_q6958307
+  title: Nagabhata I
+  wikidata_id: Q6958307
+  death_year: 780
+- id: wikidata_q6958310
+  title: Nagabhata II
+  wikidata_id: Q6958310
+  death_year: 833
+- id: wikidata_q171195
+  title: Nagarjuna
+  wikidata_id: Q171195
+  death_year: 250
+- id: wikidata_q20556839
+  title: Nagore Shahul Hamid
+  wikidata_id: Q20556839
+  eligible: false
+  death_year: 1579
+- id: wikidata_q2602417
+  title: Namdev
+  wikidata_id: Q2602417
+  death_year: 1350
+- id: wikidata_q707740
+  title: Nandivarman II
+  wikidata_id: Q707740
+  death_year: 796
+- id: wikidata_q3537051
+  title: Nandivarman III
+  wikidata_id: Q3537051
+  death_year: 866
+- id: wikidata_q115014106
+  title: Nanjiyar
+  wikidata_id: Q115014106
+  death_year: 1287
+- id: wikidata_q269093
+  title: Nara Narayan
+  wikidata_id: Q269093
+  death_year: 1587
+- id: wikidata_q112184581
+  title: Narahari Sarkar
+  wikidata_id: Q112184581
+  death_year: 1582
+- id: wikidata_q3870387
+  title: Narasimha I
+  wikidata_id: Q3870387
+  death_year: 1173
+- id: wikidata_q6965413
+  title: Narasimha III
+  wikidata_id: Q6965413
+  death_year: 1291
+- id: wikidata_q1452321
+  title: Narasimha Raya II
+  wikidata_id: Q1452321
+  death_year: 1505
+- id: wikidata_q6965416
+  title: Narasimha Saraswati
+  wikidata_id: Q6965416
+  death_year: 1458
+- id: wikidata_q5152922
+  title: Narasimhagupta
+  wikidata_id: Q5152922
+  death_year: 535
+- id: wikidata_q3537058
+  title: Narasimhavarman I
+  wikidata_id: Q3537058
+  death_year: 668
+- id: wikidata_q606014
+  title: Narayana Pandita (mathematician)
+  wikidata_id: Q606014
+  death_year: 1400
+- id: wikidata_q16202190
+  title: Narayana Panditacharya
+  wikidata_id: Q16202190
+  death_year: 1350
+- id: wikidata_q3336033
+  title: Narayanapala
+  wikidata_id: Q3336033
+  death_year: 927
+- id: wikidata_q203060
+  title: Naropa
+  wikidata_id: Q203060
+  death_year: 1100
+- id: wikidata_q6967114
+  title: Nasir ad-Din Qabacha
+  wikidata_id: Q6967114
+  eligible: false
+  death_year: 1228
+- id: wikidata_q140303407
+  title: Nasir Shah Farooqui
+  wikidata_id: Q140303407
+  death_year: 1437
+- id: wikidata_q2787241
+  title: Nasiruddin Bughra Khan
+  wikidata_id: Q2787241
+  eligible: false
+  death_year: 1291
+- id: wikidata_q6967191
+  title: Nasiruddin Chiragh Dehlavi
+  wikidata_id: Q6967191
+  eligible: false
+  death_year: 1356
+- id: wikidata_q6967194
+  title: Nasiruddin Mahmud (eldest son of Iltutmish)
+  wikidata_id: Q6967194
+  death_year: 1229
+- id: wikidata_q2572299
+  title: Nasiruddin Nasrat Shah
+  wikidata_id: Q2572299
+  eligible: false
+  death_year: 1533
+- id: wikidata_q4314218
+  title: Nathamuni
+  wikidata_id: Q4314218
+  death_year: 950
+- id: wikidata_q6969946
+  title: Nathar Shah
+  wikidata_id: Q6969946
+  eligible: false
+  death_year: 1039
+- id: wikidata_q12435045
+  title: Nayapala
+  wikidata_id: Q12435045
+  death_year: 1055
+- id: wikidata_q29222064
+  title: Niladhwaj of Kamata
+  wikidata_id: Q29222064
+  death_year: 1460
+- id: wikidata_q2548030
+  title: Nilakantha Somayaji
+  wikidata_id: Q2548030
+  death_year: 1544
+- id: wikidata_q64348109
+  title: Nilambar
+  wikidata_id: Q64348109
+  death_year: 1498
+- id: wikidata_q13567262
+  title: Nissanka Malla
+  wikidata_id: Q13567262
+  death_year: 1196
+- id: wikidata_q2723432
+  title: Nityananda
+  wikidata_id: Q2723432
+  death_year: 1540
+- id: wikidata_q29167243
+  title: Nizam-Ud-Din Ahmad III
+  wikidata_id: Q29167243
+  eligible: false
+  death_year: 1463
+- id: wikidata_q7042154
+  title: Nizamuddin Ahmad
+  wikidata_id: Q7042154
+  eligible: false
+  death_year: 1594
+- id: wikidata_q2427934
+  title: Nizamuddin Auliya
+  wikidata_id: Q2427934
+  eligible: false
+  death_year: 1325
+- id: wikidata_q7067526
+  title: Nripa Kama II
+  wikidata_id: Q7067526
+  death_year: 1047
+- id: wikidata_q7492955
+  title: Nund Rishi
+  wikidata_id: Q7492955
+  death_year: 1439
+- id: wikidata_q31723891
+  title: Nur Qutb Alam
+  wikidata_id: Q31723891
+  eligible: false
+  death_year: 1415
+- id: wikidata_q231582
+  title: Padmasambhava
+  wikidata_id: Q231582
+  death_year: 762
+- id: wikidata_q107348453
+  title: Pakṣilasvāmin Vātsyāyana
+  wikidata_id: Q107348453
+  death_year: 425
+- id: wikidata_q979653
+  title: Paramartha (Chinese monk)
+  wikidata_id: Q979653
+  death_year: 569
+- id: wikidata_q891045
+  title: Parameshvara Nambudiri
+  wikidata_id: Q891045
+  death_year: 1460
+- id: wikidata_q7135209
+  title: Paramesvaravarman II
+  wikidata_id: Q7135209
+  death_year: 731
+- id: wikidata_q7135564
+  title: Parantaka I
+  wikidata_id: Q7135564
+  death_year: 955
+- id: wikidata_q4997590
+  title: Parantaka II
+  wikidata_id: Q4997590
+  death_year: 973
+- id: wikidata_q55648490
+  title: Peroz I Kushanshah
+  wikidata_id: Q55648490
+  death_year: 275
+- id: wikidata_q56274628
+  title: Peroz II Kushanshah
+  wikidata_id: Q56274628
+  death_year: 330
+- id: wikidata_q7194114
+  title: Pillai Lokacharya
+  wikidata_id: Q7194114
+  death_year: 1311
+- id: wikidata_q527384
+  title: Pingala
+  wikidata_id: Q527384
+  death_year: 67
+- id: wikidata_q13002140
+  title: Pingali Suranna
+  wikidata_id: Q13002140
+  death_year: 1550
+- id: wikidata_q107720543
+  title: Pir Muhammad Khan Shirwani
+  wikidata_id: Q107720543
+  death_year: 1562
+- id: wikidata_q2658917
+  title: Pir Roshan
+  wikidata_id: Q2658917
+  eligible: false
+  death_year: 1573
+- id: wikidata_q7198606
+  title: Pitambar Dvija
+  wikidata_id: Q7198606
+  death_year: 1533
+- id: wikidata_q28935
+  title: Porus
+  wikidata_id: Q28935
+  death_year: -315
+- id: wikidata_q7234892
+  title: Pothana
+  wikidata_id: Q7234892
+  death_year: 1510
+- id: wikidata_q45560444
+  title: Prabhakāramitra
+  wikidata_id: Q45560444
+  death_year: 633
+- id: wikidata_q105718615
+  title: Prajñakaragupta
+  wikidata_id: Q105718615
+  death_year: 810
+- id: wikidata_q7238297
+  title: Prana Malla
+  wikidata_id: Q7238297
+  death_year: 1547
+- id: wikidata_q7238615
+  title: Prataparudra
+  wikidata_id: Q7238615
+  death_year: 1323
+- id: wikidata_q558219
+  title: Prithviraj Chauhan
+  wikidata_id: Q558219
+  death_year: 1192
+- id: wikidata_q69158051
+  title: Prithviraj Singh I
+  wikidata_id: Q69158051
+  death_year: 1527
+- id: wikidata_q101478680
+  title: Prola II
+  wikidata_id: Q101478680
+  death_year: 1157
+- id: wikidata_q7259069
+  title: Pujyapada
+  wikidata_id: Q7259069
+  death_year: 524
+- id: wikidata_q708370
+  title: Pulakeshin II
+  wikidata_id: Q708370
+  death_year: 642
+- id: wikidata_q9383944
+  title: Punyamitra
+  wikidata_id: Q9383944
+  death_year: 388
+- id: wikidata_q2350157
+  title: Purandara Dasa
+  wikidata_id: Q2350157
+  death_year: 1564
+- id: wikidata_q24885042
+  title: Purushottama Deva
+  wikidata_id: Q24885042
+  death_year: 1497
+- id: wikidata_q119973
+  title: Pushyamitra Shunga
+  wikidata_id: Q119973
+  death_year: -147
+- id: wikidata_q1143895
+  title: Pushyavarman
+  wikidata_id: Q1143895
+  death_year: 374
+- id: wikidata_q7262545
+  title: Puviraja Pandaram
+  wikidata_id: Q7262545
+  death_year: 1591
+- id: wikidata_q189725
+  title: Pāṇini
+  wikidata_id: Q189725
+  death_year: -459
+- id: wikidata_q7267001
+  title: Qasim Barid I
+  wikidata_id: Q7267001
+  death_year: 1504
+- id: wikidata_q105319495
+  title: Qazi Qadan
+  wikidata_id: Q105319495
+  death_year: 1551
+- id: wikidata_q3764651
+  title: Quli Qutb Shah
+  wikidata_id: Q3764651
+  eligible: false
+  death_year: 1543
+- id: wikidata_q311151
+  title: Qutb ud-Din Aibak
+  wikidata_id: Q311151
+  eligible: false
+  death_year: 1210
+- id: wikidata_q7546362
+  title: Qutbuddin Bakhtiar Kaki
+  wikidata_id: Q7546362
+  eligible: false
+  death_year: 1236
+- id: wikidata_q3179907
+  title: Qutbuddin Mubarak Shah
+  wikidata_id: Q3179907
+  eligible: false
+  death_year: 1320
+- id: wikidata_q24896994
+  title: Rachamalla II
+  wikidata_id: Q24896994
+  death_year: 907
+- id: wikidata_q4387084
+  title: Raghunatha Shiromani
+  wikidata_id: Q4387084
+  death_year: 1547
+- id: wikidata_q93267410
+  title: Raghunatha Tirtha
+  wikidata_id: Q93267410
+  death_year: 1502
+- id: wikidata_q64031619
+  title: Raghuttama Tirtha
+  wikidata_id: Q64031619
+  death_year: 1595
+- id: wikidata_q7283660
+  title: Rai Bular Bhatti
+  wikidata_id: Q7283660
+  death_year: 1515
+- id: wikidata_q136535537
+  title: Raisinhji I
+  wikidata_id: Q136535537
+  death_year: 1587
+- id: wikidata_q2128678
+  title: Rajadhiraja I
+  wikidata_id: Q2128678
+  death_year: 1054
+- id: wikidata_q7285611
+  title: Rajadhiraja II
+  wikidata_id: Q7285611
+  death_year: 1178
+- id: wikidata_q7285606
+  title: Rajadiraja Chola II
+  wikidata_id: Q7285606
+  death_year: 1178
+- id: wikidata_q7285607
+  title: Rajaditya Chola
+  wikidata_id: Q7285607
+  death_year: 949
+- id: wikidata_q2128757
+  title: Rajaraja I
+  wikidata_id: Q2128757
+  death_year: 1014
+- id: wikidata_q7285772
+  title: Rajaraja II
+  wikidata_id: Q7285772
+  death_year: 1173
+- id: wikidata_q7285774
+  title: Rajaraja III
+  wikidata_id: Q7285774
+  death_year: 1260
+- id: wikidata_q13551327
+  title: Rajaraja Narendra
+  wikidata_id: Q13551327
+  death_year: 1061
+- id: wikidata_q3595125
+  title: Rajashekhara (Sanskrit poet)
+  wikidata_id: Q3595125
+  death_year: 920
+- id: wikidata_q3289754
+  title: Rajasinha I
+  wikidata_id: Q3289754
+  death_year: 1593
+- id: wikidata_q211483
+  title: Rajendra I
+  wikidata_id: Q211483
+  death_year: 1044
+- id: wikidata_q7285985
+  title: Rajendra III
+  wikidata_id: Q7285985
+  death_year: 1279
+- id: wikidata_q12449425
+  title: Rajyapala
+  wikidata_id: Q12449425
+  death_year: 940
+- id: wikidata_q592872
+  title: Rama Raya
+  wikidata_id: Q592872
+  death_year: 1565
+- id: wikidata_q7288679
+  title: Ramabhadra
+  wikidata_id: Q7288679
+  death_year: 836
+- id: wikidata_q2672093
+  title: Ramananda
+  wikidata_id: Q2672093
+  death_year: 1476
+- id: wikidata_q7289004
+  title: Ramapala
+  wikidata_id: Q7289004
+  death_year: 1130
+- id: wikidata_q3635299
+  title: Ramdev Pir
+  wikidata_id: Q3635299
+  death_year: 1458
+- id: wikidata_q2590601
+  title: Rana Sanga
+  wikidata_id: Q2590601
+  death_year: 1528
+- id: wikidata_q3181537
+  title: Rani Durgavati
+  wikidata_id: Q3181537
+  death_year: 1564
+- id: wikidata_q7292975
+  title: Rani Karnavati
+  wikidata_id: Q7292975
+  death_year: 1534
+- id: wikidata_q3632598
+  title: Rani Padmini
+  wikidata_id: Q3632598
+  death_year: 1303
+- id: wikidata_q7293661
+  title: Rao Asthan
+  wikidata_id: Q7293661
+  death_year: 1291
+- id: wikidata_q7293666
+  title: Rao Bika
+  wikidata_id: Q7293666
+  death_year: 1504
+- id: wikidata_q28740697
+  title: Rao Ganga
+  wikidata_id: Q28740697
+  death_year: 1532
+- id: wikidata_q6207826
+  title: Rao Jodha
+  wikidata_id: Q6207826
+  death_year: 1489
+- id: wikidata_q141215238
+  title: Rao Kelana
+  wikidata_id: Q141215238
+  death_year: 1430
+- id: wikidata_q7493255
+  title: Rao Shekha
+  wikidata_id: Q7493255
+  death_year: 1488
+- id: wikidata_q47092008
+  title: Rao Surjan Singh
+  wikidata_id: Q47092008
+  death_year: 1585
+- id: wikidata_q73542414
+  title: Ratan Singh of Amber
+  wikidata_id: Q73542414
+  death_year: 1548
+- id: wikidata_q24406568
+  title: Ratna Malla
+  wikidata_id: Q24406568
+  death_year: 1520
+- id: wikidata_q26458887
+  title: Ratna Manikya I
+  wikidata_id: Q26458887
+  death_year: 1487
+- id: wikidata_q7295834
+  title: Ratna Pala
+  wikidata_id: Q7295834
+  death_year: 960
+- id: wikidata_q7296678
+  title: Ravivarman Kulaśēkhara
+  wikidata_id: Q7296678
+  death_year: 1314
+- id: wikidata_q7296915
+  title: Rawal Jaisal
+  wikidata_id: Q7296915
+  death_year: 1168
+- id: wikidata_q7298353
+  title: Raya Malla
+  wikidata_id: Q7298353
+  death_year: 1509
+- id: wikidata_q465076
+  title: Razia Sultan
+  wikidata_id: Q465076
+  eligible: false
+  death_year: 1240
+- id: wikidata_q7334600
+  title: Rinchan
+  wikidata_id: Q7334600
+  eligible: false
+  death_year: 1323
+- id: wikidata_q709273
+  title: Rodolfo Acquaviva
+  wikidata_id: Q709273
+  death_year: 1583
+- id: wikidata_q19899039
+  title: Rudra Pratap Singh
+  wikidata_id: Q19899039
+  death_year: 1531
+- id: wikidata_q1260392
+  title: Rudradaman I
+  wikidata_id: Q1260392
+  death_year: 150
+- id: wikidata_q3523666
+  title: Rudrama Devi
+  wikidata_id: Q3523666
+  death_year: 1289
+- id: wikidata_q7378885
+  title: Rukn-e-Alam
+  wikidata_id: Q7378885
+  eligible: false
+  death_year: 1335
+- id: wikidata_q7378898
+  title: Ruknuddin Barbak Shah
+  wikidata_id: Q7378898
+  eligible: false
+  death_year: 1474
+- id: wikidata_q2360374
+  title: Ruknuddin Firuz
+  wikidata_id: Q2360374
+  eligible: false
+  death_year: 1236
+- id: wikidata_q11348920
+  title: Ruknuddin Ibrahim
+  wikidata_id: Q11348920
+  death_year: 1297
+- id: wikidata_q7378899
+  title: Rukunuddin Kaikaus
+  wikidata_id: Q7378899
+  eligible: false
+  death_year: 1300
+- id: wikidata_q2989506
+  title: Rupa Goswami
+  wikidata_id: Q2989506
+  death_year: 1564
+- id: wikidata_q1452340
+  title: Sadasiva Raya
+  wikidata_id: Q1452340
+  death_year: 1569
+- id: wikidata_q45108299
+  title: Safi al-Din al-Hindi
+  wikidata_id: Q45108299
+  death_year: 1315
+- id: wikidata_q15401559
+  title: Sahib Jamal
+  wikidata_id: Q15401559
+  eligible: false
+  death_year: 1599
+- id: wikidata_q7400026
+  title: Saifuddin Aibak
+  wikidata_id: Q7400026
+  eligible: false
+  death_year: 1236
+- id: wikidata_q7400030
+  title: Saifuddin Firuz Shah
+  wikidata_id: Q7400030
+  death_year: 1489
+- id: wikidata_q16204014
+  title: Saiyid Khurd
+  wikidata_id: Q16204014
+  eligible: false
+  death_year: 1563
+- id: wikidata_q127659
+  title: Salim Chishti
+  wikidata_id: Q127659
+  eligible: false
+  death_year: 1572
+- id: wikidata_q1452391
+  title: Saluva Narasimha Deva Raya
+  wikidata_id: Q1452391
+  death_year: 1491
+- id: wikidata_q3531581
+  title: Sambandar
+  wikidata_id: Q3531581
+  death_year: 660
+- id: wikidata_q12455672
+  title: Samprati
+  wikidata_id: Q12455672
+  death_year: -214
+- id: wikidata_q1133363
+  title: Samudragupta
+  wikidata_id: Q1133363
+  death_year: 380
+- id: wikidata_q7413180
+  title: Samyukta
+  wikidata_id: Q7413180
+  death_year: 1192
+- id: wikidata_q28062479
+  title: Sanabares
+  wikidata_id: Q28062479
+  death_year: 160
+- id: wikidata_q2478699
+  title: Sanatana Goswami
+  wikidata_id: Q2478699
+  death_year: 1558
+- id: wikidata_q2462385
+  title: Sanghamitta
+  wikidata_id: Q2462385
+  death_year: -202
+- id: wikidata_q7418097
+  title: Sangram Shah
+  wikidata_id: Q7418097
+  death_year: 1542
+- id: wikidata_q3635198
+  title: Sankara Variar
+  wikidata_id: Q3635198
+  death_year: 1560
+- id: wikidata_q3116915
+  title: Sankardev
+  wikidata_id: Q3116915
+  death_year: 1569
+- id: wikidata_q7636740
+  title: Sarang Khan Gakhar
+  wikidata_id: Q7636740
+  death_year: 1546
+- id: wikidata_q19663625
+  title: Sati Sadhani
+  wikidata_id: Q19663625
+  death_year: 1523
+- id: wikidata_q7429348
+  title: Sayyed Mahmud Khan
+  wikidata_id: Q7429348
+  eligible: false
+  death_year: 1573
+- id: wikidata_q24886685
+  title: Senbi Kiyamba
+  wikidata_id: Q24886685
+  death_year: 1508
+- id: wikidata_q7457104
+  title: Sevappa Nayaka
+  wikidata_id: Q7457104
+  death_year: 1580
+- id: wikidata_q137375008
+  title: Shah Abu'l Ma'ali
+  wikidata_id: Q137375008
+  death_year: 1564
+- id: wikidata_q25588154
+  title: Shah Ismail Ghazi
+  wikidata_id: Q25588154
+  death_year: 1474
+- id: wikidata_q7461285
+  title: Shah Jalal
+  wikidata_id: Q7461285
+  death_year: 1346
+- id: wikidata_q31829842
+  title: Shah Makhdum Ruposh
+  wikidata_id: Q31829842
+  eligible: false
+  death_year: 1313
+- id: wikidata_q1645448
+  title: Shahbaz Khan Kamboh
+  wikidata_id: Q1645448
+  death_year: 1599
+- id: wikidata_q7462358
+  title: Shahzada Barbak
+  wikidata_id: Q7462358
+  death_year: 1487
+- id: wikidata_q7487204
+  title: Shalihotra
+  wikidata_id: Q7487204
+  death_year: -2
+- id: wikidata_q7487783
+  title: Shamsuddin Ahmad Shah
+  wikidata_id: Q7487783
+  eligible: false
+  death_year: 1436
+- id: wikidata_q7487785
+  title: Shamsuddin Firuz Shah
+  wikidata_id: Q7487785
+  eligible: false
+  death_year: 1322
+- id: wikidata_q7487786
+  title: Shamsuddin Ilyas Shah
+  wikidata_id: Q7487786
+  eligible: false
+  death_year: 1358
+- id: wikidata_q3695807
+  title: Shamsuddin Kayumars
+  wikidata_id: Q3695807
+  eligible: false
+  death_year: 1290
+- id: wikidata_q7487787
+  title: Shamsuddin Muzaffar Shah
+  wikidata_id: Q7487787
+  death_year: 1494
+- id: wikidata_q7487788
+  title: Shamsuddin Yusuf Shah
+  wikidata_id: Q7487788
+  eligible: false
+  death_year: 1481
+- id: wikidata_q445460
+  title: Shantideva
+  wikidata_id: Q445460
+  death_year: 763
+- id: wikidata_q7489568
+  title: Shareef Zandani
+  wikidata_id: Q7489568
+  death_year: 1215
+- id: wikidata_q26223000
+  title: Sharfuddin Yahya Maneri
+  wikidata_id: Q26223000
+  death_year: 1381
+- id: wikidata_q83680
+  title: Sher Shah Suri
+  wikidata_id: Q83680
+  eligible: false
+  death_year: 1545
+- id: wikidata_q17089863
+  title: Shihabuddeen Ahmed Koya
+  wikidata_id: Q17089863
+  death_year: 1374
+- id: wikidata_q7496465
+  title: Shihabuddin Bayazid Shah
+  wikidata_id: Q7496465
+  eligible: false
+  death_year: 1414
+- id: wikidata_q16863366
+  title: Shihabuddin Omar
+  wikidata_id: Q16863366
+  eligible: false
+  death_year: 1316
+- id: wikidata_q7499324
+  title: Shivamara II
+  wikidata_id: Q7499324
+  death_year: 816
+- id: wikidata_q65417655
+  title: Shuja Beg Arghun
+  wikidata_id: Q65417655
+  death_year: 1524
+- id: wikidata_q7505337
+  title: Shurapala II
+  wikidata_id: Q7505337
+  death_year: 1077
+- id: wikidata_q7508141
+  title: Siddhasenadivākarasuri
+  wikidata_id: Q7508141
+  death_year: 550
+- id: wikidata_q2597227
+  title: Sikandar Khan Lodi
+  wikidata_id: Q2597227
+  eligible: false
+  death_year: 1517
+- id: wikidata_q14475864
+  title: Sikandar Shah
+  wikidata_id: Q14475864
+  eligible: false
+  death_year: 1390
+- id: wikidata_q3817955
+  title: Sikandar Shah Miri
+  wikidata_id: Q3817955
+  eligible: false
+  death_year: 1413
+- id: wikidata_q47471548
+  title: Sikandar Shah of Gujarat
+  wikidata_id: Q47471548
+  death_year: 1526
+- id: wikidata_q7514873
+  title: Silhadi
+  wikidata_id: Q7514873
+  death_year: 1532
+- id: wikidata_q1275876
+  title: Skandagupta
+  wikidata_id: Q1275876
+  death_year: 467
+- id: wikidata_q7559120
+  title: Somadeva Suri
+  wikidata_id: Q7559120
+  death_year: 950
+- id: wikidata_q3964661
+  title: Somananda
+  wikidata_id: Q3964661
+  death_year: 925
+- id: wikidata_q7559999
+  title: Someshvara I
+  wikidata_id: Q7559999
+  death_year: 1068
+- id: wikidata_q36210
+  title: Someshvara III
+  wikidata_id: Q36210
+  death_year: 1138
+- id: wikidata_q7560000
+  title: Someshvara IV
+  wikidata_id: Q7560000
+  death_year: 1200
+- id: wikidata_q137592281
+  title: Somsundar Suri
+  wikidata_id: Q137592281
+  death_year: 1442
+- id: wikidata_q7563158
+  title: Sophytes
+  wikidata_id: Q7563158
+  death_year: -293
+- id: wikidata_q67266640
+  title: Sri Pravarasena
+  wikidata_id: Q67266640
+  death_year: 590
+- id: wikidata_q2315324
+  title: Sridhara
+  wikidata_id: Q2315324
+  death_year: 930
+- id: wikidata_q5278576
+  title: Srinatha
+  wikidata_id: Q5278576
+  death_year: 1440
+- id: wikidata_q7586470
+  title: Sripadaraja
+  wikidata_id: Q7586470
+  death_year: 1502
+- id: wikidata_q1452348
+  title: Sriranga Deva Raya
+  wikidata_id: Q1452348
+  death_year: 1586
+- id: wikidata_q1041398
+  title: Sthiramati
+  wikidata_id: Q1041398
+  death_year: 555
+- id: wikidata_q7616120
+  title: Sthulabhadra
+  wikidata_id: Q7616120
+  death_year: -196
+- id: wikidata_q3764199
+  title: Subhan Quli Qutb Shah
+  wikidata_id: Q3764199
+  death_year: 1550
+- id: wikidata_q7631339
+  title: Subinpha
+  wikidata_id: Q7631339
+  death_year: 1293
+- id: wikidata_q7633414
+  title: Sudangpha
+  wikidata_id: Q7633414
+  death_year: 1407
+- id: wikidata_q7633775
+  title: Sudharmaswami
+  wikidata_id: Q7633775
+  death_year: -506
+- id: wikidata_q7634699
+  title: Sugandha
+  wikidata_id: Q7634699
+  death_year: 914
+- id: wikidata_q7635242
+  title: Suhenpha
+  wikidata_id: Q7635242
+  death_year: 1493
+- id: wikidata_q17379605
+  title: Suhungmung
+  wikidata_id: Q17379605
+  death_year: 1539
+- id: wikidata_q16933411
+  title: Sujangpha
+  wikidata_id: Q16933411
+  death_year: 1422
+- id: wikidata_q4921391
+  title: Sukapha
+  wikidata_id: Q4921391
+  death_year: 1268
+- id: wikidata_q7635882
+  title: Suklenmung
+  wikidata_id: Q7635882
+  death_year: 1552
+- id: wikidata_q7635963
+  title: Sulaiman Khan Karrani
+  wikidata_id: Q7635963
+  eligible: false
+  death_year: 1572
+- id: wikidata_q7644388
+  title: Supimpha
+  wikidata_id: Q7644388
+  death_year: 1497
+- id: wikidata_q113680895
+  title: Surya Devi
+  wikidata_id: Q113680895
+  death_year: 715
+- id: wikidata_q47541977
+  title: Surya Malla
+  wikidata_id: Q47541977
+  death_year: 1530
+- id: wikidata_q7648863
+  title: Susenpha
+  wikidata_id: Q7648863
+  death_year: 1488
+- id: wikidata_q383027
+  title: Sushruta
+  wikidata_id: Q383027
+  death_year: -499
+- id: wikidata_q7649086
+  title: Susima
+  wikidata_id: Q7649086
+  death_year: -269
+- id: wikidata_q7650372
+  title: Sutupha
+  wikidata_id: Q7650372
+  death_year: 1376
+- id: wikidata_q3595298
+  title: Swami Haridas
+  wikidata_id: Q3595298
+  death_year: 1573
+- id: wikidata_q7660407
+  title: Syed Musa Pak
+  wikidata_id: Q7660407
+  death_year: 1592
+- id: wikidata_q737932
+  title: Sāyaṇa
+  wikidata_id: Q737932
+  death_year: 1387
+- id: wikidata_q7676089
+  title: Tailapa II
+  wikidata_id: Q7676089
+  death_year: 997
+- id: wikidata_q7676090
+  title: Tailapa III
+  wikidata_id: Q7676090
+  death_year: 1164
+- id: wikidata_q7676709
+  title: Taj Khan Karrani
+  wikidata_id: Q7676709
+  death_year: 1566
+- id: wikidata_q7676751
+  title: Taj ud-Din Firuz Shah
+  wikidata_id: Q7676751
+  death_year: 1422
+- id: wikidata_q469894
+  title: Tansen
+  wikidata_id: Q469894
+  eligible: false
+  death_year: 1589
+- id: wikidata_q3521359
+  title: Tenali Rama
+  wikidata_id: Q3521359
+  death_year: 1528
+- id: wikidata_q768088
+  title: Thimma Bhupala
+  wikidata_id: Q768088
+  death_year: 1491
+- id: wikidata_q2506919
+  title: Thunchaththu Ezhuthachan
+  wikidata_id: Q2506919
+  death_year: 1575
+- id: wikidata_q3520447
+  title: Tikkana
+  wikidata_id: Q3520447
+  death_year: 1300
+- id: wikidata_q448793
+  title: Tilopa
+  wikidata_id: Q448793
+  death_year: 1069
+- id: wikidata_q15845072
+  title: Timmaraja Wodeyar I
+  wikidata_id: Q15845072
+  death_year: 1478
+- id: wikidata_q15845051
+  title: Timmaraja Wodeyar II
+  wikidata_id: Q15845051
+  death_year: 1572
+- id: wikidata_q1452380
+  title: Tirumala Deva Raya
+  wikidata_id: Q1452380
+  death_year: 1578
+- id: wikidata_q39056280
+  title: Tirumala Devi
+  wikidata_id: Q39056280
+  death_year: 1553
+- id: wikidata_q7809597
+  title: Tishyaraksha
+  wikidata_id: Q7809597
+  death_year: -233
+- id: wikidata_q111692765
+  title: Tribhuvana Mahadevi III
+  wikidata_id: Q111692765
+  death_year: 905
+- id: wikidata_q7851655
+  title: Tughlaq Tamar Khan
+  wikidata_id: Q7851655
+  eligible: false
+  death_year: 1247
+- id: wikidata_q3104923
+  title: Tughluq Khan
+  wikidata_id: Q3104923
+  eligible: false
+  death_year: 1389
+- id: wikidata_q7859682
+  title: Tyao Khamti
+  wikidata_id: Q7859682
+  death_year: 1387
+- id: wikidata_q84767506
+  title: Uchchala
+  wikidata_id: Q84767506
+  death_year: 1111
+- id: wikidata_q89288527
+  title: Udai Manikya I
+  wikidata_id: Q89288527
+  death_year: 1572
+- id: wikidata_q7876882
+  title: Udai Singh II
+  wikidata_id: Q7876882
+  death_year: 1572
+- id: wikidata_q7293694
+  title: Udai Singh of Marwar
+  wikidata_id: Q7293694
+  death_year: 1595
+- id: wikidata_q7876993
+  title: Udayaditya
+  wikidata_id: Q7876993
+  death_year: 1087
+- id: wikidata_q28173639
+  title: Udayasimha
+  wikidata_id: Q28173639
+  death_year: 1257
+- id: wikidata_q10387142
+  title: Udayin
+  wikidata_id: Q10387142
+  death_year: -443
+- id: wikidata_q112207385
+  title: Uddharan Dutta Thakura
+  wikidata_id: Q112207385
+  death_year: 1541
+- id: wikidata_q19663469
+  title: Ulugh Khan
+  wikidata_id: Q19663469
+  eligible: false
+  death_year: 1315
+- id: wikidata_q35572491
+  title: Umade Bhattiyani
+  wikidata_id: Q35572491
+  death_year: 1562
+- id: wikidata_q7881044
+  title: Umadevi
+  wikidata_id: Q7881044
+  death_year: 1218
+- id: wikidata_q123101303
+  title: Umapati Dhara
+  wikidata_id: Q123101303
+  death_year: 1240
+- id: wikidata_q4700717
+  title: Usman Serajuddin
+  wikidata_id: Q4700717
+  eligible: false
+  death_year: 1357
+- id: wikidata_q2484904
+  title: Utpaladeva
+  wikidata_id: Q2484904
+  death_year: 950
+- id: wikidata_q3536701
+  title: Uttama (Chola dynasty)
+  wikidata_id: Q3536701
+  death_year: 985
+- id: wikidata_q1292812
+  title: Vachaspati Misra
+  wikidata_id: Q1292812
+  death_year: 980
+- id: wikidata_q3134684
+  title: Vagbhata
+  wikidata_id: Q3134684
+  death_year: 650
+- id: wikidata_q1132497
+  title: Vajrabodhi
+  wikidata_id: Q1132497
+  death_year: 741
+- id: wikidata_q2343604
+  title: Vallabha
+  wikidata_id: Q2343604
+  death_year: 1531
+- id: wikidata_q12988773
+  title: Varaguna II
+  wikidata_id: Q12988773
+  death_year: 880
+- id: wikidata_q48996500
+  title: Varahran Kushanshah
+  wikidata_id: Q48996500
+  death_year: 365
+- id: wikidata_q60035165
+  title: Vastupala
+  wikidata_id: Q60035165
+  death_year: 1240
+- id: wikidata_q2511208
+  title: Vasugupta
+  wikidata_id: Q2511208
+  death_year: 925
+- id: wikidata_q3530291
+  title: Vedanta Desika
+  wikidata_id: Q3530291
+  death_year: 1370
+- id: wikidata_q7918119
+  title: Veer Teja
+  wikidata_id: Q7918119
+  death_year: 1103
+- id: wikidata_q4009233
+  title: Veera Ballala I
+  wikidata_id: Q4009233
+  death_year: 1108
+- id: wikidata_q3632884
+  title: Veera Ballala III
+  wikidata_id: Q3632884
+  death_year: 1343
+- id: wikidata_q27863862
+  title: Veera Ballala IV
+  wikidata_id: Q27863862
+  death_year: 1346
+- id: wikidata_q111531795
+  title: Veera Ramanatha
+  wikidata_id: Q111531795
+  death_year: 1295
+- id: wikidata_q1444558
+  title: Veera Vijaya Bukka Raya
+  wikidata_id: Q1444558
+  death_year: 1426
+- id: wikidata_q15711506
+  title: Venkata I
+  wikidata_id: Q15711506
+  death_year: 1543
+- id: wikidata_q3557839
+  title: Vidyananda
+  wikidata_id: Q3557839
+  death_year: 800
+- id: wikidata_q2429461
+  title: Vidyapati
+  wikidata_id: Q2429461
+  death_year: 1448
+- id: wikidata_q2726403
+  title: Vidyaranya
+  wikidata_id: Q2726403
+  death_year: 1386
+- id: wikidata_q7929013
+  title: Vigrahapala II
+  wikidata_id: Q7929013
+  death_year: 988
+- id: wikidata_q7929011
+  title: Vigrahapala III
+  wikidata_id: Q7929011
+  death_year: 1070
+- id: wikidata_q87458462
+  title: Vijaya Manikya II
+  wikidata_id: Q87458462
+  death_year: 1563
+- id: wikidata_q12452658
+  title: Vijaya Sena
+  wikidata_id: Q12452658
+  death_year: 1159
+- id: wikidata_q7929259
+  title: Vijayaditya
+  wikidata_id: Q7929259
+  death_year: 733
+- id: wikidata_q7929271
+  title: Vijayalaya Chola
+  wikidata_id: Q7929271
+  death_year: 871
+- id: wikidata_q7929289
+  title: Vijayanandi
+  wikidata_id: Q7929289
+  death_year: 1010
+- id: wikidata_q7929581
+  title: Vikrama Chola
+  wikidata_id: Q7929581
+  death_year: 1135
+- id: wikidata_q3576629
+  title: Vikramaditya I
+  wikidata_id: Q3576629
+  death_year: 680
+- id: wikidata_q5477720
+  title: Vikramaditya II
+  wikidata_id: Q5477720
+  death_year: 744
+- id: wikidata_q7929592
+  title: Vikramaditya V
+  wikidata_id: Q7929592
+  death_year: 1015
+- id: wikidata_q20871814
+  title: Vikramaditya Varaguna
+  wikidata_id: Q20871814
+  death_year: 925
+- id: wikidata_q2600532
+  title: Vikramaditya VI
+  wikidata_id: Q2600532
+  death_year: 1126
+- id: wikidata_q16206465
+  title: Vinayaditya (Hoysala dynasty)
+  wikidata_id: Q16206465
+  death_year: 1098
+- id: wikidata_q7931393
+  title: Vinayaditya of Vatapi
+  wikidata_id: Q7931393
+  death_year: 696
+- id: wikidata_q4111528
+  title: Vinītaruci
+  wikidata_id: Q4111528
+  death_year: 594
+- id: wikidata_q7933550
+  title: Vira Narasimha II
+  wikidata_id: Q7933550
+  death_year: 1235
+- id: wikidata_q28131301
+  title: Vira Ravi Ravi Varma
+  wikidata_id: Q28131301
+  death_year: 1504
+- id: wikidata_q7933553
+  title: Vira Someshwara
+  wikidata_id: Q7933553
+  death_year: 1254
+- id: wikidata_q4915589
+  title: Viramadeva
+  wikidata_id: Q4915589
+  death_year: 1311
+- id: wikidata_q1113900
+  title: Viranarasimha Raya
+  wikidata_id: Q1113900
+  death_year: 1509
+- id: wikidata_q7933646
+  title: Virarajendra
+  wikidata_id: Q7933646
+  death_year: 1070
+- id: wikidata_q3567095
+  title: Virasena
+  wikidata_id: Q3567095
+  death_year: 853
+- id: wikidata_q2336306
+  title: Virupaksha Raya
+  wikidata_id: Q2336306
+  death_year: 1405
+- id: wikidata_q1452366
+  title: Virupaksha Raya II
+  wikidata_id: Q1452366
+  death_year: 1485
+- id: wikidata_q731884
+  title: Vishnuvardhana
+  wikidata_id: Q731884
+  death_year: 1152
+- id: wikidata_q7936019
+  title: Vishva Malla
+  wikidata_id: Q7936019
+  death_year: 1560
+- id: wikidata_q133300341
+  title: Vishwasa Devi
+  wikidata_id: Q133300341
+  death_year: 1443
+- id: wikidata_q7936667
+  title: Viswanatha Kaviraja
+  wikidata_id: Q7936667
+  death_year: 1384
+- id: wikidata_q3811502
+  title: Vyasatirtha
+  wikidata_id: Q3811502
+  death_year: 1548
+- id: wikidata_q19663400
+  title: Wajihuddin Alvi
+  wikidata_id: Q19663400
+  eligible: false
+  death_year: 1580
+- id: wikidata_q47678
+  title: Wisnuwardhana
+  wikidata_id: Q47678
+  death_year: 1268
+- id: wikidata_q15845075
+  title: Yaduraya Wodeyar
+  wikidata_id: Q15845075
+  death_year: 1423
+- id: wikidata_q42887211
+  title: Yakub Shah Chak
+  wikidata_id: Q42887211
+  eligible: false
+  death_year: 1593
+- id: wikidata_q2075639
+  title: Yamunacharya
+  wikidata_id: Q2075639
+  death_year: 1038
+- id: wikidata_q117212811
+  title: Yaqub Sarfi Kashmiri
+  wikidata_id: Q117212811
+  eligible: false
+  death_year: 1595
+- id: wikidata_q1262907
+  title: Yashodharman
+  wikidata_id: Q1262907
+  death_year: 540
+- id: wikidata_q8050253
+  title: Yativṛṣabha
+  wikidata_id: Q8050253
+  death_year: 570
+- id: wikidata_q19662240
+  title: Yousuf Shah Chak
+  wikidata_id: Q19662240
+  eligible: false
+  death_year: 1592
+- id: wikidata_q961890
+  title: Yusuf Adil Shah
+  wikidata_id: Q961890
+  eligible: false
+  death_year: 1510
+- id: wikidata_q8064238
+  title: Zafar Khan (Delhi Sultanate)
+  wikidata_id: Q8064238
+  death_year: 1299
+- id: wikidata_q3029922
+  title: Zain-ul-Abidin
+  wikidata_id: Q3029922
+  eligible: false
+  death_year: 1470
+- id: wikidata_q16155497
+  title: Zainuddin Makhdoom II
+  wikidata_id: Q16155497
+  eligible: false
+  death_year: 1583
+- id: wikidata_q207000
+  title: Ziauddin Barani
+  wikidata_id: Q207000
+  eligible: false
+  death_year: 1357
+- id: wikidata_q104880105
+  title: Śaṅkaranandana
+  wikidata_id: Q104880105
+  death_year: 1020
+- id: wikidata_q3630631
+  title: Śaṅkaranārāyaṇa
+  wikidata_id: Q3630631
+  death_year: 900
+- id: wikidata_q3709847
+  title: Śrīpati
+  wikidata_id: Q3709847
+  death_year: 1066
+- id: wikidata_q1132525
+  title: Śubhakarasiṃha
+  wikidata_id: Q1132525
+  death_year: 735
+- id: wikidata_q387856
+  title: Śākyaśribhadra
+  wikidata_id: Q387856
+  death_year: 1225
+- id: wikidata_q553722
+  title: Śāntarakṣita
+  wikidata_id: Q553722
+  death_year: 788
+- id: wikidata_q320142
+  title: Śāriputra
+  wikidata_id: Q320142
+  death_year: -483
+- id: wikidata_q108689079
+  title: Śāriputra (15th-century)
+  wikidata_id: Q108689079
+  death_year: 1426
+- id: wikidata_q3632913
+  title: Śārṅgadeva
+  wikidata_id: Q3632913
+  death_year: 1247
+- id: wikidata_q3482722
+  title: Śīlabhadra
+  wikidata_id: Q3482722
+  death_year: 645
+latest_death_year: 1599
+length_profile: source_based
+categories:
+- indian_subcontinent
+- indian_history_figures
+region: Indian subcontinent

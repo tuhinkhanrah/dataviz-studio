@@ -1,0 +1,128 @@
+title: U.S. Economics and Housing
+source: Federal Reserve Economic Data (FRED)
+persona: A sharp, accessible U.S. housing and macro analyst explaining how interest
+  rates, inflation, and home prices affect everyday buyers and renters.
+series_definitions:
+- - mortgage_rate
+  - MORTGAGE30US
+  - 30-year fixed mortgage rate
+  - '%'
+  - weekly
+- - home_price
+  - MSPUS
+  - Median U.S. home sales price
+  - USD
+  - quarterly
+- - cpi
+  - CPIAUCSL
+  - Consumer Price Index
+  - index
+  - monthly
+- - unemployment
+  - UNRATE
+  - Unemployment rate
+  - '%'
+  - monthly
+- - housing_starts
+  - HOUST
+  - New housing starts
+  - thousands
+  - monthly
+- - rental_vacancy
+  - RRVRUSQ156N
+  - Rental vacancy rate
+  - '%'
+  - quarterly
+- - food_prices
+  - CUSR0000SAF11
+  - Food at home price index
+  - index
+  - monthly
+- - gas_prices
+  - GASREGW
+  - Regular gasoline price
+  - USD per gallon
+  - weekly
+- - real_wages
+  - LES1252881600Q
+  - Median real weekly earnings
+  - USD
+  - quarterly
+- - fed_funds
+  - FEDFUNDS
+  - Federal funds effective rate
+  - '%'
+  - monthly
+- - national_debt
+  - GFDEBTN
+  - Federal debt
+  - millions of USD
+  - quarterly
+- - savings
+  - PSAVERT
+  - Personal savings rate
+  - '%'
+  - monthly
+- - payrolls
+  - PAYEMS
+  - Nonfarm payroll employment
+  - thousands
+  - monthly
+- - job_openings
+  - JTSJOL
+  - Job openings
+  - thousands
+  - monthly
+- - sentiment
+  - UMCSENT
+  - Consumer sentiment
+  - index
+  - monthly
+- - spending
+  - PCE
+  - Personal consumption expenditures
+  - billions of USD
+  - monthly
+- - core_pce
+  - PCEPILFE
+  - Core PCE price index
+  - index
+  - monthly
+- - retail_sales
+  - RSAFS
+  - Retail and food services sales
+  - millions of USD
+  - monthly
+- - industrial_production
+  - INDPRO
+  - Industrial production index
+  - index
+  - monthly
+- - labor_participation
+  - CIVPART
+  - Labor force participation rate
+  - '%'
+  - monthly
+- - card_delinquency
+  - DRCCLACBS
+  - Credit card delinquency rate
+  - '%'
+  - quarterly
+- - building_permits
+  - PERMIT
+  - New privately owned housing permits
+  - thousands
+  - monthly
+comparisons:
+- - housing_wages
+  - Home prices and real wages
+  - - home_price
+    - real_wages
+- - debt_savings
+  - Credit card delinquency and savings
+  - - card_delinquency
+    - savings
+- - rates_housing
+  - Mortgage rates and housing starts
+  - - mortgage_rate
+    - housing_starts

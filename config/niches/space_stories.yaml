@@ -1,0 +1,217 @@
+persona: >-
+  A careful science educator. Explain only facts supported by the supplied NASA source.
+  Distinguish observations, models, predictions and open questions; do not imply
+  generated reconstructions are telescope imagery or footage of real events.
+  Do not invent measurements, discoveries, mission outcomes or claims about life.
+length_profile: source_based
+topics:
+- id: universe
+  title: The Universe
+  categories: [cosmology]
+  source_url: https://science.nasa.gov/universe/
+- id: galaxies
+  title: Galaxies
+  categories: [galaxies]
+  source_url: https://science.nasa.gov/universe/galaxies/
+- id: black_holes
+  title: Black Holes
+  categories: [black_holes]
+  source_url: https://science.nasa.gov/universe/black-holes/
+- id: dark_matter
+  title: Dark Matter
+  categories: [cosmology]
+  source_url: https://science.nasa.gov/missions/hubble/dark-matter/
+- id: stars
+  title: The Lives of Stars
+  categories: [stars]
+  source_url: https://science.nasa.gov/universe/stars/
+- id: star_types
+  title: Types of Stars
+  categories: [stars]
+  source_url: https://science.nasa.gov/universe/stars/types/
+- id: neutron_stars
+  title: Neutron Stars
+  categories: [stars]
+  guidance: Focus on the neutron stars section of the source.
+  source_url: https://science.nasa.gov/universe/stars/types/
+- id: supernovae
+  title: Supernovae
+  categories: [stars]
+  guidance: Focus on the source's discussion of stellar explosions and their remnants.
+  source_url: https://science.nasa.gov/universe/stars/types/
+- id: astrobiology
+  title: Astrobiology
+  categories: [astrobiology]
+  source_url: https://science.nasa.gov/astrobiology/
+- id: exoplanets
+  title: Exoplanets
+  categories: [exoplanets]
+  source_url: https://science.nasa.gov/exoplanets/
+- id: solar_system
+  title: Our Solar System
+  categories: [solar_system]
+  source_url: https://science.nasa.gov/solar-system/
+- id: sun
+  title: The Sun
+  categories: [solar_system, stars]
+  source_url: https://science.nasa.gov/sun/
+- id: mercury
+  title: Mercury
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/mercury/
+- id: venus
+  title: Venus
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/venus/
+- id: earth
+  title: Earth
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/earth/
+- id: moon
+  title: Earth's Moon
+  categories: [solar_system, moons]
+  source_url: https://science.nasa.gov/moon/
+- id: mars
+  title: Mars
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/mars/
+- id: jupiter
+  title: Jupiter
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/jupiter/
+- id: saturn
+  title: Saturn
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/saturn/
+- id: uranus
+  title: Uranus
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/uranus/
+- id: neptune
+  title: Neptune
+  categories: [solar_system, planets]
+  source_url: https://science.nasa.gov/neptune/
+- id: pluto
+  title: Pluto
+  categories: [solar_system, dwarf_planets]
+  source_url: https://science.nasa.gov/dwarf-planets/pluto/
+- id: asteroids
+  title: Asteroids
+  categories: [solar_system, small_bodies]
+  source_url: https://science.nasa.gov/solar-system/asteroids/
+- id: planetary_defense
+  title: Near-Earth Objects and Planetary Defense
+  categories: [solar_system, small_bodies]
+  source_url: https://science.nasa.gov/planetary-defense/
+- id: comets
+  title: Comets
+  categories: [solar_system, small_bodies]
+  source_url: https://science.nasa.gov/solar-system/comets/
+- id: meteors
+  title: Meteors and Meteorites
+  categories: [solar_system, small_bodies]
+  source_url: https://science.nasa.gov/solar-system/meteors-meteorites/
+- id: kuiper_belt
+  title: The Kuiper Belt
+  categories: [solar_system, small_bodies]
+  source_url: https://science.nasa.gov/solar-system/kuiper-belt/
+- id: ocean_worlds
+  title: Ocean Worlds
+  categories: [solar_system, moons]
+  source_url: https://science.nasa.gov/solar-system/ocean-worlds/
+- id: moons
+  title: Moons of the Solar System
+  categories: [solar_system, moons]
+  source_url: https://science.nasa.gov/solar-system/moons/
+- id: europa
+  title: Europa
+  categories: [solar_system, moons]
+  source_url: https://science.nasa.gov/jupiter/jupiter-moons/europa/
+- id: enceladus
+  title: Enceladus
+  categories: [solar_system, moons]
+  source_url: https://science.nasa.gov/saturn/moons/enceladus/
+- id: titan
+  title: Titan
+  categories: [solar_system, moons]
+  source_url: https://science.nasa.gov/saturn/moons/titan/
+- id: hubble
+  title: Hubble Space Telescope
+  categories: [missions, telescopes]
+  source_url: https://science.nasa.gov/mission/hubble/
+- id: webb
+  title: James Webb Space Telescope
+  categories: [missions, telescopes]
+  source_url: https://science.nasa.gov/mission/webb/
+- id: chandra
+  title: Chandra X-ray Observatory
+  categories: [missions, telescopes]
+  source_url: https://science.nasa.gov/mission/chandra/
+- id: roman
+  title: Nancy Grace Roman Space Telescope
+  categories: [missions, telescopes]
+  source_url: https://science.nasa.gov/mission/roman-space-telescope/
+- id: tess
+  title: TESS Exoplanet Mission
+  categories: [missions, exoplanets]
+  source_url: https://science.nasa.gov/mission/tess/
+- id: kepler
+  title: Kepler Space Telescope
+  categories: [missions, exoplanets]
+  source_url: https://science.nasa.gov/mission/kepler/
+- id: voyager
+  title: Voyager Missions
+  categories: [missions]
+  source_url: https://science.nasa.gov/mission/voyager/
+- id: europa_clipper
+  title: Europa Clipper
+  categories: [missions, moons]
+  source_url: https://science.nasa.gov/mission/europa-clipper/
+- id: parker_solar_probe
+  title: Parker Solar Probe
+  categories: [missions, stars]
+  source_url: https://science.nasa.gov/mission/parker-solar-probe/
+- id: dart
+  title: Double Asteroid Redirection Test
+  categories: [missions, small_bodies]
+  source_url: https://science.nasa.gov/mission/dart/
+- id: osiris_rex
+  title: OSIRIS-REx
+  categories: [missions, small_bodies]
+  source_url: https://science.nasa.gov/mission/osiris-rex/
+- id: perseverance
+  title: Mars Perseverance Rover
+  categories: [missions, planets]
+  source_url: https://science.nasa.gov/mission/mars-2020-perseverance/
+- id: cassini
+  title: Cassini-Huygens Mission
+  categories: [missions, planets]
+  source_url: https://science.nasa.gov/mission/cassini/
+- id: new_horizons
+  title: New Horizons
+  categories: [missions, dwarf_planets]
+  source_url: https://science.nasa.gov/mission/new-horizons/
+- id: galileo
+  title: Galileo Mission
+  categories: [missions, planets]
+  source_url: https://science.nasa.gov/mission/galileo/
+- id: juno
+  title: Juno Mission
+  categories: [missions, planets]
+  source_url: https://science.nasa.gov/mission/juno/
+- id: insight
+  title: InSight Mars Lander
+  categories: [missions, planets]
+  source_url: https://science.nasa.gov/mission/insight/
+- id: solar_orbiter
+  title: Solar Orbiter
+  categories: [missions, stars]
+  source_url: https://science.nasa.gov/mission/solar-orbiter/
+- id: fermi
+  title: Fermi Gamma-ray Space Telescope
+  categories: [missions, telescopes]
+  source_url: https://science.nasa.gov/mission/fermi/
+- id: ixpe
+  title: Imaging X-ray Polarimetry Explorer
+  categories: [missions, telescopes]
+  source_url: https://science.nasa.gov/mission/ixpe/

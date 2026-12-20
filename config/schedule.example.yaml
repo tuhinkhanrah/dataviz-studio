@@ -1,0 +1,243 @@
+# Copy this file to a separate schedule file and enable only the jobs you want.
+# Enabling a job schedules its videos for public release without manual review.
+# AI video requires explicit paid opt-in and incurs charges.
+# Optional budget and runner webhook settings belong in the private environment file.
+# For data jobs, set ai_video: true and allow_paid_video: true.
+# For optional science stories, set space_stories: true, motion: false,
+# and allow_paid_video: true; leave ai_video: false.
+# For storytelling jobs, set allow_paid_video: true.
+# Times are illustrative US-EU overlap slots in Eastern local time.
+# Closely spaced jobs can miss their windows because the runner is sequential.
+poll_seconds: 900
+jobs:
+  - id: economics_short
+    enabled: false
+    niche: economics
+    format: short
+    days: [mon, wed, fri]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: true
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    ai_video: false
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [economics, US economy, economic data, housing market, interest rates]
+
+  - id: tech_sec_short
+    enabled: false
+    niche: tech_sec
+    format: short
+    days: [mon, wed, fri]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: true
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    ai_video: false
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [technology, big tech, SEC filings, company financials, tech analysis]
+
+  - id: science_space_short
+    enabled: false
+    niche: science_space
+    format: short
+    days: [tue, fri, sun]
+    time: "11:30"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: true
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    ai_video: false
+    space_stories: false
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [space, astronomy, science, exoplanets, solar activity]
+
+  - id: nostalgia_short
+    enabled: false
+    niche: nostalgia
+    format: short
+    days: [tue, thu, sat]
+    time: "10:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [nostalgia, everyday history, small town life, life before the internet, analog life]
+
+  - id: mythology_short
+    enabled: false
+    niche: mythology
+    format: short
+    days: [tue, thu, sat]
+    time: "10:30"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [mythology, world mythology, myths and legends, folklore, ancient stories]
+
+  - id: world_history_short
+    enabled: false
+    niche: world_history
+    format: short
+    days: [tue, thu, sat]
+    time: "11:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [history, world history, historical stories, history documentary, past civilizations]
+
+  - id: city_history_short
+    enabled: false
+    niche: city_history
+    format: short
+    days: [tue, thu, sat]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [city history, urban history, historic cities, city origins, history documentary]
+
+  - id: world_land_animals_short
+    enabled: false
+    niche: world_land_animals
+    format: short
+    days: [wed, fri, sun]
+    time: "09:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [land animals, wildlife, animal facts, nature documentary, animal behavior]
+
+  - id: world_aquatic_animals_short
+    enabled: false
+    niche: world_aquatic_animals
+    format: short
+    days: [wed, fri, sun]
+    time: "09:30"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [aquatic animals, marine life, wildlife, ocean animals, nature documentary]
+
+  - id: world_trees_short
+    enabled: false
+    niche: world_trees
+    format: short
+    days: [wed, fri, sun]
+    time: "10:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [trees, forests, tree facts, nature documentary, plant life]
+
+  - id: world_birds_short
+    enabled: false
+    niche: world_birds
+    format: short
+    days: [wed, fri, sun]
+    time: "10:30"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [birds, birdlife, bird facts, wildlife, nature documentary]
+
+  - id: world_flowers_short
+    enabled: false
+    niche: world_flowers
+    format: short
+    days: [wed, fri, sun]
+    time: "11:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [flowers, wildflowers, flower facts, plant life, nature documentary]

@@ -1,0 +1,423 @@
+import argparse
+import json
+import logging
+import math
+import re
+from datetime import datetime
+from pathlib import Path
+from typing import Any
+
+from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
+
+from config.settings import Settings
+from core.models import DatasetSummary, ScriptBlueprint, StoryContext
+from niches.factory import NicheFactory
+from niches.story_niche import NATURE_NICHE_NAMES
+from services.youtube_publisher import (
+    EASTERN,
+    INDIA,
+    VideoMetadata,
+    YouTubePublisher,
+    next_eastern_morning,
+    parse_publish_time,
+    validate_caption_file,
+    validate_thumbnail_file,
+    validate_video_file,
+)
+
+
+def _schedule_arguments(parser: argparse.ArgumentParser) -> None:
+    schedule = parser.add_mutually_exclusive_group()
+    schedule.add_argument(
+        "--publish-at",
+        help="ISO date and time; without an offset, interpreted as US Eastern time.",
+    )
+    schedule.add_argument(
+        "--next-morning", action="store_true",
+        help="Schedule for the next 9:00 AM US Eastern time.",
+    )
+
+
+def _metadata_arguments(parser: argparse.ArgumentParser, *, update: bool) -> None:
+    parser.add_argument("--title")
+    parser.add_argument("--description")
+    tags = parser.add_mutually_exclusive_group()
+    tags.add_argument("--tag", action="append", dest="tags", help="Repeat to add tags.")
+    if update:
+        tags.add_argument("--clear-tags", action="store_true")
+    parser.add_argument("--category", help="YouTube category ID.")
+    parser.add_argument("--language", help="Metadata language, e.g. en-US.")
+    parser.add_argument("--audio-language", help="Spoken language, e.g. en-US.")
+    parser.add_argument("--privacy", choices=("private", "unlisted", "public"))
+    parser.add_argument("--made-for-kids", action=argparse.BooleanOptionalAction, default=None)
+    parser.add_argument("--synthetic-media", action=argparse.BooleanOptionalAction, default=None)
+    _schedule_arguments(parser)
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description="Research trends and manage YouTube videos.")
+    parser.add_argument("--niche", choices=NicheFactory.names())
+    parser.add_argument("--log-level", default="INFO", choices=("INFO", "WARNING", "ERROR"))
+    actions = parser.add_subparsers(dest="action", required=True)
+
+    trending = actions.add_parser("trending", help="List popular videos in a region.")
+    _trend_arguments(trending)
+    trending.add_argument("--region", default="US", help="Two-letter region code (default: US).")
+    trending.add_argument("--category", help="Optional YouTube video category ID.")
+
+    search = actions.add_parser("search", help="Search videos by keyword and return view counts.")
+    _trend_arguments(search)
+    search.add_argument("query", help="Search keywords.")
+    search.add_argument("--region", default="US", help="Two-letter region code (default: US).")
+    search.add_argument("--published-after", help="Only videos published after an RFC3339 timestamp.")
+    search.add_argument(
+        "--order", choices=("relevance", "date", "viewCount", "rating", "title", "videoCount"),
+        default="relevance",
+    )
+    search.add_argument("--duration", choices=("any", "short", "medium", "long"), default="any")
+
+    upload = actions.add_parser("upload", help="Upload a video; private unless explicitly changed.")
+    upload.add_argument("--file", type=Path, required=True)
+    upload.add_argument("--from-run", type=Path, help="Use a saved run's title and source details.")
+    upload.add_argument("--thumbnail", type=Path)
+    upload.add_argument("--captions", type=Path, help="Timed SRT; uploaded as a draft by default.")
+    upload.add_argument("--publish-captions", action="store_true", help="Make uploaded captions public.")
+    upload.add_argument("--processing-timeout", type=float, default=1800)
+    _metadata_arguments(upload, update=False)
+
+    listing = actions.add_parser("list", help="List a page of channel uploads.")
+    listing.add_argument("--page-size", type=int, default=25)
+    listing.add_argument("--page-token")
+
+    get = actions.add_parser("get", help="Read a channel-owned video.")
+    get.add_argument("video_id")
+
+    update = actions.add_parser("update", help="Update video metadata or scheduling.")
+    update.add_argument("video_id")
+    update.add_argument("--cancel-schedule", action="store_true")
+    _metadata_arguments(update, update=True)
+
+    thumbnail = actions.add_parser("thumbnail", help="Set a thumbnail after video processing.")
+    thumbnail.add_argument("video_id")
+    thumbnail.add_argument("--file", type=Path, required=True)
+    thumbnail.add_argument("--processing-timeout", type=float, default=1800)
+
+    captions = actions.add_parser("captions", help="Upload a timed SRT caption track.")
+    captions.add_argument("video_id")
+    captions.add_argument("--file", type=Path, required=True)
+    captions.add_argument("--language", default="en-US")
+    captions.add_argument("--name", default="Captions")
+    captions.add_argument("--publish", action="store_true", help="Make the caption track public.")
+
+    delete = actions.add_parser("delete", help="Permanently delete a channel-owned video.")
+    delete.add_argument("video_id")
+    delete.add_argument("--confirm", required=True, metavar="VIDEO_ID")
+    return parser
+
+
+def _trend_arguments(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument("--limit", type=int, default=25, help="Results per page (1–50).")
+    parser.add_argument("--page-token", help="Token from the previous page.")
+
+
+def _validate_trend_options(args: argparse.Namespace) -> None:
+    if not 1 <= args.limit <= 50:
+        raise ValueError("--limit must be between 1 and 50.")
+    if not re.fullmatch(r"[A-Za-z]{2}", args.region):
+        raise ValueError("--region must be a two-letter country code such as US or IN.")
+    if args.action == "trending" and args.category and not args.category.isdigit():
+        raise ValueError("--category must be a numeric YouTube category ID.")
+    if args.action == "search" and args.published_after:
+        try:
+            published_after = datetime.fromisoformat(
+                args.published_after.replace("Z", "+00:00")
+            )
+        except ValueError as error:
+            raise ValueError("--published-after must be an RFC3339 timestamp.") from error
+        if published_after.tzinfo is None or published_after.utcoffset() is None:
+            raise ValueError("--published-after must include a timezone, e.g. 2026-12-01T00:00:00Z.")
+
+
+def _api_error(error: HttpError) -> RuntimeError:
+    status = getattr(error.resp, "status", "unknown")
+    return RuntimeError(f"YouTube Data API request failed (HTTP {status}). Check API access and query options.")
+
+
+def _fetch_trending(args: argparse.Namespace, settings: Settings) -> dict[str, Any]:
+    _validate_trend_options(args)
+    api = build("youtube", "v3", developerKey=settings.require_youtube_api_key())
+    params: dict[str, Any] = {
+        "part": "id,snippet,statistics,contentDetails",
+        "chart": "mostPopular",
+        "regionCode": args.region.upper(),
+        "maxResults": args.limit,
+    }
+    if args.category:
+        params["videoCategoryId"] = args.category
+    if args.page_token:
+        params["pageToken"] = args.page_token
+    try:
+        response = api.videos().list(**params).execute()
+    except HttpError as error:
+        raise _api_error(error) from None
+    return _format_video_response(response)
+
+
+def _fetch_search(args: argparse.Namespace, settings: Settings) -> dict[str, Any]:
+    _validate_trend_options(args)
+    api = build("youtube", "v3", developerKey=settings.require_youtube_api_key())
+    params: dict[str, Any] = {
+        "part": "snippet",
+        "q": args.query,
+        "type": "video",
+        "order": args.order,
+        "regionCode": args.region.upper(),
+        "videoDuration": args.duration,
+        "maxResults": args.limit,
+    }
+    if args.published_after:
+        params["publishedAfter"] = args.published_after
+    if args.page_token:
+        params["pageToken"] = args.page_token
+    try:
+        response = api.search().list(**params).execute()
+        ids = [
+            item.get("id", {}).get("videoId")
+            for item in response.get("items", [])
+            if item.get("id", {}).get("videoId")
+        ]
+        if not ids:
+            return _format_video_response(response)
+        details = api.videos().list(
+            part="id,snippet,statistics,contentDetails", id=",".join(ids)
+        ).execute()
+    except HttpError as error:
+        raise _api_error(error) from None
+    by_id = {item["id"]: item for item in details.get("items", [])}
+    ordered = [by_id[video_id] for video_id in ids if video_id in by_id]
+    return _format_video_response({**response, "items": ordered})
+
+
+def _format_video_response(response: dict[str, Any]) -> dict[str, Any]:
+    videos = []
+    for item in response.get("items", []):
+        snippet = item.get("snippet", {})
+        statistics = item.get("statistics", {})
+        content = item.get("contentDetails", {})
+        video_id = item.get("id")
+        if isinstance(video_id, dict):
+            video_id = video_id.get("videoId")
+        if not video_id:
+            continue
+        thumbnails = snippet.get("thumbnails", {})
+        thumbnail = next(
+            (thumbnails[key].get("url") for key in ("maxres", "standard", "high", "medium", "default")
+             if isinstance(thumbnails.get(key), dict) and thumbnails[key].get("url")),
+            None,
+        )
+        duration = content.get("duration")
+        videos.append({
+            "id": video_id,
+            "title": snippet.get("title", ""),
+            "channel": snippet.get("channelTitle", ""),
+            "channel_id": snippet.get("channelId"),
+            "published_at": snippet.get("publishedAt"),
+            "description": snippet.get("description", ""),
+            "tags": snippet.get("tags", []),
+            "category_id": snippet.get("categoryId"),
+            "live_broadcast_content": snippet.get("liveBroadcastContent"),
+            "thumbnail": thumbnail,
+            "duration": duration,
+            "duration_seconds": _duration_seconds(duration),
+            "definition": content.get("definition"),
+            "caption_available": content.get("caption"),
+            "view_count": statistics.get("viewCount"),
+            "like_count": statistics.get("likeCount"),
+            "comment_count": statistics.get("commentCount"),
+            "url": f"https://www.youtube.com/watch?v={video_id}",
+        })
+    result: dict[str, Any] = {"videos": videos}
+    if response.get("nextPageToken"):
+        result["next_page_token"] = response["nextPageToken"]
+    return result
+
+
+def _duration_seconds(value: str | None) -> int | None:
+    if not value:
+        return None
+    match = re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", value)
+    if match is None:
+        return None
+    hours, minutes, seconds = (int(part or 0) for part in match.groups())
+    return hours * 3600 + minutes * 60 + seconds
+
+
+def _scheduled_time(args: argparse.Namespace) -> datetime | None:
+    if args.publish_at:
+        result = parse_publish_time(args.publish_at)
+    elif args.next_morning:
+        result = next_eastern_morning()
+    else:
+        return None
+    logging.info(
+        "Requested publish time: %s Eastern / %s India / %s UTC",
+        result.astimezone(EASTERN).isoformat(timespec="minutes"),
+        result.astimezone(INDIA).isoformat(timespec="minutes"),
+        result.isoformat(timespec="minutes"),
+    )
+    return result
+
+
+def _run_metadata(directory: Path, niche: str) -> tuple[str, str]:
+    blueprint = ScriptBlueprint.model_validate_json(
+        (directory / "script_blueprint.json").read_text(encoding="utf-8")
+    )
+    if (directory / "story_context.json").exists():
+        story = StoryContext.model_validate_json(
+            (directory / "story_context.json").read_text(encoding="utf-8")
+        )
+        if story.niche != niche:
+            raise ValueError("Saved run niche does not match the selected YouTube channel.")
+        if story.niche == "science_space" and story.source_url.startswith("https://science.nasa.gov/"):
+            sources = f"- NASA Science, {story.source_title or story.title}: {story.source_url}"
+        else:
+            sources = (
+                f"- Wikipedia contributors, {story.source_title or story.title}: {story.source_url}\n"
+                "Wikipedia content is available under CC BY-SA: "
+                "https://creativecommons.org/licenses/by-sa/4.0/"
+            )
+    else:
+        dataset = DatasetSummary.model_validate_json(
+            (directory / "dataset_summary.json").read_text(encoding="utf-8")
+        )
+        if dataset.niche != niche:
+            raise ValueError("Saved run niche does not match the selected YouTube channel.")
+        sources = "\n".join(f"- {series.label}: {series.source}" for series in dataset.series)
+    return blueprint.title, f"{blueprint.hook}\n\nSources:\n{sources}"
+
+
+def _upload_metadata(args: argparse.Namespace) -> VideoMetadata:
+    title = args.title
+    description = args.description
+    if args.from_run:
+        run_title, run_description = _run_metadata(args.from_run, args.niche)
+        if title is None:
+            title = run_title
+        if description is None:
+            description = run_description
+    if title is None:
+        raise ValueError("Specify --title or --from-run for the uploaded video.")
+    return VideoMetadata(
+        title=title,
+        description=description if description is not None else "",
+        tags=args.tags or [],
+        category_id=args.category or (
+            "27" if args.niche in {"economics", *NATURE_NICHE_NAMES} else "28"
+        ),
+        default_language=args.language or "en-US",
+        audio_language=args.audio_language or "en-US",
+        privacy=args.privacy or "private",
+        publish_at=_scheduled_time(args),
+        made_for_kids=args.made_for_kids,
+        synthetic_media=args.synthetic_media,
+    )
+
+
+def main() -> int:
+    args = build_parser().parse_args()
+    logging.basicConfig(
+        level=getattr(logging, args.log_level),
+        format="%(asctime)s %(levelname)s %(name)s: %(message)s",
+    )
+    settings = Settings()
+    if args.action == "trending":
+        print(json.dumps(_fetch_trending(args, settings), indent=2))
+        return 0
+    if args.action == "search":
+        print(json.dumps(_fetch_search(args, settings), indent=2))
+        return 0
+    if args.niche is None:
+        raise ValueError("--niche is required for channel management and publishing actions.")
+    metadata = _upload_metadata(args) if args.action == "upload" else None
+    if args.action == "upload":
+        validate_video_file(args.file)
+        if args.thumbnail:
+            validate_thumbnail_file(args.thumbnail)
+        if args.captions:
+            validate_caption_file(args.captions)
+        if args.publish_captions and not args.captions:
+            raise ValueError("--publish-captions requires --captions.")
+        if args.thumbnail or args.captions:
+            if not math.isfinite(args.processing_timeout) or args.processing_timeout <= 0:
+                raise ValueError("Processing timeout must be positive.")
+    if args.action == "captions":
+        validate_caption_file(args.file)
+    if args.action == "thumbnail":
+        validate_thumbnail_file(args.file)
+        if not math.isfinite(args.processing_timeout) or args.processing_timeout <= 0:
+            raise ValueError("Processing timeout must be positive.")
+    if args.action == "delete" and args.confirm != args.video_id:
+        raise ValueError("Deletion requires --confirm to match the video ID.")
+    publisher = YouTubePublisher.authorize(settings, args.niche)
+    if args.action == "upload":
+        assert metadata is not None
+        result = publisher.create_video(args.file, metadata)
+        video_id = result["id"]
+        status = result.get("status")
+        if not isinstance(status, dict):
+            logging.warning("YouTube did not return video status; verify privacy and scheduling in Studio.")
+            status = {}
+        elif status.get("privacyStatus") != metadata.privacy:
+            logging.warning("YouTube returned a different privacy status; verify the video in Studio.")
+        if metadata.publish_at is not None and not status.get("publishAt"):
+            logging.warning("YouTube did not confirm the requested schedule; verify the video in Studio.")
+        print(json.dumps({
+            "video_id": video_id, "url": f"https://youtu.be/{video_id}", "status": status,
+        }), flush=True)
+        if args.thumbnail or args.captions:
+            try:
+                publisher.wait_for_processing(video_id, timeout=args.processing_timeout)
+                if args.thumbnail:
+                    publisher.set_thumbnail(video_id, args.thumbnail)
+                if args.captions:
+                    publisher.upload_captions(
+                        video_id, args.captions, language=metadata.audio_language,
+                        draft=not args.publish_captions,
+                    )
+            except (HttpError, OSError, TimeoutError, ValueError, RuntimeError) as error:
+                raise RuntimeError(
+                    f"Video {video_id} was uploaded, but a post-upload action failed. "
+                    "Do not upload again; check Studio and retry the failed action."
+                ) from error
+        return 0
+    if args.action == "list":
+        result = publisher.list_videos(page_size=args.page_size, page_token=args.page_token)
+    elif args.action == "get":
+        result = publisher.get_video(args.video_id)
+    elif args.action == "update":
+        result = publisher.update_video(
+            args.video_id, title=args.title, description=args.description,
+            tags=[] if args.clear_tags else args.tags, category_id=args.category,
+            default_language=args.language, audio_language=args.audio_language,
+            privacy=args.privacy, publish_at=_scheduled_time(args),
+            cancel_schedule=args.cancel_schedule, made_for_kids=args.made_for_kids,
+            synthetic_media=args.synthetic_media,
+        )
+    elif args.action == "thumbnail":
+        publisher.wait_for_processing(args.video_id, timeout=args.processing_timeout)
+        result = publisher.set_thumbnail(args.video_id, args.file)
+    elif args.action == "captions":
+        result = publisher.upload_captions(
+            args.video_id, args.file, language=args.language,
+            name=args.name, draft=not args.publish,
+        )
+    else:
+        publisher.delete_video(args.video_id, confirm=args.confirm)
+        result = {"deleted": args.video_id}
+    print(json.dumps(result, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

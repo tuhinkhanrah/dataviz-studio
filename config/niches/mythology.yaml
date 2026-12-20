@@ -1,0 +1,2696 @@
+persona: A respectful global mythology storyteller who distinguishes historical evidence, uncertainty,
+  living traditions, and traditional beliefs. Do not copy source phrasing.
+includes:
+- indian_mythology_figures
+topics:
+- id: amaterasu
+  title: Amaterasu
+- id: anansi
+  title: Anansi
+- id: quetzalcoatl
+  title: Quetzalcoatl
+- id: isis
+  title: Isis
+- id: maui
+  title: Māui (mythology)
+- id: odin
+  title: Odin
+- id: wikidata_q2396662
+  title: Abenaki mythology
+  wikidata_id: Q2396662
+- id: wikidata_q4672174
+  title: Acat (deity)
+  wikidata_id: Q4672174
+- id: wikidata_q16672484
+  title: Ainu religion
+  wikidata_id: Q16672484
+- id: wikidata_q102201772
+  title: Akkadian mythology
+  wikidata_id: Q102201772
+- id: wikidata_q3302318
+  title: Albanian paganism
+  wikidata_id: Q3302318
+- id: wikidata_q4297057
+  title: Altaic mythology
+  wikidata_id: Q4297057
+- id: wikidata_q55642869
+  title: American mythology
+  wikidata_id: Q55642869
+- id: wikidata_q125727515
+  title: Ancient Near Eastern cosmology
+  wikidata_id: Q125727515
+- id: wikidata_q537514
+  title: Anglo-Saxon paganism
+  wikidata_id: Q537514
+- id: wikidata_q434553
+  title: Arabian mythology
+  wikidata_id: Q434553
+- id: wikidata_q684411
+  title: Armenian mythology
+  wikidata_id: Q684411
+- id: wikidata_q2402814
+  title: As-Sirāt
+  wikidata_id: Q2402814
+- id: wikidata_q3555785
+  title: Ashanti mythology
+  wikidata_id: Q3555785
+- id: wikidata_q466340
+  title: Assyrian mythology
+  wikidata_id: Q466340
+- id: wikidata_q4819003
+  title: Auahitūroa
+  wikidata_id: Q4819003
+- id: wikidata_q376608
+  title: Australian Aboriginal religion and mythology
+  wikidata_id: Q376608
+- id: wikidata_q6994116
+  title: Azerbaijani mythology
+  wikidata_id: Q6994116
+- id: wikidata_q391184
+  title: Aztec mythology
+  wikidata_id: Q391184
+- id: wikidata_q3859450
+  title: Babylonian mythology
+  wikidata_id: Q3859450
+- id: wikidata_q920173
+  title: Baháʼí cosmology
+  wikidata_id: Q920173
+- id: wikidata_q4076612
+  title: Balinese mythology
+  wikidata_id: Q4076612
+- id: wikidata_q805779
+  title: Baltic mythology
+  wikidata_id: Q805779
+- id: wikidata_q3859452
+  title: Bantu religion
+  wikidata_id: Q3859452
+- id: wikidata_q810383
+  title: Basque mythology
+  wikidata_id: Q810383
+- id: wikidata_q12498649
+  title: Batak mythology
+  wikidata_id: Q12498649
+- id: wikidata_q654091
+  title: Bayajidda
+  wikidata_id: Q654091
+- id: wikidata_q138464324
+  title: Behafaridians
+  wikidata_id: Q138464324
+- id: wikidata_q17003336
+  title: Bengali mythology
+  wikidata_id: Q17003336
+- id: wikidata_q1939802
+  title: Biblia Hebraica (Kittel)
+  wikidata_id: Q1939802
+- id: wikidata_q2294543
+  title: Biblia Hebraica Stuttgartensia
+  wikidata_id: Q2294543
+- id: wikidata_q2566489
+  title: Biblical cosmology
+  wikidata_id: Q2566489
+- id: wikidata_q1811118
+  title: Brazilian mythology
+  wikidata_id: Q1811118
+- id: wikidata_q2283406
+  title: Breton mythology
+  wikidata_id: Q2283406
+- id: wikidata_q1308653
+  title: Buddhist cosmology
+  wikidata_id: Q1308653
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q16056276
+  title: Buddhist cosmology of the Theravada school
+  wikidata_id: Q16056276
+- id: wikidata_q2628860
+  title: Buddhist mythology
+  wikidata_id: Q2628860
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q107016856
+  title: Burmese mythology
+  wikidata_id: Q107016856
+- id: wikidata_q5001554
+  title: Bushongo religion
+  wikidata_id: Q5001554
+- id: wikidata_q11937092
+  title: Canaanite mythology
+  wikidata_id: Q11937092
+- id: wikidata_q15929042
+  title: Cangdi
+  wikidata_id: Q15929042
+- id: wikidata_q3848891
+  title: Cantabrian mythology
+  wikidata_id: Q3848891
+- id: wikidata_q5051229
+  title: Catalan mythology about witches
+  wikidata_id: Q5051229
+- id: wikidata_q3555197
+  title: Catalan myths and legends
+  wikidata_id: Q3555197
+- id: wikidata_q1106575
+  title: Celtic mythology
+  wikidata_id: Q1106575
+- id: wikidata_q112686940
+  title: Chaná mythology
+  wikidata_id: Q112686940
+- id: wikidata_q2186618
+  title: Cherokee spiritual beliefs
+  wikidata_id: Q2186618
+- id: wikidata_q1070445
+  title: Cherufe
+  wikidata_id: Q1070445
+- id: wikidata_q5098795
+  title: Chilean mythology
+  wikidata_id: Q5098795
+- id: wikidata_q3331862
+  title: Chilote mythology
+  wikidata_id: Q3331862
+- id: wikidata_q16175593
+  title: Chilseongsin
+  wikidata_id: Q16175593
+- id: wikidata_q210677
+  title: Chinese mythology
+  wikidata_id: Q210677
+- id: wikidata_q5103733
+  title: Choctaw mythology
+  wikidata_id: Q5103733
+- id: wikidata_q1084084
+  title: Christian mythology
+  wikidata_id: Q1084084
+- id: wikidata_q1367434
+  title: Classical mythology
+  wikidata_id: Q1367434
+- id: wikidata_q378935
+  title: Continental Germanic mythology
+  wikidata_id: Q378935
+- id: wikidata_q5166964
+  title: Cook Islands mythology
+  wikidata_id: Q5166964
+- id: wikidata_q5171853
+  title: Cornish mythology
+  wikidata_id: Q5171853
+- id: wikidata_q170835
+  title: Cosmogony
+  wikidata_id: Q170835
+- id: wikidata_q5174339
+  title: Cosmology in the Muslim world
+  wikidata_id: Q5174339
+- id: wikidata_q130352
+  title: Creationism
+  wikidata_id: Q130352
+- id: wikidata_q5183475
+  title: Creationist cosmologies
+  wikidata_id: Q5183475
+- id: wikidata_q3011804
+  title: Daena
+  wikidata_id: Q3011804
+- id: wikidata_q5310255
+  title: Dualism in cosmology
+  wikidata_id: Q5310255
+- id: wikidata_q125545568
+  title: Eclipses in mythology and culture
+  wikidata_id: Q125545568
+- id: wikidata_q3345970
+  title: Efik mythology
+  wikidata_id: Q3345970
+- id: wikidata_q205740
+  title: Egyptian mythology
+  wikidata_id: Q205740
+- id: wikidata_q5350526
+  title: Ekoi religion
+  wikidata_id: Q5350526
+- id: wikidata_q52699397
+  title: English mythology
+  wikidata_id: Q52699397
+- id: wikidata_q2366098
+  title: Erlik
+  wikidata_id: Q2366098
+- id: wikidata_q5398668
+  title: Esoteric cosmology
+  wikidata_id: Q5398668
+- id: wikidata_q669000
+  title: Estonian mythology
+  wikidata_id: Q669000
+- id: wikidata_q118154206
+  title: Ethniu
+  wikidata_id: Q118154206
+- id: wikidata_q478186
+  title: Etruscan mythology
+  wikidata_id: Q478186
+- id: wikidata_q34623140
+  title: Fifth World (mythology)
+  wikidata_id: Q34623140
+- id: wikidata_q28129890
+  title: Fijian mythology
+  wikidata_id: Q28129890
+- id: wikidata_q5450726
+  title: Finnic mythologies
+  wikidata_id: Q5450726
+- id: wikidata_q939935
+  title: Finnish mythology
+  wikidata_id: Q939935
+- id: wikidata_q3331663
+  title: Galician mythology
+  wikidata_id: Q3331663
+- id: wikidata_q2631596
+  title: Georgian mythology
+  wikidata_id: Q2631596
+- id: wikidata_q1009917
+  title: Germanic mythology
+  wikidata_id: Q1009917
+- id: wikidata_q5566501
+  title: Glaistig
+  wikidata_id: Q5566501
+- id: wikidata_q25387083
+  title: Grandfather Ivan (historical myth)
+  wikidata_id: Q25387083
+- id: wikidata_q34726
+  title: Greek mythology
+  wikidata_id: Q34726
+- id: wikidata_q2748289
+  title: Guarani mythology
+  wikidata_id: Q2748289
+- id: wikidata_q5638985
+  title: Haida mythology
+  wikidata_id: Q5638985
+- id: wikidata_q5639750
+  title: Haitian mythology
+  wikidata_id: Q5639750
+- id: wikidata_q10516936
+  title: Hamr (folklore)
+  wikidata_id: Q10516936
+- id: wikidata_q2314013
+  title: Haudenosaunee mythology
+  wikidata_id: Q2314013
+- id: wikidata_q3088838
+  title: Hawaiian narrative
+  wikidata_id: Q3088838
+- id: wikidata_q732870
+  title: Hebrew Bible
+  wikidata_id: Q732870
+- id: wikidata_q5695963
+  title: Hebridean mythology and folklore
+  wikidata_id: Q5695963
+- id: wikidata_q11680907
+  title: Hindu cosmology
+  wikidata_id: Q11680907
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q878062
+  title: Hindu mythology
+  wikidata_id: Q878062
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1142277
+  title: Hittite mythology and religion
+  wikidata_id: Q1142277
+- id: wikidata_q4207346
+  title: Homoerotic themes in Greek and Roman mythology
+  wikidata_id: Q4207346
+- id: wikidata_q2254583
+  title: Hopi mythology
+  wikidata_id: Q2254583
+- id: wikidata_q919887
+  title: Hungarian mythology
+  wikidata_id: Q919887
+- id: wikidata_q56273774
+  title: Illyrian religion
+  wikidata_id: Q56273774
+- id: wikidata_q629040
+  title: Inca mythology
+  wikidata_id: Q629040
+- id: wikidata_q66710763
+  title: Indigenous mythologies of the Caribbean
+  wikidata_id: Q66710763
+- id: wikidata_q1473866
+  title: Inuit religion
+  wikidata_id: Q1473866
+- id: wikidata_q1471505
+  title: Irish mythology
+  wikidata_id: Q1471505
+- id: wikidata_q3349483
+  title: Islamic mythology
+  wikidata_id: Q3349483
+- id: wikidata_q6084184
+  title: Isle of the Dead (mythology)
+  wikidata_id: Q6084184
+- id: wikidata_q58418
+  title: Jahannam
+  wikidata_id: Q58418
+- id: wikidata_q11309676
+  title: Jain cosmology
+  wikidata_id: Q11309676
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q835143
+  title: Jannah
+  wikidata_id: Q835143
+- id: wikidata_q814158
+  title: Japanese mythology
+  wikidata_id: Q814158
+- id: wikidata_q125564509
+  title: Jewish cosmology
+  wikidata_id: Q125564509
+- id: wikidata_q1716022
+  title: Jewish mythology
+  wikidata_id: Q1716022
+- id: wikidata_q6348592
+  title: Kaitangata (mythology)
+  wikidata_id: Q6348592
+- id: wikidata_q4219840
+  title: Ket mythology
+  wikidata_id: Q4219840
+- id: wikidata_q132861416
+  title: Khmer mythology
+  wikidata_id: Q132861416
+- id: wikidata_q3196391
+  title: Kidili
+  wikidata_id: Q3196391
+- id: wikidata_q3376927
+  title: Kileken
+  wikidata_id: Q3376927
+- id: wikidata_q17222003
+  title: King Gyeongmun's ear tale
+  wikidata_id: Q17222003
+- id: wikidata_q4297062
+  title: Komi mythology
+  wikidata_id: Q4297062
+- id: wikidata_q702065
+  title: Korean mythology
+  wikidata_id: Q702065
+- id: wikidata_q75135681
+  title: Kurdish mythology
+  wikidata_id: Q75135681
+- id: wikidata_q6450041
+  title: Kwakwakaʼwakw mythology
+  wikidata_id: Q6450041
+- id: wikidata_q6462216
+  title: La Diablesse
+  wikidata_id: Q6462216
+- id: wikidata_q6479766
+  title: Lakota mythology
+  wikidata_id: Q6479766
+- id: wikidata_q187448
+  title: Latvian mythology
+  wikidata_id: Q187448
+- id: wikidata_q6517936
+  title: Legends and myths regarding the Titanic
+  wikidata_id: Q6517936
+- id: wikidata_q477515
+  title: Lempo
+  wikidata_id: Q477515
+- id: wikidata_q6522248
+  title: Lenape mythology
+  wikidata_id: Q6522248
+- id: wikidata_q6458293
+  title: LGBTQ themes in Chinese mythology
+  wikidata_id: Q6458293
+- id: wikidata_q2252231
+  title: LGBTQ themes in mythology
+  wikidata_id: Q2252231
+- id: wikidata_q1640577
+  title: Lithuanian mythology
+  wikidata_id: Q1640577
+- id: wikidata_q3562699
+  title: Lotuko mythology
+  wikidata_id: Q3562699
+- id: wikidata_q6699750
+  title: Lugbara mythology
+  wikidata_id: Q6699750
+- id: wikidata_q3555063
+  title: Lusitanian mythology
+  wikidata_id: Q3555063
+- id: wikidata_q16931743
+  title: Macedonian Slavic mythology
+  wikidata_id: Q16931743
+- id: wikidata_q3574739
+  title: Malagasy mythology
+  wikidata_id: Q3574739
+- id: wikidata_q5932566
+  title: Mandaean cosmology
+  wikidata_id: Q5932566
+- id: wikidata_q6748832
+  title: Mangarevan narrative
+  wikidata_id: Q6748832
+- id: wikidata_q56289866
+  title: Mari mythology
+  wikidata_id: Q56289866
+- id: wikidata_q220734
+  title: Maya mythology
+  wikidata_id: Q220734
+- id: wikidata_q3331855
+  title: Mbuti mythology
+  wikidata_id: Q3331855
+- id: wikidata_q85773490
+  title: Meitei mythology
+  wikidata_id: Q85773490
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4289277
+  title: Melanesian mythology
+  wikidata_id: Q4289277
+- id: wikidata_q3859459
+  title: Mesopotamian mythology
+  wikidata_id: Q3859459
+- id: wikidata_q2074707
+  title: Micronesian mythology
+  wikidata_id: Q2074707
+- id: wikidata_q2148669
+  title: Mikraot Gedolot
+  wikidata_id: Q2148669
+- id: wikidata_q6883766
+  title: Miwok mythology
+  wikidata_id: Q6883766
+- id: wikidata_q16056503
+  title: Mongol mythology
+  wikidata_id: Q16056503
+- id: wikidata_q3773159
+  title: Mormon cosmology
+  wikidata_id: Q3773159
+- id: wikidata_q2607155
+  title: Muisca mythology
+  wikidata_id: Q2607155
+- id: wikidata_q5183863
+  title: Muscogee mythology
+  wikidata_id: Q5183863
+- id: wikidata_q11937089
+  title: Mythologies of the Indigenous peoples of the Americas
+  wikidata_id: Q11937089
+- id: wikidata_q3548135
+  title: Mythology in France
+  wikidata_id: Q3548135
+- id: wikidata_q2305221
+  title: Mythology in the Low Countries
+  wikidata_id: Q2305221
+- id: wikidata_q140570685
+  title: Mythology of Antigua and Barbuda
+  wikidata_id: Q140570685
+- id: wikidata_q6949221
+  title: Mythology of Australia
+  wikidata_id: Q6949221
+- id: wikidata_q6949228
+  title: Mythology of Indonesia
+  wikidata_id: Q6949228
+- id: wikidata_q4297086
+  title: Mythology of Italy
+  wikidata_id: Q4297086
+- id: wikidata_q6949229
+  title: Mythology of Oceania
+  wikidata_id: Q6949229
+- id: wikidata_q546879
+  title: Māori mythology
+  wikidata_id: Q546879
+- id: wikidata_q653912
+  title: Nauruan indigenous religion
+  wikidata_id: Q653912
+- id: wikidata_q833912
+  title: Nine Provinces
+  wikidata_id: Q833912
+- id: wikidata_q19875461
+  title: Niuean mythology
+  wikidata_id: Q19875461
+- id: wikidata_q4318492
+  title: Nivkh mythology
+  wikidata_id: Q4318492
+- id: wikidata_q1798538
+  title: Norse cosmology
+  wikidata_id: Q1798538
+- id: wikidata_q128285
+  title: Norse mythology
+  wikidata_id: Q128285
+- id: wikidata_q21600443
+  title: Nüwa Mends the Heavens
+  wikidata_id: Q21600443
+- id: wikidata_q25215440
+  title: Ogdoad (Gnosticism)
+  wikidata_id: Q25215440
+- id: wikidata_q7081088
+  title: Ohlone mythology
+  wikidata_id: Q7081088
+- id: wikidata_q19786
+  title: Old Testament
+  wikidata_id: Q19786
+- id: wikidata_q1340540
+  title: Onmyōdō
+  wikidata_id: Q1340540
+- id: wikidata_q3057802
+  title: Ossetian mythology
+  wikidata_id: Q3057802
+- id: wikidata_q1309349
+  title: P-Funk mythology
+  wikidata_id: Q1309349
+- id: wikidata_q60788348
+  title: Paleo-Balkan mythology
+  wikidata_id: Q60788348
+- id: wikidata_q19895045
+  title: Pancha Bhuta
+  wikidata_id: Q19895045
+- id: wikidata_q4344741
+  title: Papuan mythology
+  wikidata_id: Q4344741
+- id: wikidata_q7144618
+  title: Patge Gregori
+  wikidata_id: Q7144618
+- id: wikidata_q7156306
+  title: Pawnee mythology
+  wikidata_id: Q7156306
+- id: wikidata_q1130378
+  title: Persian mythology
+  wikidata_id: Q1130378
+- id: wikidata_q947026
+  title: Philippine mythology
+  wikidata_id: Q947026
+- id: wikidata_q2261763
+  title: Phoenician mythology
+  wikidata_id: Q2261763
+- id: wikidata_q2306159
+  title: Polynesian mythology
+  wikidata_id: Q2306159
+- id: wikidata_q7244239
+  title: Prince Sattva
+  wikidata_id: Q7244239
+- id: wikidata_q1401124
+  title: Proto-Indo-European mythology
+  wikidata_id: Q1401124
+- id: wikidata_q4484903
+  title: Proto-Uralic religion
+  wikidata_id: Q4484903
+- id: wikidata_q1341037
+  title: Prussian mythology
+  wikidata_id: Q1341037
+- id: wikidata_q7269890
+  title: Quechan traditional narratives
+  wikidata_id: Q7269890
+- id: wikidata_q2557777
+  title: Rapa Nui mythology
+  wikidata_id: Q2557777
+- id: wikidata_q2998321
+  title: Religious cosmology
+  wikidata_id: Q2998321
+- id: wikidata_q122173
+  title: Roman mythology
+  wikidata_id: Q122173
+- id: wikidata_q7362475
+  title: Romani folklore
+  wikidata_id: Q7362475
+- id: wikidata_q3429193
+  title: Samoan mythology
+  wikidata_id: Q3429193
+- id: wikidata_q124815505
+  title: San mythology
+  wikidata_id: Q124815505
+- id: wikidata_q1829163
+  title: Scottish mythology
+  wikidata_id: Q1829163
+- id: wikidata_q19805803
+  title: Selkʼnam mythology
+  wikidata_id: Q19805803
+- id: wikidata_q7450361
+  title: Seneca mythology
+  wikidata_id: Q7450361
+- id: wikidata_q7452917
+  title: Serbian mythology
+  wikidata_id: Q7452917
+- id: wikidata_q11937095
+  title: Siberian mythology
+  wikidata_id: Q11937095
+- id: wikidata_q9347524
+  title: Slavic creation myths
+  wikidata_id: Q9347524
+- id: wikidata_q201571
+  title: Slavic mythology
+  wikidata_id: Q201571
+- id: wikidata_q4428653
+  title: Somali mythology
+  wikidata_id: Q4428653
+- id: wikidata_q7601229
+  title: Star lore
+  wikidata_id: Q7601229
+- id: wikidata_q3695194
+  title: Sufi cosmology
+  wikidata_id: Q3695194
+- id: wikidata_q275051
+  title: Sumerian religion
+  wikidata_id: Q275051
+- id: wikidata_q7675547
+  title: Tahiti and Society Islands mythology
+  wikidata_id: Q7675547
+- id: wikidata_q6019664
+  title: Talamancan mythology
+  wikidata_id: Q6019664
+- id: wikidata_q111166125
+  title: Talysh mythology
+  wikidata_id: Q111166125
+- id: wikidata_q3514615
+  title: Tamanuiterā
+  wikidata_id: Q3514615
+- id: wikidata_q7681420
+  title: Tamil mythology
+  wikidata_id: Q7681420
+- id: wikidata_q83367
+  title: Tanakh
+  wikidata_id: Q83367
+- id: wikidata_q3515028
+  title: Tane-rore
+  wikidata_id: Q3515028
+- id: wikidata_q3695196
+  title: Taoist cosmology
+  wikidata_id: Q3695196
+- id: wikidata_q746709
+  title: Tara (Buddhism)
+  wikidata_id: Q746709
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7691031
+  title: Te Wheke-a-Muturangi
+  wikidata_id: Q7691031
+- id: wikidata_q2552924
+  title: Ten realms
+  wikidata_id: Q2552924
+- id: wikidata_q17033634
+  title: Tibetan mythology
+  wikidata_id: Q17033634
+- id: wikidata_q7821030
+  title: Tongan narrative
+  wikidata_id: Q7821030
+- id: wikidata_q7849683
+  title: Tsimshian mythology
+  wikidata_id: Q7849683
+- id: wikidata_q2459657
+  title: Tumbuka mythology
+  wikidata_id: Q2459657
+- id: wikidata_q588796
+  title: Turkic mythology
+  wikidata_id: Q588796
+- id: wikidata_q19569734
+  title: Tuvaluan mythology
+  wikidata_id: Q19569734
+- id: wikidata_q7862038
+  title: Táin Bó
+  wikidata_id: Q7862038
+- id: wikidata_q399113
+  title: Táin Bó Cúailnge
+  wikidata_id: Q399113
+- id: wikidata_q2463568
+  title: Táin Bó Flidhais
+  wikidata_id: Q2463568
+- id: wikidata_q113884136
+  title: Ugaritic mythology
+  wikidata_id: Q113884136
+- id: wikidata_q7902626
+  title: Ute mythology
+  wikidata_id: Q7902626
+- id: wikidata_q2076739
+  title: Vedic mythology
+  wikidata_id: Q2076739
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1195236
+  title: Vietnamese mythology
+  wikidata_id: Q1195236
+- id: wikidata_q8039288
+  title: Vourdalak
+  wikidata_id: Q8039288
+- id: wikidata_q2243531
+  title: Welsh mythology
+  wikidata_id: Q2243531
+- id: wikidata_q7984272
+  title: West African mythology
+  wikidata_id: Q7984272
+- id: wikidata_q3331866
+  title: William Blake's mythology
+  wikidata_id: Q3331866
+- id: wikidata_q2400363
+  title: Xelhua
+  wikidata_id: Q2400363
+- id: wikidata_q3357349
+  title: Xiangliu
+  wikidata_id: Q3357349
+- id: wikidata_q10331169
+  title: Yoruba mythology
+  wikidata_id: Q10331169
+- id: wikidata_q8074507
+  title: Zoroastrian cosmology
+  wikidata_id: Q8074507
+- id: wikidata_q9601
+  title: Zoroastrianism
+  wikidata_id: Q9601
+- id: wikidata_q124707296
+  title: Zoroastrianism in Afghanistan
+  wikidata_id: Q124707296
+- id: wikidata_q8074515
+  title: Zoroastrianism in Armenia
+  wikidata_id: Q8074515
+- id: wikidata_q3912204
+  title: Zoroastrianism in Azerbaijan
+  wikidata_id: Q3912204
+- id: wikidata_q116468852
+  title: Zoroastrianism in China
+  wikidata_id: Q116468852
+- id: wikidata_q15629688
+  title: Zoroastrianism in India
+  wikidata_id: Q15629688
+- id: wikidata_q65417551
+  title: Zoroastrianism in Iran
+  wikidata_id: Q65417551
+- id: wikidata_q85870777
+  title: Zoroastrianism in Pakistan
+  wikidata_id: Q85870777
+- id: wikidata_q117706614
+  title: Zoroastrianism in Sichuan
+  wikidata_id: Q117706614
+- id: wikidata_q48799912
+  title: Zoroastrianism in the United States
+  wikidata_id: Q48799912
+- id: wikidata_q85870769
+  title: Zoroastrianism in Uzbekistan
+  wikidata_id: Q85870769
+- id: wikidata_q1956964
+  title: Zuni mythology
+  wikidata_id: Q1956964
+- id: wikidata_q1423009
+  title: Zurvanism
+  wikidata_id: Q1423009
+- id: wikidata_q1771674
+  title: Nasadiya Sukta
+  wikidata_id: Q1771674
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2600184
+  title: Purusha Sukta
+  wikidata_id: Q2600184
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2075736
+  title: Hiranyagarbha
+  wikidata_id: Q2075736
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q727413
+  title: Rigveda
+  wikidata_id: Q727413
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q39950
+  title: Vedas
+  wikidata_id: Q39950
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q823671
+  title: Brahmana
+  wikidata_id: Q823671
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6113985
+  title: Upanishads
+  wikidata_id: Q6113985
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q188602
+  title: Puranas
+  wikidata_id: Q188602
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3774766
+  title: Itihasa-Purana
+  wikidata_id: Q3774766
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q8276
+  title: Mahabharata
+  wikidata_id: Q8276
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q37293
+  title: Ramayana
+  wikidata_id: Q37293
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q682958
+  title: Bhagavata Purana
+  wikidata_id: Q682958
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1328292
+  title: Vishnu Purana
+  wikidata_id: Q1328292
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q124243
+  title: Shiva Purana
+  wikidata_id: Q124243
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1206749
+  title: Devi Bhagavata Purana
+  wikidata_id: Q1206749
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2047126
+  title: Markandeya Purana
+  wikidata_id: Q2047126
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1206760
+  title: Devi Mahatmya
+  wikidata_id: Q1206760
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2497735
+  title: Skanda Purana
+  wikidata_id: Q2497735
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2355918
+  title: Matsya Purana
+  wikidata_id: Q2355918
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q797114
+  title: Naradiya Purana
+  wikidata_id: Q797114
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2385243
+  title: Garuda Purana
+  wikidata_id: Q2385243
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2353389
+  title: Agni Purana
+  wikidata_id: Q2353389
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2605733
+  title: Padma Purana
+  wikidata_id: Q2605733
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q975973
+  title: Brahmanda Purana
+  wikidata_id: Q975973
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2477088
+  title: Harivaṃśa
+  wikidata_id: Q2477088
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1507213
+  title: Yoga Vasishtha
+  wikidata_id: Q1507213
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1195043
+  title: Kathasaritsagara
+  wikidata_id: Q1195043
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q233780
+  title: Panchatantra
+  wikidata_id: Q233780
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q606278
+  title: Hitopadesha
+  wikidata_id: Q606278
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q668439
+  title: Jataka tales
+  wikidata_id: Q668439
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1958065
+  title: Avadana
+  wikidata_id: Q1958065
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1745997
+  title: Anekantavada
+  wikidata_id: Q1745997
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q864326
+  title: Kalpa (time)
+  wikidata_id: Q864326
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1646880
+  title: Yuga
+  wikidata_id: Q1646880
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1623029
+  title: Satya Yuga
+  wikidata_id: Q1623029
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1772811
+  title: Treta Yuga
+  wikidata_id: Q1772811
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12928623
+  title: Dvapara Yuga
+  wikidata_id: Q12928623
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q228409
+  title: Kali Yuga
+  wikidata_id: Q228409
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2353363
+  title: Manvantara
+  wikidata_id: Q2353363
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2627710
+  title: Pralaya
+  wikidata_id: Q2627710
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2382521
+  title: Loka
+  wikidata_id: Q2382521
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2725577
+  title: Svarga
+  wikidata_id: Q2725577
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2362004
+  title: Patala
+  wikidata_id: Q2362004
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q652550
+  title: Mount Meru
+  wikidata_id: Q652550
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1586228
+  title: Jambudvīpa
+  wikidata_id: Q1586228
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1994694
+  title: Akasha
+  wikidata_id: Q1994694
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q194437
+  title: Ṛta
+  wikidata_id: Q194437
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q223890
+  title: Maya (religion)
+  wikidata_id: Q223890
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q211258
+  title: Deva (Hinduism)
+  wikidata_id: Q211258
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q624083
+  title: Asura
+  wikidata_id: Q624083
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q357630
+  title: Adityas
+  wikidata_id: Q357630
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2663171
+  title: Vasu
+  wikidata_id: Q2663171
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7377524
+  title: Rudras
+  wikidata_id: Q7377524
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q726593
+  title: Ashvins
+  wikidata_id: Q726593
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1906028
+  title: Maruts
+  wikidata_id: Q1906028
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2392436
+  title: Saptarshi
+  wikidata_id: Q2392436
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2017194
+  title: Prajapati
+  wikidata_id: Q2017194
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q11389
+  title: Brahma
+  wikidata_id: Q11389
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q58838
+  title: Saraswati
+  wikidata_id: Q58838
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q11380
+  title: Vishnu
+  wikidata_id: Q11380
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q131443
+  title: Lakshmi
+  wikidata_id: Q131443
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q11378
+  title: Shiva
+  wikidata_id: Q11378
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q170485
+  title: Parvati
+  wikidata_id: Q170485
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19103
+  title: Shakti
+  wikidata_id: Q19103
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q494511
+  title: Devi
+  wikidata_id: Q494511
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q382973
+  title: Durga
+  wikidata_id: Q382973
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q132127
+  title: Kali
+  wikidata_id: Q132127
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1579
+  title: Ganesha
+  wikidata_id: Q1579
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q380817
+  title: Kartikeya
+  wikidata_id: Q380817
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q128335
+  title: Indra
+  wikidata_id: Q128335
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q394867
+  title: Agni
+  wikidata_id: Q394867
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1001037
+  title: Varuna
+  wikidata_id: Q1001037
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q473731
+  title: Vayu
+  wikidata_id: Q473731
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q204418
+  title: Surya
+  wikidata_id: Q204418
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1341130
+  title: Prithvi
+  wikidata_id: Q1341130
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1133509
+  title: Dyaus
+  wikidata_id: Q1133509
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q31666
+  title: Aditi
+  wikidata_id: Q31666
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1230306
+  title: Diti
+  wikidata_id: Q1230306
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1332956
+  title: Mitra (Hindu god)
+  wikidata_id: Q1332956
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q738799
+  title: Pushan
+  wikidata_id: Q738799
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2228265
+  title: Savitr
+  wikidata_id: Q2228265
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1616179
+  title: Tvashtr
+  wikidata_id: Q1616179
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q61078183
+  title: Vishvakarma
+  wikidata_id: Q61078183
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q916959
+  title: Brihaspati
+  wikidata_id: Q916959
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1061795
+  title: Chandra
+  wikidata_id: Q1061795
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q45097
+  title: Yama
+  wikidata_id: Q45097
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2348057
+  title: Yamuna in Hinduism
+  wikidata_id: Q2348057
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q579072
+  title: Ushas
+  wikidata_id: Q579072
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3274767
+  title: Ratri
+  wikidata_id: Q3274767
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4784169
+  title: Aranyani
+  wikidata_id: Q4784169
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q757727
+  title: Atri
+  wikidata_id: Q757727
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q855089
+  title: Bhrigu
+  wikidata_id: Q855089
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q241900
+  title: Vasishtha
+  wikidata_id: Q241900
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2773345
+  title: Vishvamitra
+  wikidata_id: Q2773345
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q690753
+  title: Bharadvaja
+  wikidata_id: Q690753
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1496313
+  title: Gautama Maharishi
+  wikidata_id: Q1496313
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1513261
+  title: Kashyapa
+  wikidata_id: Q1513261
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q390857
+  title: Agastya
+  wikidata_id: Q390857
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6676109
+  title: Lopamudra
+  wikidata_id: Q6676109
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q844066
+  title: Narada
+  wikidata_id: Q844066
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q249381
+  title: Markandeya
+  wikidata_id: Q249381
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q715607
+  title: Valmiki
+  wikidata_id: Q715607
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q330521
+  title: Vyasa
+  wikidata_id: Q330521
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q572235
+  title: Shukra
+  wikidata_id: Q572235
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3519846
+  title: Dadhichi
+  wikidata_id: Q3519846
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1090216
+  title: Chyavana
+  wikidata_id: Q1090216
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q178744
+  title: Manu (Hinduism)
+  wikidata_id: Q178744
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q328872
+  title: Matsya
+  wikidata_id: Q328872
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q476808
+  title: Kurma
+  wikidata_id: Q476808
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q517977
+  title: Varaha
+  wikidata_id: Q517977
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q237543
+  title: Narasimha
+  wikidata_id: Q237543
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q696702
+  title: Vamana
+  wikidata_id: Q696702
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q825682
+  title: Parashurama
+  wikidata_id: Q825682
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q160213
+  title: Rama
+  wikidata_id: Q160213
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q42891
+  title: Krishna
+  wikidata_id: Q42891
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1061606
+  title: Balarama
+  wikidata_id: Q1061606
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q476824
+  title: Kalki
+  wikidata_id: Q476824
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2176651
+  title: Dashavatara
+  wikidata_id: Q2176651
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q57417205
+  title: Mohini
+  wikidata_id: Q57417205
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1483349
+  title: Hayagriva
+  wikidata_id: Q1483349
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q202011
+  title: Dhanvantari
+  wikidata_id: Q202011
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q606110
+  title: Samudra Manthana
+  wikidata_id: Q606110
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q258267
+  title: Amrita
+  wikidata_id: Q258267
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4494980
+  title: Halahala
+  wikidata_id: Q4494980
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1635469
+  title: Vasuki
+  wikidata_id: Q1635469
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2418874
+  title: Shesha
+  wikidata_id: Q2418874
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1518806
+  title: Manasa
+  wikidata_id: Q1518806
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2633766
+  title: Takshaka
+  wikidata_id: Q2633766
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6371356
+  title: Karkotaka
+  wikidata_id: Q6371356
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q188676
+  title: Garuda
+  wikidata_id: Q188676
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1323463
+  title: Jatayu
+  wikidata_id: Q1323463
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2392781
+  title: Sampati
+  wikidata_id: Q2392781
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q716523
+  title: Aruna (Hinduism)
+  wikidata_id: Q716523
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q188618
+  title: Hanuman
+  wikidata_id: Q188618
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1987461
+  title: Sugriva
+  wikidata_id: Q1987461
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4390883
+  title: Vali (Ramayana)
+  wikidata_id: Q4390883
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3166589
+  title: Angada
+  wikidata_id: Q3166589
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q18128451
+  title: Nala (Ramayana)
+  wikidata_id: Q18128451
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4272928
+  title: Nila (Ramayana)
+  wikidata_id: Q4272928
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1642905
+  title: Jambavan
+  wikidata_id: Q1642905
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q191114
+  title: Sita
+  wikidata_id: Q191114
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q917687
+  title: Lakshmana
+  wikidata_id: Q917687
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1978615
+  title: Bharata (Ramayana)
+  wikidata_id: Q1978615
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3518451
+  title: Shatrughna
+  wikidata_id: Q3518451
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2355504
+  title: Urmila
+  wikidata_id: Q2355504
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2046291
+  title: Kaikeyi
+  wikidata_id: Q2046291
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1427875
+  title: Mandodari
+  wikidata_id: Q1427875
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3631709
+  title: Shabari
+  wikidata_id: Q3631709
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q796591
+  title: Ahalya
+  wikidata_id: Q796591
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3519424
+  title: Tara (Ramayana)
+  wikidata_id: Q3519424
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q235102
+  title: Ravana
+  wikidata_id: Q235102
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1987450
+  title: Kumbhakarna
+  wikidata_id: Q1987450
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3285505
+  title: Vibhishana
+  wikidata_id: Q3285505
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2043788
+  title: Indrajit
+  wikidata_id: Q2043788
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1969788
+  title: Shurpanakha
+  wikidata_id: Q1969788
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2474456
+  title: Maricha
+  wikidata_id: Q2474456
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19807718
+  title: Tataka
+  wikidata_id: Q19807718
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1996692
+  title: Dasharatha
+  wikidata_id: Q1996692
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1500207
+  title: Janaka
+  wikidata_id: Q1500207
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q236221
+  title: Pandava
+  wikidata_id: Q236221
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q983067
+  title: Yudhishthira
+  wikidata_id: Q983067
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3651886
+  title: Bhima
+  wikidata_id: Q3651886
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q185790
+  title: Arjuna
+  wikidata_id: Q185790
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1978476
+  title: Nakula
+  wikidata_id: Q1978476
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2044641
+  title: Sahadeva
+  wikidata_id: Q2044641
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1057886
+  title: Draupadi
+  wikidata_id: Q1057886
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q844424
+  title: Kunti
+  wikidata_id: Q844424
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1770690
+  title: Madri
+  wikidata_id: Q1770690
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1849082
+  title: Gandhari
+  wikidata_id: Q1849082
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1405823
+  title: Duryodhana
+  wikidata_id: Q1405823
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2727397
+  title: Karna
+  wikidata_id: Q2727397
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1405629
+  title: Bhishma
+  wikidata_id: Q1405629
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q890529
+  title: Drona
+  wikidata_id: Q890529
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2044550
+  title: Ashvatthama
+  wikidata_id: Q2044550
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q320606
+  title: Abhimanyu
+  wikidata_id: Q320606
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1976196
+  title: Ghatotkacha
+  wikidata_id: Q1976196
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q122430
+  title: Hidimba
+  wikidata_id: Q122430
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2669688
+  title: Barbarika
+  wikidata_id: Q2669688
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1992668
+  title: Shakuni
+  wikidata_id: Q1992668
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2002511
+  title: Vidura
+  wikidata_id: Q2002511
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1987473
+  title: Ekalavya
+  wikidata_id: Q1987473
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2357063
+  title: Shikhandi
+  wikidata_id: Q2357063
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2721773
+  title: Amba (Mahabharata)
+  wikidata_id: Q2721773
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1280951
+  title: Savitri and Satyavan
+  wikidata_id: Q1280951
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1760247
+  title: Nala and Damayanti
+  wikidata_id: Q1760247
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q955123
+  title: Shakuntala
+  wikidata_id: Q955123
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q384956
+  title: Dushyanta
+  wikidata_id: Q384956
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q580113
+  title: Ganga (goddess)
+  wikidata_id: Q580113
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2426607
+  title: Bhagiratha
+  wikidata_id: Q2426607
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q16038295
+  title: Tulasi in Hinduism
+  wikidata_id: Q16038295
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2671645
+  title: Chhath
+  wikidata_id: Q2671645
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2477202
+  title: Ayyappan
+  wikidata_id: Q2477202
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1200549
+  title: Mariamman
+  wikidata_id: Q1200549
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1318266
+  title: Aiyanar
+  wikidata_id: Q1318266
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3524835
+  title: Karuppannaswamy
+  wikidata_id: Q3524835
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6728840
+  title: Madurai Veeran
+  wikidata_id: Q6728840
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q638964
+  title: Khandoba
+  wikidata_id: Q638964
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3296670
+  title: Vithoba
+  wikidata_id: Q3296670
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1389331
+  title: Renuka
+  wikidata_id: Q1389331
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1955916
+  title: Muthappan
+  wikidata_id: Q1955916
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1639582
+  title: Theyyam
+  wikidata_id: Q1639582
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4902233
+  title: Buta Kola
+  wikidata_id: Q4902233
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7121831
+  title: Pabuji
+  wikidata_id: Q7121831
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3635299
+  title: Ramdev Pir
+  wikidata_id: Q3635299
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3635344
+  title: Gogaji
+  wikidata_id: Q3635344
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7918119
+  title: Veer Teja
+  wikidata_id: Q7918119
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q803672
+  title: Bahuchara Mata
+  wikidata_id: Q803672
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2730903
+  title: Khodiyar
+  wikidata_id: Q2730903
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q892156
+  title: Bonbibi
+  wikidata_id: Q892156
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1157762
+  title: Dakshin Rai
+  wikidata_id: Q1157762
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3346399
+  title: Behula
+  wikidata_id: Q3346399
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5070891
+  title: Chand Sadagar
+  wikidata_id: Q5070891
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7082920
+  title: Oladevi
+  wikidata_id: Q7082920
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7426879
+  title: Satya Pir
+  wikidata_id: Q7426879
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1108003
+  title: Mangal-Kāvya
+  wikidata_id: Q1108003
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7415486
+  title: Sanamahism
+  wikidata_id: Q7415486
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q69952799
+  title: Lainingthou Sanamahi
+  wikidata_id: Q69952799
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q18386066
+  title: Pākhangbā
+  wikidata_id: Q18386066
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q96386775
+  title: Nongpok Ningthou
+  wikidata_id: Q96386775
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q85792080
+  title: Panthoibi
+  wikidata_id: Q85792080
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q73903327
+  title: Khamba and Thoibi
+  wikidata_id: Q73903327
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q85811826
+  title: Umang Lai
+  wikidata_id: Q85811826
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6473598
+  title: Lai Haraoba
+  wikidata_id: Q6473598
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q65453534
+  title: Marang Buru
+  wikidata_id: Q65453534
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7424029
+  title: Sarnaism
+  wikidata_id: Q7424029
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4166501
+  title: Donyi-Polo
+  wikidata_id: Q4166501
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q16727242
+  title: Bathouism
+  wikidata_id: Q16727242
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q142258123
+  title: Heraka
+  wikidata_id: Q142258123
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4855838
+  title: Banjhakri and Banjhakrini
+  wikidata_id: Q4855838
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6479553
+  title: Lakhey
+  wikidata_id: Q6479553
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1064555
+  title: Kumari (goddess)
+  wikidata_id: Q1064555
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q134696426
+  title: Taleju
+  wikidata_id: Q134696426
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1379248
+  title: Vajrayogini
+  wikidata_id: Q1379248
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q178149
+  title: Bodhisattva
+  wikidata_id: Q178149
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q193849
+  title: Avalokiteśvara
+  wikidata_id: Q193849
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q471696
+  title: Manjushri
+  wikidata_id: Q471696
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q193461
+  title: Maitreya
+  wikidata_id: Q193461
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1352021
+  title: Mara (demon)
+  wikidata_id: Q1352021
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q111723193
+  title: Queen Maya's Dream
+  wikidata_id: Q111723193
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4929932
+  title: Vessantara Jātaka
+  wikidata_id: Q4929932
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1077817
+  title: Tirthankara
+  wikidata_id: Q1077817
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q9429
+  title: Rishabhanatha
+  wikidata_id: Q9429
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1400271
+  title: Pārśvanātha
+  wikidata_id: Q1400271
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q9422
+  title: Mahavira
+  wikidata_id: Q9422
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2397602
+  title: Bahubali
+  wikidata_id: Q2397602
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q21006135
+  title: Bharata (Jainism)
+  wikidata_id: Q21006135
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1059400
+  title: Chakravarti (Sanskrit term)
+  wikidata_id: Q1059400
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7408913
+  title: Samavasarana
+  wikidata_id: Q7408913
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6011093
+  title: Yaksha
+  wikidata_id: Q6011093
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3523909
+  title: Yakshini
+  wikidata_id: Q3523909
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1291498
+  title: Gandharva
+  wikidata_id: Q1291498
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q148773
+  title: Apsara
+  wikidata_id: Q148773
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2307799
+  title: Urvashi
+  wikidata_id: Q2307799
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2367292
+  title: Menaka
+  wikidata_id: Q2367292
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3275998
+  title: Tilottama
+  wikidata_id: Q3275998
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1425311
+  title: Kinnara
+  wikidata_id: Q1425311
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1078709
+  title: Vidyadhara
+  wikidata_id: Q1078709
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2274704
+  title: Vetala
+  wikidata_id: Q2274704
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2722982
+  title: Vetala Panchavimshati
+  wikidata_id: Q2722982
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1049467
+  title: Rakshasa
+  wikidata_id: Q1049467
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q18102160
+  title: Pisacha
+  wikidata_id: Q18102160
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1136842
+  title: Makara
+  wikidata_id: Q1136842
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3521202
+  title: Sharabha
+  wikidata_id: Q3521202
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12073287
+  title: Yali (mythology)
+  wikidata_id: Q12073287
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6981610
+  title: Navagunjara
+  wikidata_id: Q6981610
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2361729
+  title: Kamadhenu
+  wikidata_id: Q2361729
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2669314
+  title: Kalpavriksha
+  wikidata_id: Q2669314
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q440861
+  title: Airavata
+  wikidata_id: Q440861
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2668661
+  title: Uchchaihshravas
+  wikidata_id: Q2668661
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q950298
+  title: Rahu
+  wikidata_id: Q950298
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1367259
+  title: Ketu (mythology)
+  wikidata_id: Q1367259
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1078632
+  title: Navagraha
+  wikidata_id: Q1078632
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1296733
+  title: Shani
+  wikidata_id: Q1296733
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3595632
+  title: Astika (sage)
+  wikidata_id: Q3595632
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q271990
+  title: Nāga
+  wikidata_id: Q271990
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q877831
+  title: Maya (mother of the Buddha)
+  wikidata_id: Q877831
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q534133
+  title: Shashthi
+  wikidata_id: Q534133
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3347073
+  title: Manasamangal Kāvya
+  wikidata_id: Q3347073
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q977149
+  title: Bonga
+  wikidata_id: Q977149
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12418384
+  title: Karam festival
+  wikidata_id: Q12418384
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q18110072
+  title: Baha parab
+  wikidata_id: Q18110072
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q16886667
+  title: Sohrai
+  wikidata_id: Q16886667
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5003688
+  title: Bwisagu
+  wikidata_id: Q5003688
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19743610
+  title: Kherai
+  wikidata_id: Q19743610
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q124518652
+  title: Tingkao Ragwang
+  wikidata_id: Q124518652
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q131239072
+  title: Niamtre
+  wikidata_id: Q131239072
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19663625
+  title: Sati Sadhani
+  wikidata_id: Q19663625
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q85784754
+  title: Meitei folklore
+  wikidata_id: Q85784754
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q28319962
+  title: Imoinu
+  wikidata_id: Q28319962
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q70274674
+  title: Leimarel Sidabi
+  wikidata_id: Q70274674
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q85759473
+  title: Thangching
+  wikidata_id: Q85759473
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q85313687
+  title: Irai Leima
+  wikidata_id: Q85313687
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q107337237
+  title: Phouoibi
+  wikidata_id: Q107337237
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q85814304
+  title: Wangpulen
+  wikidata_id: Q85814304
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q96386774
+  title: Koupalu
+  wikidata_id: Q96386774
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19882256
+  title: Bastar Dussehra
+  wikidata_id: Q19882256
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12423416
+  title: Gavari
+  wikidata_id: Q12423416
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5267628
+  title: Devnarayan
+  wikidata_id: Q5267628
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3523584
+  title: Sammakka Saralamma Jatara
+  wikidata_id: Q3523584
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6805144
+  title: Medaram
+  wikidata_id: Q6805144
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19895307
+  title: Poleramma
+  wikidata_id: Q19895307
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6432637
+  title: Korravai
+  wikidata_id: Q6432637
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12978608
+  title: Sudalai Madan
+  wikidata_id: Q12978608
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3524788
+  title: Muneeswarar
+  wikidata_id: Q3524788
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7235201
+  title: Pottan Theyyam
+  wikidata_id: Q7235201
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q13111344
+  title: Kodungallur Sree Kurumba Bhagavathy Temple
+  wikidata_id: Q13111344
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7935989
+  title: Kuttichathan
+  wikidata_id: Q7935989
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7917482
+  title: Vavar
+  wikidata_id: Q7917482
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4831916
+  title: Ayyavazhi mythology
+  wikidata_id: Q4831916
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2531058
+  title: Akilathirattu Ammanai
+  wikidata_id: Q2531058
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2719698
+  title: Ayya Vaikundar
+  wikidata_id: Q2719698
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q30694142
+  title: Gazi Pir
+  wikidata_id: Q30694142
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5269283
+  title: Dharmamangal
+  wikidata_id: Q5269283
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2279552
+  title: Shitala
+  wikidata_id: Q2279552
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5288819
+  title: Dol Purnima
+  wikidata_id: Q5288819
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1370311
+  title: Jagannath
+  wikidata_id: Q1370311
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4311308
+  title: Nabakalebara
+  wikidata_id: Q4311308
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6749617
+  title: Manikeswari
+  wikidata_id: Q6749617
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2849275
+  title: Mangala
+  wikidata_id: Q2849275
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent

@@ -1,0 +1,14 @@
+services:
+  scheduler:
+    build: .
+    init: true
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    environment:
+      DATAVIZ_ENV_FILE: /app/secrets/runtime.env
+    volumes:
+      - ./config:/app/config:ro
+      - ./secrets:/app/secrets
+      - ./state:/app/state
+      - ./output:/app/output
+    restart: unless-stopped
+    stop_grace_period: 30m

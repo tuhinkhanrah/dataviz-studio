@@ -1,0 +1,3953 @@
+persona: A careful world history storyteller who explains historical events and context using supplied
+  evidence, distinguishes uncertainty, and does not copy source phrasing.
+includes:
+- indian_history_figures
+topics:
+- id: mali_empire
+  title: Mali Empire
+- id: silk_road
+  title: Silk Road
+- id: aksum
+  title: Kingdom of Aksum
+- id: majapahit
+  title: Majapahit
+- id: inca_empire
+  title: Inca Empire
+- id: roman_empire
+  title: Roman Empire
+- id: wikidata_q2267264
+  title: Age of Liberty
+  wikidata_id: Q2267264
+- id: wikidata_q20164636
+  title: Colonial history of Missouri
+  wikidata_id: Q20164636
+- id: wikidata_q1055643
+  title: Colonial history of the United States
+  wikidata_id: Q1055643
+- id: wikidata_q114500414
+  title: Colonialism in Switzerland
+  wikidata_id: Q114500414
+- id: wikidata_q29054027
+  title: Early history of Gowa and Talloq
+  wikidata_id: Q29054027
+- id: wikidata_q42376540
+  title: Gujarat Subah
+  wikidata_id: Q42376540
+- id: wikidata_q3300409
+  title: Gustavian era
+  wikidata_id: Q3300409
+- id: wikidata_q188872
+  title: History of Afghanistan
+  wikidata_id: Q188872
+- id: wikidata_q5774879
+  title: History of Afghanistan (1978–1992)
+  wikidata_id: Q5774879
+- id: wikidata_q11956976
+  title: History of Afghanistan (1992–present)
+  wikidata_id: Q11956976
+- id: wikidata_q575962
+  title: History of Alaska
+  wikidata_id: Q575962
+- id: wikidata_q213833
+  title: History of Albania
+  wikidata_id: Q213833
+- id: wikidata_q473761
+  title: History of Algeria
+  wikidata_id: Q473761
+- id: wikidata_q10297575
+  title: History of Amazonas
+  wikidata_id: Q10297575
+- id: wikidata_q719335
+  title: History of Andorra
+  wikidata_id: Q719335
+- id: wikidata_q936669
+  title: History of Angola
+  wikidata_id: Q936669
+- id: wikidata_q5774999
+  title: History of Ankara
+  wikidata_id: Q5774999
+- id: wikidata_q2744516
+  title: History of Antigua and Barbuda
+  wikidata_id: Q2744516
+- id: wikidata_q243976
+  title: History of Argentina
+  wikidata_id: Q243976
+- id: wikidata_q17626009
+  title: History of Argentina (1916–1930)
+  wikidata_id: Q17626009
+- id: wikidata_q193688
+  title: History of Armenia
+  wikidata_id: Q193688
+- id: wikidata_q3629083
+  title: History of Assam
+  wikidata_id: Q3629083
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q174825
+  title: History of Australia
+  wikidata_id: Q174825
+- id: wikidata_q5775108
+  title: History of Australia (1945–present)
+  wikidata_id: Q5775108
+- id: wikidata_q187830
+  title: History of Austria
+  wikidata_id: Q187830
+- id: wikidata_q188328
+  title: History of Azerbaijan
+  wikidata_id: Q188328
+- id: wikidata_q839809
+  title: History of Bangladesh
+  wikidata_id: Q839809
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2206741
+  title: History of Barbados
+  wikidata_id: Q2206741
+- id: wikidata_q260260
+  title: History of Bavaria
+  wikidata_id: Q260260
+- id: wikidata_q275396
+  title: History of Belarus
+  wikidata_id: Q275396
+- id: wikidata_q205317
+  title: History of Belgium
+  wikidata_id: Q205317
+- id: wikidata_q1515463
+  title: History of Belize
+  wikidata_id: Q1515463
+- id: wikidata_q661564
+  title: History of Benin
+  wikidata_id: Q661564
+- id: wikidata_q876412
+  title: History of Bolivia
+  wikidata_id: Q876412
+- id: wikidata_q200128
+  title: History of Bosnia and Herzegovina
+  wikidata_id: Q200128
+- id: wikidata_q1148292
+  title: History of Botswana
+  wikidata_id: Q1148292
+- id: wikidata_q211967
+  title: History of Brazil
+  wikidata_id: Q211967
+- id: wikidata_q7800
+  title: History of Bulgaria
+  wikidata_id: Q7800
+- id: wikidata_q1340756
+  title: History of Burkina Faso
+  wikidata_id: Q1340756
+- id: wikidata_q852253
+  title: History of Burundi
+  wikidata_id: Q852253
+- id: wikidata_q1818043
+  title: History of California
+  wikidata_id: Q1818043
+- id: wikidata_q1143972
+  title: History of Cameroon
+  wikidata_id: Q1143972
+- id: wikidata_q2945
+  title: History of Canada
+  wikidata_id: Q2945
+- id: wikidata_q512094
+  title: History of Cape Verde
+  wikidata_id: Q512094
+- id: wikidata_q1516481
+  title: History of Catalonia
+  wikidata_id: Q1516481
+- id: wikidata_q754192
+  title: History of Chad
+  wikidata_id: Q754192
+- id: wikidata_q2355855
+  title: History of Chechnya
+  wikidata_id: Q2355855
+- id: wikidata_q472967
+  title: History of Chile
+  wikidata_id: Q472967
+- id: wikidata_q82972
+  title: History of China
+  wikidata_id: Q82972
+- id: wikidata_q4204771
+  title: History of Chuvashia
+  wikidata_id: Q4204771
+- id: wikidata_q210726
+  title: History of Croatia
+  wikidata_id: Q210726
+- id: wikidata_q473130
+  title: History of Cuba
+  wikidata_id: Q473130
+- id: wikidata_q901685
+  title: History of Cyprus
+  wikidata_id: Q901685
+- id: wikidata_q204680
+  title: History of Denmark
+  wikidata_id: Q204680
+- id: wikidata_q598425
+  title: History of Djibouti
+  wikidata_id: Q598425
+- id: wikidata_q706790
+  title: History of East Germany
+  wikidata_id: Q706790
+- id: wikidata_q926416
+  title: History of Ecuador
+  wikidata_id: Q926416
+- id: wikidata_q185301
+  title: History of Egypt
+  wikidata_id: Q185301
+- id: wikidata_q675398
+  title: History of El Salvador
+  wikidata_id: Q675398
+- id: wikidata_q11755949
+  title: History of England
+  wikidata_id: Q11755949
+- id: wikidata_q750817
+  title: History of Equatorial Guinea
+  wikidata_id: Q750817
+- id: wikidata_q1435211
+  title: History of Eritrea
+  wikidata_id: Q1435211
+- id: wikidata_q949423
+  title: History of Estonia
+  wikidata_id: Q949423
+- id: wikidata_q902521
+  title: History of Eswatini
+  wikidata_id: Q902521
+- id: wikidata_q273595
+  title: History of Ethiopia
+  wikidata_id: Q273595
+- id: wikidata_q2177430
+  title: History of Fiji
+  wikidata_id: Q2177430
+- id: wikidata_q202808
+  title: History of Finland
+  wikidata_id: Q202808
+- id: wikidata_q944191
+  title: History of Gabon
+  wikidata_id: Q944191
+- id: wikidata_q238246
+  title: History of Georgia (country)
+  wikidata_id: Q238246
+- id: wikidata_q122131
+  title: History of Germany
+  wikidata_id: Q122131
+- id: wikidata_q1204290
+  title: History of Germany (1945–1990)
+  wikidata_id: Q1204290
+- id: wikidata_q524656
+  title: History of Ghana
+  wikidata_id: Q524656
+- id: wikidata_q7794
+  title: History of Greece
+  wikidata_id: Q7794
+- id: wikidata_q756836
+  title: History of Greenland
+  wikidata_id: Q756836
+- id: wikidata_q1427210
+  title: History of Guatemala
+  wikidata_id: Q1427210
+- id: wikidata_q16994093
+  title: History of Guernsey
+  wikidata_id: Q16994093
+- id: wikidata_q1192380
+  title: History of Guinea
+  wikidata_id: Q1192380
+- id: wikidata_q940288
+  title: History of Guinea-Bissau
+  wikidata_id: Q940288
+- id: wikidata_q1747293
+  title: History of Gujarat
+  wikidata_id: Q1747293
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q687152
+  title: History of Honduras
+  wikidata_id: Q687152
+- id: wikidata_q199960
+  title: History of Hungary
+  wikidata_id: Q199960
+- id: wikidata_q151128
+  title: History of Iceland
+  wikidata_id: Q151128
+- id: wikidata_q4204547
+  title: History of Idaho
+  wikidata_id: Q4204547
+- id: wikidata_q331596
+  title: History of Indonesia
+  wikidata_id: Q331596
+- id: wikidata_q28926
+  title: History of Iran
+  wikidata_id: Q28926
+- id: wikidata_q695980
+  title: History of Iraq
+  wikidata_id: Q695980
+- id: wikidata_q205157
+  title: History of Ireland
+  wikidata_id: Q205157
+- id: wikidata_q2910686
+  title: History of Ireland (1169–1534)
+  wikidata_id: Q2910686
+- id: wikidata_q1516444
+  title: History of Ireland (1534–1691)
+  wikidata_id: Q1516444
+- id: wikidata_q5864976
+  title: History of Ireland (1691–1800)
+  wikidata_id: Q5864976
+- id: wikidata_q1516442
+  title: History of Ireland (1801–1923)
+  wikidata_id: Q1516442
+- id: wikidata_q16257550
+  title: History of Ireland (400–795)
+  wikidata_id: Q16257550
+- id: wikidata_q1449126
+  title: History of Ireland (795–1169)
+  wikidata_id: Q1449126
+- id: wikidata_q2696109
+  title: History of Israel
+  wikidata_id: Q2696109
+- id: wikidata_q118118392
+  title: History of Israel (1948–present)
+  wikidata_id: Q118118392
+- id: wikidata_q7791
+  title: History of Italy
+  wikidata_id: Q7791
+- id: wikidata_q947365
+  title: History of Ivory Coast
+  wikidata_id: Q947365
+- id: wikidata_q5865014
+  title: History of Ivory Coast (1960–1999)
+  wikidata_id: Q5865014
+- id: wikidata_q1994210
+  title: History of Jamaica
+  wikidata_id: Q1994210
+- id: wikidata_q130436
+  title: History of Japan
+  wikidata_id: Q130436
+- id: wikidata_q5865067
+  title: History of Jilin
+  wikidata_id: Q5865067
+- id: wikidata_q1639050
+  title: History of Jordan
+  wikidata_id: Q1639050
+- id: wikidata_q5869854
+  title: History of Joseon
+  wikidata_id: Q5869854
+- id: wikidata_q1129461
+  title: History of Kazakhstan
+  wikidata_id: Q1129461
+- id: wikidata_q842274
+  title: History of Kenya
+  wikidata_id: Q842274
+- id: wikidata_q713414
+  title: History of Korea
+  wikidata_id: Q713414
+- id: wikidata_q752364
+  title: History of Kosovo
+  wikidata_id: Q752364
+- id: wikidata_q641698
+  title: History of Kyrgyzstan
+  wikidata_id: Q641698
+- id: wikidata_q209655
+  title: History of Latvia
+  wikidata_id: Q209655
+- id: wikidata_q234541
+  title: History of Lebanon
+  wikidata_id: Q234541
+- id: wikidata_q1478686
+  title: History of Lesotho
+  wikidata_id: Q1478686
+- id: wikidata_q866271
+  title: History of Liberia
+  wikidata_id: Q866271
+- id: wikidata_q28907
+  title: History of Libya
+  wikidata_id: Q28907
+- id: wikidata_q943167
+  title: History of Liechtenstein
+  wikidata_id: Q943167
+- id: wikidata_q215063
+  title: History of Lithuania
+  wikidata_id: Q215063
+- id: wikidata_q312456
+  title: History of Luxembourg
+  wikidata_id: Q312456
+- id: wikidata_q29687924
+  title: History of Macedonia (ancient kingdom)
+  wikidata_id: Q29687924
+- id: wikidata_q769743
+  title: History of Madagascar
+  wikidata_id: Q769743
+- id: wikidata_q1430684
+  title: History of Malawi
+  wikidata_id: Q1430684
+- id: wikidata_q1064598
+  title: History of Malaysia
+  wikidata_id: Q1064598
+- id: wikidata_q927301
+  title: History of Mali
+  wikidata_id: Q927301
+- id: wikidata_q243842
+  title: History of Malta
+  wikidata_id: Q243842
+- id: wikidata_q1063712
+  title: History of Mauritania
+  wikidata_id: Q1063712
+- id: wikidata_q212763
+  title: History of Mexico
+  wikidata_id: Q212763
+- id: wikidata_q1204808
+  title: History of modern Greece
+  wikidata_id: Q1204808
+- id: wikidata_q528560
+  title: History of Moldova
+  wikidata_id: Q528560
+- id: wikidata_q1160498
+  title: History of Monaco
+  wikidata_id: Q1160498
+- id: wikidata_q768502
+  title: History of Mongolia
+  wikidata_id: Q768502
+- id: wikidata_q11344742
+  title: History of Montana
+  wikidata_id: Q11344742
+- id: wikidata_q628024
+  title: History of Montenegro
+  wikidata_id: Q628024
+- id: wikidata_q472658
+  title: History of Morocco
+  wikidata_id: Q472658
+- id: wikidata_q1128112
+  title: History of Mozambique
+  wikidata_id: Q1128112
+- id: wikidata_q216841
+  title: History of Myanmar
+  wikidata_id: Q216841
+- id: wikidata_q864678
+  title: History of Namibia
+  wikidata_id: Q864678
+- id: wikidata_q775327
+  title: History of Nauru
+  wikidata_id: Q775327
+- id: wikidata_q1648546
+  title: History of Nepal
+  wikidata_id: Q1648546
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q672551
+  title: History of New Zealand
+  wikidata_id: Q672551
+- id: wikidata_q246968
+  title: History of Nicaragua
+  wikidata_id: Q246968
+- id: wikidata_q5865668
+  title: History of Nicaragua (1979–1990)
+  wikidata_id: Q5865668
+- id: wikidata_q1480307
+  title: History of Niger
+  wikidata_id: Q1480307
+- id: wikidata_q1435215
+  title: History of Nigeria
+  wikidata_id: Q1435215
+- id: wikidata_q5865670
+  title: History of Nigeria (1500–1800)
+  wikidata_id: Q5865670
+- id: wikidata_q693277
+  title: History of North Korea
+  wikidata_id: Q693277
+- id: wikidata_q556450
+  title: History of North Macedonia
+  wikidata_id: Q556450
+- id: wikidata_q210725
+  title: History of Norway
+  wikidata_id: Q210725
+- id: wikidata_q1505216
+  title: History of Oman
+  wikidata_id: Q1505216
+- id: wikidata_q3136914
+  title: History of Oregon
+  wikidata_id: Q3136914
+- id: wikidata_q4204682
+  title: History of Ossetia
+  wikidata_id: Q4204682
+- id: wikidata_q726994
+  title: History of Pakistan
+  wikidata_id: Q726994
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q13405535
+  title: History of Palestinian statehood
+  wikidata_id: Q13405535
+- id: wikidata_q1121772
+  title: History of Paraguay
+  wikidata_id: Q1121772
+- id: wikidata_q316648
+  title: History of Peru
+  wikidata_id: Q316648
+- id: wikidata_q199569
+  title: History of Poland
+  wikidata_id: Q199569
+- id: wikidata_q974251
+  title: History of Poland (1945–1989)
+  wikidata_id: Q974251
+- id: wikidata_q7790
+  title: History of Portugal
+  wikidata_id: Q7790
+- id: wikidata_q11862976
+  title: History of Prussia
+  wikidata_id: Q11862976
+- id: wikidata_q173840
+  title: History of Puerto Rico
+  wikidata_id: Q173840
+- id: wikidata_q3634697
+  title: History of Rajasthan
+  wikidata_id: Q3634697
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q216672
+  title: History of Romania
+  wikidata_id: Q216672
+- id: wikidata_q646206
+  title: History of Rome
+  wikidata_id: Q646206
+- id: wikidata_q161414
+  title: History of Russia
+  wikidata_id: Q161414
+- id: wikidata_q1091985
+  title: History of Russia (1721–1796)
+  wikidata_id: Q1091985
+- id: wikidata_q3942917
+  title: History of Russia (1796–1855)
+  wikidata_id: Q3942917
+- id: wikidata_q3978541
+  title: History of Russia (1855–1894)
+  wikidata_id: Q3978541
+- id: wikidata_q1321010
+  title: History of Russia (1894–1917)
+  wikidata_id: Q1321010
+- id: wikidata_q570413
+  title: History of Rwanda
+  wikidata_id: Q570413
+- id: wikidata_q1517663
+  title: History of Saint Vincent and the Grenadines
+  wikidata_id: Q1517663
+- id: wikidata_q2992045
+  title: History of Samoa
+  wikidata_id: Q2992045
+- id: wikidata_q1444167
+  title: History of San Marino
+  wikidata_id: Q1444167
+- id: wikidata_q559915
+  title: History of Saudi Arabia
+  wikidata_id: Q559915
+- id: wikidata_q568251
+  title: History of Scandinavia
+  wikidata_id: Q568251
+- id: wikidata_q471148
+  title: History of Scotland
+  wikidata_id: Q471148
+- id: wikidata_q1151513
+  title: History of Senegal
+  wikidata_id: Q1151513
+- id: wikidata_q223195
+  title: History of Serbia
+  wikidata_id: Q223195
+- id: wikidata_q1477585
+  title: History of Seychelles
+  wikidata_id: Q1477585
+- id: wikidata_q1477561
+  title: History of Sierra Leone
+  wikidata_id: Q1477561
+- id: wikidata_q5866506
+  title: History of Sierra Leone (1961–1978)
+  wikidata_id: Q5866506
+- id: wikidata_q5765321
+  title: History of Sikkim
+  wikidata_id: Q5765321
+- id: wikidata_q1274297
+  title: History of Sindh
+  wikidata_id: Q1274297
+- id: wikidata_q324951
+  title: History of Slovakia
+  wikidata_id: Q324951
+- id: wikidata_q324945
+  title: History of Slovenia
+  wikidata_id: Q324945
+- id: wikidata_q117084467
+  title: History of Socotra
+  wikidata_id: Q117084467
+- id: wikidata_q2914558
+  title: History of Solomon Islands
+  wikidata_id: Q2914558
+- id: wikidata_q10862295
+  title: History of Somalia
+  wikidata_id: Q10862295
+- id: wikidata_q3294039
+  title: History of Somalia (1991–2006)
+  wikidata_id: Q3294039
+- id: wikidata_q217184
+  title: History of South Africa
+  wikidata_id: Q217184
+- id: wikidata_q494973
+  title: History of South Korea
+  wikidata_id: Q494973
+- id: wikidata_q1459113
+  title: History of South Sudan
+  wikidata_id: Q1459113
+- id: wikidata_q847840
+  title: History of Soviet Russia and the Soviet Union (1917–1927)
+  wikidata_id: Q847840
+- id: wikidata_q7781
+  title: History of Spain
+  wikidata_id: Q7781
+- id: wikidata_q1584837
+  title: History of Sri Lanka
+  wikidata_id: Q1584837
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q246643
+  title: History of Sudan
+  wikidata_id: Q246643
+- id: wikidata_q1516634
+  title: History of Suriname
+  wikidata_id: Q1516634
+- id: wikidata_q201350
+  title: History of Sweden
+  wikidata_id: Q201350
+- id: wikidata_q3290518
+  title: History of Sweden (1523–1611)
+  wikidata_id: Q3290518
+- id: wikidata_q2460755
+  title: History of Sweden (800–1521)
+  wikidata_id: Q2460755
+- id: wikidata_q208761
+  title: History of Switzerland
+  wikidata_id: Q208761
+- id: wikidata_q943676
+  title: History of Syria
+  wikidata_id: Q943676
+- id: wikidata_q920907
+  title: History of São Tomé and Príncipe
+  wikidata_id: Q920907
+- id: wikidata_q378008
+  title: History of Taiwan
+  wikidata_id: Q378008
+- id: wikidata_q3137810
+  title: History of Tajikistan
+  wikidata_id: Q3137810
+- id: wikidata_q1344143
+  title: History of Tanzania
+  wikidata_id: Q1344143
+- id: wikidata_q842600
+  title: History of Tatarstan
+  wikidata_id: Q842600
+- id: wikidata_q379391
+  title: History of Thailand
+  wikidata_id: Q379391
+- id: wikidata_q4909873
+  title: History of Thailand (1932–1973)
+  wikidata_id: Q4909873
+- id: wikidata_q3137403
+  title: History of the Basques
+  wikidata_id: Q3137403
+- id: wikidata_q2625217
+  title: History of the British Raj
+  wikidata_id: Q2625217
+- id: wikidata_q2993777
+  title: History of the Byzantine Empire
+  wikidata_id: Q2993777
+- id: wikidata_q1323488
+  title: History of the Central African Republic
+  wikidata_id: Q1323488
+- id: wikidata_q920346
+  title: History of the Democratic Republic of the Congo
+  wikidata_id: Q920346
+- id: wikidata_q125775
+  title: History of the Dominican Republic
+  wikidata_id: Q125775
+- id: wikidata_q254346
+  title: History of the Faroe Islands
+  wikidata_id: Q254346
+- id: wikidata_q1509814
+  title: History of the Gambia
+  wikidata_id: Q1509814
+- id: wikidata_q641563
+  title: History of the Islamic Republic of Iran
+  wikidata_id: Q641563
+- id: wikidata_q5326810
+  title: History of the Jaffna kingdom
+  wikidata_id: Q5326810
+- id: wikidata_q130271155
+  title: History of the Mali Empire
+  wikidata_id: Q130271155
+- id: wikidata_q125912967
+  title: History of the Mamluk Sultanate
+  wikidata_id: Q125912967
+- id: wikidata_q136497841
+  title: History of the Mongol Empire
+  wikidata_id: Q136497841
+- id: wikidata_q238533
+  title: History of the Netherlands
+  wikidata_id: Q238533
+- id: wikidata_q2259901
+  title: History of the Northern Mariana Islands
+  wikidata_id: Q2259901
+- id: wikidata_q2564225
+  title: History of the Ottoman Empire
+  wikidata_id: Q2564225
+- id: wikidata_q862552
+  title: History of the People's Republic of China
+  wikidata_id: Q862552
+- id: wikidata_q126325722
+  title: History of the Regency of Algiers
+  wikidata_id: Q126325722
+- id: wikidata_q1403781
+  title: History of the Republic of Ireland
+  wikidata_id: Q1403781
+- id: wikidata_q1417200
+  title: History of the Republic of the Congo
+  wikidata_id: Q1417200
+- id: wikidata_q2671119
+  title: History of the Roman Empire
+  wikidata_id: Q2671119
+- id: wikidata_q462252
+  title: History of the Soviet Union
+  wikidata_id: Q462252
+- id: wikidata_q1199213
+  title: History of the Soviet Union (1927–1953)
+  wikidata_id: Q1199213
+- id: wikidata_q2297590
+  title: History of the Soviet Union (1953–1964)
+  wikidata_id: Q2297590
+- id: wikidata_q5409928
+  title: History of the Soviet Union (1982–1991)
+  wikidata_id: Q5409928
+- id: wikidata_q1349896
+  title: History of the United Arab Emirates
+  wikidata_id: Q1349896
+- id: wikidata_q113162
+  title: History of the United Kingdom
+  wikidata_id: Q113162
+- id: wikidata_q131110
+  title: History of the United States
+  wikidata_id: Q131110
+- id: wikidata_q1269370
+  title: History of the United States (1776–1789)
+  wikidata_id: Q1269370
+- id: wikidata_q2192542
+  title: History of the United States (1789–1815)
+  wikidata_id: Q2192542
+- id: wikidata_q124968386
+  title: History of the United States (1815–1849)
+  wikidata_id: Q124968386
+- id: wikidata_q2519710
+  title: History of the United States (1849–1865)
+  wikidata_id: Q2519710
+- id: wikidata_q2188756
+  title: History of the United States (1865–1917)
+  wikidata_id: Q2188756
+- id: wikidata_q2292551
+  title: History of the United States (1917–1945)
+  wikidata_id: Q2292551
+- id: wikidata_q3137687
+  title: History of the United States (1945–1964)
+  wikidata_id: Q3137687
+- id: wikidata_q2633301
+  title: History of the United States (1964–1980)
+  wikidata_id: Q2633301
+- id: wikidata_q2633338
+  title: History of the United States (1980–1991)
+  wikidata_id: Q2633338
+- id: wikidata_q1948053
+  title: History of the United States (1991–2016)
+  wikidata_id: Q1948053
+- id: wikidata_q28455089
+  title: History of the United States (2016–present)
+  wikidata_id: Q28455089
+- id: wikidata_q840261
+  title: History of Timor-Leste
+  wikidata_id: Q840261
+- id: wikidata_q707167
+  title: History of Togo
+  wikidata_id: Q707167
+- id: wikidata_q1075000
+  title: History of Tonga
+  wikidata_id: Q1075000
+- id: wikidata_q900419
+  title: History of Tunisia
+  wikidata_id: Q900419
+- id: wikidata_q190876
+  title: History of Turkey
+  wikidata_id: Q190876
+- id: wikidata_q240796
+  title: History of Tuvalu
+  wikidata_id: Q240796
+- id: wikidata_q1512041
+  title: History of Uganda
+  wikidata_id: Q1512041
+- id: wikidata_q210701
+  title: History of Ukraine
+  wikidata_id: Q210701
+- id: wikidata_q1132690
+  title: History of Uruguay
+  wikidata_id: Q1132690
+- id: wikidata_q940589
+  title: History of Uzbekistan
+  wikidata_id: Q940589
+- id: wikidata_q2477564
+  title: History of Vanuatu
+  wikidata_id: Q2477564
+- id: wikidata_q1444151
+  title: History of Vatican City
+  wikidata_id: Q1444151
+- id: wikidata_q8914
+  title: History of Venezuela
+  wikidata_id: Q8914
+- id: wikidata_q212913
+  title: History of Vietnam
+  wikidata_id: Q212913
+- id: wikidata_q1063608
+  title: History of Wales
+  wikidata_id: Q1063608
+- id: wikidata_q846295
+  title: History of Washington (state)
+  wikidata_id: Q846295
+- id: wikidata_q900498
+  title: History of Yemen
+  wikidata_id: Q900498
+- id: wikidata_q1516468
+  title: History of Yugoslavia
+  wikidata_id: Q1516468
+- id: wikidata_q1426959
+  title: History of Zambia
+  wikidata_id: Q1426959
+- id: wikidata_q408167
+  title: History of Zimbabwe
+  wikidata_id: Q408167
+- id: wikidata_q2480041
+  title: Italy in the Middle Ages
+  wikidata_id: Q2480041
+- id: wikidata_q12057021
+  title: Medieval India
+  wikidata_id: Q12057021
+- id: wikidata_q4630832
+  title: Modern history of Iraq
+  wikidata_id: Q4630832
+- id: wikidata_q27951676
+  title: Modern history of Korea
+  wikidata_id: Q27951676
+- id: wikidata_q17074103
+  title: Modern history of Ukraine
+  wikidata_id: Q17074103
+- id: wikidata_q3408950
+  title: Prehistoric North Africa
+  wikidata_id: Q3408950
+- id: wikidata_q15290981
+  title: Social history of post-war Britain (1945–1979)
+  wikidata_id: Q15290981
+- id: wikidata_q215443
+  title: Swedish Empire
+  wikidata_id: Q215443
+- id: wikidata_q13410366
+  title: Turkic history
+  wikidata_id: Q13410366
+- id: wikidata_q99545681
+  title: Ancient Persia
+  wikidata_id: Q99545681
+- id: wikidata_q1312021
+  title: Bosnia and Herzegovina in the Middle Ages
+  wikidata_id: Q1312021
+- id: wikidata_q74740
+  title: Classical Age of the Ottoman Empire
+  wikidata_id: Q74740
+- id: wikidata_q114550059
+  title: Crimea attacks (2022–present)
+  wikidata_id: Q114550059
+- id: wikidata_q3393556
+  title: Decline and modernization of the Ottoman Empire
+  wikidata_id: Q3393556
+- id: wikidata_q1837704
+  title: Dissolution of the Ottoman Empire
+  wikidata_id: Q1837704
+- id: wikidata_q4752941
+  title: Earl Shilton in the pre-modern age
+  wikidata_id: Q4752941
+- id: wikidata_q3443225
+  title: Early history of Bosnia and Herzegovina
+  wikidata_id: Q3443225
+- id: wikidata_q5326808
+  title: Early history of Himachal Pradesh
+  wikidata_id: Q5326808
+- id: wikidata_q5326813
+  title: Early history of Nigeria
+  wikidata_id: Q5326813
+- id: wikidata_q16933196
+  title: Early history of Pomerania
+  wikidata_id: Q16933196
+- id: wikidata_q5326814
+  title: Early history of South Africa
+  wikidata_id: Q5326814
+- id: wikidata_q5326815
+  title: Early history of Tajikistan
+  wikidata_id: Q5326815
+- id: wikidata_q5326818
+  title: Early history of Thailand
+  wikidata_id: Q5326818
+- id: wikidata_q5326823
+  title: Early history of the Arkansas Valley in Colorado
+  wikidata_id: Q5326823
+- id: wikidata_q5326816
+  title: Early history of Tonga
+  wikidata_id: Q5326816
+- id: wikidata_q5326820
+  title: Early history of Williamsburg, South Carolina
+  wikidata_id: Q5326820
+- id: wikidata_q3395671
+  title: History of A Coruña
+  wikidata_id: Q3395671
+- id: wikidata_q15622187
+  title: History of Aachen
+  wikidata_id: Q15622187
+- id: wikidata_q17079001
+  title: History of Addis Ababa
+  wikidata_id: Q17079001
+- id: wikidata_q149813
+  title: History of Africa
+  wikidata_id: Q149813
+- id: wikidata_q16056331
+  title: History of Ahmedabad
+  wikidata_id: Q16056331
+- id: wikidata_q3136576
+  title: History of Aix-les-Bains
+  wikidata_id: Q3136576
+- id: wikidata_q14706377
+  title: History of Albany, New York
+  wikidata_id: Q14706377
+- id: wikidata_q3974210
+  title: History of Albenga
+  wikidata_id: Q3974210
+- id: wikidata_q3974211
+  title: History of Alessandria
+  wikidata_id: Q3974211
+- id: wikidata_q2595730
+  title: History of Alexandria
+  wikidata_id: Q2595730
+- id: wikidata_q16995515
+  title: History of Alexandria, Virginia
+  wikidata_id: Q16995515
+- id: wikidata_q5898917
+  title: History of Almería
+  wikidata_id: Q5898917
+- id: wikidata_q12201954
+  title: History of Amman
+  wikidata_id: Q12201954
+- id: wikidata_q950041
+  title: History of Amsterdam
+  wikidata_id: Q950041
+- id: wikidata_q3974215
+  title: History of Ancona
+  wikidata_id: Q3974215
+- id: wikidata_q16168958
+  title: History of Andong
+  wikidata_id: Q16168958
+- id: wikidata_q132131339
+  title: History of Antigua
+  wikidata_id: Q132131339
+- id: wikidata_q35346
+  title: History of Aquitaine
+  wikidata_id: Q35346
+- id: wikidata_q116176491
+  title: History of Ashkelon
+  wikidata_id: Q116176491
+- id: wikidata_q627531
+  title: History of Asia
+  wikidata_id: Q627531
+- id: wikidata_q20036583
+  title: History of Astana
+  wikidata_id: Q20036583
+- id: wikidata_q5775087
+  title: History of Auckland
+  wikidata_id: Q5775087
+- id: wikidata_q5775089
+  title: History of Augusta, Georgia
+  wikidata_id: Q5775089
+- id: wikidata_q3136880
+  title: History of Auvergne
+  wikidata_id: Q3136880
+- id: wikidata_q1264672
+  title: History of Avignon
+  wikidata_id: Q1264672
+- id: wikidata_q16045395
+  title: History of Azerbaijan (Iran)
+  wikidata_id: Q16045395
+- id: wikidata_q5898951
+  title: History of Badajoz
+  wikidata_id: Q5898951
+- id: wikidata_q3394486
+  title: History of Baghdad
+  wikidata_id: Q3394486
+- id: wikidata_q10297361
+  title: History of Bahia
+  wikidata_id: Q10297361
+- id: wikidata_q113570661
+  title: History of Bahir Dar
+  wikidata_id: Q113570661
+- id: wikidata_q2079874
+  title: History of Baku
+  wikidata_id: Q2079874
+- id: wikidata_q56391746
+  title: History of Bandung
+  wikidata_id: Q56391746
+- id: wikidata_q19747728
+  title: History of Banjarmasin
+  wikidata_id: Q19747728
+- id: wikidata_q3298639
+  title: History of Barcelona
+  wikidata_id: Q3298639
+- id: wikidata_q112647339
+  title: History of Bardhaman
+  wikidata_id: Q112647339
+- id: wikidata_q3974221
+  title: History of Bari
+  wikidata_id: Q3974221
+- id: wikidata_q20655531
+  title: History of Barysaw
+  wikidata_id: Q20655531
+- id: wikidata_q5775251
+  title: History of Batumi
+  wikidata_id: Q5775251
+- id: wikidata_q5775198
+  title: History of Bau-Bau
+  wikidata_id: Q5775198
+- id: wikidata_q16352739
+  title: History of Bauska
+  wikidata_id: Q16352739
+- id: wikidata_q12406588
+  title: History of Beersheba
+  wikidata_id: Q12406588
+- id: wikidata_q2565847
+  title: History of Beijing
+  wikidata_id: Q2565847
+- id: wikidata_q1516340
+  title: History of Belgrade
+  wikidata_id: Q1516340
+- id: wikidata_q3974225
+  title: History of Benevento
+  wikidata_id: Q3974225
+- id: wikidata_q2638978
+  title: History of Bengal
+  wikidata_id: Q2638978
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12201915
+  title: History of Benghazi
+  wikidata_id: Q12201915
+- id: wikidata_q3136664
+  title: History of Bergamo
+  wikidata_id: Q3136664
+- id: wikidata_q136236064
+  title: History of Berkhamsted
+  wikidata_id: Q136236064
+- id: wikidata_q679741
+  title: History of Berlin
+  wikidata_id: Q679741
+- id: wikidata_q693116
+  title: History of Bern
+  wikidata_id: Q693116
+- id: wikidata_q5775296
+  title: History of Birmingham
+  wikidata_id: Q5775296
+- id: wikidata_q3974227
+  title: History of Bivona
+  wikidata_id: Q3974227
+- id: wikidata_q10297466
+  title: History of Blumenau
+  wikidata_id: Q10297466
+- id: wikidata_q25053472
+  title: History of Bogor
+  wikidata_id: Q25053472
+- id: wikidata_q3136649
+  title: History of Bologna
+  wikidata_id: Q3136649
+- id: wikidata_q124455404
+  title: History of Bonaire
+  wikidata_id: Q124455404
+- id: wikidata_q25424360
+  title: History of Borujerd
+  wikidata_id: Q25424360
+- id: wikidata_q10297465
+  title: History of Braga
+  wikidata_id: Q10297465
+- id: wikidata_q213398
+  title: History of Bratislava
+  wikidata_id: Q213398
+- id: wikidata_q1516347
+  title: History of Bremerhaven
+  wikidata_id: Q1516347
+- id: wikidata_q15057767
+  title: History of Brescia
+  wikidata_id: Q15057767
+- id: wikidata_q127686617
+  title: History of Brest, Belarus
+  wikidata_id: Q127686617
+- id: wikidata_q12012340
+  title: History of Brisbane
+  wikidata_id: Q12012340
+- id: wikidata_q5775409
+  title: History of Bristol
+  wikidata_id: Q5775409
+- id: wikidata_q132151787
+  title: History of British Somaliland
+  wikidata_id: Q132151787
+- id: wikidata_q5775441
+  title: History of Brooklyn
+  wikidata_id: Q5775441
+- id: wikidata_q3136662
+  title: History of Brussels
+  wikidata_id: Q3136662
+- id: wikidata_q266369
+  title: History of Budapest
+  wikidata_id: Q266369
+- id: wikidata_q84693777
+  title: History of Burgos
+  wikidata_id: Q84693777
+- id: wikidata_q16481762
+  title: History of Buryatia
+  wikidata_id: Q16481762
+- id: wikidata_q12598768
+  title: History of Busan
+  wikidata_id: Q12598768
+- id: wikidata_q24073852
+  title: History of Byaroza
+  wikidata_id: Q24073852
+- id: wikidata_q9292593
+  title: History of Bydgoszcz
+  wikidata_id: Q9292593
+- id: wikidata_q4204571
+  title: History of Bălți
+  wikidata_id: Q4204571
+- id: wikidata_q12075162
+  title: History of Cairo
+  wikidata_id: Q12075162
+- id: wikidata_q9004143
+  title: History of Cartagena, Spain
+  wikidata_id: Q9004143
+- id: wikidata_q5775597
+  title: History of Casablanca
+  wikidata_id: Q5775597
+- id: wikidata_q115859671
+  title: History of censorship in Japan
+  wikidata_id: Q115859671
+- id: wikidata_q116158742
+  title: History of Central Africa
+  wikidata_id: Q116158742
+- id: wikidata_q635111
+  title: History of Central Asia
+  wikidata_id: Q635111
+- id: wikidata_q10788695
+  title: History of Champa
+  wikidata_id: Q10788695
+- id: wikidata_q16155097
+  title: History of Chincoteague, Virginia
+  wikidata_id: Q16155097
+- id: wikidata_q18940510
+  title: History of Chișinău
+  wikidata_id: Q18940510
+- id: wikidata_q125946494
+  title: History of Christchurch
+  wikidata_id: Q125946494
+- id: wikidata_q12060208
+  title: History of Cincinnati
+  wikidata_id: Q12060208
+- id: wikidata_q1472031
+  title: History of Cleveland
+  wikidata_id: Q1472031
+- id: wikidata_q10297481
+  title: History of Coimbra
+  wikidata_id: Q10297481
+- id: wikidata_q566781
+  title: History of Cologne
+  wikidata_id: Q566781
+- id: wikidata_q7061105
+  title: History of Copenhagen
+  wikidata_id: Q7061105
+- id: wikidata_q3404745
+  title: History of Cornwall
+  wikidata_id: Q3404745
+- id: wikidata_q2374694
+  title: History of Cádiz
+  wikidata_id: Q2374694
+- id: wikidata_q5775846
+  title: History of Darwin
+  wikidata_id: Q5775846
+- id: wikidata_q2741444
+  title: History of Delhi
+  wikidata_id: Q2741444
+- id: wikidata_q31727002
+  title: History of Depok
+  wikidata_id: Q31727002
+- id: wikidata_q4204598
+  title: History of Dnipro (city)
+  wikidata_id: Q4204598
+- id: wikidata_q12731115
+  title: History of Dobruja
+  wikidata_id: Q12731115
+- id: wikidata_q135907033
+  title: History of Donbas
+  wikidata_id: Q135907033
+- id: wikidata_q25447505
+  title: History of Donetsk Oblast
+  wikidata_id: Q25447505
+- id: wikidata_q1284844
+  title: History of Dublin
+  wikidata_id: Q1284844
+- id: wikidata_q5326809
+  title: History of Durrus and District
+  wikidata_id: Q5326809
+- id: wikidata_q116158755
+  title: History of East Africa
+  wikidata_id: Q116158755
+- id: wikidata_q831198
+  title: History of East Asia
+  wikidata_id: Q831198
+- id: wikidata_q15812091
+  title: History of East Frisia
+  wikidata_id: Q15812091
+- id: wikidata_q1516383
+  title: History of Elmina
+  wikidata_id: Q1516383
+- id: wikidata_q135455872
+  title: History of Enkhuizen
+  wikidata_id: Q135455872
+- id: wikidata_q7787
+  title: History of Europe
+  wikidata_id: Q7787
+- id: wikidata_q105973579
+  title: History of Fez
+  wikidata_id: Q105973579
+- id: wikidata_q517851
+  title: History of Florence
+  wikidata_id: Q517851
+- id: wikidata_q461759
+  title: History of Frankfurt
+  wikidata_id: Q461759
+- id: wikidata_q1499267
+  title: History of Freiburg
+  wikidata_id: Q1499267
+- id: wikidata_q109378120
+  title: History of Garbagna Novarese
+  wikidata_id: Q109378120
+- id: wikidata_q73569
+  title: History of Gaza
+  wikidata_id: Q73569
+- id: wikidata_q454399
+  title: History of Gdańsk
+  wikidata_id: Q454399
+- id: wikidata_q9301980
+  title: History of Genoa
+  wikidata_id: Q9301980
+- id: wikidata_q16980601
+  title: History of Gettysburg, Pennsylvania
+  wikidata_id: Q16980601
+- id: wikidata_q5899058
+  title: History of Girona
+  wikidata_id: Q5899058
+- id: wikidata_q5864678
+  title: History of Glasgow
+  wikidata_id: Q5864678
+- id: wikidata_q132148747
+  title: History of Gorgan
+  wikidata_id: Q132148747
+- id: wikidata_q4204597
+  title: History of Grodno
+  wikidata_id: Q4204597
+- id: wikidata_q3974279
+  title: History of Grosseto
+  wikidata_id: Q3974279
+- id: wikidata_q127327977
+  title: History of Halmstad
+  wikidata_id: Q127327977
+- id: wikidata_q314618
+  title: History of Hamburg
+  wikidata_id: Q314618
+- id: wikidata_q12060223
+  title: History of Havana
+  wikidata_id: Q12060223
+- id: wikidata_q3319914
+  title: History of Helsinki
+  wikidata_id: Q3319914
+- id: wikidata_q133136
+  title: History of India
+  wikidata_id: Q133136
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q10860519
+  title: History of Islamabad
+  wikidata_id: Q10860519
+- id: wikidata_q32357
+  title: History of Istanbul
+  wikidata_id: Q32357
+- id: wikidata_q132151794
+  title: History of Italian Somaliland
+  wikidata_id: Q132151794
+- id: wikidata_q3458941
+  title: History of Ivano-Frankivsk
+  wikidata_id: Q3458941
+- id: wikidata_q24935091
+  title: History of Ivanovo
+  wikidata_id: Q24935091
+- id: wikidata_q6104836
+  title: History of İzmir
+  wikidata_id: Q6104836
+- id: wikidata_q131191368
+  title: History of Jamshedpur
+  wikidata_id: Q131191368
+- id: wikidata_q2765144
+  title: History of Jerusalem
+  wikidata_id: Q2765144
+- id: wikidata_q110269048
+  title: History of Jessore
+  wikidata_id: Q110269048
+- id: wikidata_q5865060
+  title: History of Johannesburg
+  wikidata_id: Q5865060
+- id: wikidata_q21020784
+  title: History of Kabul
+  wikidata_id: Q21020784
+- id: wikidata_q126948106
+  title: History of Kalisz
+  wikidata_id: Q126948106
+- id: wikidata_q703892
+  title: History of Kaohsiung
+  wikidata_id: Q703892
+- id: wikidata_q107400821
+  title: History of Karaj
+  wikidata_id: Q107400821
+- id: wikidata_q391244
+  title: History of Karelia
+  wikidata_id: Q391244
+- id: wikidata_q1516472
+  title: History of Karlsruhe
+  wikidata_id: Q1516472
+- id: wikidata_q5767864
+  title: History of Karnataka
+  wikidata_id: Q5767864
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5865102
+  title: History of Kathmandu
+  wikidata_id: Q5865102
+- id: wikidata_q3394799
+  title: History of Katowice
+  wikidata_id: Q3394799
+- id: wikidata_q7262817
+  title: History of Kazan
+  wikidata_id: Q7262817
+- id: wikidata_q25442157
+  title: History of Khmelnytskyi, Ukraine
+  wikidata_id: Q25442157
+- id: wikidata_q130734143
+  title: History of Kilgore, Texas
+  wikidata_id: Q130734143
+- id: wikidata_q86662129
+  title: History of Konotop
+  wikidata_id: Q86662129
+- id: wikidata_q1120803
+  title: History of Kraków
+  wikidata_id: Q1120803
+- id: wikidata_q12075165
+  title: History of Kremenchuk
+  wikidata_id: Q12075165
+- id: wikidata_q125416611
+  title: History of Kumasi
+  wikidata_id: Q125416611
+- id: wikidata_q132047432
+  title: History of Kutaisi
+  wikidata_id: Q132047432
+- id: wikidata_q393203
+  title: History of Kyiv
+  wikidata_id: Q393203
+- id: wikidata_q2221768
+  title: History of Lille
+  wikidata_id: Q2221768
+- id: wikidata_q3136748
+  title: History of Lisbon
+  wikidata_id: Q3136748
+- id: wikidata_q5865291
+  title: History of Liverpool
+  wikidata_id: Q5865291
+- id: wikidata_q3974289
+  title: History of Livorno
+  wikidata_id: Q3974289
+- id: wikidata_q3974290
+  title: History of Lodi
+  wikidata_id: Q3974290
+- id: wikidata_q1126401
+  title: History of London
+  wikidata_id: Q1126401
+- id: wikidata_q3136743
+  title: History of Los Angeles
+  wikidata_id: Q3136743
+- id: wikidata_q117312666
+  title: History of Los Angeles County, California
+  wikidata_id: Q117312666
+- id: wikidata_q2356736
+  title: History of Lviv
+  wikidata_id: Q2356736
+- id: wikidata_q2029
+  title: History of Lyon
+  wikidata_id: Q2029
+- id: wikidata_q4204648
+  title: History of Lysychansk
+  wikidata_id: Q4204648
+- id: wikidata_q3136758
+  title: History of Madrid
+  wikidata_id: Q3136758
+- id: wikidata_q661129
+  title: History of Mainz
+  wikidata_id: Q661129
+- id: wikidata_q10297512
+  title: History of Manaus
+  wikidata_id: Q10297512
+- id: wikidata_q3136750
+  title: History of Manchester
+  wikidata_id: Q3136750
+- id: wikidata_q10319985
+  title: History of Maputo
+  wikidata_id: Q10319985
+- id: wikidata_q3974295
+  title: History of Marino
+  wikidata_id: Q3974295
+- id: wikidata_q5865439
+  title: History of Marrakesh
+  wikidata_id: Q5865439
+- id: wikidata_q5865449
+  title: History of Marysville, Washington
+  wikidata_id: Q5865449
+- id: wikidata_q12201959
+  title: History of Mecca
+  wikidata_id: Q12201959
+- id: wikidata_q3136756
+  title: History of Melbourne
+  wikidata_id: Q3136756
+- id: wikidata_q2481441
+  title: History of Mesopotamia
+  wikidata_id: Q2481441
+- id: wikidata_q2881158
+  title: History of Mexico City
+  wikidata_id: Q2881158
+- id: wikidata_q1516518
+  title: History of Milan
+  wikidata_id: Q1516518
+- id: wikidata_q5865503
+  title: History of Milwaukee
+  wikidata_id: Q5865503
+- id: wikidata_q141040953
+  title: History of Mingachevir
+  wikidata_id: Q141040953
+- id: wikidata_q1957847
+  title: History of Minsk
+  wikidata_id: Q1957847
+- id: wikidata_q17051992
+  title: History of Miyazaki Prefecture
+  wikidata_id: Q17051992
+- id: wikidata_q5865532
+  title: History of Molde
+  wikidata_id: Q5865532
+- id: wikidata_q1995765
+  title: History of Montreal
+  wikidata_id: Q1995765
+- id: wikidata_q338434
+  title: History of Moscow
+  wikidata_id: Q338434
+- id: wikidata_q10945040
+  title: History of Mumbai
+  wikidata_id: Q10945040
+- id: wikidata_q529600
+  title: History of Munich
+  wikidata_id: Q529600
+- id: wikidata_q5480538
+  title: History of Murcia
+  wikidata_id: Q5480538
+- id: wikidata_q8921439
+  title: History of Málaga
+  wikidata_id: Q8921439
+- id: wikidata_q317562
+  title: History of Münster
+  wikidata_id: Q317562
+- id: wikidata_q6485521
+  title: History of Nesvizh
+  wikidata_id: Q6485521
+- id: wikidata_q11081407
+  title: History of New Taipei City
+  wikidata_id: Q11081407
+- id: wikidata_q1067131
+  title: History of New York City
+  wikidata_id: Q1067131
+- id: wikidata_q5865657
+  title: History of Newcastle, New South Wales
+  wikidata_id: Q5865657
+- id: wikidata_q134613634
+  title: History of Niamey
+  wikidata_id: Q134613634
+- id: wikidata_q4117673
+  title: History of Nishapur
+  wikidata_id: Q4117673
+- id: wikidata_q4204668
+  title: History of Nizhny Novgorod
+  wikidata_id: Q4204668
+- id: wikidata_q149527
+  title: History of North America
+  wikidata_id: Q149527
+- id: wikidata_q139502988
+  title: History of Novosibirsk
+  wikidata_id: Q139502988
+- id: wikidata_q3631652
+  title: History of Odisha
+  wikidata_id: Q3631652
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q120186820
+  title: History of Olsztyn
+  wikidata_id: Q120186820
+- id: wikidata_q5865784
+  title: History of Omaha, Nebraska
+  wikidata_id: Q5865784
+- id: wikidata_q5899193
+  title: History of Orihuela
+  wikidata_id: Q5899193
+- id: wikidata_q1785237
+  title: History of Oslo
+  wikidata_id: Q1785237
+- id: wikidata_q55422584
+  title: History of Palembang
+  wikidata_id: Q55422584
+- id: wikidata_q556079
+  title: History of Palestine
+  wikidata_id: Q556079
+- id: wikidata_q7927111
+  title: History of Pamplona
+  wikidata_id: Q7927111
+- id: wikidata_q10297379
+  title: History of Paraíba
+  wikidata_id: Q10297379
+- id: wikidata_q845625
+  title: History of Paris
+  wikidata_id: Q845625
+- id: wikidata_q22317542
+  title: History of Paris (1946–2000)
+  wikidata_id: Q22317542
+- id: wikidata_q11337543
+  title: History of Pennsylvania
+  wikidata_id: Q11337543
+- id: wikidata_q5865915
+  title: History of Perth, Scotland
+  wikidata_id: Q5865915
+- id: wikidata_q5865918
+  title: History of Perth, Western Australia
+  wikidata_id: Q5865918
+- id: wikidata_q1111415
+  title: History of Perugia
+  wikidata_id: Q1111415
+- id: wikidata_q3974332
+  title: History of Pescara
+  wikidata_id: Q3974332
+- id: wikidata_q5865934
+  title: History of Philadelphia
+  wikidata_id: Q5865934
+- id: wikidata_q16433914
+  title: History of Phuket
+  wikidata_id: Q16433914
+- id: wikidata_q5865954
+  title: History of Pittsburgh
+  wikidata_id: Q5865954
+- id: wikidata_q109076381
+  title: History of Podgorica
+  wikidata_id: Q109076381
+- id: wikidata_q12669839
+  title: History of Polynesia
+  wikidata_id: Q12669839
+- id: wikidata_q5866059
+  title: History of Porto
+  wikidata_id: Q5866059
+- id: wikidata_q11030914
+  title: History of Poznań
+  wikidata_id: Q11030914
+- id: wikidata_q476797
+  title: History of Prague
+  wikidata_id: Q476797
+- id: wikidata_q3137746
+  title: History of Queensland
+  wikidata_id: Q3137746
+- id: wikidata_q12066887
+  title: History of Randolph, Tennessee
+  wikidata_id: Q12066887
+- id: wikidata_q2584128
+  title: History of Riga
+  wikidata_id: Q2584128
+- id: wikidata_q16201378
+  title: History of Rochester, New York
+  wikidata_id: Q16201378
+- id: wikidata_q3974352
+  title: History of Ruvo di Puglia
+  wikidata_id: Q3974352
+- id: wikidata_q2382546
+  title: History of Saint Petersburg
+  wikidata_id: Q2382546
+- id: wikidata_q135640841
+  title: History of Sakhalin
+  wikidata_id: Q135640841
+- id: wikidata_q4204720
+  title: History of Sakhalin Oblast
+  wikidata_id: Q4204720
+- id: wikidata_q4204718
+  title: History of Samara
+  wikidata_id: Q4204718
+- id: wikidata_q20714393
+  title: History of Santa Catalina Island
+  wikidata_id: Q20714393
+- id: wikidata_q126142769
+  title: History of Santa Cruz County, California
+  wikidata_id: Q126142769
+- id: wikidata_q6444010
+  title: History of Santiago
+  wikidata_id: Q6444010
+- id: wikidata_q12075195
+  title: History of Sataniv
+  wikidata_id: Q12075195
+- id: wikidata_q5866431
+  title: History of Seattle
+  wikidata_id: Q5866431
+- id: wikidata_q494780
+  title: History of Seoul
+  wikidata_id: Q494780
+- id: wikidata_q3136820
+  title: History of Seville
+  wikidata_id: Q3136820
+- id: wikidata_q16994104
+  title: History of Shepherd's Bush
+  wikidata_id: Q16994104
+- id: wikidata_q2568449
+  title: History of Shiraz
+  wikidata_id: Q2568449
+- id: wikidata_q120570414
+  title: History of Sidon
+  wikidata_id: Q120570414
+- id: wikidata_q1969320
+  title: History of Singapore
+  wikidata_id: Q1969320
+- id: wikidata_q5866530
+  title: History of Skopje
+  wikidata_id: Q5866530
+- id: wikidata_q16258978
+  title: History of South Africa (1652–1815)
+  wikidata_id: Q16258978
+- id: wikidata_q5866585
+  title: History of South Africa (1815–1910)
+  wikidata_id: Q5866585
+- id: wikidata_q133259149
+  title: History of South Africa (1910–1948)
+  wikidata_id: Q133259149
+- id: wikidata_q67141869
+  title: History of South Asia
+  wikidata_id: Q67141869
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q116158749
+  title: History of Southern Africa
+  wikidata_id: Q116158749
+- id: wikidata_q3136816
+  title: History of Strasbourg
+  wikidata_id: Q3136816
+- id: wikidata_q2345840
+  title: History of Sumer
+  wikidata_id: Q2345840
+- id: wikidata_q115828815
+  title: History of Sunderland
+  wikidata_id: Q115828815
+- id: wikidata_q65209930
+  title: History of Surabaya
+  wikidata_id: Q65209930
+- id: wikidata_q56310320
+  title: History of Suresnes
+  wikidata_id: Q56310320
+- id: wikidata_q2917709
+  title: History of Sydney
+  wikidata_id: Q2917709
+- id: wikidata_q17507369
+  title: History of Syracuse, New York
+  wikidata_id: Q17507369
+- id: wikidata_q1517661
+  title: History of Syracuse, Sicily
+  wikidata_id: Q1517661
+- id: wikidata_q131549437
+  title: History of Székesfehérvár
+  wikidata_id: Q131549437
+- id: wikidata_q10297401
+  title: History of São Paulo
+  wikidata_id: Q10297401
+- id: wikidata_q16641938
+  title: History of Tahiti
+  wikidata_id: Q16641938
+- id: wikidata_q699391
+  title: History of Taipei
+  wikidata_id: Q699391
+- id: wikidata_q919392
+  title: History of Tallinn
+  wikidata_id: Q919392
+- id: wikidata_q106949625
+  title: History of Tangier
+  wikidata_id: Q106949625
+- id: wikidata_q5964542
+  title: History of Tehran
+  wikidata_id: Q5964542
+- id: wikidata_q12406619
+  title: History of Tel Aviv
+  wikidata_id: Q12406619
+- id: wikidata_q3458932
+  title: History of Ternopil
+  wikidata_id: Q3458932
+- id: wikidata_q690256
+  title: History of the Americas
+  wikidata_id: Q690256
+- id: wikidata_q4164459
+  title: History of the ancient Levant
+  wikidata_id: Q4164459
+- id: wikidata_q3286626
+  title: History of the Caucasus
+  wikidata_id: Q3286626
+- id: wikidata_q136390269
+  title: History of the Gaza Strip
+  wikidata_id: Q136390269
+- id: wikidata_q455432
+  title: History of the Grisons
+  wikidata_id: Q455432
+- id: wikidata_q726702
+  title: History of the Jews and Judaism in the Land of Israel
+  wikidata_id: Q726702
+- id: wikidata_q135640999
+  title: History of the Kuril Islands
+  wikidata_id: Q135640999
+- id: wikidata_q3137714
+  title: History of the Maghreb
+  wikidata_id: Q3137714
+- id: wikidata_q51615
+  title: History of the Middle East
+  wikidata_id: Q51615
+- id: wikidata_q132561827
+  title: History of the North Caucasus
+  wikidata_id: Q132561827
+- id: wikidata_q11659036
+  title: History of the Oki Islands
+  wikidata_id: Q11659036
+- id: wikidata_q622000
+  title: History of the Pacific Islands
+  wikidata_id: Q622000
+- id: wikidata_q63969210
+  title: History of the Pacific Northwest
+  wikidata_id: Q63969210
+- id: wikidata_q911176
+  title: History of the Ryukyu Islands
+  wikidata_id: Q911176
+- id: wikidata_q50070741
+  title: History of the West Bank
+  wikidata_id: Q50070741
+- id: wikidata_q2246013
+  title: History of Thessaloniki
+  wikidata_id: Q2246013
+- id: wikidata_q253232
+  title: History of Timișoara
+  wikidata_id: Q253232
+- id: wikidata_q2510783
+  title: History of Tokyo
+  wikidata_id: Q2510783
+- id: wikidata_q61088498
+  title: History of Tomohon
+  wikidata_id: Q61088498
+- id: wikidata_q5866870
+  title: History of Toowoomba, Queensland
+  wikidata_id: Q5866870
+- id: wikidata_q5866885
+  title: History of Toronto
+  wikidata_id: Q5866885
+- id: wikidata_q931834
+  title: History of Toulouse
+  wikidata_id: Q931834
+- id: wikidata_q100273698
+  title: History of Tours
+  wikidata_id: Q100273698
+- id: wikidata_q64729544
+  title: History of Tripoli, Lebanon
+  wikidata_id: Q64729544
+- id: wikidata_q3136835
+  title: History of Tunis
+  wikidata_id: Q3136835
+- id: wikidata_q3974377
+  title: History of Turin
+  wikidata_id: Q3974377
+- id: wikidata_q10726168
+  title: History of Turku
+  wikidata_id: Q10726168
+- id: wikidata_q55830874
+  title: History of Tursi
+  wikidata_id: Q55830874
+- id: wikidata_q110419511
+  title: History of Tyre, Lebanon
+  wikidata_id: Q110419511
+- id: wikidata_q60528396
+  title: History of Tétouan
+  wikidata_id: Q60528396
+- id: wikidata_q23808339
+  title: History of Ulaanbaatar
+  wikidata_id: Q23808339
+- id: wikidata_q125727627
+  title: History of Urfa
+  wikidata_id: Q125727627
+- id: wikidata_q9004230
+  title: History of Valencia
+  wikidata_id: Q9004230
+- id: wikidata_q5867097
+  title: History of Vancouver
+  wikidata_id: Q5867097
+- id: wikidata_q3974386
+  title: History of Verona
+  wikidata_id: Q3974386
+- id: wikidata_q3974383
+  title: History of Vicenza
+  wikidata_id: Q3974383
+- id: wikidata_q9004193
+  title: History of Villarreal
+  wikidata_id: Q9004193
+- id: wikidata_q1064309
+  title: History of Warsaw
+  wikidata_id: Q1064309
+- id: wikidata_q685093
+  title: History of Washington, D.C.
+  wikidata_id: Q685093
+- id: wikidata_q5867197
+  title: History of West Africa
+  wikidata_id: Q5867197
+- id: wikidata_q18148551
+  title: History of Westchester County
+  wikidata_id: Q18148551
+- id: wikidata_q3136845
+  title: History of Wrocław
+  wikidata_id: Q3136845
+- id: wikidata_q55613789
+  title: History of Wuhan
+  wikidata_id: Q55613789
+- id: wikidata_q3394839
+  title: History of Xi'an
+  wikidata_id: Q3394839
+- id: wikidata_q4204607
+  title: History of Yekaterinburg
+  wikidata_id: Q4204607
+- id: wikidata_q3136596
+  title: History of Yerevan
+  wikidata_id: Q3136596
+- id: wikidata_q11542976
+  title: History of Yokohama
+  wikidata_id: Q11542976
+- id: wikidata_q3573189
+  title: History of Zaragoza
+  wikidata_id: Q3573189
+- id: wikidata_q24106675
+  title: History of Zhlobin
+  wikidata_id: Q24106675
+- id: wikidata_q684180
+  title: History of Zurich
+  wikidata_id: Q684180
+- id: wikidata_q3137028
+  title: History of Île-de-France
+  wikidata_id: Q3137028
+- id: wikidata_q109283643
+  title: Independence of Haiti
+  wikidata_id: Q109283643
+- id: wikidata_q18401624
+  title: Lviv during the Middle Ages
+  wikidata_id: Q18401624
+- id: wikidata_q107657746
+  title: Pampanga in the Philippine Revolution
+  wikidata_id: Q107657746
+- id: wikidata_q7675157
+  title: Taganrog during World War II
+  wikidata_id: Q7675157
+- id: wikidata_q2094746
+  title: Timeline of Aleppo
+  wikidata_id: Q2094746
+- id: wikidata_q4204683
+  title: Timeline of Odesa
+  wikidata_id: Q4204683
+- id: wikidata_q28220521
+  title: Transformation of the Ottoman Empire
+  wikidata_id: Q28220521
+- id: wikidata_q171258
+  title: Zagreb in World War II
+  wikidata_id: Q171258
+- id: wikidata_q1287957
+  title: South Asian Stone Age
+  wikidata_id: Q1287957
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2995537
+  title: Soanian
+  wikidata_id: Q2995537
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q331603
+  title: Bhimbetka rock shelters
+  wikidata_id: Q331603
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2372682
+  title: Edakkal caves
+  wikidata_id: Q2372682
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q242148
+  title: Mehrgarh
+  wikidata_id: Q242148
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q42534
+  title: Indus Valley Civilisation
+  wikidata_id: Q42534
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q185562
+  title: Harappa
+  wikidata_id: Q185562
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5725
+  title: Mohenjo-daro
+  wikidata_id: Q5725
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q9468
+  title: Dholavira
+  wikidata_id: Q9468
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3418050
+  title: Rakhigarhi
+  wikidata_id: Q3418050
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q9443
+  title: Lothal
+  wikidata_id: Q9443
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1722226
+  title: Kalibangan
+  wikidata_id: Q1722226
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4901824
+  title: Bhirrana
+  wikidata_id: Q4901824
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4853984
+  title: Banawali
+  wikidata_id: Q4853984
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3095220
+  title: Ganweriwal
+  wikidata_id: Q3095220
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1062208
+  title: Chanhudaro
+  wikidata_id: Q1062208
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7646429
+  title: Surkotada
+  wikidata_id: Q7646429
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1017084
+  title: Kot Diji
+  wikidata_id: Q1017084
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2341875
+  title: Rupnagar
+  wikidata_id: Q2341875
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4705914
+  title: Alamgirpur
+  wikidata_id: Q4705914
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5209403
+  title: Daimabad
+  wikidata_id: Q5209403
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5435662
+  title: Farmana
+  wikidata_id: Q5435662
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3428696
+  title: Balakot
+  wikidata_id: Q3428696
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6747688
+  title: Manda, Jammu
+  wikidata_id: Q6747688
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6444146
+  title: Kunal, Haryana
+  wikidata_id: Q6444146
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4853023
+  title: Balu, Kaithal
+  wikidata_id: Q4853023
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q17004205
+  title: Harappan architecture
+  wikidata_id: Q17004205
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q601388
+  title: Indus script
+  wikidata_id: Q601388
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3346415
+  title: Great Bath
+  wikidata_id: Q3346415
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2364797
+  title: Cemetery H culture
+  wikidata_id: Q2364797
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2663163
+  title: Ochre Coloured Pottery culture
+  wikidata_id: Q2663163
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2625916
+  title: Gandhara grave culture
+  wikidata_id: Q2625916
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2525293
+  title: Painted Grey Ware culture
+  wikidata_id: Q2525293
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2495995
+  title: Northern Black Polished Ware
+  wikidata_id: Q2495995
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q399951
+  title: Ahar–Banas culture
+  wikidata_id: Q399951
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q48728694
+  title: Jorwe culture
+  wikidata_id: Q48728694
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q48728691
+  title: Malwa culture
+  wikidata_id: Q48728691
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1056845
+  title: Iron Age in India
+  wikidata_id: Q1056845
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3595458
+  title: Hallur
+  wikidata_id: Q3595458
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2824397
+  title: Adichanallur
+  wikidata_id: Q2824397
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q25551381
+  title: Keezhadi excavation site
+  wikidata_id: Q25551381
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6425451
+  title: Kodumanal
+  wikidata_id: Q6425451
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7148318
+  title: Pattanam
+  wikidata_id: Q7148318
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2861278
+  title: Arikamedu
+  wikidata_id: Q2861278
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q215262
+  title: Vedic period
+  wikidata_id: Q215262
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q85779044
+  title: List of ancient Indo-Aryan peoples and tribes
+  wikidata_id: Q85779044
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q513097
+  title: Battle of the Ten Kings
+  wikidata_id: Q513097
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1068408
+  title: Kuru kingdom
+  wikidata_id: Q1068408
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q558603
+  title: Panchala
+  wikidata_id: Q558603
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1039325
+  title: Janapada
+  wikidata_id: Q1039325
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q846025
+  title: Mahajanapadas
+  wikidata_id: Q846025
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q156093
+  title: Taxila
+  wikidata_id: Q156093
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q213651
+  title: Gandhara
+  wikidata_id: Q213651
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q605199
+  title: Vajjika League
+  wikidata_id: Q605199
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q234009
+  title: Magadha
+  wikidata_id: Q234009
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12459974
+  title: Haryanka dynasty
+  wikidata_id: Q12459974
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q972165
+  title: Shaishunaga dynasty
+  wikidata_id: Q972165
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q949268
+  title: Nanda Empire
+  wikidata_id: Q949268
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3267658
+  title: Mahapadma Nanda
+  wikidata_id: Q3267658
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q62943
+  title: Maurya Empire
+  wikidata_id: Q62943
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q188541
+  title: Chandragupta Maurya
+  wikidata_id: Q188541
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q315526
+  title: Bindusara
+  wikidata_id: Q315526
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q8589
+  title: Ashoka
+  wikidata_id: Q8589
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q714557
+  title: Kalinga War
+  wikidata_id: Q714557
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q779933
+  title: Edicts of Ashoka
+  wikidata_id: Q779933
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4805795
+  title: Major Rock Edicts
+  wikidata_id: Q4805795
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q55402482
+  title: Minor Rock Edicts
+  wikidata_id: Q55402482
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1153371
+  title: Pillars of Ashoka
+  wikidata_id: Q1153371
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1311736
+  title: Barabar Caves
+  wikidata_id: Q1311736
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q181123
+  title: Sanchi Stupa
+  wikidata_id: Q181123
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q324394
+  title: Sarnath
+  wikidata_id: Q324394
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3389059
+  title: Piprahwa
+  wikidata_id: Q3389059
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2310870
+  title: Bharhut
+  wikidata_id: Q2310870
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q651377
+  title: Shunga Empire
+  wikidata_id: Q651377
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q784974
+  title: Kanva dynasty
+  wikidata_id: Q784974
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q215643
+  title: Indo-Greek Kingdom
+  wikidata_id: Q215643
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q347878
+  title: Menander I
+  wikidata_id: Q347878
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1854330
+  title: Heliodorus pillar
+  wikidata_id: Q1854330
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q240123
+  title: Indo-Scythian Kingdom
+  wikidata_id: Q240123
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1255614
+  title: Indo-Parthian kingdom
+  wikidata_id: Q1255614
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q25979
+  title: Kushan Empire
+  wikidata_id: Q25979
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q312544
+  title: Kanishka
+  wikidata_id: Q312544
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2382049
+  title: Rabatak inscription
+  wikidata_id: Q2382049
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q28173968
+  title: Art of Mathura
+  wikidata_id: Q28173968
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1008014
+  title: Greco-Buddhist art
+  wikidata_id: Q1008014
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5257
+  title: Satavahana dynasty
+  wikidata_id: Q5257
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1276014
+  title: Gautamiputra Satakarni
+  wikidata_id: Q1276014
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3309717
+  title: Naneghat
+  wikidata_id: Q3309717
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3151502
+  title: Hathigumpha inscription
+  wikidata_id: Q3151502
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1391280
+  title: Kharavela
+  wikidata_id: Q1391280
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6733051
+  title: Mahameghavahana dynasty
+  wikidata_id: Q6733051
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2086608
+  title: Western Satraps
+  wikidata_id: Q2086608
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q41381828
+  title: Junagadh rock inscription of Rudradaman
+  wikidata_id: Q41381828
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1501306
+  title: Vakataka dynasty
+  wikidata_id: Q1501306
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q11774
+  title: Gupta Empire
+  wikidata_id: Q11774
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1133363
+  title: Samudragupta
+  wikidata_id: Q1133363
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4730345
+  title: Allahabad Pillar
+  wikidata_id: Q4730345
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q844536
+  title: Chandragupta II
+  wikidata_id: Q844536
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1275876
+  title: Skandagupta
+  wikidata_id: Q1275876
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q543419
+  title: Iron pillar of Delhi
+  wikidata_id: Q543419
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1347967
+  title: Eran
+  wikidata_id: Q1347967
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4250472
+  title: Udayagiri Caves
+  wikidata_id: Q4250472
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4895847
+  title: Huna people
+  wikidata_id: Q4895847
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q21050766
+  title: Alchon Huns
+  wikidata_id: Q21050766
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q216895
+  title: Harsha
+  wikidata_id: Q216895
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q28109312
+  title: Pushyabhuti dynasty
+  wikidata_id: Q28109312
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q216243
+  title: Nalanda mahavihara
+  wikidata_id: Q216243
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1634624
+  title: Vikramashila
+  wikidata_id: Q1634624
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2772307
+  title: Vallabhi
+  wikidata_id: Q2772307
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6737189
+  title: Maitraka dynasty
+  wikidata_id: Q6737189
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4063076
+  title: Alupa dynasty
+  wikidata_id: Q4063076
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1479952
+  title: Kadamba dynasty
+  wikidata_id: Q1479952
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2018662
+  title: Western Ganga dynasty
+  wikidata_id: Q2018662
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q466803
+  title: Pallava dynasty
+  wikidata_id: Q466803
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1395011
+  title: Chalukya dynasty
+  wikidata_id: Q1395011
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4840570
+  title: Badami Chalukya architecture
+  wikidata_id: Q4840570
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4696876
+  title: Aihole inscription
+  wikidata_id: Q4696876
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q856691
+  title: Rashtrakuta Empire
+  wikidata_id: Q856691
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1268562
+  title: Kailasa Temple, Ellora
+  wikidata_id: Q1268562
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q151148
+  title: Chola dynasty
+  wikidata_id: Q151148
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3532146
+  title: Early Cholas
+  wikidata_id: Q3532146
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2128757
+  title: Rajaraja I
+  wikidata_id: Q2128757
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q211483
+  title: Rajendra I
+  wikidata_id: Q211483
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q916943
+  title: Brihadisvara Temple
+  wikidata_id: Q916943
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q844910
+  title: Pandya dynasty
+  wikidata_id: Q844910
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q877155
+  title: Chera dynasty
+  wikidata_id: Q877155
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3219940
+  title: Sangam literature
+  wikidata_id: Q3219940
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3534666
+  title: Tamil-Brahmi
+  wikidata_id: Q3534666
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2974112
+  title: Muziris
+  wikidata_id: Q2974112
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q513839
+  title: Indo-Roman trade relations
+  wikidata_id: Q513839
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q668412
+  title: Pala Empire
+  wikidata_id: Q668412
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3183804
+  title: Dharmapala of Bengal
+  wikidata_id: Q3183804
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2428714
+  title: Sena dynasty
+  wikidata_id: Q2428714
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q17076645
+  title: Kingdom of Gauda
+  wikidata_id: Q17076645
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2599441
+  title: Shashanka
+  wikidata_id: Q2599441
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1194765
+  title: Kamarupa
+  wikidata_id: Q1194765
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1109008
+  title: Varman dynasty
+  wikidata_id: Q1109008
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1144153
+  title: Bhaskaravarman
+  wikidata_id: Q1144153
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3632862
+  title: Dimasa Kingdom
+  wikidata_id: Q3632862
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7650054
+  title: Chutia kingdom
+  wikidata_id: Q7650054
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2308237
+  title: Ahom kingdom
+  wikidata_id: Q2308237
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4921391
+  title: Sukapha
+  wikidata_id: Q4921391
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4872317
+  title: Battle of Saraighat
+  wikidata_id: Q4872317
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3631757
+  title: Lachit Borphukan
+  wikidata_id: Q3631757
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6424771
+  title: Koch dynasty
+  wikidata_id: Q6424771
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1620265
+  title: Twipra Kingdom
+  wikidata_id: Q1620265
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q889030
+  title: Manipur (princely state)
+  wikidata_id: Q889030
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q106369135
+  title: Kangleipak
+  wikidata_id: Q106369135
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2625382
+  title: Moirang
+  wikidata_id: Q2625382
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q466581
+  title: Hoysala Kingdom
+  wikidata_id: Q466581
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2086556
+  title: Kakatiya dynasty
+  wikidata_id: Q2086556
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3523666
+  title: Rudrama Devi
+  wikidata_id: Q3523666
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7968796
+  title: Warangal Fort
+  wikidata_id: Q7968796
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q250515
+  title: Eastern Ganga dynasty
+  wikidata_id: Q250515
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q48726517
+  title: Somavamshi dynasty
+  wikidata_id: Q48726517
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q48726514
+  title: Bhauma-Kara dynasty
+  wikidata_id: Q48726514
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q79655
+  title: Gajapati Empire
+  wikidata_id: Q79655
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q752091
+  title: Konark Sun Temple
+  wikidata_id: Q752091
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7135130
+  title: Paramara dynasty
+  wikidata_id: Q7135130
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3630446
+  title: Bhoja
+  wikidata_id: Q3630446
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2039087
+  title: Chandela Empire
+  wikidata_id: Q2039087
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q24883128
+  title: Kalachuris of Tripuri
+  wikidata_id: Q24883128
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5324
+  title: Pratihara dynasty
+  wikidata_id: Q5324
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1068371
+  title: Chauhan dynasty
+  wikidata_id: Q1068371
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q18211496
+  title: Chaulukya dynasty
+  wikidata_id: Q18211496
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5790
+  title: Seuna dynasty
+  wikidata_id: Q5790
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q14624218
+  title: Western Chalukya Empire
+  wikidata_id: Q14624218
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q123027565
+  title: Kashmir Sultanate
+  wikidata_id: Q123027565
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q466433
+  title: Karkota dynasty
+  wikidata_id: Q466433
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q335276
+  title: Lalitaditya Muktapida
+  wikidata_id: Q335276
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1761336
+  title: Rajatarangini
+  wikidata_id: Q1761336
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1315339
+  title: Lohara dynasty
+  wikidata_id: Q1315339
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q229411
+  title: Delhi Sultanate
+  wikidata_id: Q229411
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q847420
+  title: Mamluk dynasty (Delhi)
+  wikidata_id: Q847420
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q465076
+  title: Razia Sultan
+  wikidata_id: Q465076
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q919071
+  title: Khalji dynasty
+  wikidata_id: Q919071
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1124402
+  title: Tughlaq dynasty
+  wikidata_id: Q1124402
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1331421
+  title: Sayyid dynasty
+  wikidata_id: Q1331421
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q11709
+  title: Lodi dynasty
+  wikidata_id: Q11709
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4083686
+  title: Bengal Sultanate
+  wikidata_id: Q4083686
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q374521
+  title: Bahmani Kingdom
+  wikidata_id: Q374521
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1183649
+  title: Deccan sultanates
+  wikidata_id: Q1183649
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q167639
+  title: Vijayanagara Empire
+  wikidata_id: Q167639
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3535839
+  title: Sangama dynasty
+  wikidata_id: Q3535839
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q121235
+  title: Krishnadevaraya
+  wikidata_id: Q121235
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1362188
+  title: Battle of Talikota
+  wikidata_id: Q1362188
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q26732
+  title: Hampi
+  wikidata_id: Q26732
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q33296
+  title: Mughal Empire
+  wikidata_id: Q33296
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q8597
+  title: Akbar
+  wikidata_id: Q8597
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2347558
+  title: Din-i Ilahi
+  wikidata_id: Q2347558
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3344867
+  title: Ain-i-Akbari
+  wikidata_id: Q3344867
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q83680
+  title: Sher Shah Suri
+  wikidata_id: Q83680
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q373650
+  title: Sur Empire
+  wikidata_id: Q373650
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q300701
+  title: Grand Trunk Road
+  wikidata_id: Q300701
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q83618
+  title: Maratha Empire
+  wikidata_id: Q83618
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q239505
+  title: Shivaji
+  wikidata_id: Q239505
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3595159
+  title: Tarabai
+  wikidata_id: Q3595159
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1816155
+  title: Peshwa
+  wikidata_id: Q1816155
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2722727
+  title: Ahilyabai Holkar
+  wikidata_id: Q2722727
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q83572
+  title: Sikh Empire
+  wikidata_id: Q83572
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q332620
+  title: Ranjit Singh
+  wikidata_id: Q332620
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q266923
+  title: Kingdom of Mysore
+  wikidata_id: Q266923
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1569078
+  title: Hyder Ali
+  wikidata_id: Q1569078
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q10088
+  title: Tipu Sultan
+  wikidata_id: Q10088
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q150058
+  title: Travancore
+  wikidata_id: Q150058
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q150056
+  title: Kingdom of Cochin
+  wikidata_id: Q150056
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4783847
+  title: Arakkal kingdom
+  wikidata_id: Q4783847
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2122988
+  title: Zamorin
+  wikidata_id: Q2122988
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q323904
+  title: Portuguese India
+  wikidata_id: Q323904
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q738078
+  title: Dutch India
+  wikidata_id: Q738078
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q912382
+  title: Danish India
+  wikidata_id: Q912382
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q646374
+  title: French India
+  wikidata_id: Q646374
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q83164
+  title: East India Company
+  wikidata_id: Q83164
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q976827
+  title: Carnatic wars
+  wikidata_id: Q976827
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q203233
+  title: Battle of Plassey
+  wikidata_id: Q203233
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2355467
+  title: Battle of Buxar
+  wikidata_id: Q2355467
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q569762
+  title: Permanent Settlement
+  wikidata_id: Q569762
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1926145
+  title: Vellore Mutiny
+  wikidata_id: Q1926145
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7124749
+  title: Paika Rebellion
+  wikidata_id: Q7124749
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q185263
+  title: Santhal rebellion
+  wikidata_id: Q185263
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q65287982
+  title: Kol uprising
+  wikidata_id: Q65287982
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q129864
+  title: Indian Rebellion of 1857
+  wikidata_id: Q129864
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q181878
+  title: Lakshmibai, Rani of Jhansi
+  wikidata_id: Q181878
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q717960
+  title: Begum Hazrat Mahal
+  wikidata_id: Q717960
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2721975
+  title: Birsa Munda
+  wikidata_id: Q2721975
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12444025
+  title: Indian independence movement
+  wikidata_id: Q12444025
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q10225
+  title: Indian National Congress
+  wikidata_id: Q10225
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2047143
+  title: Partition of Bengal (1905)
+  wikidata_id: Q2047143
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2093226
+  title: Swadeshi movement
+  wikidata_id: Q2093226
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2655840
+  title: Ghadar movement
+  wikidata_id: Q2655840
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2723841
+  title: Champaran Satyagraha
+  wikidata_id: Q2723841
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q208855
+  title: Jallianwala Bagh massacre
+  wikidata_id: Q208855
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q239344
+  title: Salt March
+  wikidata_id: Q239344
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1992677
+  title: Quit India Movement
+  wikidata_id: Q1992677
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q156062
+  title: Indian National Army
+  wikidata_id: Q156062
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3519518
+  title: Royal Indian Navy mutiny
+  wikidata_id: Q3519518
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q129053
+  title: Partition of India
+  wikidata_id: Q129053
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2340149
+  title: Constituent Assembly of India
+  wikidata_id: Q2340149
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q477108
+  title: Constitution of India
+  wikidata_id: Q477108
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3519674
+  title: Political integration of India
+  wikidata_id: Q3519674
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2305282
+  title: States Reorganisation Act, 1956
+  wikidata_id: Q2305282
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6022582
+  title: Indian independence movement in Tamil Nadu
+  wikidata_id: Q6022582
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3124036
+  title: History of science and technology on the Indian subcontinent
+  wikidata_id: Q3124036
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1292962
+  title: Indian astronomy
+  wikidata_id: Q1292962
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6022627
+  title: Indian maritime history
+  wikidata_id: Q6022627
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6021159
+  title: Indian Ocean trade
+  wikidata_id: Q6021159
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7515193
+  title: Silk Road transmission of Buddhism
+  wikidata_id: Q7515193
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q185083
+  title: Brahmi script
+  wikidata_id: Q185083
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1161266
+  title: Kharosthi
+  wikidata_id: Q1161266
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q388774
+  title: Indian rock-cut architecture
+  wikidata_id: Q388774
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q184427
+  title: Ajanta Caves
+  wikidata_id: Q184427
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q189616
+  title: Ellora Caves
+  wikidata_id: Q189616
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2914617
+  title: Bhakti movement
+  wikidata_id: Q2914617
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q16056562
+  title: Sufism in India
+  wikidata_id: Q16056562
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q648601
+  title: Saint Thomas Christians
+  wikidata_id: Q648601
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q573598
+  title: History of the Jews in India
+  wikidata_id: Q573598
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19700986
+  title: History of Buddhism in India
+  wikidata_id: Q19700986
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q15222031
+  title: History of Jainism
+  wikidata_id: Q15222031
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q16056332
+  title: History of Sikhism
+  wikidata_id: Q16056332
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3595846
+  title: History of Kerala
+  wikidata_id: Q3595846
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2722894
+  title: History of Tamil Nadu
+  wikidata_id: Q2722894
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3765108
+  title: History of Andhra Pradesh
+  wikidata_id: Q3765108
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q18125630
+  title: History of Telangana
+  wikidata_id: Q18125630
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5775300
+  title: History of Bihar
+  wikidata_id: Q5775300
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5768035
+  title: History of Maharashtra
+  wikidata_id: Q5768035
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1250734
+  title: History of Punjab
+  wikidata_id: Q1250734
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2592428
+  title: History of Kashmir
+  wikidata_id: Q2592428
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q17008494
+  title: Dancing Girl (prehistoric sculpture)
+  wikidata_id: Q17008494
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2586782
+  title: Kambojas
+  wikidata_id: Q2586782
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1479381
+  title: Non-cooperation movement (1919–1922)
+  wikidata_id: Q1479381
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q4901354
+  title: Nidhanpur copperplate inscription
+  wikidata_id: Q4901354
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7881041
+  title: Umachal rock inscription
+  wikidata_id: Q7881041
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q65051483
+  title: Dubi copperplate inscription
+  wikidata_id: Q65051483
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7678799
+  title: Talagunda pillar inscription
+  wikidata_id: Q7678799
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3360195
+  title: Maski
+  wikidata_id: Q3360195
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q55633437
+  title: Sohgaura copper plate inscription
+  wikidata_id: Q55633437
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q115690
+  title: Bakhshali manuscript
+  wikidata_id: Q115690
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3485360
+  title: Sisupalgarh
+  wikidata_id: Q3485360
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19895332
+  title: Poombuhar
+  wikidata_id: Q19895332
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3535189
+  title: Uraiyur
+  wikidata_id: Q3535189
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19787278
+  title: Burzahom archaeological site
+  wikidata_id: Q19787278
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q19672252
+  title: Chirand
+  wikidata_id: Q19672252
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6013487
+  title: Inamgaon
+  wikidata_id: Q6013487
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q55624861
+  title: Navdatoli
+  wikidata_id: Q55624861
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q24907868
+  title: Lahuradewa
+  wikidata_id: Q24907868
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7415547
+  title: Sinauli
+  wikidata_id: Q7415547
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2223823
+  title: Anegundi
+  wikidata_id: Q2223823
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7077269
+  title: Odantapuri
+  wikidata_id: Q7077269
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q305044
+  title: Somapura Mahavihara
+  wikidata_id: Q305044
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3635704
+  title: Ratnagiri, Odisha
+  wikidata_id: Q3635704
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7876995
+  title: Udayagiri, Odisha
+  wikidata_id: Q7876995
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3445538
+  title: Lalitagiri
+  wikidata_id: Q3445538
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1356198
+  title: Kanheri Caves
+  wikidata_id: Q1356198
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6372431
+  title: Karla Caves
+  wikidata_id: Q6372431
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q854709
+  title: Bhaja Caves
+  wikidata_id: Q854709
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6360221
+  title: Kanaganahalli
+  wikidata_id: Q6360221
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q17351111
+  title: Amaravati Stupa
+  wikidata_id: Q17351111
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q749108
+  title: Nagarjunakonda
+  wikidata_id: Q749108
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3765100
+  title: Vishnukundina dynasty
+  wikidata_id: Q3765100
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q16154186
+  title: Andhra Ikshvaku
+  wikidata_id: Q16154186
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1748614
+  title: Shilahara dynasty
+  wikidata_id: Q1748614
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6345086
+  title: Kadambas of Goa
+  wikidata_id: Q6345086
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3765117
+  title: Eastern Chalukyas
+  wikidata_id: Q3765117
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q28053304
+  title: Chalukyas of Vemulavada
+  wikidata_id: Q28053304
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12448145
+  title: Maukharis of Kannauj
+  wikidata_id: Q12448145
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q28171929
+  title: Nala dynasty
+  wikidata_id: Q28171929
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q28171871
+  title: Mathara dynasty
+  wikidata_id: Q28171871
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q48726306
+  title: Shailodbhava dynasty
+  wikidata_id: Q48726306
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1147823
+  title: Gahadavala dynasty
+  wikidata_id: Q1147823
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5088561
+  title: Chavda dynasty
+  wikidata_id: Q5088561
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12432642
+  title: Tomaras of Delhi
+  wikidata_id: Q12432642
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2366229
+  title: Malla dynasty (Nepal)
+  wikidata_id: Q2366229
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3242360
+  title: Licchavis of Nepal
+  wikidata_id: Q3242360
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q12418527
+  title: Karnats of Mithila
+  wikidata_id: Q12418527
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3332217
+  title: Gorkha kingdom
+  wikidata_id: Q3332217
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6424763
+  title: Koch Hajo
+  wikidata_id: Q6424763
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3825579
+  title: Jaintia Kingdom
+  wikidata_id: Q3825579
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6886390
+  title: Moamoria rebellions
+  wikidata_id: Q6886390
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q5620921
+  title: Pradyota dynasty
+  wikidata_id: Q5620921
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6806806
+  title: Chola Empire
+  wikidata_id: Q6806806
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q15408153
+  title: Velu Nachiyar
+  wikidata_id: Q15408153
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3536979
+  title: Kittur Chennamma
+  wikidata_id: Q3536979
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7809265
+  title: Tirot Sing
+  wikidata_id: Q7809265
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6360441
+  title: Kanaklata Barua
+  wikidata_id: Q6360441
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6786063
+  title: Matangini Hazra
+  wikidata_id: Q6786063
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q7292969
+  title: Rani Gaidinliu
+  wikidata_id: Q7292969
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3633008
+  title: Alluri Sitarama Raju
+  wikidata_id: Q3633008
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6363016
+  title: Sidhu and Kanhu Murmu
+  wikidata_id: Q6363016
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q25541503
+  title: Bhima Nayak
+  wikidata_id: Q25541503
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q13117690
+  title: Tantia Bhil
+  wikidata_id: Q13117690
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q944568
+  title: Malabar rebellion
+  wikidata_id: Q944568
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q1661404
+  title: Indigo revolt
+  wikidata_id: Q1661404
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3326565
+  title: Tebhaga movement
+  wikidata_id: Q3326565
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3380689
+  title: Telangana Rebellion
+  wikidata_id: Q3380689
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3530995
+  title: Vaikom Satyagraha
+  wikidata_id: Q3530995
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q3530140
+  title: Temple Entry Proclamation
+  wikidata_id: Q3530140
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q17009209
+  title: Mahad Satyagraha
+  wikidata_id: Q17009209
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q2645692
+  title: Savitribai Phule
+  wikidata_id: Q2645692
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q28180093
+  title: Fatima Sheikh
+  wikidata_id: Q28180093
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q467083
+  title: Begum Rokeya
+  wikidata_id: Q467083
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q94889
+  title: Pandita Ramabai
+  wikidata_id: Q94889
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q55779
+  title: Ramabai Ranade
+  wikidata_id: Q55779
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
+- id: wikidata_q6361647
+  title: Kandukuri Veeresalingam
+  wikidata_id: Q6361647
+  region: Indian subcontinent
+  categories:
+  - indian_subcontinent
