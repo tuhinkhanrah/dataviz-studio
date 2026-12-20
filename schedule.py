@@ -62,6 +62,7 @@ class ScheduleJob(BaseModel):
     made_for_kids: bool | None = Field(default=None, strict=True)
     tags: list[str] = Field(default_factory=list)
     ai_video: bool = Field(default=False, strict=True)
+    chart_mode: Literal["chart-only", "split", "ai-generated", "timed-overlay"] | None = None
     space_stories: bool = Field(default=False, strict=True)
     allow_paid_video: bool = Field(default=False, strict=True)
     max_video_clips: int = Field(default=6, ge=1, strict=True)
@@ -88,6 +89,11 @@ class ScheduleJob(BaseModel):
             raise ValueError("min_lead_minutes must be less than lead_minutes.")
         if len(set(self.days)) != len(self.days):
             raise ValueError("Scheduled days must not be repeated.")
+        if self.chart_mode is not None:
+            if self.niche not in {"economics", "tech_sec"}:
+                raise ValueError("chart_mode is supported only for economics and tech_sec.")
+            if (self.chart_mode == "chart-only") == self.ai_video:
+                raise ValueError("chart-only requires ai_video: false; other chart modes require ai_video: true.")
         if self.space_stories:
             if self.niche != "science_space" or self.ai_video:
                 raise ValueError("space_stories requires science_space and ai_video: false.")
@@ -200,6 +206,12 @@ def _config_hash(job: ScheduleJob) -> str:
         values.pop("thumbnail")
     if not job.ai_video:
         values.pop("ai_video")
+    if job.chart_mode is None or job.chart_mode == "chart-only":
+        values.pop("chart_mode")
+    elif job.chart_mode == "split":
+        values.pop("chart_mode")
+        # Preserve the hash of previously scheduled split-mode slots.
+        values["hybrid_charts"] = True
     if not job.space_stories:
         values.pop("space_stories")
     if not job.allow_paid_video:
@@ -484,6 +496,7 @@ def run_slot(
                     if job.ai_video:
                         outputs = pipeline.run(
                             job.format, ai_video=True, max_video_clips=job.max_video_clips,
+                            **({"chart_mode": job.chart_mode} if job.chart_mode else {}),
                         )
                     else:
                         outputs = pipeline.run(job.format)

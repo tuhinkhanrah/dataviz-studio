@@ -8,6 +8,7 @@ from pathlib import Path
 from config.settings import Settings
 from core.interfaces import VideoGenerator
 from core.models import VideoFormat
+from services.prompt_factory import PromptFactory
 from services.video_assembler import FFmpegVideoAssembler
 from services.video_generator import GeneratedVisuals, GeminiVideoGenerator, VideoGeneratorFactory
 from services.video_budget import VideoBudgetExceeded
@@ -129,11 +130,8 @@ class ContinuousVideo:
                             provider = self.generator or VideoGeneratorFactory.create(self.settings)
                             if not isinstance(provider, GeminiVideoGenerator):
                                 raise ValueError("Continuous video requires a Gemini video generator.")
-                        prompt = job["prompt"] if turn == 1 else (
-                            "Extend the previous video smoothly from its final frame. "
-                            "Preserve the subject, environment, lighting, and camera style. "
-                            f"Continue this scene: {job['prompt']}"
-                        )
+                        prompt = (job["prompt"] if turn == 1 else
+                                  PromptFactory.build_video_continuation_prompt(job["prompt"]))
                         reference = None
                         if turn == 1 and previous_group is not None and previous_vertical == job["vertical"]:
                             reference = self._reference_frame(previous_group)

@@ -16,6 +16,7 @@ from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
+from PIL import Image
 from pydantic import BaseModel, Field, field_validator, model_validator
 
 from config.settings import Settings
@@ -150,6 +151,26 @@ def validate_thumbnail_file(image: Path) -> str:
         raise ValueError("Thumbnail must be an existing PNG or JPEG file.")
     if not 4 <= image.stat().st_size <= 50 * 1024 * 1024:
         raise ValueError("Thumbnail must be between 4 bytes and 50 MiB.")
+    return "image/png" if suffix == ".png" else "image/jpeg"
+
+
+def validate_banner_file(image: Path) -> str:
+    suffix = image.suffix.lower()
+    if suffix not in (".png", ".jpg", ".jpeg") or not image.is_file():
+        raise ValueError("Banner must be an existing PNG or JPEG file.")
+    if not 0 < image.stat().st_size <= 6 * 1024 * 1024:
+        raise ValueError("Banner must be nonempty and no larger than 6 MiB.")
+    try:
+        with Image.open(image) as banner:
+            expected_format = "PNG" if suffix == ".png" else "JPEG"
+            if banner.format != expected_format:
+                raise ValueError("Banner file contents must match its PNG or JPEG extension.")
+            width, height = banner.size
+            if width < 2048 or height < 1152 or width * 9 != height * 16:
+                raise ValueError("Banner must be 16:9 and at least 2048x1152 pixels.")
+            banner.verify()
+    except (OSError, Image.DecompressionBombError) as error:
+        raise ValueError(f"Banner is not a valid, readable image: {image}") from error
     return "image/png" if suffix == ".png" else "image/jpeg"
 
 
@@ -383,6 +404,20 @@ class YouTubePublisher:
         response = self.service.videos().update(part=parts, body=body).execute(num_retries=3)
         if not isinstance(response, dict) or response.get("id") != video_id:
             raise RuntimeError("YouTube returned an unexpected update response; check Studio before retrying.")
+        return response
+
+    def set_banner(self, image: Path) -> dict[str, Any]:
+        mime = validate_banner_file(image)
+        self._channel_info()
+        media = MediaFileUpload(str(image), mimetype=mime)
+        try:
+            response = self.service.channelBanners().insert(
+                channelId=self.channel_id, media_body=media,
+            ).execute()
+        finally:
+            media.stream().close()
+        if not isinstance(response, dict) or not isinstance(response.get("url"), str) or not response["url"].strip():
+            raise RuntimeError("YouTube returned an unexpected banner response; check Studio before retrying.")
         return response
 
     def set_thumbnail(self, video_id: str, image: Path) -> dict[str, Any]:

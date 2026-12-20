@@ -19,11 +19,71 @@ from core.models import (
     MetricSeries,
     Observation,
     ScriptBlueprint,
+    ScriptScene,
     StoryContext,
 )
 from services.script_generator import GeminiScriptGenerator
 from services.prompt_factory import PromptFactory
 from services.video_generator import GeminiVideoGenerator
+
+
+def test_ai_chart_prompt_uses_selected_window_and_source_data():
+    dataset = DatasetSummary(
+        niche="economics", title="Prices", source="fixture", metrics=[],
+        series=[MetricSeries(
+            key="price", label="Price index", unit="index", frequency="annual", source="Example",
+            observations=[
+                Observation(observed_at=date(2023, 1, 1), value=10),
+                Observation(observed_at=date(2024, 1, 1), value=12),
+            ],
+        )],
+    )
+    scene = ScriptScene(
+        title="Prices", narration="Prices increased.", metric_key="price",
+        visual_start=date(2024, 1, 1),
+    )
+    prompt = PromptFactory.build_data_chart_visual_prompt(dataset, scene)
+    assert '"observed_at": "2024-01-01"' in prompt
+    assert '"value": 12.0' in prompt
+    assert '"observed_at": "2023-01-01"' not in prompt
+    assert '"source": "Example"' in prompt
+    assert "Do not show any text" not in prompt
+    no_chart = scene.model_copy(update={"metric_key": None})
+    assert "Do not show any text" in PromptFactory.build_data_chart_visual_prompt(dataset, no_chart)
+
+
+def test_ai_chart_prompt_includes_secondary_series_used_by_chart():
+    dataset = DatasetSummary(niche="economics", title="Prices", source="fixture", metrics=[],
+        chart_style="dual_axis", series=[
+            MetricSeries(key=key, label=key, unit=unit, frequency="annual", source="Example",
+                         observations=[Observation(observed_at=date(2024, 1, 1), value=value)])
+            for key, unit, value in [("price", "index", 12), ("rate", "%", 4)]
+        ])
+    scene = ScriptScene(title="Prices", narration="Prices and rates.", metric_key="price")
+    prompt = PromptFactory.build_data_chart_visual_prompt(dataset, scene)
+    assert '"label": "price"' in prompt and '"label": "rate"' in prompt
+    assert "dual_axis" in prompt
+    assert PromptFactory.chart_series_keys(dataset, scene) == ["price", "rate"]
+
+
+def test_chart_cue_selection_requests_sentence_ranges():
+    class Models:
+        def generate_content(self, **kwargs):
+            self.request = kwargs
+            return SimpleNamespace(parsed={"cues": [{
+                "scene_index": 0, "start_sentence": 1, "end_sentence": 1, "position": "top",
+            }]})
+
+    models = Models()
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace(models=models))
+    dataset = DatasetSummary(niche="economics", title="Prices", source="fixture", series=[], metrics=[])
+    blueprint = ScriptBlueprint(title="Video", hook="Hook", scenes=[
+        ScriptScene(title="Prices", narration="Hello. Prices rose.", metric_key="price"),
+    ])
+    cues = generator.select_chart_cues(dataset, blueprint, [["Hello.", "Prices rose."]])
+    assert cues[0].start_sentence == 1 and cues[0].position == "top"
+    assert "Prices rose." in models.request["contents"]
+    assert "scene_index" in models.request["config"].response_schema["properties"]["cues"]["items"]["required"]
 
 
 class FixtureModels:
@@ -253,13 +313,14 @@ def test_simplified_remote_schema_still_validates_response_locally() -> None:
     ("video_format", "scene_count", "word_count", "highlights", "error"),
     [
         ("short", 5, 110, 0, None),
-        ("short", 6, 130, 0, None),
+        ("short", 6, 127, 0, None),
         ("short", 4, 120, 0, "scenes"),
         ("short", 5, 90, 0, None),
-        ("short", 5, 89, 0, "spoken words"),
-        ("short", 6, 131, 0, "spoken words"),
+        ("short", 5, 86, 0, "spoken words"),
+        ("short", 6, 128, 0, "spoken words"),
         ("long", 25, 1350, 0, None),
-        ("all", 30, 1500, 1, None),
+        ("all", 30, 1494, 1, None),
+        ("all", 30, 1495, 1, "spoken words"),
         ("all", 25, 1400, 0, "exactly one"),
         ("all", 25, 1400, 2, "exactly one"),
     ],
@@ -432,6 +493,124 @@ def test_data_short_prompt_includes_evidence_based_opening_and_ending() -> None:
     assert "End with a concise takeaway or a relevant question grounded in the data" in short_prompt
     assert "Do not withhold the answer for suspense" in short_prompt
     assert "Open the first scene's narration" not in long_prompt
+
+
+@pytest.mark.parametrize("video_format", ["short", "long", "all"])
+@pytest.mark.parametrize("niche", ["economics", "tech_sec", "science_space"])
+def test_data_scripts_end_with_niche_subscription_invitation(niche, video_format) -> None:
+    dataset = DatasetSummary(niche=niche, title="Data", source="fixture", series=[], metrics=[])
+    scene_count = 5 if video_format == "short" else 25
+    words = 22 if video_format == "short" else 55
+    scenes = [
+        {"title": f"Scene {index}", "narration": "word " * words,
+         "is_short_highlight": video_format == "all" and index == 0}
+        for index in range(scene_count)
+    ]
+    models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(
+        parsed={"title": "Title", "hook": "Hook", "scenes": scenes},
+    ))
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace(models=models))
+
+    script = generator.generate(dataset, "Analyst", video_format)
+
+    expected = {
+        "economics": "Subscribe for more economic insights.",
+        "tech_sec": "Subscribe for more company insights.",
+        "science_space": "Subscribe for more space discoveries.",
+    }[niche]
+    assert script.scenes[-1].narration.endswith(expected)
+    if video_format == "all":
+        assert script.scenes[0].narration.split("Subscribe for more")[-1] == (
+            script.scenes[-1].narration.split("Subscribe for more")[-1]
+        )
+
+
+@pytest.mark.parametrize("video_format", ["short", "long", "all"])
+@pytest.mark.parametrize(
+    ("niche", "story_kind"),
+    [
+        ("science_space", "general"),
+        ("nostalgia", "general"),
+        ("mythology", "general"),
+        ("world_history", "general"),
+        ("city_history", "general"),
+        ("world_land_animals", "nature"),
+        ("world_aquatic_animals", "nature"),
+        ("world_trees", "nature"),
+        ("world_birds", "nature"),
+        ("world_flowers", "nature"),
+    ],
+)
+def test_story_scripts_end_with_niche_subscription_invitation(niche, story_kind, video_format) -> None:
+    story = StoryContext(
+        niche=niche, topic_id="topic", title="Topic",
+        source_url="https://example.org", source_text="Reference", story_kind=story_kind,
+        length_profile="source_based",
+    )
+
+    scene_count = 5 if video_format == "short" else 2
+    scenes = [
+        {"title": f"Scene {index}", "narration": "word " * 22,
+         "is_short_highlight": video_format == "all" and index == 0}
+        for index in range(scene_count)
+    ]
+    models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(
+        parsed={"title": "Title", "hook": "Hook", "scenes": scenes},
+    ))
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace(models=models))
+
+    script = generator.generate_story(story, "Narrator", video_format)
+
+    assert "Subscribe for more" in script.scenes[-1].narration
+    assert script.scenes[-1].narration.endswith(".")
+    if video_format == "all":
+        assert script.scenes[0].narration.split("Subscribe for more")[-1] == (
+            script.scenes[-1].narration.split("Subscribe for more")[-1]
+        )
+
+
+def test_data_short_rewrite_preserves_application_subscription_invitation() -> None:
+    blueprint = ScriptBlueprint.model_validate({
+        "title": "Title", "hook": "Hook",
+        "scenes": [{
+            "title": "Conclusion",
+            "narration": "A supported conclusion. Subscribe for more economic insights.",
+        }],
+    })
+    requests = []
+
+    def generate_content(**kwargs):
+        requests.append(kwargs)
+        return SimpleNamespace(parsed={"narrations": ["A shorter conclusion."]})
+
+    generator = GeminiScriptGenerator(
+        Settings(_env_file=None), client=SimpleNamespace(
+            models=SimpleNamespace(generate_content=generate_content),
+        ),
+    )
+    rewritten = generator.shorten_short(blueprint, 65)
+
+    assert "Subscribe for more economic insights." not in requests[0]["contents"]
+    assert rewritten.scenes[-1].narration == "A shorter conclusion. Subscribe for more economic insights."
+    assert blueprint.scenes[-1].narration == "A supported conclusion. Subscribe for more economic insights."
+
+
+def test_single_scene_highlight_receives_only_one_subscription_invitation() -> None:
+    story = StoryContext(
+        niche="world_history", topic_id="topic", title="Topic",
+        source_url="https://example.org", source_text="Reference", length_profile="source_based",
+    )
+    models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(
+        parsed={"title": "Title", "hook": "Hook", "scenes": [{
+            "title": "Scene", "narration": "A supported conclusion.",
+            "is_short_highlight": True,
+        }]},
+    ))
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace(models=models))
+
+    script = generator.generate_story(story, "Narrator", "all")
+
+    assert script.scenes[0].narration.count("Subscribe") == 1
 
 
 @pytest.mark.parametrize("niche", ["economics", "tech_sec", "science_space"])

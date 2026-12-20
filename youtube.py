@@ -21,6 +21,7 @@ from services.youtube_publisher import (
     YouTubePublisher,
     next_eastern_morning,
     parse_publish_time,
+    validate_banner_file,
     validate_caption_file,
     validate_thumbnail_file,
     validate_video_file,
@@ -102,6 +103,9 @@ def build_parser() -> argparse.ArgumentParser:
     thumbnail.add_argument("video_id")
     thumbnail.add_argument("--file", type=Path, required=True)
     thumbnail.add_argument("--processing-timeout", type=float, default=1800)
+
+    banner = actions.add_parser("banner", help="Add or replace the configured channel's banner.")
+    banner.add_argument("--file", type=Path, required=True, help="16:9 PNG or JPEG image.")
 
     captions = actions.add_parser("captions", help="Upload a timed SRT caption track.")
     captions.add_argument("video_id")
@@ -357,6 +361,8 @@ def main() -> int:
         validate_thumbnail_file(args.file)
         if not math.isfinite(args.processing_timeout) or args.processing_timeout <= 0:
             raise ValueError("Processing timeout must be positive.")
+    if args.action == "banner":
+        validate_banner_file(args.file)
     if args.action == "delete" and args.confirm != args.video_id:
         raise ValueError("Deletion requires --confirm to match the video ID.")
     publisher = YouTubePublisher.authorize(settings, args.niche)
@@ -407,6 +413,8 @@ def main() -> int:
     elif args.action == "thumbnail":
         publisher.wait_for_processing(args.video_id, timeout=args.processing_timeout)
         result = publisher.set_thumbnail(args.video_id, args.file)
+    elif args.action == "banner":
+        result = publisher.set_banner(args.file)
     elif args.action == "captions":
         result = publisher.upload_captions(
             args.video_id, args.file, language=args.language,

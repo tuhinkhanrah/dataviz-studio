@@ -6,6 +6,7 @@ import subprocess
 import tempfile
 import wave
 from contextlib import contextmanager
+from datetime import date
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -14,7 +15,8 @@ import pytest
 from matplotlib import image as mpl_image
 
 from config.settings import Settings
-from core.models import ScriptBlueprint, ScriptScene
+from core.models import DatasetSummary, MetricSeries, Observation, ScriptBlueprint, ScriptScene
+from services.chart_renderer import MatplotlibChartRenderer
 from services.video_assembler import FFmpegVideoAssembler
 
 
@@ -140,6 +142,236 @@ def test_assembler_renders_only_requested_outputs(
         assert output["short"].name == "final_short.mp4"
     if video_format == "short":
         assert "-t" not in commands[0]
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for chart overlay integration",
+)
+@pytest.mark.parametrize(("width", "height"), [(160, 90), (90, 160)])
+@pytest.mark.parametrize("motion", [False, True])
+def test_chart_overlay_shows_data_then_returns_to_video(tmp_path, width, height, motion):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10, video_motion=motion))
+    video = tmp_path / "source.mp4"
+    audio = tmp_path / "audio.wav"
+    chart = tmp_path / "chart.png"
+    output = tmp_path / "out.mp4"
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         f"color=blue:s={width}x{height}:r=10:d=2", "-c:v", "libx264", str(video)],
+        check=True,
+    )
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         "sine=frequency=440:duration=2", "-c:a", "pcm_s16le", str(audio)],
+        check=True,
+    )
+    image = np.zeros((height, width, 3))
+    image[:, :, 0] = 1
+    mpl_image.imsave(chart, image)
+
+    assembler._create_scene_clip(
+        video, audio, output, width=width, height=height, max_duration=2,
+        chart_overlay=chart,
+    )
+
+    def center_frame(at):
+        frame = subprocess.run(
+            [assembler.ffmpeg, "-v", "error", "-ss", str(at), "-i", str(output),
+             "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            check=True, capture_output=True,
+        ).stdout
+        pixels = np.frombuffer(frame, dtype=np.uint8).reshape(height, width, 3)
+        return pixels[height // 2, width // 2]
+
+    assert center_frame(0.3)[0] > 200
+    assert center_frame(1.6)[2] > 200
+    assert 1.9 <= assembler._media_duration(output) <= 2.1
+    streams = subprocess.run(
+        [assembler.ffprobe, "-v", "error", "-show_entries", "stream=codec_type",
+         "-of", "json", str(output)],
+        check=True, capture_output=True, text=True,
+    )
+    assert {item["codec_type"] for item in json.loads(streams.stdout)["streams"]} == {"audio", "video"}
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for chart overlay integration",
+)
+@pytest.mark.parametrize(("width", "height"), [(160, 90), (90, 160)])
+def test_timed_chart_overlays_video_only_during_selected_interval(tmp_path, width, height):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    video, audio, chart, output = (tmp_path / name for name in (
+        "source.mp4", "audio.wav", "chart.png", "out.mp4",
+    ))
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         f"color=blue:s={width}x{height}:r=10:d=2", "-c:v", "libx264", str(video)],
+        check=True,
+    )
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         "sine=frequency=440:duration=2", "-c:a", "pcm_s16le", str(audio)],
+        check=True,
+    )
+    image = np.zeros((65, 120, 3))
+    image[:, :, 0] = 1
+    mpl_image.imsave(chart, image)
+    assembler._create_scene_clip(
+        video, audio, output, width=width, height=height, max_duration=2,
+        chart_overlay=chart, chart_interval=(0.6, 1.3), chart_position="top",
+    )
+
+    def frame(at):
+        data = subprocess.run(
+            [assembler.ffmpeg, "-v", "error", "-ss", str(at), "-i", str(output),
+             "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            check=True, capture_output=True,
+        ).stdout
+        return np.frombuffer(data, dtype=np.uint8).reshape(height, width, 3)
+
+    assert frame(0.3)[height // 4, width // 2, 2] > 200
+    during = frame(0.9)
+    assert during[height // 4, width // 2, 0] > 200
+    assert during[height - 3, 3, 2] > 200
+    red = (during[:, :, 0] > 180) & (during[:, :, 2] < 70)
+    ys, xs = np.where(red)
+    assert len(ys) > 0
+    assert xs.max() - xs.min() + 1 <= width * 0.9 + 1
+    assert ys.max() - ys.min() + 1 <= height * (0.32 if height > width else 0.49) + 1
+    assert frame(1.6)[height // 4, width // 2, 2] > 200
+    pcm = subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-i", str(output), "-vn", "-ac", "1",
+         "-ar", "8000", "-f", "f32le", "-"], check=True, capture_output=True,
+    ).stdout
+    samples = np.frombuffer(pcm, dtype=np.float32)
+    for start, end in [(0.2, 0.4), (0.8, 1.0), (1.5, 1.7)]:
+        assert np.mean(np.abs(samples[int(start * 8000):int(end * 8000)])) > 0.01
+    streams = subprocess.run(
+        [assembler.ffprobe, "-v", "error", "-show_entries", "stream=codec_type",
+         "-of", "json", str(output)], check=True, capture_output=True, text=True,
+    )
+    assert {item["codec_type"] for item in json.loads(streams.stdout)["streams"]} == {"audio", "video"}
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for chart overlay integration",
+)
+@pytest.mark.parametrize(("width", "height"), [(320, 180), (180, 320)])
+def test_timed_compact_chart_preserves_video_through_background(tmp_path, width, height):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    video, audio, chart, output = (tmp_path / name for name in (
+        "source.mp4", "audio.wav", "chart.png", "out.mp4",
+    ))
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         f"color=blue:s={width}x{height}:r=10:d=2", "-c:v", "libx264", str(video)],
+        check=True,
+    )
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         "sine=frequency=440:duration=2", "-c:a", "pcm_s16le", str(audio)],
+        check=True,
+    )
+    series = MetricSeries(
+        key="rate", label="Rate", unit="%", frequency="annual", source="fixture",
+        observations=[Observation(observed_at=date(2024, 1, 1), value=3),
+                      Observation(observed_at=date(2025, 1, 1), value=4)],
+    )
+    dataset = DatasetSummary(niche="economics", title="Rates", source="fixture", series=[series], metrics=[])
+    scene = ScriptScene(title="Rates", narration="Rates rose.", metric_key="rate")
+    MatplotlibChartRenderer().render(dataset, scene, chart, compact=True)
+    assembler._create_scene_clip(
+        video, audio, output, width=width, height=height, max_duration=2,
+        chart_overlay=chart, chart_interval=(0.6, 1.3), chart_position="top",
+    )
+
+    chart_height, chart_width = mpl_image.imread(chart).shape[:2]
+    scale = min(int(width * 0.9) / chart_width,
+                int(height * (0.38 if height > width else 0.48)) / chart_height)
+    x = int((width - chart_width * scale) / 2) + 6
+    y = int(height * 0.06) + 6
+
+    def pixel(at):
+        data = subprocess.run(
+            [assembler.ffmpeg, "-v", "error", "-ss", str(at), "-i", str(output),
+             "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            check=True, capture_output=True,
+        ).stdout
+        return np.frombuffer(data, dtype=np.uint8).reshape(height, width, 3)[y, x]
+
+    assert pixel(0.3)[2] > 200
+    assert 50 < pixel(0.9)[2] < 160
+    assert pixel(1.6)[2] > 200
+
+
+@pytest.mark.parametrize("video_format", ["short", "all"])
+def test_timed_chart_adjusts_for_narration_speed(tmp_path, monkeypatch, video_format):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    timing = tmp_path / "timing.jsonl"
+    timing.write_text(json.dumps({
+        "type": "SentenceBoundary", "offset": 100_000_000,
+        "duration": 100_000_000, "text": "Data.",
+    }))
+    chart = tmp_path / "chart.png"
+    chart.write_bytes(b"chart")
+    renders = []
+    monkeypatch.setattr(assembler, "_run", lambda *args, **kwargs: None)
+    monkeypatch.setattr(assembler, "_create_scene_clip", lambda *args, **kwargs: renders.append(kwargs))
+    monkeypatch.setattr(assembler, "_media_duration", lambda path: (
+        45 if path.name == "final_short.mp4" and video_format == "all"
+        else 55 if path.name in {"final_short.mp4", "audio_001.wav"} else 60
+    ))
+    blueprint = ScriptBlueprint(
+        title="Video", hook="Hook", scenes=[ScriptScene(title="Data", narration="Data.")],
+    )
+    assembler.assemble(
+        blueprint, [tmp_path / "video.mp4"], [tmp_path / "audio.mp3"], tmp_path / "out",
+        video_format=video_format, short_image=tmp_path / "short.mp4" if video_format == "all" else None,
+        flexible_duration=video_format == "all", tts_timings=[timing], chart_overlays=[chart],
+        short_chart=chart if video_format == "all" else None,
+        chart_intervals=[(10, 20)], chart_positions=["top"],
+    )
+    speed = 60 / 55 if video_format == "short" else 60 / 45
+    assert renders[-1]["chart_interval"] == pytest.approx((10 / speed, 20 / speed))
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for chart overlay integration",
+)
+@pytest.mark.parametrize("timed", [False, True])
+def test_chart_overlay_renders_at_short_resolution(tmp_path, timed):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=3))
+    video, audio, chart, output = (tmp_path / name for name in (
+        "source.mp4", "audio.wav", "chart.png", "out.mp4",
+    ))
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         "color=blue:s=90x160:r=3:d=1", "-c:v", "libx264", str(video)],
+        check=True,
+    )
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         "sine=frequency=440:duration=1", "-c:a", "pcm_s16le", str(audio)],
+        check=True,
+    )
+    mpl_image.imsave(chart, np.ones((160, 90, 3)))
+
+    assembler._create_scene_clip(
+        video, audio, output, width=1080, height=1920, max_duration=1,
+        chart_overlay=chart,
+        **({"chart_interval": (0.1, 0.8), "chart_position": "center"} if timed else {}),
+    )
+
+    result = subprocess.run(
+        [assembler.ffprobe, "-v", "error", "-select_streams", "v:0",
+         "-show_entries", "stream=width,height", "-of", "json", str(output)],
+        check=True, capture_output=True, text=True,
+    )
+    assert json.loads(result.stdout)["streams"] == [{"width": 1080, "height": 1920}]
 
 
 @pytest.mark.parametrize(

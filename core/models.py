@@ -6,6 +6,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 Frequency = Literal["weekly", "monthly", "quarterly", "annual", "irregular"]
 VideoFormat = Literal["all", "long", "short"]
+ChartMode = Literal["chart-only", "split", "ai-generated", "timed-overlay"]
 ChartStyle = Literal["line", "bar_comparison", "dual_axis", "stat_card"]
 
 
@@ -117,6 +118,13 @@ class ScriptBlueprint(BaseModel):
             range(len(self.scenes)),
             key=lambda index: self.scenes[index].impact_score,
         )
+
+
+class ChartCue(BaseModel):
+    scene_index: int = Field(ge=0, strict=True)
+    start_sentence: int = Field(ge=0, strict=True)
+    end_sentence: int = Field(ge=0, strict=True)
+    position: Literal["top", "center", "bottom"]
 
 
 class StoryContext(BaseModel):

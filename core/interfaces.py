@@ -2,6 +2,7 @@ from abc import ABC, abstractmethod
 from pathlib import Path
 
 from core.models import (
+    ChartCue,
     DatasetSummary,
     ScriptBlueprint,
     ScriptScene,
@@ -39,6 +40,12 @@ class Niche(ABC):
 
 
 class ScriptWriter(ABC):
+    def select_chart_cues(
+        self, dataset: DatasetSummary, blueprint: ScriptBlueprint,
+        sentences: list[list[str]],
+    ) -> list[ChartCue]:
+        raise NotImplementedError("This script writer does not support timed chart cues.")
+
     @abstractmethod
     def generate(
         self, dataset: DatasetSummary, persona: str, video_format: VideoFormat = "all"
@@ -76,6 +83,7 @@ class ChartRenderer(ABC):
         destination: Path,
         *,
         vertical: bool = False,
+        compact: bool = False,
     ) -> Path:
         """Render a visual for one scene."""
 
@@ -93,6 +101,10 @@ class VideoAssembler(ABC):
         *,
         flexible_duration: bool = False,
         tts_timings: list[Path] | None = None,
+        chart_overlays: list[Path | None] | None = None,
+        short_chart: Path | None = None,
+        chart_intervals: list[tuple[float, float] | None] | None = None,
+        chart_positions: list[str | None] | None = None,
     ) -> dict[str, Path]:
         """Assemble scene media into a long-form video and vertical Short."""
 

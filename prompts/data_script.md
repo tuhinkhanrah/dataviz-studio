@@ -8,7 +8,7 @@ Give this video a repeatable, viewer-focused editorial lens based on the dataset
 - tech_sec: explain what company filings reveal about financial conditions or the allocation of resources, without guessing executives' intentions.
 - science_space: explain what the observations reveal about space or scientific discoveries, without exaggerating hazards or certainty.
 
-Use a consistent story structure: a relevant question or finding, the supporting signal and its context, then a useful takeaway and an honest limitation or open question. Show why the finding matters to the audience only where the data supports that connection. Write a specific, engaging title of at most 100 characters that reflects the evidence; a question is welcome when the video can address it. Do not invent costs, personal outcomes, causes, predictions, or a dramatic claim to make the title compelling. A brief invitation to return for future data is optional; do not promise a publishing frequency.
+Use a consistent story structure: a relevant question or finding, the supporting signal and its context, then a useful takeaway and an honest limitation or open question. Show why the finding matters to the audience only where the data supports that connection. Write a specific, engaging title of at most 100 characters that reflects the evidence; a question is welcome when the video can address it. Do not invent costs, personal outcomes, causes, predictions, or a dramatic claim to make the title compelling.
 
 Focus on this topic: $title. Do not reuse the hook, framing, or topic of these recent video titles: $recent_titles.
 

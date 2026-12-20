@@ -930,6 +930,11 @@ def test_continuous_video_chains_extensions_limits_requests_and_resumes(tmp_path
     assert [call[2] for call in generator.calls] == [
         None, "interaction-1", "interaction-2", None, "interaction-4",
     ]
+    assert generator.calls[0][0] == "A scene"
+    assert generator.calls[1][0] == (
+        "Extend the previous video smoothly from its final frame. "
+        "Preserve the subject, environment, lighting, and camera style. Continue this scene: A scene"
+    )
     assert generator.calls[3][3].name == "scene_001_001_03.jpg"
     assert renderer.render(["A scene"], [audio], tmp_path, "long", 0, 5) == (result, None)
     assert len(generator.calls) == 5
@@ -973,6 +978,10 @@ def test_gemini_continuation_passes_previous_interaction(tmp_path):
     assert calls[1]["input"][0] == {
         "type": "image", "data": base64.b64encode(b"fixture image").decode(), "mime_type": "image/jpeg",
     }
+    assert calls[1]["input"][1]["text"] == (
+        "Use the reference image as a visual anchor for style and setting, "
+        "adapting it naturally to this new scene: New scene"
+    )
 
 
 def test_continuous_video_does_not_retry_an_ambiguous_request(tmp_path):

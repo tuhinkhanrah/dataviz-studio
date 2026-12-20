@@ -62,6 +62,10 @@ def build_parser() -> argparse.ArgumentParser:
         help="Use generated video instead of charts for a data niche (requires --allow-paid-video).",
     )
     parser.add_argument(
+        "--chart-mode", choices=("chart-only", "split", "ai-generated", "timed-overlay"),
+        help="Select an economics or tech_sec chart mode; all except chart-only require --ai-video.",
+    )
+    parser.add_argument(
         "--native-audio", action="store_true",
         help="Use generated clip audio instead of Edge TTS (requires AI video).",
     )
@@ -108,6 +112,14 @@ def main() -> int:
         niche = NicheFactory.create(niche_name, settings)
     if args.continuous_video and args.native_audio:
         raise ValueError("--continuous-video currently requires TTS, not --native-audio.")
+    if args.chart_mode and (isinstance(niche, StoryNiche) or niche_name not in {"economics", "tech_sec"}):
+        raise ValueError("--chart-mode is supported only for economics and tech_sec.")
+    if args.chart_mode == "chart-only" and args.ai_video:
+        raise ValueError("--chart-mode chart-only cannot be combined with --ai-video.")
+    if args.chart_mode in ("split", "ai-generated", "timed-overlay") and (
+        not args.ai_video or args.native_audio or args.continuous_video
+    ):
+        raise ValueError("This --chart-mode requires --ai-video and TTS, without --continuous-video.")
     if isinstance(niche, StoryNiche):
         if not args.allow_paid_video:
             raise ValueError("Storytelling video generation is billable; pass --allow-paid-video to proceed.")
@@ -137,6 +149,7 @@ def main() -> int:
             video_format=args.format, resume_dir=args.resume, ai_video=args.ai_video,
             max_video_clips=args.max_video_clips, native_audio=args.native_audio,
             **({"continuous_video": True} if args.continuous_video else {}),
+            **({"chart_mode": args.chart_mode} if args.chart_mode else {}),
         )
     for name, path in outputs.items():
         logging.info("Created %s: %s", name, path)

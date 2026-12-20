@@ -6,7 +6,11 @@ from unittest.mock import MagicMock
 
 import pytest
 
+from google.auth.credentials import AnonymousCredentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
 from googleapiclient.http import MediaUploadProgress
+from PIL import Image
 
 from config.settings import Settings
 from services.youtube_publisher import (
@@ -15,6 +19,7 @@ from services.youtube_publisher import (
     YouTubePublisher,
     next_eastern_morning,
     parse_publish_time,
+    validate_banner_file,
 )
 
 
@@ -263,6 +268,72 @@ def test_confirmed_delete_and_thumbnail_require_finished_processing(api: MagicMo
     api.thumbnails.return_value.set.assert_called_once()
     publisher.delete_video("video-one", confirm="video-one")
     api.videos.return_value.delete.assert_called_once_with(id="video-one")
+
+
+@pytest.mark.parametrize(("extension", "mime"), [("jpg", "image/jpeg"), ("png", "image/png")])
+def test_banner_upload_verifies_channel_and_uses_banner_endpoint(api, tmp_path, extension, mime):
+    banner = tmp_path / f"banner.{extension}"
+    Image.new("RGB", (2048, 1152), "blue").save(banner)
+    api.channelBanners.return_value.insert.return_value.execute.return_value = {"url": "https://example.test/banner"}
+    result = YouTubePublisher(api, "channel-one").set_banner(banner)
+
+    assert result["url"] == "https://example.test/banner"
+    arguments = api.channelBanners.return_value.insert.call_args.kwargs
+    assert arguments["channelId"] == "channel-one"
+    assert arguments["media_body"].mimetype() == mime
+    assert arguments["media_body"].stream().closed
+    api.channels.return_value.update.assert_not_called()
+
+
+def test_banner_rejects_wrong_channel_and_unconfirmed_response(api, tmp_path):
+    banner = tmp_path / "banner.png"
+    Image.new("RGB", (2048, 1152)).save(banner)
+    api.channels.return_value.list.return_value.execute.return_value["items"][0]["id"] = "other"
+    with pytest.raises(ValueError, match="does not match"):
+        YouTubePublisher(api, "channel-one").set_banner(banner)
+    api.channelBanners.return_value.insert.assert_not_called()
+
+    api.channels.return_value.list.return_value.execute.return_value["items"][0]["id"] = "channel-one"
+    api.channelBanners.return_value.insert.return_value.execute.return_value = {"url": ""}
+    with pytest.raises(RuntimeError, match="check Studio"):
+        YouTubePublisher(api, "channel-one").set_banner(banner)
+
+
+def test_banner_request_matches_installed_youtube_api_schema(tmp_path):
+    banner = tmp_path / "banner.jpg"
+    Image.new("RGB", (2048, 1152)).save(banner)
+    service = build("youtube", "v3", credentials=AnonymousCredentials(),
+                    cache_discovery=False, static_discovery=True)
+    media = MediaFileUpload(str(banner), mimetype="image/jpeg")
+    try:
+        request = service.channelBanners().insert(channelId="channel-one", media_body=media)
+        assert request.method == "POST"
+        assert "/upload/youtube/v3/channelBanners/insert" in request.uri
+        assert "channelId=channel-one" in request.uri
+    finally:
+        media.stream().close()
+
+
+def test_banner_validates_format_size_and_dimensions(tmp_path):
+    with pytest.raises(ValueError, match="existing PNG or JPEG"):
+        validate_banner_file(tmp_path / "missing.png")
+    banner = tmp_path / "banner.png"
+    banner.write_bytes(b"not an image")
+    with pytest.raises(ValueError, match="valid, readable"):
+        validate_banner_file(banner)
+    Image.new("RGB", (2048, 1152)).save(banner, format="JPEG")
+    with pytest.raises(ValueError, match="contents must match"):
+        validate_banner_file(banner)
+    Image.new("RGB", (1600, 900)).save(banner)
+    with pytest.raises(ValueError, match="2048x1152"):
+        validate_banner_file(banner)
+    Image.new("RGB", (2048, 1200)).save(banner)
+    with pytest.raises(ValueError, match="16:9"):
+        validate_banner_file(banner)
+    with banner.open("wb") as file:
+        file.truncate(6 * 1024 * 1024 + 1)
+    with pytest.raises(ValueError, match="6 MiB"):
+        validate_banner_file(banner)
 
 
 def test_caption_upload_defaults_to_draft_and_checks_owner(api: MagicMock, tmp_path: Path) -> None:

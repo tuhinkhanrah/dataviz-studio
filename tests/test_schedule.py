@@ -85,6 +85,10 @@ def test_example_covers_all_niches_with_disabled_shorts() -> None:
     assert all(not item.enabled and item.format == "short" for item in config.jobs)
     assert all(not item.allow_paid_video for item in config.jobs)
     assert all(item.thumbnail for item in config.jobs)
+    assert all(
+        item.chart_mode == "chart-only"
+        for item in config.jobs if item.niche in {"economics", "tech_sec"}
+    )
     for item in config.jobs:
         assert len(item.tags) >= 4
         schedule.VideoMetadata(title="Example", category_id="27", tags=item.tags)
@@ -142,6 +146,28 @@ def test_data_ai_video_requires_opt_in() -> None:
     assert job(ai_video=True, allow_paid_video=True, max_video_clips=5).ai_video
 
 
+def test_chart_modes_validate_and_preserve_equivalent_hashes() -> None:
+    assert schedule._config_hash(job(chart_mode="chart-only")) == schedule._config_hash(job())
+    paid = {"ai_video": True, "allow_paid_video": True}
+    split = job(**paid, chart_mode="split")
+    legacy = split.model_dump(mode="json", exclude={"chart_mode", "thumbnail", "max_video_clips", "space_stories"})
+    legacy["hybrid_charts"] = True
+    legacy_json = json.dumps(legacy, sort_keys=True, separators=(",", ":"))
+    assert schedule._config_hash(split) == hashlib.sha256(legacy_json.encode()).hexdigest()
+    assert schedule._config_hash(job(**paid, chart_mode="ai-generated")) != schedule._config_hash(
+        job(**paid, chart_mode="timed-overlay")
+    )
+    with pytest.raises(ValidationError, match="chart-only"):
+        job(**paid, chart_mode="chart-only")
+    with pytest.raises(ValidationError, match="ai_video"):
+        job(chart_mode="timed-overlay")
+    with pytest.raises(ValidationError, match="only for"):
+        job(niche="science_space", **paid, chart_mode="ai-generated")
+    for value in (True, False):
+        with pytest.raises(ValidationError, match="hybrid_charts"):
+            job(**paid, hybrid_charts=value)
+
+
 def test_space_stories_require_explicit_paid_opt_in_and_safe_options() -> None:
     options = {"niche": "science_space", "space_stories": True, "motion": False}
     with pytest.raises(ValidationError, match="allow_paid_video"):
@@ -159,7 +185,7 @@ def test_space_stories_require_explicit_paid_opt_in_and_safe_options() -> None:
 @pytest.mark.parametrize("thumbnail", [False, True])
 def test_new_defaults_preserve_existing_slot_hash(thumbnail: bool) -> None:
     selected = job(thumbnail=thumbnail)
-    excluded = {"ai_video", "allow_paid_video", "max_video_clips", "space_stories"}
+    excluded = {"ai_video", "chart_mode", "allow_paid_video", "max_video_clips", "space_stories"}
     if not thumbnail:
         excluded.add("thumbnail")
     old_values = selected.model_dump(
@@ -171,7 +197,9 @@ def test_new_defaults_preserve_existing_slot_hash(thumbnail: bool) -> None:
 
 def test_story_slot_hash_preserved_without_data_ai_video_field() -> None:
     selected = job(niche="world_history", motion=False, allow_paid_video=True)
-    old_values = selected.model_dump(mode="json", exclude={"ai_video", "thumbnail", "max_video_clips", "space_stories"})
+    old_values = selected.model_dump(
+        mode="json", exclude={"ai_video", "chart_mode", "thumbnail", "max_video_clips", "space_stories"},
+    )
     old_json = json.dumps(old_values, sort_keys=True, separators=(",", ":"))
     assert schedule._config_hash(selected) == hashlib.sha256(old_json.encode()).hexdigest()
     assert schedule._config_hash(job(ai_video=True, allow_paid_video=True)) != schedule._config_hash(job())
@@ -486,6 +514,15 @@ def test_schedules_data_ai_video(scheduler_setup, monkeypatch, niche, video_form
     assert metadata.category_id == ("27" if niche == "economics" else "28")
     publisher.set_thumbnail.assert_not_called()
     publisher.update_video.assert_called_once_with("video-one", publish_at=slot)
+
+
+@pytest.mark.parametrize("mode", ["split", "ai-generated", "timed-overlay"])
+def test_schedules_selected_paid_chart_mode(scheduler_setup, monkeypatch, mode) -> None:
+    settings, publisher, pipeline, _, slot = scheduler_setup
+    monkeypatch.setattr(Settings, "require_gemini_video_api_key", lambda self: "test-key")
+    schedule.run_slot(job(ai_video=True, chart_mode=mode, allow_paid_video=True), slot, settings)
+    pipeline.run.assert_called_once_with("short", ai_video=True, max_video_clips=6, chart_mode=mode)
+    assert publisher.create_video.call_args.args[1].synthetic_media is True
 
 
 def test_data_ai_video_missing_credentials_does_not_start(scheduler_setup, monkeypatch) -> None:

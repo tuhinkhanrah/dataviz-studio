@@ -398,6 +398,22 @@ def test_prompt_templates_validate_placeholders_without_expanding_data(
         PromptFactory._render("sample", topic="A")
 
 
+def test_video_prompt_directions_are_editable_templates(tmp_path, monkeypatch):
+    import services.prompt_factory as module
+
+    monkeypatch.setattr(module, "PROMPTS_DIR", tmp_path)
+    (tmp_path / "data_chart_overlay_visual.md").write_text("Keep $position clear.", encoding="utf-8")
+    (tmp_path / "video_continuation.md").write_text("Extend:", encoding="utf-8")
+    (tmp_path / "video_reference.md").write_text("Anchor:", encoding="utf-8")
+    scene = "Scene costs $5.  "
+    assert PromptFactory.add_chart_overlay_direction(scene, "bottom") == scene + " Keep bottom clear."
+    assert PromptFactory.build_video_continuation_prompt(scene) == "Extend: " + scene
+    assert PromptFactory.build_video_reference_prompt(scene) == "Anchor: " + scene
+    (tmp_path / "data_chart_overlay_visual.md").write_text("No position.", encoding="utf-8")
+    with pytest.raises(ValueError, match="placeholders"):
+        PromptFactory.add_chart_overlay_direction(scene, "top")
+
+
 def test_city_research_prioritizes_history_section():
     from types import SimpleNamespace
     from config.settings import Settings

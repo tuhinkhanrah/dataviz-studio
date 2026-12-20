@@ -33,6 +33,11 @@ Original AI-generated icon concepts for these niches are in
 [`branding/channel-logos/`](branding/channel-logos/). Review each at avatar size
 and check for conflicting branding before uploading it in YouTube Studio.
 Channel names and handles other than the two chosen above remain suggestions.
+Matching AI-generated banner concepts are in
+[`branding/channel-banners/`](branding/channel-banners/). The 2560×1440 JPEGs
+were upscaled from smaller images; preview their crops on different devices and
+review the artwork before uploading. Unnamed banners can be customized after
+the channel names are chosen.
 
 ## Requirements
 
@@ -59,6 +64,16 @@ it, install `uv` and run
 `uv pip compile --universal --python-version 3.11 --generate-hashes requirements.in -o requirements.txt`,
 then run the tests. CI tests Python 3.11 and 3.14 with FFmpeg; it does not
 perform paid generation or verify live integrations.
+
+The CI image-publishing job is disabled for the repository move. To enable it,
+remove `false &&` from the `publish-image` job's condition in
+`.github/workflows/ci.yml`. After both test jobs pass, a default-branch push or
+manual CI run will build the Docker image and publish `latest` and
+`sha-<full-commit-sha>` tags to `ghcr.io/<owner>/<repository>` (lowercase).
+Pull requests do not publish images. Publishing uses `GITHUB_TOKEN` with
+package-write permission; check repository and package settings if it fails.
+New packages may be private: review package visibility and authenticate with
+GHCR when pulling a private image.
 
 Replace the placeholders in `.env` with your own values:
 
@@ -273,6 +288,14 @@ audience-focused lens for economics, tech filings, and science. Titles and
 viewer relevance must remain grounded in the supplied data; prompts cannot
 guarantee accuracy, subscriber conversion, or future audience growth.
 
+For new Gemini-generated scripts, the application appends a short, niche-relevant
+subscription invitation to the final scene before saving and synthesizing it.
+For `--format all`, it also appends one to the highlighted scene used by the
+standalone Short, so that invitation can be heard within the long video. Data
+Short rewrites retain the application-added invitation. Existing script length
+and audio duration limits still apply. Resumed runs retain their saved scripts
+and are not modified; review the final narration before publication.
+
 These are local-render records, not YouTube upload history: videos uploaded
 manually, videos made before tracking, and completed renders interrupted before
 the history write are not tracked. Prompt guidance cannot guarantee unique
@@ -316,7 +339,7 @@ depend on the voice and speaking pace.
 ### Optional AI video for data niches
 
 The three data niches can use the same provider-neutral video generator as the
-storytelling channels. This is opt-in and **replaces the charts** with
+storytelling channels. By default this is opt-in and **replaces the charts** with
 illustrative AI clips; the numerical source data and narration are unchanged.
 Generated footage is not evidence and may contain misleading details or text
 despite the prompt, so review it before publishing. Without `--ai-video`, the
@@ -333,6 +356,57 @@ python main.py economics --format short --ai-video --allow-paid-video --max-vide
 python main.py tech_sec --format short --ai-video --allow-paid-video --max-video-clips 6
 python main.py science_space --format short --ai-video --allow-paid-video --max-video-clips 6
 ```
+
+Economics and `tech_sec` support four selectable chart modes:
+
+```bash
+python main.py economics --format short --chart-mode chart-only
+python main.py economics --format short --ai-video --chart-mode split --allow-paid-video --max-video-clips 6
+python main.py economics --format short --ai-video --chart-mode ai-generated --allow-paid-video --max-video-clips 6
+python main.py economics --format short --ai-video --chart-mode timed-overlay --allow-paid-video --max-video-clips 6
+```
+
+Replace `economics` with `tech_sec` as needed. `chart-only` is the existing
+default without `--ai-video`. Without `--chart-mode`, `--ai-video` still
+generates footage without charts.
+
+- `split` renders a data-backed full-screen chart for the first 60% of each
+  selected data scene, then shows footage for the remaining 40%.
+- `ai-generated` sends selected dated observations, units, labels, and source
+  to the video model and asks it to draw a chart within the footage. For long
+  series, at most 80 evenly sampled observations per series are sent. The model
+  can distort values, labels, or trends; **do not treat its chart as evidence**.
+- `timed-overlay` uses Edge TTS sentence timestamps and a text-model-selected
+  sentence range and top/center/bottom position to overlay a compact data-backed
+  chart with a translucent dark background on the footage. Chart lines and labels
+  remain opaque for readability. It shows a trend for multiple observations, a
+  value for one, and separate panels for series comparisons. When the narration explicitly
+  quotes a matching full-series average, the chart labels that average and its
+  date range. Matching narrated quarterly and annual changes or anomaly
+  percentiles may also appear as sourced callouts. Timing is sentence-level,
+  not word-level; chart selection, timing, position and mobile readability still
+  need human review. The visual model is asked to leave room, but may not do so.
+
+The three AI modes affect only scenes selecting a metric or comparison; other
+scenes use footage throughout. They fail before paid video requests if no metric
+is selected. With `--format all`, the highlight gets a chart only if its scene
+selects one. AI modes require TTS and FFmpeg and cannot use `--native-audio` or
+`--continuous-video`. Timed overlays save sentence selections in
+`chart_cues.json`, tied to the saved script, narration audio and TTS timings;
+changes to these inputs are rejected on resume. Text-model and TTS services are also used before video
+generation and text requests may incur charges.
+
+For scheduled economics or SEC jobs, set `chart_mode` to one of these values.
+The three AI modes additionally require `ai_video: true` and
+`allow_paid_video: true`. Scheduled jobs publish without a manual review step: test and
+review manually before enabling them. Resume with the same mode, niche, format
+and AI-video settings; saved clips and timing selections are reused.
+The example schedule selects `chart-only`; for video only, remove `chart_mode`
+or set it to `null` and enable paid AI video.
+
+If upgrading an older configuration, remove `hybrid_charts: false`; replace
+`hybrid_charts: true` with `chart_mode: split`. The old `--hybrid-charts` CLI
+flag is no longer accepted; use `--chart-mode split` when resuming older runs.
 
 Video requests are billable, subject to model availability, and require
 `--allow-paid-video`. The clip limit is not a monetary budget. The default
@@ -584,6 +658,9 @@ placeholders, which must be preserved; write `$$` for a literal dollar sign.
 Logic, API protocols, validation, and credentials remain outside these files.
 Changing scene or word-count instructions alone does not change the Python
 validation limits.
+Timed-overlay placement, continuous-video extensions, and reference-image
+directions are also templates. Keep those templates unchanged while resuming a
+partially generated continuous video, or later clips may use different guidance.
 
 ### Indian-subcontinent topics
 
@@ -790,6 +867,9 @@ For example, replace `RUN_DIRECTORY` with a completed run directory:
 # Review existing uploads and authorize the economics channel on first use
 python youtube.py --niche economics list
 
+# Add or replace the economics channel banner
+python youtube.py --niche economics banner --file branding/channel-banners/economics.jpg
+
 # Upload privately, using the run's title, hook, and source URLs
 python youtube.py --niche economics upload \
   --file output/economics/RUN_DIRECTORY/final_longform.mp4 \
@@ -805,6 +885,11 @@ python youtube.py --niche economics delete VIDEO_ID --confirm VIDEO_ID
 python youtube.py --niche economics thumbnail VIDEO_ID --file path/to/thumbnail.png
 python youtube.py --niche economics captions VIDEO_ID --file output/economics/RUN_DIRECTORY/subtitles.srt
 ```
+
+The `banner` command immediately replaces the configured channel's current
+banner. It accepts a 16:9 JPEG or PNG of at least 2048×1152 pixels and no more
+than 6 MiB; 2560×1440 is recommended. Review the image and channel before
+running it, and check the result in YouTube Studio.
 
 Uploads default to **private**. Set `--privacy public` or `--privacy unlisted`
 only when intended. To schedule a private upload for automatic public release,
@@ -902,6 +987,10 @@ risks are unacceptable.
    - `ai_video`: set to `true` for a data job to replace charts with generated
      clips; it defaults to `false`. Storytelling jobs always use AI video and
      must leave this setting `false`.
+   - `chart_mode`: optional for economics and `tech_sec`: `chart-only`, `split`,
+     `ai-generated`, or `timed-overlay`. The last three require `ai_video: true`
+     and paid consent. Model
+     charts and timed overlays require human review before publication.
    - `space_stories`: optional `science_space` storytelling mode, default
      `false`. For a scheduled story Short, set this to `true`, `motion: false`,
      `ai_video: false`, and `allow_paid_video: true`. It selects from the full

@@ -49,9 +49,43 @@ class FFmpegVideoAssembler(VideoAssembler):
         *,
         flexible_duration: bool = False,
         tts_timings: list[Path] | None = None,
+        chart_overlays: list[Path | None] | None = None,
+        short_chart: Path | None = None,
+        chart_intervals: list[tuple[float, float] | None] | None = None,
+        chart_positions: list[str | None] | None = None,
     ) -> dict[str, Path]:
         if not (len(blueprint.scenes) == len(images) == len(audio_files)):
             raise ValueError("Each script scene must have one image and one audio file.")
+        if chart_overlays is not None and len(chart_overlays) != len(images):
+            raise ValueError("Chart overlays must match the number of scenes.")
+        if short_chart is not None and video_format != "all":
+            raise ValueError("A separate Short chart requires format 'all'.")
+        if chart_intervals is not None:
+            if chart_overlays is None or len(chart_intervals) != len(images):
+                raise ValueError("Timed chart intervals must match the chart overlays.")
+            if chart_positions is None or len(chart_positions) != len(images):
+                raise ValueError("Timed chart positions must match the chart overlays.")
+            for chart, interval, position in zip(chart_overlays, chart_intervals, chart_positions):
+                if (chart is None) != (interval is None):
+                    raise ValueError("Each timed chart requires exactly one timing interval.")
+                if (chart is None and position is not None) or (
+                    chart is not None and position not in ("top", "center", "bottom")
+                ):
+                    raise ValueError("Each timed chart requires a valid position.")
+                if interval is not None and (
+                    len(interval) != 2 or not all(math.isfinite(value) for value in interval)
+                    or interval[0] < 0 or interval[1] <= interval[0]
+                ):
+                    raise ValueError("Timed chart intervals must have valid start and end times.")
+            if video_format == "all" and (
+                (short_chart is None) != (chart_intervals[blueprint.short_scene_index] is None)
+            ):
+                raise ValueError("The Short chart must match the highlighted scene's timing.")
+        elif chart_positions is not None:
+            raise ValueError("Chart positions require timed chart intervals.")
+        for chart in [*(chart_overlays or []), short_chart]:
+            if chart is not None and not chart.is_file():
+                raise FileNotFoundError(f"Chart overlay does not exist: {chart}")
         if tts_timings is not None:
             if len(tts_timings) != len(audio_files):
                 raise ValueError("Each narration file requires timing metadata.")
@@ -102,6 +136,11 @@ class FFmpegVideoAssembler(VideoAssembler):
                 self._create_scene_clip(
                     image, audio, clip, width=width, height=height,
                     max_duration=duration + 1 / self.fps,
+                    **({"chart_overlay": chart_overlays[index]} if chart_overlays else {}),
+                    **({"chart_interval": tuple(
+                        point / (narration_speed or 1.0) for point in chart_intervals[index]
+                    )} if chart_intervals and chart_intervals[index] is not None else {}),
+                    **({"chart_position": chart_positions[index]} if chart_positions else {}),
                 )
                 clips.append(clip)
                 clip_durations.append(self._media_duration(clip))
@@ -175,6 +214,11 @@ class FFmpegVideoAssembler(VideoAssembler):
                 height=1920,
                 max_duration=45.0,
                 audio_speed=speed,
+                **({"chart_overlay": short_chart} if short_chart is not None else {}),
+                **({"chart_interval": tuple(
+                    point / speed for point in chart_intervals[short_index]
+                )} if chart_intervals and chart_intervals[short_index] is not None else {}),
+                **({"chart_position": chart_positions[short_index]} if chart_positions else {}),
             )
             short_duration = self._media_duration(short_video)
             if not 44.9 <= short_duration <= 45.1:
@@ -421,6 +465,9 @@ class FFmpegVideoAssembler(VideoAssembler):
         height: int,
         max_duration: float | None = None,
         audio_speed: float | None = None,
+        chart_overlay: Path | None = None,
+        chart_interval: tuple[float, float] | None = None,
+        chart_position: str | None = None,
     ) -> None:
         scale_filter = (
             f"scale={width}:{height}:force_original_aspect_ratio="
@@ -456,17 +503,43 @@ class FFmpegVideoAssembler(VideoAssembler):
             str(image),
             "-i",
             str(audio),
-            "-map",
-            "0:v:0",
-            "-map",
-            "1:a:0",
-            "-vf",
-            scale_filter,
-            "-c:v",
-            "libx264",
-            "-preset",
-            "veryfast",
         ])
+        if chart_overlay is not None:
+            if max_duration is None or not math.isfinite(max_duration) or max_duration <= 0:
+                raise ValueError("Chart overlays require a positive scene duration.")
+            command.extend(["-loop", "1", "-framerate", str(self.fps), "-i", str(chart_overlay)])
+            if chart_interval is None:
+                if chart_position is not None:
+                    raise ValueError("Chart position requires a timing interval.")
+                chart_filter = (
+                    f"scale={width}:{height}:force_original_aspect_ratio=decrease,"
+                    f"pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,setsar=1"
+                )
+                placement = f"0:0:enable='lt(t,{max_duration * 0.6:.6f})'"
+            else:
+                start, end = chart_interval
+                if not (math.isfinite(start) and math.isfinite(end) and 0 <= start < end <= max_duration + 0.5):
+                    raise ValueError("Chart timing must fit within the scene.")
+                if chart_position not in ("top", "center", "bottom"):
+                    raise ValueError("Timed charts require a valid position.")
+                max_height = 0.38 if height > width else 0.48
+                chart_filter = (
+                    f"scale={int(width * 0.9)}:{int(height * max_height)}:"
+                    "force_original_aspect_ratio=decrease:force_divisible_by=2,setsar=1"
+                )
+                y = {"top": "H*0.06", "center": "(H-h)/2", "bottom": "H-h-H*0.16"}[chart_position]
+                placement = f"(W-w)/2:{y}:enable='between(t,{start:.6f},{end:.6f})'"
+            filters = (
+                f"[0:v]{scale_filter}[background];[2:v]{chart_filter}[chart];"
+                f"[background][chart]overlay={placement}"
+                ",format=yuv420p[video]"
+            )
+            command.extend(["-filter_complex", filters, "-map", "[video]"])
+        else:
+            if chart_interval is not None or chart_position is not None:
+                raise ValueError("A chart timing interval requires a chart.")
+            command.extend(["-map", "0:v:0", "-vf", scale_filter])
+        command.extend(["-map", "1:a:0", "-c:v", "libx264", "-preset", "veryfast"])
         if image.suffix.lower() != ".mp4":
             command.extend(["-tune", "stillimage"])
         command.extend([

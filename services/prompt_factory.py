@@ -65,7 +65,10 @@ class PromptFactory:
         return PromptFactory._render(
             "data_script", persona=persona, title=dataset.title,
             recent_titles=json.dumps(dataset.recent_titles, ensure_ascii=True),
-            format_instructions=PromptFactory._format_instructions("data", video_format),
+            format_instructions=(
+                PromptFactory._format_instructions("data", video_format) + " "
+                + PromptFactory._render("subscription", niche=dataset.niche)
+            ),
             dataset=json.dumps(compact_dataset, indent=2, ensure_ascii=True),
         )
 
@@ -88,6 +91,7 @@ class PromptFactory:
                 instructions += " " + PromptFactory._render("story_highlight")
         else:
             instructions = PromptFactory._format_instructions("story", video_format)
+        instructions += " " + PromptFactory._render("subscription", niche=story.niche)
         metadata = {"region": story.region, "culture": story.culture}
         if story.decade is not None:
             metadata["decade"] = str(story.decade)
@@ -111,8 +115,82 @@ class PromptFactory:
         )
 
     @staticmethod
+    def add_chart_overlay_direction(prompt: str, position: str) -> str:
+        return prompt + " " + PromptFactory._render("data_chart_overlay_visual", position=position)
+
+    @staticmethod
+    def chart_series_keys(dataset: DatasetSummary, scene: ScriptScene) -> list[str]:
+        if scene.metric_key is None and scene.chart_view != "comparison":
+            return []
+        if scene.chart_view == "comparison":
+            return scene.comparison_metrics or [item.key for item in dataset.series[:4]]
+        if scene.metric_key is None:
+            raise ValueError("A series chart requires a selected metric.")
+        keys = [scene.metric_key]
+        if dataset.chart_style in ("bar_comparison", "dual_axis"):
+            primary = next(item for item in dataset.series if item.key == scene.metric_key)
+            other = next((
+                item for item in dataset.series
+                if item.key != primary.key
+                and (dataset.chart_style == "dual_axis" or item.unit == primary.unit)
+            ), None)
+            if other is not None and any(
+                (scene.visual_start is None or obs.observed_at >= scene.visual_start)
+                and (scene.visual_end is None or obs.observed_at <= scene.visual_end)
+                for obs in other.observations
+            ):
+                keys = [*keys, other.key]
+        return keys
+
+    @staticmethod
+    def build_data_chart_visual_prompt(dataset: DatasetSummary, scene: ScriptScene) -> str:
+        keys = PromptFactory.chart_series_keys(dataset, scene)
+        if not keys:
+            return PromptFactory.build_data_visual_prompt(dataset, scene)
+        selected = []
+        for series in dataset.series:
+            if series.key not in keys:
+                continue
+            observations = [
+                item for item in sorted(series.observations, key=lambda item: item.observed_at)
+                if (scene.visual_start is None or item.observed_at >= scene.visual_start)
+                and (scene.visual_end is None or item.observed_at <= scene.visual_end)
+            ]
+            if len(observations) > 80:
+                observations = [observations[i * (len(observations) - 1) // 79] for i in range(80)]
+            selected.append({
+                "label": series.label, "unit": series.unit, "source": series.source,
+                "observations": [item.model_dump(mode="json") for item in observations],
+            })
+        return PromptFactory._render(
+            "data_chart_visual", topic=dataset.title, scene=scene.title,
+            visual_context=scene.visual_notes or scene.title,
+            chart_style="comparison panels" if scene.chart_view == "comparison" else dataset.chart_style,
+            chart_data=json.dumps(selected, ensure_ascii=True),
+        )
+
+    @staticmethod
+    def build_chart_cue_prompt(dataset: DatasetSummary, scenes: list[dict[str, object]]) -> str:
+        return PromptFactory._render(
+            "data_chart_cues", dataset_title=dataset.title,
+            series=json.dumps([
+                {"key": item.key, "label": item.label, "unit": item.unit}
+                for item in dataset.series
+            ], ensure_ascii=True),
+            scenes=json.dumps(scenes, ensure_ascii=True),
+        )
+
+    @staticmethod
     def build_native_video_prompt(visual: str, narration: str) -> str:
         return PromptFactory._render("native_video", visual=visual, narration=narration)
+
+    @staticmethod
+    def build_video_continuation_prompt(prompt: str) -> str:
+        return PromptFactory._render("video_continuation") + " " + prompt
+
+    @staticmethod
+    def build_video_reference_prompt(prompt: str) -> str:
+        return PromptFactory._render("video_reference") + " " + prompt
 
     @staticmethod
     def build_story_visual_prompt(story: StoryContext, scene: ScriptScene) -> str:

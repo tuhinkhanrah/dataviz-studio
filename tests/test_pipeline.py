@@ -84,6 +84,7 @@ class FixtureAudioEngine:
 class FixtureChartRenderer:
     def __init__(self) -> None:
         self.vertical_flags: list[bool] = []
+        self.compact_flags: list[bool] = []
 
     def render(
         self,
@@ -92,8 +93,10 @@ class FixtureChartRenderer:
         destination: Path,
         *,
         vertical: bool = False,
+        compact: bool = False,
     ) -> Path:
         self.vertical_flags.append(vertical)
+        self.compact_flags.append(compact)
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_bytes(b"fixture chart")
         return destination
@@ -484,6 +487,306 @@ def test_data_pipeline_uses_generic_video_provider_for_requested_formats(
     assert metadata["video_provider"] == "gemini"
 
 
+@pytest.mark.parametrize("video_format", ["short", "long", "all"])
+@pytest.mark.parametrize("legacy_metadata", [False, True])
+def test_split_video_renders_relevant_charts_and_resumes_without_new_clips(tmp_path, video_format, legacy_metadata):
+    class EconomicsFixture(FixtureNiche):
+        name = "economics"
+
+    class Writer:
+        def generate(self, dataset, persona, video_format):
+            return ScriptBlueprint(
+                title="Video", hook="Hook", scenes=[
+                    ScriptScene(title="Context", narration="Context."),
+                    ScriptScene(title="Data", narration="Data.", metric_key="test_metric",
+                                is_short_highlight=True),
+                    ScriptScene(title="Conclusion", narration="Conclusion."),
+                ],
+            )
+
+    class Audio:
+        async def synthesize_scenes(self, scenes, destination):
+            destination.mkdir(parents=True, exist_ok=True)
+            paths = [destination / f"scene_{index:02d}.mp3" for index in range(1, len(scenes) + 1)]
+            for path in paths:
+                path.write_bytes(b"audio")
+            return paths
+
+    class Assembler(FFmpegVideoAssembler):
+        def __init__(self):
+            self.calls = []
+            self.fail = True
+
+        def validate_narration(self, *args, **kwargs):
+            return [10.0] * 3, None
+
+        def assemble(self, blueprint, images, audio_files, output_dir, **kwargs):
+            self.calls.append(kwargs)
+            if self.fail:
+                self.fail = False
+                raise RuntimeError("interrupted assembly")
+            return {"video": output_dir / "video.mp4"}
+
+    class Generator:
+        def __init__(self):
+            self.calls = []
+
+        def generate(self, prompt, destination, *, vertical):
+            self.calls.append((destination.name, vertical))
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(b"video")
+            return destination
+
+    renderer = FixtureChartRenderer()
+    assembler = Assembler()
+    generator = Generator()
+    pipeline = VideoPipeline(
+        EconomicsFixture(),
+        Settings(_env_file=None, output_base_dir=tmp_path, state_dir=tmp_path / "state"),
+        script_writer=Writer(), chart_renderer=renderer, audio_engine=Audio(),
+        video_assembler=assembler, video_generator=generator,
+    )
+    with pytest.raises(RuntimeError, match="interrupted assembly"):
+        pipeline.run(video_format, ai_video=True, chart_mode="split", max_video_clips=4)
+    output_dir = next((tmp_path / "economics").iterdir())
+    metadata_path = output_dir / "run_metadata.json"
+    metadata = json.loads(metadata_path.read_text())
+    assert metadata["chart_mode"] == "split" and "hybrid_charts" not in metadata
+    if legacy_metadata:
+        del metadata["chart_mode"]
+        metadata["hybrid_charts"] = True
+        metadata_path.write_text(json.dumps(metadata))
+    charts = assembler.calls[0]["chart_overlays"]
+    assert charts[0] is None and charts[1].is_file() and charts[2] is None
+    assert renderer.vertical_flags == ([True] if video_format == "short" else
+                                       [False, True] if video_format == "all" else [False])
+    assert not any(renderer.compact_flags)
+    assert (assembler.calls[0]["short_chart"] is not None) == (video_format == "all")
+    original_calls = list(generator.calls)
+    with pytest.raises(ValueError, match="chart mode"):
+        pipeline.run(video_format, ai_video=True, resume_dir=output_dir)
+
+    pipeline.run(video_format, ai_video=True, chart_mode="split", resume_dir=output_dir)
+
+    assert generator.calls == original_calls
+    assert assembler.calls[-1]["chart_overlays"][1].is_file()
+
+
+def test_split_charts_reject_missing_metric_before_paid_generation(tmp_path):
+    class EconomicsFixture(FixtureNiche):
+        name = "economics"
+
+    class Writer:
+        def generate(self, dataset, persona, video_format):
+            return ScriptBlueprint(
+                title="Video", hook="Hook",
+                scenes=[ScriptScene(title="Context", narration="Context only.")],
+            )
+
+    class Assembler(FFmpegVideoAssembler):
+        def __init__(self):
+            pass
+
+    class Generator:
+        def generate(self, *args, **kwargs):
+            raise AssertionError("Paid video generation must not start")
+
+    pipeline = VideoPipeline(
+        EconomicsFixture(),
+        Settings(_env_file=None, output_base_dir=tmp_path, state_dir=tmp_path / "state"),
+        script_writer=Writer(), audio_engine=FixtureAudioEngine(),
+        video_assembler=Assembler(), video_generator=Generator(),
+    )
+    with pytest.raises(ValueError, match="at least one scene"):
+        pipeline.run("short", ai_video=True, chart_mode="split")
+
+
+def test_timed_overlay_uses_compact_charts_for_long_video_and_highlight(tmp_path):
+    renderer = FixtureChartRenderer()
+    niche = FixtureNiche()
+    pipeline = VideoPipeline(
+        niche, Settings(_env_file=None), chart_renderer=renderer,
+        audio_engine=FixtureAudioEngine(), video_assembler=FixtureVideoAssembler(),
+    )
+    blueprint = ScriptBlueprint(title="Video", hook="Hook", scenes=[
+        ScriptScene(title="Context", narration="Context."),
+        ScriptScene(title="Data", narration="Data.", metric_key="test_metric", is_short_highlight=True),
+    ])
+    charts, highlight = pipeline._render_chart_overlays(
+        niche.fetch_dataset(), blueprint, tmp_path, "all", compact=True,
+    )
+    assert charts[0] is None and charts[1].is_file() and highlight.is_file()
+    assert renderer.vertical_flags == [False, True]
+    assert renderer.compact_flags == [True, True]
+
+
+@pytest.mark.parametrize("mode", ["ai-generated", "timed-overlay"])
+def test_new_chart_modes_generate_and_resume_without_rebuying_clips(tmp_path, mode):
+    class EconomicsFixture(FixtureNiche):
+        name = "economics"
+
+    class Writer:
+        cue_calls = 0
+
+        def generate(self, dataset, persona, video_format):
+            return ScriptBlueprint(title="Video", hook="Hook", scenes=[
+                ScriptScene(title="Data", narration="Introduction. It rose. Goodbye.",
+                            metric_key="test_metric", is_short_highlight=True),
+            ])
+
+        def select_chart_cues(self, dataset, blueprint, sentences):
+            self.cue_calls += 1
+            assert sentences == [["Introduction.", "It rose.", "Goodbye."]]
+            return [{"scene_index": 0, "start_sentence": 1, "end_sentence": 1, "position": "top"}]
+
+    class Audio:
+        async def synthesize_scenes(self, scenes, destination):
+            destination.mkdir(parents=True, exist_ok=True)
+            path = destination / "scene_01.mp3"
+            path.write_bytes(b"audio")
+            return [path]
+
+        async def synthesize_scenes_timed(self, scenes, destination):
+            audio = await self.synthesize_scenes(scenes, destination)
+            timing = destination / "scene_01.boundaries.jsonl"
+            timing.write_text("\n".join(json.dumps({
+                "type": "SentenceBoundary", "offset": index * 10_000_000,
+                "duration": 8_000_000, "text": text,
+            }) for index, text in enumerate(["Introduction.", "It rose.", "Goodbye."])))
+            return audio, [timing]
+
+    class Assembler(FFmpegVideoAssembler):
+        def __init__(self):
+            self.calls = []
+            self.fail = True
+
+        def _media_duration(self, path):
+            return 3
+
+        def validate_narration(self, *args, **kwargs):
+            return [3.0], None
+
+        def assemble(self, blueprint, images, audio_files, output_dir, **kwargs):
+            self.calls.append(kwargs)
+            if self.fail:
+                self.fail = False
+                raise RuntimeError("interrupted assembly")
+            return {"short": output_dir / "short.mp4"}
+
+    class Generator:
+        def __init__(self):
+            self.prompts = []
+
+        def generate(self, prompt, destination, *, vertical):
+            self.prompts.append(prompt)
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(b"video")
+            return destination
+
+    writer, assembler, generator, renderer = Writer(), Assembler(), Generator(), FixtureChartRenderer()
+    pipeline = VideoPipeline(
+        EconomicsFixture(),
+        Settings(_env_file=None, output_base_dir=tmp_path, state_dir=tmp_path / "state"),
+        script_writer=writer, chart_renderer=renderer, audio_engine=Audio(),
+        video_assembler=assembler, video_generator=generator,
+    )
+    with pytest.raises(RuntimeError, match="interrupted assembly"):
+        pipeline.run("short", ai_video=True, chart_mode=mode)
+    output_dir = next((tmp_path / "economics").iterdir())
+    assert json.loads((output_dir / "run_metadata.json").read_text())["chart_mode"] == mode
+    if mode == "ai-generated":
+        assert '"value": 10.0' in generator.prompts[0]
+        assert "readable chart" in generator.prompts[0]
+        assert "chart_intervals" not in assembler.calls[0]
+    else:
+        assert assembler.calls[0]["chart_intervals"] == [(1.0, 1.8)]
+        assert assembler.calls[0]["chart_positions"] == ["top"]
+        assert generator.prompts[0].endswith(
+            " Leave the top of the frame visually uncluttered for a chart overlay."
+        )
+        assert writer.cue_calls == 1
+        assert renderer.compact_flags == [True]
+    with pytest.raises(ValueError, match="chart mode"):
+        pipeline.run("short", ai_video=True, resume_dir=output_dir)
+    pipeline.run("short", ai_video=True, chart_mode=mode, resume_dir=output_dir)
+    assert len(generator.prompts) == 1
+    assert writer.cue_calls == (1 if mode == "timed-overlay" else 0)
+
+
+def test_timed_chart_cues_reject_invalid_or_stale_boundaries(tmp_path):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    pipeline = VideoPipeline(
+        FixtureNiche(), Settings(_env_file=None), script_writer=FixtureScriptWriter(),
+        video_assembler=assembler,
+    )
+    dataset = FixtureNiche().fetch_dataset()
+    blueprint = FixtureScriptWriter().generate(dataset, "persona")
+    timing = tmp_path / "timing.jsonl"
+    audio = tmp_path / "audio.mp3"
+    audio.write_bytes(b"audio")
+    timing.write_text(json.dumps({
+        "type": "SentenceBoundary", "offset": 0, "duration": 10_000_000, "text": "Data.",
+    }))
+
+    class Writer:
+        def __init__(self, end):
+            self.end = end
+
+        def select_chart_cues(self, *args):
+            return [{"scene_index": 0, "start_sentence": 0, "end_sentence": self.end, "position": "center"}]
+
+    with pytest.raises(ValueError, match="sentence range"):
+        pipeline._prepare_chart_intervals(dataset, blueprint, [timing], [audio], tmp_path, Writer(2))
+    pipeline._prepare_chart_intervals(dataset, blueprint, [timing], [audio], tmp_path, Writer(0))
+    original_timing = timing.read_text()
+    timing.write_text(original_timing + "\n")
+    with pytest.raises(ValueError, match="do not match"):
+        pipeline._prepare_chart_intervals(dataset, blueprint, [timing], [audio], tmp_path, Writer(0))
+    timing.write_text(original_timing)
+    audio.write_bytes(b"different audio")
+    with pytest.raises(ValueError, match="do not match"):
+        pipeline._prepare_chart_intervals(dataset, blueprint, [timing], [audio], tmp_path, Writer(0))
+
+
+def test_invalid_timed_cues_stop_before_paid_video(tmp_path):
+    class EconomicsFixture(FixtureNiche):
+        name = "economics"
+
+    class Writer(FixtureScriptWriter):
+        def select_chart_cues(self, *args):
+            return [{"scene_index": 0, "start_sentence": 0, "end_sentence": 5, "position": "top"}]
+
+    class Audio:
+        async def synthesize_scenes_timed(self, scenes, destination):
+            destination.mkdir(parents=True, exist_ok=True)
+            audio = destination / "scene_01.mp3"
+            audio.write_bytes(b"audio")
+            timing = destination / "scene_01.boundaries.jsonl"
+            timing.write_text(json.dumps({
+                "type": "SentenceBoundary", "offset": 0, "duration": 10_000_000, "text": "Data.",
+            }))
+            return [audio], [timing]
+
+    class Assembler(FFmpegVideoAssembler):
+        def __init__(self):
+            pass
+
+        def _media_duration(self, path):
+            return 3
+
+    class Generator:
+        def generate(self, *args, **kwargs):
+            raise AssertionError("Paid video generation must not start")
+
+    pipeline = VideoPipeline(
+        EconomicsFixture(),
+        Settings(_env_file=None, output_base_dir=tmp_path, state_dir=tmp_path / "state"),
+        script_writer=Writer(), audio_engine=Audio(), video_assembler=Assembler(), video_generator=Generator(),
+    )
+    with pytest.raises(ValueError, match="sentence range"):
+        pipeline.run("short", ai_video=True, chart_mode="timed-overlay")
+
+
 def test_data_ai_video_limit_and_resume_reuses_completed_clips(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
 ) -> None:
@@ -772,3 +1075,54 @@ def test_data_ai_video_cli_requires_paid_opt_in(monkeypatch: pytest.MonkeyPatch)
     assert main.main() == 0
     assert calls[0]["ai_video"] is True
     assert calls[0]["max_video_clips"] == 6
+
+
+def test_removed_hybrid_cli_flag_is_rejected(monkeypatch):
+    import main
+    import sys
+
+    monkeypatch.setattr(sys, "argv", ["main.py", "economics", "--hybrid-charts"])
+    with pytest.raises(SystemExit):
+        main.main()
+
+
+@pytest.mark.parametrize("mode", ["chart-only", "split", "ai-generated", "timed-overlay"])
+def test_chart_mode_cli_forwards_selection(monkeypatch, mode):
+    import main
+    import sys
+
+    calls = []
+
+    class Pipeline:
+        def __init__(self, niche, settings):
+            pass
+
+        def run(self, **kwargs):
+            calls.append(kwargs)
+            return {}
+
+    monkeypatch.setattr(main, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr(main.NicheFactory, "create", lambda name, settings: FixtureNiche())
+    monkeypatch.setattr(main, "VideoPipeline", Pipeline)
+    options = [] if mode == "chart-only" else ["--ai-video", "--allow-paid-video"]
+    monkeypatch.setattr(sys, "argv", ["main.py", "economics", "--chart-mode", mode, *options])
+    assert main.main() == 0
+    assert calls[0]["chart_mode"] == mode
+
+
+@pytest.mark.parametrize("arguments", [
+    ["--chart-mode", "timed-overlay"],
+    ["--chart-mode", "ai-generated", "--ai-video"],
+    ["--chart-mode", "chart-only", "--ai-video", "--allow-paid-video"],
+    ["--chart-mode", "timed-overlay", "--ai-video", "--native-audio", "--allow-paid-video"],
+    ["--chart-mode", "ai-generated", "--ai-video", "--continuous-video", "--allow-paid-video"],
+])
+def test_chart_mode_cli_rejects_invalid_combinations(monkeypatch, arguments):
+    import main
+    import sys
+
+    monkeypatch.setattr(main, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr(main.NicheFactory, "create", lambda name, settings: FixtureNiche())
+    monkeypatch.setattr(sys, "argv", ["main.py", "economics", *arguments])
+    with pytest.raises(ValueError):
+        main.main()

@@ -2,7 +2,10 @@
 # Enabling a job schedules its videos for public release without manual review.
 # AI video requires explicit paid opt-in and incurs charges.
 # Optional budget and runner webhook settings belong in the private environment file.
-# For data jobs, set ai_video: true and allow_paid_video: true.
+# For data jobs using AI video, set ai_video: true and allow_paid_video: true.
+# For economics or tech_sec, optionally set chart_mode: chart-only, split,
+# ai-generated, or timed-overlay. The last three require ai_video: true.
+# Review chart accuracy and timing manually before scheduling.
 # For optional science stories, set space_stories: true, motion: false,
 # and allow_paid_video: true; leave ai_video: false.
 # For storytelling jobs, set allow_paid_video: true.
@@ -24,6 +27,7 @@ jobs:
     captions: none
     thumbnail: true
     ai_video: false
+    chart_mode: chart-only
     allow_paid_video: false
     max_video_clips: 6
     processing_timeout_seconds: 1800
@@ -44,6 +48,7 @@ jobs:
     captions: none
     thumbnail: true
     ai_video: false
+    chart_mode: chart-only
     allow_paid_video: false
     max_video_clips: 6
     processing_timeout_seconds: 1800

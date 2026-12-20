@@ -9,6 +9,7 @@ from google import genai
 from config.settings import Settings
 from core.interfaces import VideoGenerator
 from core.models import VideoFormat
+from services.prompt_factory import PromptFactory
 from services.video_budget import reserve_video_cost
 
 logger = logging.getLogger(__name__)
@@ -46,10 +47,7 @@ class GeminiVideoGenerator(VideoGenerator):
             request_input = [
                 {"type": "image", "data": base64.b64encode(image).decode("ascii"),
                  "mime_type": "image/jpeg"},
-                {"type": "text", "text": (
-                    "Use the reference image as a visual anchor for style and setting, "
-                    f"adapting it naturally to this new scene: {prompt}"
-                )},
+                {"type": "text", "text": PromptFactory.build_video_reference_prompt(prompt)},
             ]
         kwargs: dict[str, Any] = {}
         if previous_interaction_id is not None:

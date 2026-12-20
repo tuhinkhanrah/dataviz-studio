@@ -6,6 +6,7 @@ from unittest.mock import MagicMock
 import pytest
 import httplib2
 from googleapiclient.errors import HttpError
+from PIL import Image
 
 import youtube
 from config.settings import Settings
@@ -88,6 +89,26 @@ def test_delete_confirmation_is_checked_before_authorization(monkeypatch: pytest
     with pytest.raises(ValueError, match="--confirm"):
         youtube.main()
     authorize.assert_not_called()
+
+
+def test_banner_command_validates_before_authorizing_and_updates_channel(tmp_path, monkeypatch, capsys):
+    banner = tmp_path / "banner.jpg"
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "youtube.py", "--niche", "economics", "banner", "--file", str(banner),
+    ])
+    with pytest.raises(ValueError, match="Banner"):
+        youtube.main()
+    authorize.assert_not_called()
+
+    Image.new("RGB", (2048, 1152)).save(banner)
+    publisher = authorize.return_value
+    publisher.set_banner.return_value = {"url": "https://example.test/banner"}
+    assert youtube.main() == 0
+    publisher.set_banner.assert_called_once_with(banner)
+    assert json.loads(capsys.readouterr().out)["url"] == "https://example.test/banner"
 
 
 @pytest.mark.parametrize(("niche", "category"), [("science_space", "28"), ("economics", "27")])
