@@ -13,6 +13,7 @@ from types import SimpleNamespace
 import numpy as np
 import pytest
 from matplotlib import image as mpl_image
+from PIL import Image
 
 from config.settings import Settings
 from core.models import DatasetSummary, MetricSeries, Observation, ScriptBlueprint, ScriptScene
@@ -30,6 +31,99 @@ def use_relative_temporary_directories(monkeypatch):
         "services.video_assembler.tempfile",
         SimpleNamespace(TemporaryDirectory=relative_directory),
     )
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg") or not shutil.which("ffprobe"), reason="FFmpeg required")
+def test_smooth_video_joins_preserve_scene_timing_and_narration(tmp_path):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    clips = []
+    for index, (color, frequency) in enumerate((("red", 440), ("blue", 660), ("red", 880))):
+        clip = tmp_path / f"scene_{index}.mp4"
+        subprocess.run([
+            assembler.ffmpeg, "-v", "error", "-y",
+            "-f", "lavfi", "-i", f"color={color}:s=64x64:r=10:d=1",
+            "-f", "lavfi", "-i", f"sine=frequency={frequency}:sample_rate=8000:duration=1",
+            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", "-t", "1", str(clip),
+        ], check=True)
+        clips.append(clip)
+    concat = tmp_path / "clips.txt"
+    concat.write_text("".join(f"file '{path}'\n" for path in clips))
+    output = tmp_path / "joined.mp4"
+    assembler._combine_smoothly(clips, output, audio_concat=concat)
+    assert assembler._media_duration(output) == pytest.approx(3, abs=0.15)
+    probe = subprocess.run([
+        assembler.ffprobe, "-v", "error", "-select_streams", "v:0",
+        "-show_entries", "stream=pix_fmt", "-of", "csv=p=0", str(output),
+    ], check=True, capture_output=True, text=True)
+    assert probe.stdout.strip() == "yuv420p"
+
+    raw_video = subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-i", str(output), "-map", "0:v:0",
+        "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+    ], check=True, capture_output=True).stdout
+    frames = np.frombuffer(raw_video, dtype=np.uint8).reshape(-1, 64, 64, 3)[:, 32, 32, :]
+    assert len(frames) == 30
+    assert np.all(frames[:, 0].astype(int) + frames[:, 2].astype(int) > 180)
+    assert any(frame[0] > 40 and frame[2] > 40 for frame in frames[7:10])
+    assert any(frame[0] > 40 and frame[2] > 40 for frame in frames[17:20])
+
+    raw_audio = subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-i", str(output), "-map", "0:a:0",
+        "-ac", "1", "-ar", "8000", "-f", "s16le", "-",
+    ], check=True, capture_output=True).stdout
+    samples = np.frombuffer(raw_audio, dtype="<i2")
+    assert len(samples) >= 2.9 * 8000
+    for index, expected in enumerate((440, 660, 880)):
+        window = samples[int((index + 0.3) * 8000):int((index + 0.7) * 8000)]
+        peak = np.argmax(np.abs(np.fft.rfft(window)))
+        assert peak * 8000 / len(window) == pytest.approx(expected, abs=5)
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg") or not shutil.which("ffprobe"), reason="FFmpeg required")
+def test_color_grading_changes_picture_without_changing_scene_duration(tmp_path):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    image = tmp_path / "image.png"
+    audio = tmp_path / "audio.wav"
+    Image.new("RGB", (64, 64), (30, 80, 120)).save(image)
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i", "sine=frequency=440:duration=1",
+        str(audio),
+    ], check=True)
+    pixels = []
+    for graded in (False, True):
+        output = tmp_path / f"{graded}.mp4"
+        assembler._create_scene_clip(image, audio, output, width=64, height=64,
+                                     max_duration=1.0, color_grade=graded)
+        assert assembler.media_duration(output) == pytest.approx(1.0, abs=0.1)
+        frame = subprocess.run([
+            assembler.ffmpeg, "-v", "error", "-i", str(output), "-frames:v", "1",
+            "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+        ], check=True, capture_output=True).stdout
+        pixels.append(np.frombuffer(frame, dtype=np.uint8).reshape(64, 64, 3)[32, 32].astype(int))
+    assert np.max(np.abs(pixels[1] - pixels[0])) >= 2
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg") or not shutil.which("ffprobe"), reason="FFmpeg required")
+def test_chart_overlay_on_still_image_shows_chart_then_illustration(tmp_path):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    still, chart, audio, output = (tmp_path / name for name in (
+        "still.png", "chart.png", "audio.wav", "output.mp4",
+    ))
+    Image.new("RGB", (90, 160), "blue").save(still)
+    Image.new("RGB", (90, 160), "red").save(chart)
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i", "sine=frequency=440:duration=2",
+        str(audio),
+    ], check=True)
+    assembler._create_scene_clip(still, audio, output, width=90, height=160,
+                                 max_duration=2, chart_overlay=chart)
+    assert assembler.media_duration(output) == pytest.approx(2, abs=0.1)
+    frames = subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-i", str(output), "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+    ], check=True, capture_output=True).stdout
+    pixels = np.frombuffer(frames, dtype=np.uint8).reshape(-1, 160, 90, 3)[:, 80, 45, :]
+    assert pixels[2, 0] > 200 and pixels[2, 2] < 30
+    assert pixels[17, 2] > 200 and pixels[17, 0] < 30
 
 
 def test_tts_subtitles_use_spoken_sentence_timings_and_speed(tmp_path, monkeypatch):
@@ -52,11 +146,66 @@ def test_tts_subtitles_use_spoken_sentence_timings_and_speed(tmp_path, monkeypat
         assembler.validate_tts_timings([timing], [tmp_path / "audio.mp3"])
 
 
+@pytest.mark.parametrize(("speed", "boundary"), [(1.0, "00:00:04,488"), (2.0, "00:00:02,244")])
+def test_tts_subtitles_trim_overlapping_sentences_without_losing_text(tmp_path, monkeypatch, speed, boundary):
+    monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    timing = tmp_path / "timing.jsonl"
+    timing.write_text("\n".join(json.dumps(item) for item in [
+        {"type": "SentenceBoundary", "offset": 1_000_000, "duration": 44_375_000,
+         "text": "How do you identify American blue-eyed-grass among ordinary blades?"},
+        {"type": "SentenceBoundary", "offset": 44_875_000, "duration": 51_750_000,
+         "text": "Sisyrinchium montanum is a grass-like perennial native to northern North America."},
+    ]), encoding="utf-8")
+    destination = tmp_path / "subtitles.srt"
+    assembler._write_tts_subtitles([timing], [10], destination, speed=speed, max_characters=42)
+    blocks = [block.splitlines() for block in destination.read_text().strip().split("\n\n")]
+    times = [block[1].split(" --> ") for block in blocks]
+    assert all(start < end for start, end in times)
+    assert all(left[1] <= right[0] for left, right in zip(times, times[1:]))
+    assert times[1][1] == times[2][0] == boundary
+    assert " ".join(block[2] for block in blocks) == (
+        "How do you identify American blue-eyed-grass among ordinary blades? "
+        "Sisyrinchium montanum is a grass-like perennial native to northern North America."
+    )
+
+
+@pytest.mark.parametrize(("offset", "duration"), [(0, 10_000_000), (1_000, 1_000)])
+def test_tts_subtitles_reject_impossible_overlaps(tmp_path, monkeypatch, offset, duration):
+    monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    timing = tmp_path / "timing.jsonl"
+    timing.write_text("\n".join(json.dumps(item) for item in [
+        {"type": "SentenceBoundary", "offset": 0, "duration": 10_000_000, "text": "First"},
+        {"type": "SentenceBoundary", "offset": offset, "duration": duration, "text": "Second"},
+    ]), encoding="utf-8")
+    with pytest.raises(ValueError, match="without overlap|too short"):
+        assembler._write_tts_subtitles([timing], [2], tmp_path / "subtitles.srt",
+                                       speed=1, max_characters=42)
+    assert not (tmp_path / "subtitles.srt").exists()
+
+
+def test_subtitles_do_not_leave_a_tiny_final_date_fragment(tmp_path, monkeypatch):
+    monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    scene = ScriptScene(
+        title="Diesel",
+        narration=("That ranks at the 90th percentile across 60 prior weekly changes, "
+                   "extending a drop from 6.352 dollars per gallon on October 26."),
+    )
+    destination = tmp_path / "captions.srt"
+    assembler._write_subtitles([scene], [10.8], destination, max_characters=42)
+    blocks = destination.read_text().strip().split("\n\n")
+    assert all(len(block.splitlines()[2]) >= 20 for block in blocks)
+    assert "00:00:10,800" in blocks[-1]
+
+
 def test_video_assembly_logs_progress(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, caplog: pytest.LogCaptureFixture
 ) -> None:
     monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
     assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
     monkeypatch.setattr(
         assembler,
         "_media_duration",
@@ -91,6 +240,28 @@ def test_video_assembly_logs_progress(
     assert "A private narration." not in caplog.text
 
 
+def test_assembly_applies_slowdown_setting_only_to_continuous_video(tmp_path, monkeypatch):
+    monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
+    monkeypatch.setattr(assembler, "_media_duration", lambda path: 45 if path.name == "final_short.mp4" else 500)
+    monkeypatch.setattr(assembler, "_run", lambda *args, **kwargs: None)
+    calls = []
+    monkeypatch.setattr(assembler, "_create_scene_clip", lambda *args, **kwargs: calls.append(kwargs))
+    blueprint = ScriptBlueprint(
+        title="Video", hook="Hook", scenes=[ScriptScene(title="Scene", narration="Spoken words.")],
+    )
+    args = (blueprint, [tmp_path / "source.mp4"], [tmp_path / "audio.mp3"], tmp_path / "output")
+    assembler.assemble(
+        *args, short_image=tmp_path / "short.mp4", smooth_transitions=True,
+        continuous_video_max_slowdown=1.25,
+    )
+    assert [call["max_slowdown"] for call in calls] == [1.25, 1.25]
+    calls.clear()
+    assembler.assemble(*args, short_image=tmp_path / "short.mp4")
+    assert all("max_slowdown" not in call for call in calls)
+
+
 @pytest.mark.parametrize(
     ("video_format", "dimensions", "expected_keys"),
     [
@@ -104,6 +275,7 @@ def test_assembler_renders_only_requested_outputs(
 ) -> None:
     monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
     assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
     duration = 50.0 if video_format == "short" else 500.0
     monkeypatch.setattr(
         assembler,
@@ -310,6 +482,7 @@ def test_timed_compact_chart_preserves_video_through_background(tmp_path, width,
 @pytest.mark.parametrize("video_format", ["short", "all"])
 def test_timed_chart_adjusts_for_narration_speed(tmp_path, monkeypatch, video_format):
     assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
     timing = tmp_path / "timing.jsonl"
     timing.write_text(json.dumps({
         "type": "SentenceBoundary", "offset": 100_000_000,
@@ -420,6 +593,7 @@ def test_overlong_short_speeds_each_scene_and_times_subtitles(
 ) -> None:
     monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
     assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
     monkeypatch.setattr(
         assembler, "_media_duration",
         lambda path: (
@@ -494,6 +668,7 @@ def test_source_based_story_duration_is_not_forced_into_standard_window(
 def test_source_based_story_assembly_accepts_shorter_render(tmp_path, monkeypatch):
     monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
     assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
     monkeypatch.setattr(assembler, "_media_duration", lambda path: 120.0)
     monkeypatch.setattr(assembler, "_create_scene_clip", lambda *args, **kwargs: None)
     monkeypatch.setattr(assembler, "_run", lambda *args, **kwargs: None)
@@ -512,6 +687,7 @@ def test_all_uses_marked_highlight_even_if_another_scene_scores_higher(
 ) -> None:
     monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
     assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
     monkeypatch.setattr(
         assembler,
         "_media_duration",
@@ -553,6 +729,16 @@ def test_all_uses_marked_highlight_even_if_another_scene_scores_higher(
     assert "First." not in outputs["short_subtitles"].read_text()
 
 
+def test_missing_caption_filter_fails_at_assembler_preflight(monkeypatch) -> None:
+    monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
+    monkeypatch.setattr(
+        FFmpegVideoAssembler, "_run",
+        lambda *args, **kwargs: SimpleNamespace(stdout=" ... scale V->V Scale the input video\n"),
+    )
+    with pytest.raises(RuntimeError, match="libass subtitles filter"):
+        FFmpegVideoAssembler(Settings(_env_file=None, burn_captions=True))
+
+
 def test_caption_burning_uses_matching_subtitles_for_both_outputs(tmp_path, monkeypatch) -> None:
     monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
     assembler = FFmpegVideoAssembler(Settings(_env_file=None, burn_captions=True))
@@ -563,6 +749,8 @@ def test_caption_burning_uses_matching_subtitles_for_both_outputs(tmp_path, monk
     monkeypatch.setattr(assembler, "_create_scene_clip", lambda *args, **kwargs: None)
     monkeypatch.setattr(assembler, "_run", lambda *args, **kwargs: None)
     burns = []
+    checked = []
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: checked.append((video.name, len(burns))))
     monkeypatch.setattr(
         assembler, "_burn_subtitles",
         lambda video, subtitles, *, vertical: burns.append((video.name, subtitles.name, vertical)),
@@ -578,6 +766,7 @@ def test_caption_burning_uses_matching_subtitles_for_both_outputs(tmp_path, monk
         ("final_longform.mp4", "subtitles.srt", False),
         ("final_short.mp4", "short_subtitles.srt", True),
     ]
+    assert checked == [("final_longform.mp4", 1), ("final_short.mp4", 2)]
 
 
 def test_long_narration_outside_duration_range_is_rejected(
@@ -645,6 +834,7 @@ def test_slightly_long_narration_is_sped_up_with_matching_subtitles(
 ) -> None:
     monkeypatch.setattr("services.video_assembler.shutil.which", lambda name: name)
     assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    monkeypatch.setattr(assembler, "_validate_av_timeline", lambda video: None)
     monkeypatch.setattr(
         assembler, "_media_duration",
         lambda path: (
@@ -712,7 +902,7 @@ def test_long_speed_adjustment_does_not_pad_audio_indefinitely(
     not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
     reason="FFmpeg is required for the Short integration test",
 )
-@pytest.mark.parametrize("visual_kind", ["chart", "video"])
+@pytest.mark.parametrize("visual_kind", ["chart", "video", "mixed"])
 @pytest.mark.parametrize("relative_output", [False, True])
 def test_real_overlong_short_preserves_end_of_narration(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch, visual_kind: str, relative_output: bool,
@@ -735,7 +925,7 @@ def test_real_overlong_short_preserves_end_of_narration(
     image = tmp_path / "image.png"
     mpl_image.imsave(image, np.zeros((16, 16, 3)))
     visual = image
-    if visual_kind == "video":
+    if visual_kind in ("video", "mixed"):
         visual = tmp_path / "generated.mp4"
         subprocess.run(
             [assembler.ffmpeg, "-v", "error", "-loop", "1", "-i", str(image),
@@ -758,11 +948,17 @@ def test_real_overlong_short_preserves_end_of_narration(
         monkeypatch.chdir(tmp_path)
         output_dir = Path("relative output's") / "output"
         use_relative_temporary_directories(monkeypatch)
-    outputs = assembler.assemble(
-        blueprint, [visual] * 5, audio_files, output_dir, video_format="short",
-    )
+    visuals = [image, visual, image, visual, image] if visual_kind == "mixed" else [visual] * 5
+    outputs = assembler.assemble(blueprint, visuals, audio_files, output_dir, video_format="short")
 
     assert 45 <= assembler._media_duration(outputs["short"]) < 58
+    assert outputs["subtitles"].is_file()
+    dimensions = subprocess.run(
+        [assembler.ffprobe, "-v", "error", "-select_streams", "v:0", "-show_entries",
+         "stream=width,height", "-of", "csv=p=0", str(outputs["short"])],
+        check=True, capture_output=True, text=True,
+    )
+    assert dimensions.stdout.strip() == "90,160"
     decoded = subprocess.run(
         [assembler.ffmpeg, "-v", "error", "-sseof", "-0.7", "-i", str(outputs["short"]),
          "-map", "0:a:0", "-ac", "1", "-ar", str(sample_rate), "-f", "f32le", "-"],
@@ -862,6 +1058,197 @@ def test_real_native_video_preserves_audio_and_sync(
     not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
     reason="FFmpeg is required for the scene-duration integration test",
 )
+@pytest.mark.parametrize("change", ["color", "resolution"])
+def test_motion_preserves_frames_across_hybrid_format_changes(tmp_path, change):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10, video_motion=True))
+    clips = []
+    for index, color in enumerate(("red", "blue", "green")):
+        clip = tmp_path / f"shot-{index}.mp4"
+        size = 160 if change == "resolution" and index == 1 else 80
+        command = [
+            assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+            f"color={color}:s={size}x{size}:r=10:d=1", "-c:v", "libx264", "-bf", "0",
+            "-pix_fmt", "yuv420p",
+        ]
+        if change == "color" and index == 1:
+            command.extend(["-color_range", "tv", "-colorspace", "smpte170m",
+                            "-color_primaries", "bt709", "-color_trc", "iec61966-2-1"])
+        subprocess.run([*command, str(clip)], check=True)
+        clips.append(clip)
+    manifest = tmp_path / "concat.txt"
+    manifest.write_text("".join(f"file '{path}'\n" for path in clips), encoding="utf-8")
+    montage = tmp_path / "montage.mp4"
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-f", "concat", "-safe", "0",
+        "-i", str(manifest), "-c", "copy", str(montage),
+    ], check=True)
+    audio = tmp_path / "audio.wav"
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+        "sine=frequency=440:duration=3", str(audio),
+    ], check=True)
+    output = tmp_path / "out.mp4"
+    assembler._create_scene_clip(montage, audio, output, width=80, height=80, max_duration=3)
+    streams = subprocess.run([
+        assembler.ffprobe, "-v", "error", "-show_entries", "stream=codec_type,duration,nb_frames",
+        "-of", "json", str(output),
+    ], check=True, capture_output=True, text=True)
+    data = {stream["codec_type"]: stream for stream in json.loads(streams.stdout)["streams"]}
+    assert float(data["video"]["duration"]) == pytest.approx(3, abs=0.15)
+    assert int(data["video"]["nb_frames"]) >= 29
+    assembler._validate_av_timeline(output)
+    frame = subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-ss", "2.7", "-i", str(output),
+        "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+    ], check=True, capture_output=True).stdout
+    assert np.frombuffer(frame, dtype=np.uint8).reshape(80, 80, 3)[40, 40, 1] > 80
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for the timeline integration test",
+)
+@pytest.mark.parametrize(("filter_name", "error"), [
+    ("trim=end=2", "do not cover the narration"),
+    (r"select=not(between(t\,1\,1.8))", "timestamps contain a gap"),
+])
+def test_timeline_validation_rejects_missing_frames(tmp_path, filter_name, error):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    video = tmp_path / "incomplete.mp4"
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error",
+        "-f", "lavfi", "-i", "color=red:s=80x80:r=10:d=3",
+        "-f", "lavfi", "-i", "sine=frequency=440:duration=3",
+        "-vf", filter_name, "-fps_mode", "vfr", "-c:v", "libx264", "-bf", "0",
+        "-c:a", "aac", str(video),
+    ], check=True)
+    with pytest.raises(ValueError, match=error):
+        assembler._validate_av_timeline(video)
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for the scene-duration integration test",
+)
+@pytest.mark.parametrize("motion", [False, True])
+@pytest.mark.parametrize("source_has_long_audio", [False, True])
+@pytest.mark.parametrize(("duration", "sample_time"), [(0.8, 0.6), (2.0, 1.2)])
+def test_video_scene_does_not_repeat_when_narration_is_longer(
+    tmp_path: Path, motion: bool, source_has_long_audio: bool, duration: float, sample_time: float,
+) -> None:
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10, video_motion=motion))
+    video, audio, output = (tmp_path / name for name in ("source.mp4", "audio.wav", "out.mp4"))
+    command = [
+        assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+        "color=red:s=80x80:r=5:d=1,drawbox=color=blue:t=fill:enable='gte(t,0.5)'",
+    ]
+    if source_has_long_audio:
+        command.extend(["-f", "lavfi", "-i", "sine=frequency=300:duration=3"])
+    command.extend(["-c:v", "libx264", "-pix_fmt", "yuv420p"])
+    if source_has_long_audio:
+        command.extend(["-c:a", "aac"])
+    subprocess.run([*command, str(video)], check=True)
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         f"sine=frequency=440:duration={duration}", "-c:a", "pcm_s16le", str(audio)],
+        check=True,
+    )
+
+    assembler._create_scene_clip(
+        video, audio, output, width=80, height=80, max_duration=duration,
+    )
+
+    def center_frame(at: float) -> np.ndarray:
+        frame = subprocess.run(
+            [assembler.ffmpeg, "-v", "error", "-ss", str(at), "-i", str(output),
+             "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+            check=True, capture_output=True,
+        ).stdout
+        return np.frombuffer(frame, dtype=np.uint8).reshape(80, 80, 3)[40, 40]
+
+    assert center_frame(0.2)[0] > 200
+    assert center_frame(sample_time)[2] > 200
+    assert center_frame(duration - 0.2)[2] > 200
+    assert assembler._media_duration(output) == pytest.approx(duration, abs=0.15)
+    streams = subprocess.run(
+        [assembler.ffprobe, "-v", "error", "-show_entries", "stream=codec_type,duration",
+         "-of", "json", str(output)],
+        check=True, capture_output=True, text=True,
+    )
+    durations = {stream["codec_type"]: float(stream["duration"])
+                 for stream in json.loads(streams.stdout)["streams"]}
+    assert durations["audio"] == pytest.approx(duration, abs=0.1)
+    assert durations["video"] == pytest.approx(duration, abs=0.2)
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg") or not shutil.which("ffprobe"), reason="FFmpeg required")
+def test_continuous_slowdown_limit_controls_real_video_timing(tmp_path, caplog):
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    video, audio = tmp_path / "source.mp4", tmp_path / "audio.wav"
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+        "color=red:s=80x80:r=10:d=2,drawbox=color=blue:t=fill:enable='gte(t,1)'",
+        "-c:v", "libx264", "-pix_fmt", "yuv420p", str(video),
+    ], check=True)
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+        "sine=frequency=440:duration=2.5", str(audio),
+    ], check=True)
+    for limit, channel in ((1.0, 2), (1.5, 0)):
+        output = tmp_path / f"output-{limit}.mp4"
+        assembler._create_scene_clip(
+            video, audio, output, width=80, height=80, max_duration=2.5, max_slowdown=limit,
+        )
+        frame = subprocess.run([
+            assembler.ffmpeg, "-v", "error", "-ss", "1.1", "-i", str(output),
+            "-frames:v", "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+        ], check=True, capture_output=True).stdout
+        pixel = np.frombuffer(frame, dtype=np.uint8).reshape(80, 80, 3)[40, 40]
+        assert pixel[channel] > 200
+        assert assembler._media_duration(output) == pytest.approx(2.5, abs=0.15)
+    assert "last frame will be held" in caplog.text
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for the scene-duration integration test",
+)
+def test_video_scene_without_max_duration_preserves_adjusted_audio(tmp_path: Path) -> None:
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
+    video, audio, adjusted, output = (
+        tmp_path / name for name in ("source.mp4", "audio.wav", "adjusted.wav", "out.mp4")
+    )
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         "color=blue:s=80x80:r=5:d=1", "-c:v", "libx264", str(video)],
+        check=True,
+    )
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+         "sine=frequency=440:duration=1.5", "-c:a", "pcm_s16le", str(audio)],
+        check=True,
+    )
+    subprocess.run(
+        [assembler.ffmpeg, "-v", "error", "-i", str(audio), "-af", "atempo=0.8", str(adjusted)],
+        check=True,
+    )
+
+    assembler._create_scene_clip(video, audio, output, width=80, height=80, audio_speed=0.8)
+
+    streams = subprocess.run(
+        [assembler.ffprobe, "-v", "error", "-select_streams", "a:0",
+         "-show_entries", "stream=duration", "-of", "csv=p=0", str(output)],
+        check=True, capture_output=True, text=True,
+    )
+    assert float(streams.stdout.strip()) == pytest.approx(
+        assembler._media_duration(adjusted), abs=0.04,
+    )
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for the scene-duration integration test",
+)
 def test_real_scene_clip_preserves_audio_without_extra_video_tail(tmp_path: Path) -> None:
     assembler = FFmpegVideoAssembler(Settings(_env_file=None, video_fps=10))
     audio = tmp_path / "audio.wav"
@@ -889,6 +1276,37 @@ def test_real_scene_clip_preserves_audio_without_extra_video_tail(tmp_path: Path
                for stream in json.loads(result.stdout)["streams"]}
     assert streams["audio"] == pytest.approx(audio_duration, abs=0.1)
     assert streams["video"] == pytest.approx(audio_duration, abs=0.2)
+
+
+@pytest.mark.skipif(
+    not shutil.which("ffmpeg") or not shutil.which("ffprobe"),
+    reason="FFmpeg is required for the motion and caption integration test",
+)
+@pytest.mark.parametrize("width,height", [(180, 320), (360, 640), (1080, 1920)])
+def test_vertical_burned_captions_leave_bottom_clearance(tmp_path, width, height):
+    filters = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-filters"], check=True, capture_output=True, text=True,
+    )
+    if " subtitles " not in filters.stdout:
+        pytest.skip("FFmpeg was built without the subtitles filter")
+    assembler = FFmpegVideoAssembler(Settings(_env_file=None))
+    video = tmp_path / "short.mp4"
+    captions = tmp_path / "subtitles.srt"
+    captions.write_text("1\n00:00:00,000 --> 00:00:01,000\nCaption test\n", encoding="utf-8")
+    subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-f", "lavfi", "-i",
+        f"color=black:s={width}x{height}:r=1:d=1",
+        "-c:v", "libx264", "-pix_fmt", "yuv420p", str(video),
+    ], check=True)
+    assembler._burn_subtitles(video, captions, vertical=True)
+    frame = subprocess.run([
+        assembler.ffmpeg, "-v", "error", "-i", str(video), "-frames:v", "1",
+        "-f", "rawvideo", "-pix_fmt", "rgb24", "-",
+    ], check=True, capture_output=True).stdout
+    pixels = np.frombuffer(frame, dtype=np.uint8).reshape(height, width, 3)
+    rows = np.flatnonzero(np.any(pixels > 32, axis=(1, 2)))
+    assert len(rows) > 0
+    assert height - 1 - rows[-1] >= height * 0.14
 
 
 @pytest.mark.skipif(

@@ -1,0 +1,31 @@
+adapter: story
+behavior: nature
+voice: en-US-AvaNeural
+category_id: '27'
+description: Explore unusual insects from around the world and discover their habitats,
+  life cycles, behaviors, and remarkable adaptations.
+keywords:
+- unusual insects
+- insect facts
+- insect adaptations
+- insect behavior
+- insects of the world
+- insect life cycles
+- wildlife documentary
+- nature facts
+hashtags:
+- '#Insects'
+- '#InsectFacts'
+- '#Nature'
+hashtag_topics:
+- tag: '#Mantises'
+  terms:
+  - mantis
+  - mantises
+- tag: '#Beetles'
+  terms:
+  - beetle
+  - beetles
+  - weevil
+  - weevils
+catalog_ref: world_insects

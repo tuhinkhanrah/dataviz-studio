@@ -1,0 +1,17 @@
+adapter: fred
+voice: en-US-AndrewNeural
+channel_id: null
+category_id: "27"
+description: Stories told through U.S. economic data.
+keywords: [economics, data, charts]
+hashtags: ["#Economics", "#Data", "#Charts"]
+catalog:
+  title: U.S. economic indicators
+  source: Federal Reserve Economic Data (FRED)
+  persona: A careful analyst explaining the data without financial advice.
+  series_definitions:
+    - [mortgage_rate, MORTGAGE30US, 30-year mortgage rate, "%", weekly]
+    - [home_price, MSPUS, Median home sales price, USD, quarterly]
+    - [cpi, CPIAUCSL, Consumer Price Index, index, monthly]
+    - [unemployment, UNRATE, Unemployment rate, "%", monthly]
+  comparisons: []

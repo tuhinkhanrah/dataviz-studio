@@ -9,6 +9,7 @@ from config.catalogs import (
     StoryCatalog, StoryCatalogFragment, load_catalog, load_story_catalog, merge_story_catalogs,
 )
 from core.models import Topic
+from niches.food_content import cattle_meat_term
 from niches.refresh_story_catalogs import (
     SourceConfig, _tree_rows, _write_catalog, fetch_rows, merge_topics, resolve_existing_ids,
 )
@@ -30,6 +31,36 @@ def test_global_catalogs_have_broad_representative_coverage():
     assert len({country for entry in cities.topics for country in entry.country_ids}) >= 100
 
 
+def test_food_history_catalog_covers_global_research_leads():
+    topics = load_catalog("food_history", StoryCatalog).topics
+    assert len(topics) >= 1800
+    for category, title in (
+        ("africa", "Berbere"), ("asia", "Pad thai"), ("middle_east", "Tabbouleh"),
+        ("europe", "Spanish omelette"), ("americas", "Acarajé"), ("oceania", "Kālua"),
+        ("ingredients", "Cinnamon"),
+    ):
+        assert any(topic.title == title and category in topic.categories for topic in topics)
+    assert all(cattle_meat_term(topic.title) is None for topic in topics)
+    assert {"kitfo", "biltong", "bulgogi", "lomo_saltado", "hamburger"}.isdisjoint(
+        topic.id for topic in topics
+    )
+    assert {"mofongo", "pizza", "butter_chicken", "lassi", "cheese"} <= {
+        topic.id for topic in topics
+    }
+
+
+@pytest.mark.parametrize(("name", "minimum", "title", "qid"), [
+    ("engineering", 1847, "Howrah Bridge", "Q739641"),
+    ("business_history", 2461, "Midway Games", "Q149947"),
+])
+def test_new_catalogs_have_unique_research_candidates(name, minimum, title, qid):
+    topics = load_catalog(name, StoryCatalog).topics
+    assert len(topics) >= minimum
+    assert len({topic.id for topic in topics}) == len(topics)
+    assert len({topic.wikidata_id for topic in topics}) == len(topics)
+    assert any(topic.title == title and topic.wikidata_id == qid for topic in topics)
+
+
 @pytest.mark.parametrize(
     ("name", "minimum", "legacy_id", "title", "qid"),
     [
@@ -45,6 +76,24 @@ def test_nature_catalogs_preserve_ids_and_include_rare_species(name, minimum, le
     assert len(catalog.topics) >= minimum
     assert any(topic.id == legacy_id for topic in catalog.topics)
     assert any(topic.title == title and topic.wikidata_id == qid for topic in catalog.topics)
+
+
+def test_unusual_insect_catalog_has_distinct_researchable_categories():
+    catalog = load_catalog("world_insects", StoryCatalog)
+    assert catalog.length_profile == "source_based"
+    assert len(catalog.topics) >= 40
+    by_id = {topic.id: topic for topic in catalog.topics}
+    for topic_id, title, category in (
+        ("orchid_mantis", "Hymenopus coronatus", "mantises"),
+        ("giraffe_weevil", "Giraffe weevil", "beetles"),
+        ("glasswing_butterfly", "Greta oto", "moths_butterflies"),
+        ("brazilian_treehopper", "Bocydium globulare", "true_bugs"),
+        ("saharan_silver_ant", "Saharan silver ant", "ants_bees_wasps"),
+        ("indian_giant_water_bug", "Lethocerus indicus", "aquatic_insects"),
+    ):
+        assert by_id[topic_id].title == title
+        assert category in by_id[topic_id].categories
+    assert all(topic.wikidata_id and topic.categories for topic in catalog.topics)
 
 
 def test_story_rotation_preserves_legacy_history_after_catalog_expands(tmp_path):
@@ -156,15 +205,21 @@ def test_character_fragment_cannot_reenable_an_ineligible_existing_topic(
 def test_character_catalogs_include_figures_and_exclude_modern_history():
     cases = (
         ("world_history", "indian_history_figures",
-         {"Ashoka", "Chandragupta Maurya", "Rajaraja I", "Maharana Pratap"}),
+         {"Ashoka", "Chandragupta Maurya", "Rajaraja I", "Maharana Pratap"}, 550),
         ("mythology", "indian_mythology_figures",
-         {"Rama", "Krishna", "Draupadi", "Lainingthou Sanamahi", "Marang Buru", "Rishabhanatha"}),
+         {"Rama", "Krishna", "Draupadi", "Lainingthou Sanamahi", "Marang Buru", "Rishabhanatha"}, 700),
     )
-    for niche, category, expected in cases:
+    for niche, category, expected, minimum in cases:
         fragment = load_catalog(category, StoryCatalogFragment)
         catalog = load_story_catalog(niche)
         figures = [topic for topic in catalog.topics if category in topic.categories]
-        assert len(figures) >= 700
+        assert len(figures) >= minimum
+        qids = {topic.wikidata_id for topic in figures if topic.wikidata_id}
+        titles = {topic.title.casefold() for topic in figures}
+        assert all(
+            topic.wikidata_id in qids if topic.wikidata_id else topic.title.casefold() in titles
+            for topic in fragment.topics
+        )
         assert expected <= {topic.title for topic in figures}
         assert all(topic.length_profile == "source_based" for topic in figures)
         assert all("indian_subcontinent" in topic.categories for topic in figures)

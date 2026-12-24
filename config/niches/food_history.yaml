@@ -1,0 +1,1837 @@
+persona: >-
+  A careful global food-history storyteller. Find a compelling, evidence-supported
+  story about a dish, ingredient, tradition, or its journey across cultures rather
+  than writing a recipe. Distinguish documented history from legend and disputed
+  origins; do not invent dates, people, cultural ownership, or historical details.
+  Treat living food traditions and communities respectfully. Never describe or
+  depict meat from cows, oxen, or calves, including beef and veal. Milk, dairy,
+  and respectful depictions of living cattle are allowed.
+topics:
+  # Topics are research leads, not verified historical claims or exclusive origins.
+  - {id: berbere, title: Berbere, categories: [africa]}
+  - {id: chermoula, title: Chermoula, categories: [africa]}
+  - {id: akara, title: Akara, categories: [africa]}
+  - {id: banku, title: Banku (dish), categories: [africa]}
+  - {id: udon, title: Udon, categories: [asia]}
+  - {id: soba, title: Soba, categories: [asia]}
+  - {id: miso, title: Miso, categories: [asia]}
+  - {id: gochujang, title: Gochujang, categories: [asia]}
+  - {id: peking_duck, title: Peking duck, categories: [asia]}
+  - {id: bun_cha, title: Bún chả, categories: [asia]}
+  - {id: nuoc_mam, title: Fish sauce, categories: [asia]}
+  - {id: pad_thai, title: Pad thai, categories: [asia]}
+  - {id: hainanese_chicken_rice, title: Hainanese chicken rice, categories: [asia]}
+  - {id: mohinga, title: Mohinga, categories: [asia]}
+  - {id: sambar, title: Sambar (dish), categories: [asia]}
+  - {id: thukpa, title: Thukpa, categories: [asia]}
+  - {id: tabbouleh, title: Tabbouleh, categories: [middle_east]}
+  - {id: saffron, title: Saffron, categories: [middle_east, ingredients]}
+  - {id: cassoulet, title: Cassoulet, categories: [europe]}
+  - {id: tortilla_espanola, title: Spanish omelette, categories: [europe]}
+  - {id: gravlax, title: Gravlax, categories: [europe]}
+  - {id: pozole, title: Pozole, categories: [americas]}
+  - {id: nixtamalization, title: Nixtamalization, categories: [americas, ingredients]}
+  - {id: acaraje, title: Acarajé, categories: [americas, africa]}
+  - {id: ackee_saltfish, title: Ackee and saltfish, categories: [americas]}
+  - {id: jambalaya, title: Jambalaya, categories: [americas]}
+  - {id: wild_rice, title: Wild rice, categories: [americas, ingredients]}
+  - {id: kalua, title: Kālua, categories: [oceania]}
+  - {id: bread, title: History of bread, categories: [ingredients]}
+  - {id: olive_oil, title: Olive oil, categories: [ingredients]}
+  - {id: cinnamon, title: Cinnamon, categories: [ingredients]}
+  - {id: clove, title: Clove, categories: [ingredients]}
+  # Additional Wikidata dish, ingredient, and beverage research leads.
+  - {id: wikidata_q3869300, title: "'Nzuddi", wikidata_id: Q3869300, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q4669884, title: "Absolwent", wikidata_id: Q4669884, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q65091072, title: "Abula (soup)", wikidata_id: Q65091072, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q64490692, title: "Abunuabunu", wikidata_id: Q64490692, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q2129566, title: "Acanthosepion esculentum", wikidata_id: Q2129566}
+  - {id: wikidata_q107416756, title: "Adalu (food)", wikidata_id: Q107416756, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q4681439, title: "Ades (brand)", wikidata_id: Q4681439, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q19749023, title: "Adrem (snacks)", wikidata_id: Q19749023, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q107357284, title: "Agidi", wikidata_id: Q107357284, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q3606603, title: "Agliata", wikidata_id: Q3606603, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q123441, title: "Ahle Wurst", wikidata_id: Q123441}
+  - {id: wikidata_q4700321, title: "Akasan", wikidata_id: Q4700321, country_ids: [Q790], categories: [americas]}
+  - {id: wikidata_q24946983, title: "Akhuni", wikidata_id: Q24946983}
+  - {id: wikidata_q5662130, title: "Alajú", wikidata_id: Q5662130, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q9601457, title: "Aletria", wikidata_id: Q9601457, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q127433632, title: "Alivongvong", wikidata_id: Q127433632, country_ids: [Q22502, Q865], categories: [asia]}
+  - {id: wikidata_q1963621, title: "Allspice", wikidata_id: Q1963621}
+  - {id: wikidata_q609807, title: "Allumette", wikidata_id: Q609807}
+  - {id: wikidata_q118901115, title: "Almond chicken", wikidata_id: Q118901115}
+  - {id: wikidata_q65068807, title: "Almond pressed duck", wikidata_id: Q65068807}
+  - {id: wikidata_q30692629, title: "Aloo tama", wikidata_id: Q30692629}
+  - {id: wikidata_q402971, title: "Alpinia galanga", wikidata_id: Q402971}
+  - {id: wikidata_q2839295, title: "Alu chat", wikidata_id: Q2839295, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q4737104, title: "Alu Potala Rasa", wikidata_id: Q4737104, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q15265706, title: "Ambula (food)", wikidata_id: Q15265706}
+  - {id: wikidata_q4745482, title: "American fried rice", wikidata_id: Q4745482, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q16828063, title: "Amita (fruit juice)", wikidata_id: Q16828063, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q107489664, title: "Amiwo", wikidata_id: Q107489664, country_ids: [Q945, Q962], categories: [africa]}
+  - {id: wikidata_q14595838, title: "Amplang", wikidata_id: Q14595838, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q481774, title: "Amuse-bouche", wikidata_id: Q481774, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q4766026, title: "Anker Beer", wikidata_id: Q4766026, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q618238, title: "Aperol", wikidata_id: Q618238, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q2858288, title: "Api (beverage)", wikidata_id: Q2858288, country_ids: [Q419, Q750], categories: [americas]}
+  - {id: wikidata_q85742197, title: "Apio (appetizer)", wikidata_id: Q85742197, country_ids: [Q23522], categories: [europe]}
+  - {id: wikidata_q24839104, title: "Apple bread", wikidata_id: Q24839104}
+  - {id: wikidata_q372270, title: "Appletiser", wikidata_id: Q372270}
+  - {id: wikidata_q4781800, title: "Appy Fizz", wikidata_id: Q4781800}
+  - {id: wikidata_q3823969, title: "Arroz caldoso", wikidata_id: Q3823969, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q3462362, title: "Arròs a banda", wikidata_id: Q3462362, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q4796545, title: "Arsik", wikidata_id: Q4796545, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4807846, title: "Aspen Soda", wikidata_id: Q4807846, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q30592390, title: "Atama soup", wikidata_id: Q30592390, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q4817854, title: "Atta (flour)", wikidata_id: Q4817854, country_ids: [Q668, Q843], categories: [asia]}
+  - {id: wikidata_q16836245, title: "Ayam goreng", wikidata_id: Q16836245, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2428787, title: "Ayam Taliwang", wikidata_id: Q2428787, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7309432, title: "Açorda", wikidata_id: Q7309432, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q4833788, title: "B.C. roll", wikidata_id: Q4833788, country_ids: [Q16], categories: [americas]}
+  - {id: wikidata_q17032101, title: "Baba (bread)", wikidata_id: Q17032101, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q5360549, title: "Babaocai", wikidata_id: Q5360549, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q65117391, title: "Babbouche", wikidata_id: Q65117391, country_ids: [Q1028], categories: [africa]}
+  - {id: wikidata_q541392, title: "Bacalhau à Brás", wikidata_id: Q541392, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q16496019, title: "Bacalhau à Narcisa", wikidata_id: Q16496019, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q389574, title: "Backhendl", wikidata_id: Q389574}
+  - {id: wikidata_q4841448, title: "Bagara khana", wikidata_id: Q4841448, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q111660902, title: "Baja Blast", wikidata_id: Q111660902, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q65210830, title: "Bakakak hayam", wikidata_id: Q65210830, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4208144, title: "Bakwan", wikidata_id: Q4208144, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q572275, title: "Balkenbrij", wikidata_id: Q572275, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q2031430, title: "Balsam (drink)", wikidata_id: Q2031430}
+  - {id: wikidata_q31830399, title: "Banana flower", wikidata_id: Q31830399, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q107323701, title: "Banga rice", wikidata_id: Q107323701, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q3848094, title: "Bap (rice dish)", wikidata_id: Q3848094, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q109587599, title: "Barrel chicken", wikidata_id: Q109587599, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q689416, title: "Basler Läckerli", wikidata_id: Q689416, country_ids: [Q39], categories: [europe]}
+  - {id: wikidata_q16531859, title: "Batata kbab", wikidata_id: Q16531859}
+  - {id: wikidata_q4164571, title: "Bazin (bread)", wikidata_id: Q4164571, country_ids: [Q1016], categories: [africa]}
+  - {id: wikidata_q124053312, title: "Bazirou", wikidata_id: Q124053312}
+  - {id: wikidata_q9706614, title: "Beaver stew", wikidata_id: Q9706614, country_ids: [Q37], categories: [europe]}
+  - {id: wikidata_q55647652, title: "Beluga (vodka)", wikidata_id: Q55647652, country_ids: [Q236], categories: [europe]}
+  - {id: wikidata_q2897203, title: "Berkoukes (dish)", wikidata_id: Q2897203}
+  - {id: wikidata_q4899060, title: "Betutu", wikidata_id: Q4899060, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q24906665, title: "Bhindi fry", wikidata_id: Q24906665, country_ids: [Q60140], categories: [asia]}
+  - {id: wikidata_q213105, title: "Biangbiang noodles", wikidata_id: Q213105, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q4903515, title: "Bibo (soft drink)", wikidata_id: Q4903515, country_ids: [Q16], categories: [americas]}
+  - {id: wikidata_q6088454, title: "Bici bici", wikidata_id: Q6088454, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q63498064, title: "Bignay wine", wikidata_id: Q63498064}
+  - {id: wikidata_q19724350, title: "Binte biluhuta", wikidata_id: Q19724350, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12476406, title: "Bir pletok", wikidata_id: Q12476406, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q659503, title: "Bird egg", wikidata_id: Q659503}
+  - {id: wikidata_q1195276, title: "Birthday cake", wikidata_id: Q1195276}
+  - {id: wikidata_q69394023, title: "Biscotti di San Martino", wikidata_id: Q69394023, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q365065, title: "Bitter lemon", wikidata_id: Q365065}
+  - {id: wikidata_q2906135, title: "Blanton's", wikidata_id: Q2906135, country_ids: [Q1603], categories: [americas]}
+  - {id: wikidata_q55150793, title: "Blindhuhn", wikidata_id: Q55150793}
+  - {id: wikidata_q1539635, title: "Blåbärssoppa", wikidata_id: Q1539635, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q952366, title: "Bocconotto", wikidata_id: Q952366, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q61078926, title: "Boil up", wikidata_id: Q61078926}
+  - {id: wikidata_q891358, title: "Bolinhos de bacalhau", wikidata_id: Q891358, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q28163585, title: "Bombay potato", wikidata_id: Q28163585}
+  - {id: wikidata_q4940606, title: "Bombay rava", wikidata_id: Q4940606}
+  - {id: wikidata_q14462719, title: "Bonaqua", wikidata_id: Q14462719}
+  - {id: wikidata_q2921567, title: "Bougna", wikidata_id: Q2921567, country_ids: [Q33788], categories: [oceania]}
+  - {id: wikidata_q597921, title: "Brem", wikidata_id: Q597921, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4968526, title: "Brisa drink", wikidata_id: Q4968526, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q1074092, title: "Brown rice tea", wikidata_id: Q1074092}
+  - {id: wikidata_q3646108, title: "Brutti ma buoni", wikidata_id: Q3646108, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q997642, title: "Buccellato", wikidata_id: Q997642, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q60754611, title: "Buddha bowl", wikidata_id: Q60754611}
+  - {id: wikidata_q85749574, title: "Burmese fried rice", wikidata_id: Q85749574, country_ids: [Q836], categories: [asia]}
+  - {id: wikidata_q42417869, title: "Bustrengo", wikidata_id: Q42417869, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q564271, title: "Bánh bao", wikidata_id: Q564271, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q5004794, title: "Bánh bèo", wikidata_id: Q5004794, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q20984265, title: "Bánh bột chiên", wikidata_id: Q20984265}
+  - {id: wikidata_q564567, title: "Bánh chưng", wikidata_id: Q564567, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q5004800, title: "Bánh cáy", wikidata_id: Q5004800, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q564560, title: "Bánh phu thê", wikidata_id: Q564560, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q548983, title: "Bōkun Habanero", wikidata_id: Q548983, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q2919985, title: "Cacasse à cul nu", wikidata_id: Q2919985, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q627744, title: "Cacciatore", wikidata_id: Q627744, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q16850213, title: "Cactus fries", wikidata_id: Q16850213}
+  - {id: wikidata_q5017162, title: "Caffeine-Free Pepsi", wikidata_id: Q5017162, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q550325, title: "Cahuamanta", wikidata_id: Q550325, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q1512377, title: "Cajuína", wikidata_id: Q1512377, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q1026488, title: "Caldo galego", wikidata_id: Q1026488, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q1139527, title: "California roll", wikidata_id: Q1139527, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q1187678, title: "Candied almonds", wikidata_id: Q1187678, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q69214, title: "Caragols a la llauna", wikidata_id: Q69214, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q3848112, title: "Carcamusas", wikidata_id: Q3848112, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q3661967, title: "Cassatella di Agira", wikidata_id: Q3661967, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q85750898, title: "Cassia flower bud salad", wikidata_id: Q85750898, country_ids: [Q836], categories: [asia]}
+  - {id: wikidata_q3662049, title: "Castagnaccio", wikidata_id: Q3662049, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q65064149, title: "Caycay", wikidata_id: Q65064149, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q5055611, title: "Cağ kebabı", wikidata_id: Q5055611, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q11114189, title: "Cenil", wikidata_id: Q11114189, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1059273, title: "Chakalaka", wikidata_id: Q1059273, country_ids: [Q258], categories: [africa]}
+  - {id: wikidata_q120014728, title: "Changwang noodles", wikidata_id: Q120014728}
+  - {id: wikidata_q5072761, title: "Chaogan", wikidata_id: Q5072761, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q5084201, title: "Charleston red rice", wikidata_id: Q5084201}
+  - {id: wikidata_q1067884, title: "Chartreuse (dish)", wikidata_id: Q1067884, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q1068574, title: "Chawanmushi", wikidata_id: Q1068574, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q17006531, title: "Cherry kebab", wikidata_id: Q17006531}
+  - {id: wikidata_q96374874, title: "Chha kh'nhei", wikidata_id: Q96374874, country_ids: [Q424], categories: [asia]}
+  - {id: wikidata_q19903812, title: "Chibuku", wikidata_id: Q19903812}
+  - {id: wikidata_q7825801, title: "Chicken katsu", wikidata_id: Q7825801, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q124437025, title: "Chighitma", wikidata_id: Q124437025}
+  - {id: wikidata_q2963566, title: "Chikwangue", wikidata_id: Q2963566, country_ids: [Q1009], categories: [africa]}
+  - {id: wikidata_q5331853, title: "Chili shrimp", wikidata_id: Q5331853, country_ids: [Q29520], categories: [asia]}
+  - {id: wikidata_q18968514, title: "Chinese cabbage", wikidata_id: Q18968514}
+  - {id: wikidata_q5100949, title: "Chinese tea", wikidata_id: Q5100949, country_ids: [Q29520], categories: [asia]}
+  - {id: wikidata_q464545, title: "Chinmi", wikidata_id: Q464545, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q5102345, title: "Chitranna", wikidata_id: Q5102345, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q134125172, title: "Chocolate crinkle", wikidata_id: Q134125172}
+  - {id: wikidata_q20092696, title: "Chocolate salo", wikidata_id: Q20092696, country_ids: [Q212], categories: [europe]}
+  - {id: wikidata_q5104057, title: "Choila", wikidata_id: Q5104057, country_ids: [Q837], categories: [asia]}
+  - {id: wikidata_q6570706, title: "Chraime", wikidata_id: Q6570706, country_ids: [Q27381], categories: [africa]}
+  - {id: wikidata_q2967557, title: "Chtitha", wikidata_id: Q2967557}
+  - {id: wikidata_q1089546, title: "Chun Mee", wikidata_id: Q1089546, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q15285629, title: "Chungmu-gimbap", wikidata_id: Q15285629}
+  - {id: wikidata_q5116488, title: "Chupilca del diablo", wikidata_id: Q5116488, country_ids: [Q298], categories: [americas]}
+  - {id: wikidata_q997361, title: "Chwee kueh", wikidata_id: Q997361}
+  - {id: wikidata_q3274058, title: "Chả cá Lã Vọng", wikidata_id: Q3274058, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q7125094, title: "Chả rươi", wikidata_id: Q7125094, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q11162, title: "Ciccioli", wikidata_id: Q11162, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q5120165, title: "Cimpa", wikidata_id: Q5120165, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q137270645, title: "Cinavu", wikidata_id: Q137270645, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q55607810, title: "Club soda", wikidata_id: Q55607810}
+  - {id: wikidata_q969567, title: "Coca tea", wikidata_id: Q969567, country_ids: [Q419, Q750], categories: [americas]}
+  - {id: wikidata_q3681889, title: "Coca-Cola Lime", wikidata_id: Q3681889, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q17067218, title: "Cockentrice", wikidata_id: Q17067218}
+  - {id: wikidata_q200473, title: "Common bleak", wikidata_id: Q200473}
+  - {id: wikidata_q2891036, title: "Conejo en salmorejo", wikidata_id: Q2891036, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q3686985, title: "Coniglio alla sanremese", wikidata_id: Q3686985, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q523224, title: "Cooked rice", wikidata_id: Q523224}
+  - {id: wikidata_q2996854, title: "Coppia ferrarese", wikidata_id: Q2996854, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q5170775, title: "Cork Dry Gin", wikidata_id: Q5170775}
+  - {id: wikidata_q2998597, title: "Cotriade", wikidata_id: Q2998597, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q1791462, title: "Coulibiac", wikidata_id: Q1791462, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q18111413, title: "Crab jujube", wikidata_id: Q18111413, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q5180222, title: "Crab Louie", wikidata_id: Q5180222, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q18150258, title: "Crocetta di Caltanissetta", wikidata_id: Q18150258, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3005487, title: "Crozets de Savoie", wikidata_id: Q3005487, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q2142465, title: "Crudités", wikidata_id: Q2142465, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q3699535, title: "Cupeta", wikidata_id: Q3699535, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q1144935, title: "Curry powder", wikidata_id: Q1144935}
+  - {id: wikidata_q27668537, title: "Cyclocybe aegerita", wikidata_id: Q27668537}
+  - {id: wikidata_q5727732, title: "Cymbopogon", wikidata_id: Q5727732}
+  - {id: wikidata_q5202956, title: "Cơm hến", wikidata_id: Q5202956, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q5202957, title: "Cơm nắm", wikidata_id: Q5202957}
+  - {id: wikidata_q5202996, title: "Cốm", wikidata_id: Q5202996, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q107007191, title: "Dambou", wikidata_id: Q107007191, country_ids: [Q1032, Q1033], categories: [africa]}
+  - {id: wikidata_q107357106, title: "Dan wake", wikidata_id: Q107357106, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q19851743, title: "Danbing", wikidata_id: Q19851743, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q1171787, title: "Dasani", wikidata_id: Q1171787, country_ids: [Q16, Q30], categories: [americas]}
+  - {id: wikidata_q10936666, title: "Dazhu gansi", wikidata_id: Q10936666, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q5253615, title: "Delele", wikidata_id: Q5253615, country_ids: [Q258, Q953, Q954, Q963], categories: [africa]}
+  - {id: wikidata_q12481254, title: "Dengke mas naniura", wikidata_id: Q12481254, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q97361531, title: "Deutsches Reichsbräu", wikidata_id: Q97361531}
+  - {id: wikidata_q2723965, title: "Dhansak", wikidata_id: Q2723965, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q3026484, title: "Dibi (food)", wikidata_id: Q3026484, country_ids: [Q1041], categories: [africa]}
+  - {id: wikidata_q5278042, title: "Dinengdeng", wikidata_id: Q5278042}
+  - {id: wikidata_q11853198, title: "Dishwasher salmon", wikidata_id: Q11853198, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q49001494, title: "Dragon's Breath (dessert)", wikidata_id: Q49001494}
+  - {id: wikidata_q2631681, title: "Dressed herring", wikidata_id: Q2631681, country_ids: [Q15180], categories: [asia, europe]}
+  - {id: wikidata_q47529172, title: "Duchess (drink)", wikidata_id: Q47529172, country_ids: [Q15180], categories: [asia, europe]}
+  - {id: wikidata_q65067377, title: "Duhat wine", wikidata_id: Q65067377}
+  - {id: wikidata_q5317299, title: "Dutch Gold", wikidata_id: Q5317299}
+  - {id: wikidata_q30599933, title: "Editan (soup)", wikidata_id: Q30599933, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q56260022, title: "Eel noodles", wikidata_id: Q56260022, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q25043246, title: "Efo riro", wikidata_id: Q25043246, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q113038928, title: "Egbo (food)", wikidata_id: Q113038928, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q796758, title: "Egg white", wikidata_id: Q796758}
+  - {id: wikidata_q17019149, title: "Eight treasure rice", wikidata_id: Q17019149, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q112787717, title: "Eka soup", wikidata_id: Q112787717, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q10271107, title: "Ekuru", wikidata_id: Q10271107, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q107358554, title: "Ekwang", wikidata_id: Q107358554, country_ids: [Q1009, Q1033], categories: [africa]}
+  - {id: wikidata_q1039719, title: "Elephantopus scaber", wikidata_id: Q1039719}
+  - {id: wikidata_q5389704, title: "Erkuai", wikidata_id: Q5389704, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q133752308, title: "Erq sous", wikidata_id: Q133752308}
+  - {id: wikidata_q16773162, title: "Es kelapa muda", wikidata_id: Q16773162, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q28683512, title: "Espresso and tonic", wikidata_id: Q28683512, country_ids: [Q20], categories: [europe]}
+  - {id: wikidata_q3044741, title: "Esqueixada", wikidata_id: Q3044741, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q28224410, title: "Et (Chinese pastry)", wikidata_id: Q28224410, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q3061451, title: "Everclear", wikidata_id: Q3061451, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q47005642, title: "Ewa aganyin", wikidata_id: Q47005642, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q14675879, title: "Fafda", wikidata_id: Q14675879}
+  - {id: wikidata_q6426956, title: "Fanta Kola Inglesa", wikidata_id: Q6426956, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q5435395, title: "Farl", wikidata_id: Q5435395, country_ids: [Q22], categories: [europe]}
+  - {id: wikidata_q1397571, title: "Fassbrause", wikidata_id: Q1397571, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q10280270, title: "Fatias de Tomar", wikidata_id: Q10280270, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q115634221, title: "Fava (Greek dish)", wikidata_id: Q115634221}
+  - {id: wikidata_q19723512, title: "Fava (Turkish dish)", wikidata_id: Q19723512, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q20016, title: "Fideuà", wikidata_id: Q20016, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q113038927, title: "Fio Fio", wikidata_id: Q113038927, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q1132481, title: "Fioravanti (soft drink)", wikidata_id: Q1132481, country_ids: [Q736], categories: [americas]}
+  - {id: wikidata_q938386, title: "Fricasse", wikidata_id: Q938386, country_ids: [Q948], categories: [africa]}
+  - {id: wikidata_q5504672, title: "Frisco (drink)", wikidata_id: Q5504672, country_ids: [Q213], categories: [europe]}
+  - {id: wikidata_q1258910, title: "Frog legs", wikidata_id: Q1258910}
+  - {id: wikidata_q3637334, title: "Frooti", wikidata_id: Q3637334, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q5506395, title: "Fruit by the Foot", wikidata_id: Q5506395}
+  - {id: wikidata_q28663236, title: "Frutillada", wikidata_id: Q28663236, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q1471040, title: "Frutta martorana", wikidata_id: Q1471040, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q18160216, title: "Fuller's ESB", wikidata_id: Q18160216, country_ids: [Q145], categories: [europe]}
+  - {id: wikidata_q60150397, title: "Funchoza", wikidata_id: Q60150397}
+  - {id: wikidata_q734727, title: "Galangal", wikidata_id: Q734727}
+  - {id: wikidata_q5875021, title: "Gambas con gabardina", wikidata_id: Q5875021, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q10716334, title: "Garlic powder", wikidata_id: Q10716334}
+  - {id: wikidata_q129408898, title: "Gazoza", wikidata_id: Q129408898}
+  - {id: wikidata_q1146771, title: "Gefilte fish", wikidata_id: Q1146771}
+  - {id: wikidata_q839206, title: "General Tso's chicken", wikidata_id: Q839206, country_ids: [Q148, Q865], categories: [asia]}
+  - {id: wikidata_q4264051, title: "Geplak", wikidata_id: Q4264051, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12484057, title: "Getuk goreng", wikidata_id: Q12484057, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1363042, title: "Gianduiotto", wikidata_id: Q1363042, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3105960, title: "Gilda (snack)", wikidata_id: Q3105960, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q20817212, title: "Ginseng", wikidata_id: Q20817212}
+  - {id: wikidata_q3769881, title: "Giurgiulena", wikidata_id: Q3769881, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q107357232, title: "Gizdodo", wikidata_id: Q107357232, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q14770547, title: "Glucose syrup", wikidata_id: Q14770547, country_ids: [Q34266], categories: [americas]}
+  - {id: wikidata_q5574228, title: "Gnetum africanum", wikidata_id: Q5574228}
+  - {id: wikidata_q25220535, title: "Goat meat pepper soup", wikidata_id: Q25220535, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q56284257, title: "Green Cola", wikidata_id: Q56284257}
+  - {id: wikidata_q53698181, title: "Grilled cold noodles", wikidata_id: Q53698181}
+  - {id: wikidata_q85764627, title: "Griot (food)", wikidata_id: Q85764627, country_ids: [Q790], categories: [americas]}
+  - {id: wikidata_q685680, title: "Grünkohlessen", wikidata_id: Q685680}
+  - {id: wikidata_q3118812, title: "Guasacaca", wikidata_id: Q3118812, country_ids: [Q717], categories: [americas]}
+  - {id: wikidata_q130513962, title: "Guastedda dolce nissena", wikidata_id: Q130513962, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q28419057, title: "Guazi", wikidata_id: Q28419057, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q1079875, title: "Gunpowder tea", wikidata_id: Q1079875, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q113023113, title: "Gurasa", wikidata_id: Q113023113, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q11861490, title: "Hapanlohko", wikidata_id: Q11861490, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q111938080, title: "Happy pizza", wikidata_id: Q111938080, country_ids: [Q424], categories: [asia]}
+  - {id: wikidata_q66363580, title: "Hard seltzer", wikidata_id: Q66363580, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q578307, title: "Hazelnut", wikidata_id: Q578307}
+  - {id: wikidata_q2903643, title: "Helzel", wikidata_id: Q2903643}
+  - {id: wikidata_q4373369, title: "Heotjesatbap", wikidata_id: Q4373369, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q20009814, title: "Holy Spina (sweet)", wikidata_id: Q20009814, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q12539586, title: "Hrechanyky", wikidata_id: Q12539586, country_ids: [Q184, Q212], categories: [europe]}
+  - {id: wikidata_q3141745, title: "Hrous", wikidata_id: Q3141745}
+  - {id: wikidata_q5904313, title: "Huevos rotos", wikidata_id: Q5904313, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q60740502, title: "Humba", wikidata_id: Q60740502, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q703147, title: "Hwajeon", wikidata_id: Q703147, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q137565863, title: "Ie bu peudah", wikidata_id: Q137565863, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q109039280, title: "Ifisashi", wikidata_id: Q109039280, country_ids: [Q953], categories: [africa]}
+  - {id: wikidata_q16182271, title: "Ifumi", wikidata_id: Q16182271, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12964893, title: "Igado", wikidata_id: Q12964893, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q11259099, title: "Ikinari Dango", wikidata_id: Q11259099, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q136485229, title: "Ikokore", wikidata_id: Q136485229, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q5914438, title: "Imperial ruso", wikidata_id: Q5914438, country_ids: [Q414], categories: [americas]}
+  - {id: wikidata_q25066353, title: "Indori poha", wikidata_id: Q25066353, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q44506308, title: "Injo-gogi-bap", wikidata_id: Q44506308, country_ids: [Q423], categories: [asia]}
+  - {id: wikidata_q6038850, title: "Instant rice", wikidata_id: Q6038850}
+  - {id: wikidata_q17037243, title: "Iron Brew (South African drink)", wikidata_id: Q17037243}
+  - {id: wikidata_q1537922, title: "Isterband", wikidata_id: Q1537922}
+  - {id: wikidata_q12486868, title: "Itak gurgur", wikidata_id: Q12486868, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4041769, title: "Jaguar (drink)", wikidata_id: Q4041769, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q20427131, title: "Jalangkote", wikidata_id: Q20427131, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q24950882, title: "Jhalmuri", wikidata_id: Q24950882, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q15952986, title: "Jiaoquan", wikidata_id: Q15952986, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q57981532, title: "Jipang (food)", wikidata_id: Q57981532, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q124333670, title: "Jjondeugi", wikidata_id: Q124333670}
+  - {id: wikidata_q2835652, title: "Judías de El Barco de Ávila", wikidata_id: Q2835652, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q5015278, title: "Kaalilaatikko", wikidata_id: Q5015278, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q14552200, title: "Kadayif", wikidata_id: Q14552200}
+  - {id: wikidata_q6345286, title: "Kadboli", wikidata_id: Q6345286, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q11676485, title: "Kagoshima ramen", wikidata_id: Q11676485, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q13632478, title: "Kaikouxiao", wikidata_id: Q13632478, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q17635889, title: "Kak'ik", wikidata_id: Q17635889, country_ids: [Q774], categories: [americas]}
+  - {id: wikidata_q125457823, title: "Kampot pepper crab", wikidata_id: Q125457823, country_ids: [Q424], categories: [asia]}
+  - {id: wikidata_q6363417, title: "Kanji (drink)", wikidata_id: Q6363417}
+  - {id: wikidata_q4203530, title: "Karedok", wikidata_id: Q4203530, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q133730462, title: "Karkadeh", wikidata_id: Q133730462}
+  - {id: wikidata_q3497556, title: "Karnıyarık", wikidata_id: Q3497556, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q2915389, title: "Karpas", wikidata_id: Q2915389}
+  - {id: wikidata_q134562216, title: "Kashiwameshi", wikidata_id: Q134562216, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q16937065, title: "Kashk bademjan", wikidata_id: Q16937065, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q113070433, title: "Kekefia", wikidata_id: Q113070433, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q6387099, title: "Kemplang", wikidata_id: Q6387099, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6393299, title: "Kerak telor", wikidata_id: Q6393299, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6395436, title: "Ketoprak (dish)", wikidata_id: Q6395436, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q19727704, title: "Keumamah", wikidata_id: Q19727704, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q13013315, title: "Khao kha mu", wikidata_id: Q13013315, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q65072654, title: "Khao mu daeng", wikidata_id: Q65072654, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q133850208, title: "Kharob", wikidata_id: Q133850208}
+  - {id: wikidata_q2730578, title: "Khichu", wikidata_id: Q2730578, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q109537744, title: "Kiamoy", wikidata_id: Q109537744, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q65066634, title: "Kiampong", wikidata_id: Q65066634, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q1988970, title: "Kibinai", wikidata_id: Q1988970, country_ids: [Q37], categories: [europe]}
+  - {id: wikidata_q65044294, title: "Kikomando", wikidata_id: Q65044294, country_ids: [Q1036], categories: [africa]}
+  - {id: wikidata_q3101694, title: "Killian's", wikidata_id: Q3101694}
+  - {id: wikidata_q111914087, title: "Kissuto rombo", wikidata_id: Q111914087, country_ids: [Q916], categories: [africa]}
+  - {id: wikidata_q17107651, title: "Koba (sweet)", wikidata_id: Q17107651, country_ids: [Q1019], categories: [africa]}
+  - {id: wikidata_q48781104, title: "Koe'sister", wikidata_id: Q48781104, country_ids: [Q258], categories: [africa]}
+  - {id: wikidata_q3198369, title: "Koki (food)", wikidata_id: Q3198369, country_ids: [Q1009], categories: [africa]}
+  - {id: wikidata_q42369886, title: "Kolkata biryani", wikidata_id: Q42369886, country_ids: [Q129286, Q668], categories: [asia]}
+  - {id: wikidata_q6427832, title: "Kolot", wikidata_id: Q6427832, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q17110849, title: "Kondowole", wikidata_id: Q17110849}
+  - {id: wikidata_q56311538, title: "Kondreh (food)", wikidata_id: Q56311538, country_ids: [Q1009], categories: [africa]}
+  - {id: wikidata_q907849, title: "Kongbap", wikidata_id: Q907849, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q1781865, title: "Konowata", wikidata_id: Q1781865, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q96386264, title: "Koose", wikidata_id: Q96386264, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q97373557, title: "Kopi joss", wikidata_id: Q97373557, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q134475160, title: "Kore mochi", wikidata_id: Q134475160, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q6434112, title: "Kotlet schabowy", wikidata_id: Q6434112, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q1372313, title: "Krautshäuptchen", wikidata_id: Q1372313}
+  - {id: wikidata_q25052639, title: "Kue satu", wikidata_id: Q25052639, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3220237, title: "Kuivaliha", wikidata_id: Q3220237}
+  - {id: wikidata_q6421494, title: "Kuli-kuli", wikidata_id: Q6421494, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q12492887, title: "Kuluban", wikidata_id: Q12492887, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q16669050, title: "Kurnik (pirog)", wikidata_id: Q16669050, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q17116189, title: "Kwacoco", wikidata_id: Q17116189}
+  - {id: wikidata_q4389504, title: "Kyabetsu Tarō", wikidata_id: Q4389504, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q3272930, title: "Kyaraben", wikidata_id: Q3272930, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q12841103, title: "Kömbe", wikidata_id: Q12841103, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q1218450, title: "Lacón", wikidata_id: Q1218450, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q12494, title: "Ladyfingers (biscuits)", wikidata_id: Q12494, country_ids: [Q142, Q38, Q426025], categories: [europe]}
+  - {id: wikidata_q12493475, title: "Lahang", wikidata_id: Q12493475, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12492825, title: "Lampet", wikidata_id: Q12492825, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q65558409, title: "Lamugin", wikidata_id: Q65558409, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q2180951, title: "Lekkerbekje", wikidata_id: Q2180951, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q206454, title: "Lemon zest", wikidata_id: Q206454}
+  - {id: wikidata_q5412508, title: "Leonese lemonade", wikidata_id: Q5412508, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q3068890, title: "Licitar", wikidata_id: Q3068890, country_ids: [Q224], categories: [europe]}
+  - {id: wikidata_q16738075, title: "Lontong dekem", wikidata_id: Q16738075, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q14918748, title: "Lotek (food)", wikidata_id: Q14918748, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4103061, title: "Lumpia semarang", wikidata_id: Q4103061, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4202016, title: "Lupis (food)", wikidata_id: Q4202016, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q15895670, title: "Lychee pork", wikidata_id: Q15895670, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q6721320, title: "Maaza", wikidata_id: Q6721320}
+  - {id: wikidata_q16888187, title: "Maboké", wikidata_id: Q16888187, country_ids: [Q929], categories: [africa]}
+  - {id: wikidata_q11027461, title: "Macadamia nut", wikidata_id: Q11027461}
+  - {id: wikidata_q9026659, title: "Macun", wikidata_id: Q9026659, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q12496028, title: "Madumongso", wikidata_id: Q12496028, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6585018, title: "Mafrum", wikidata_id: Q6585018, country_ids: [Q1016, Q948], categories: [africa]}
+  - {id: wikidata_q110184114, title: "Maize flour", wikidata_id: Q110184114}
+  - {id: wikidata_q1286804, title: "Makkaraperunat", wikidata_id: Q1286804, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q20060232, title: "Mallung", wikidata_id: Q20060232, country_ids: [Q854], categories: [asia]}
+  - {id: wikidata_q6747617, title: "Manchow soup", wikidata_id: Q6747617, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q5575473, title: "Manchurian (dish)", wikidata_id: Q5575473}
+  - {id: wikidata_q12496810, title: "Manuk napinadar", wikidata_id: Q12496810, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6753450, title: "Manzanita Sol", wikidata_id: Q6753450, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q100320697, title: "Marghi special", wikidata_id: Q100320697, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q2047314, title: "Maror", wikidata_id: Q2047314}
+  - {id: wikidata_q982758, title: "Marraqueta", wikidata_id: Q982758, country_ids: [Q298, Q750], categories: [americas]}
+  - {id: wikidata_q3813358, title: "Mauby", wikidata_id: Q3813358}
+  - {id: wikidata_q13577382, title: "McCol", wikidata_id: Q13577382, country_ids: [Q884], categories: [asia]}
+  - {id: wikidata_q17009825, title: "Mechitharine", wikidata_id: Q17009825, country_ids: [Q1741], categories: [europe]}
+  - {id: wikidata_q5257848, title: "Mee rebus", wikidata_id: Q5257848, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6807955, title: "Mefun", wikidata_id: Q6807955, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q6809071, title: "Meghli", wikidata_id: Q6809071, country_ids: [Q81483], categories: [asia]}
+  - {id: wikidata_q3082973, title: "Mesclun", wikidata_id: Q3082973, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q16114172, title: "Meso 'z tiblice", wikidata_id: Q16114172}
+  - {id: wikidata_q6827067, title: "Mi krop", wikidata_id: Q6827067, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q10329675, title: "Midleton Very Rare", wikidata_id: Q10329675, country_ids: [Q27], categories: [europe]}
+  - {id: wikidata_q16765345, title: "Mie ayam", wikidata_id: Q16765345, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q130553333, title: "Mie Bangladesh", wikidata_id: Q130553333, country_ids: [Q252, Q902], categories: [asia]}
+  - {id: wikidata_q10514423, title: "Milkfish congee", wikidata_id: Q10514423, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q19958198, title: "Ming'oko", wikidata_id: Q19958198, country_ids: [Q924], categories: [africa]}
+  - {id: wikidata_q140354786, title: "Missionary's downfall", wikidata_id: Q140354786}
+  - {id: wikidata_q777487, title: "Mixed pickle", wikidata_id: Q777487}
+  - {id: wikidata_q2358417, title: "Mixed spice", wikidata_id: Q2358417}
+  - {id: wikidata_q3819855, title: "Mocochinchi", wikidata_id: Q3819855, country_ids: [Q750], categories: [americas]}
+  - {id: wikidata_q3319676, title: "Molson Canadian", wikidata_id: Q3319676, country_ids: [Q16], categories: [americas]}
+  - {id: wikidata_q11280104, title: "Momiji manjū", wikidata_id: Q11280104, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q3321233, title: "Monopolowa", wikidata_id: Q3321233, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q1639853, title: "Moros y Cristianos (dish)", wikidata_id: Q1639853, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q7190436, title: "Mr. Pibb", wikidata_id: Q7190436, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q3099553, title: "Mrouzia", wikidata_id: Q3099553, country_ids: [Q1028], categories: [africa]}
+  - {id: wikidata_q3327283, title: "Msoki", wikidata_id: Q3327283, country_ids: [Q948], categories: [africa]}
+  - {id: wikidata_q16411925, title: "Mulgikapsad", wikidata_id: Q16411925, country_ids: [Q191], categories: [europe]}
+  - {id: wikidata_q10590161, title: "Mumma (drink)", wikidata_id: Q10590161}
+  - {id: wikidata_q1937700, title: "Mustard seed", wikidata_id: Q1937700}
+  - {id: wikidata_q20423491, title: "Mutabbaq samak", wikidata_id: Q20423491}
+  - {id: wikidata_q6944521, title: "Mućkalica", wikidata_id: Q6944521, country_ids: [Q403], categories: [europe]}
+  - {id: wikidata_q1476953, title: "Möpkenbrot", wikidata_id: Q1476953, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q64216206, title: "Nasi goreng jawa", wikidata_id: Q64216206}
+  - {id: wikidata_q7446149, title: "Nasi jamblang", wikidata_id: Q7446149, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3244647, title: "Nasi kucing", wikidata_id: Q3244647, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q105337443, title: "Nasi lemuni", wikidata_id: Q105337443, country_ids: [Q833], categories: [asia]}
+  - {id: wikidata_q4201329, title: "Nasi lengko", wikidata_id: Q4201329, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6967051, title: "Nasi paprik", wikidata_id: Q6967051, country_ids: [Q833], categories: [asia]}
+  - {id: wikidata_q12500155, title: "Nasi tempong", wikidata_id: Q12500155, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q13651680, title: "Natinombur", wikidata_id: Q13651680, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6979924, title: "Nativa", wikidata_id: Q6979924, country_ids: [Q414], categories: [americas]}
+  - {id: wikidata_q3537474, title: "Neera", wikidata_id: Q3537474, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q10859911, title: "Negitoro", wikidata_id: Q10859911}
+  - {id: wikidata_q11275121, title: "Nerikuri", wikidata_id: Q11275121, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q6997310, title: "Nesher Beer", wikidata_id: Q6997310, country_ids: [Q801], categories: [asia, middle_east]}
+  - {id: wikidata_q1115198, title: "Nocciolini di Chivasso", wikidata_id: Q1115198, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q97225239, title: "NOCCO", wikidata_id: Q97225239, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q122963715, title: "Obe ata", wikidata_id: Q122963715, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q25056844, title: "Ofe Nsala", wikidata_id: Q25056844, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q107357988, title: "Ofe Oha", wikidata_id: Q107357988, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q113070410, title: "Ofe Ujuju", wikidata_id: Q113070410, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q7080191, title: "Ogogoro", wikidata_id: Q7080191, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q7080639, title: "Ohaw", wikidata_id: Q7080639, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q7072637, title: "OK Soda", wikidata_id: Q7072637}
+  - {id: wikidata_q1136876, title: "Okinawa soba", wikidata_id: Q1136876, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q47004974, title: "Okoho", wikidata_id: Q47004974, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q7083802, title: "Old Crow", wikidata_id: Q7083802, country_ids: [Q1603], categories: [americas]}
+  - {id: wikidata_q7084008, title: "Old Forester", wikidata_id: Q7084008, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q17083249, title: "Olluquito", wikidata_id: Q17083249, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q7088417, title: "Olmeca Tequila", wikidata_id: Q7088417, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q12492826, title: "Ombusombus", wikidata_id: Q12492826, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q18357204, title: "Omo tuo", wikidata_id: Q18357204, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q11262023, title: "Onigiri senbei", wikidata_id: Q11262023, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q7093931, title: "Onion powder", wikidata_id: Q7093931}
+  - {id: wikidata_q453174, title: "Onsen tamago", wikidata_id: Q453174, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q1048130, title: "Orama (dish)", wikidata_id: Q1048130, country_ids: [Q813], categories: [asia]}
+  - {id: wikidata_q5366437, title: "Orange chicken", wikidata_id: Q5366437, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q985812, title: "Orange cuttlefish", wikidata_id: Q985812, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q17101058, title: "Orzotto", wikidata_id: Q17101058, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q862557, title: "Osechi", wikidata_id: Q862557, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q28224446, title: "Osmanthus cake", wikidata_id: Q28224446, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q107498785, title: "Ossa di morto", wikidata_id: Q107498785, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q113070503, title: "Otong soup", wikidata_id: Q113070503, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q16683197, title: "Oudnin el kadhi", wikidata_id: Q16683197, country_ids: [Q262, Q948], categories: [africa]}
+  - {id: wikidata_q614757, title: "Ovelgönne bread roll", wikidata_id: Q614757, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q983032, title: "Ovos moles", wikidata_id: Q983032, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q2508768, title: "Paddy Whiskey", wikidata_id: Q2508768, country_ids: [Q27], categories: [europe]}
+  - {id: wikidata_q7124456, title: "Pagpag", wikidata_id: Q7124456}
+  - {id: wikidata_q16911615, title: "Palate cleanser", wikidata_id: Q16911615}
+  - {id: wikidata_q18917789, title: "Pampushka", wikidata_id: Q18917789, country_ids: [Q212], categories: [europe]}
+  - {id: wikidata_q2919135, title: "Pan bagnat", wikidata_id: Q2919135, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q115694830, title: "Panakam", wikidata_id: Q115694830, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q48808905, title: "Pane coi santi", wikidata_id: Q48808905, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3893185, title: "Pane di Altamura", wikidata_id: Q3893185, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q2415718, title: "Panzanella", wikidata_id: Q2415718, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q106678690, title: "Paofan", wikidata_id: Q106678690}
+  - {id: wikidata_q918148, title: "Papadam", wikidata_id: Q918148, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q597159, title: "Papas arrugadas", wikidata_id: Q597159, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q4272221, title: "Papeda (food)", wikidata_id: Q4272221, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7133121, title: "Pappy Van Winkle's Family Reserve", wikidata_id: Q7133121, country_ids: [Q1603], categories: [americas]}
+  - {id: wikidata_q3896505, title: "Parrozzo", wikidata_id: Q3896505, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q7142949, title: "Pasta al pomodoro", wikidata_id: Q7142949, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q1761000, title: "Pasta con le sarde", wikidata_id: Q1761000, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q1052236, title: "Pasta salad", wikidata_id: Q1052236, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q5402844, title: "Pataniscas", wikidata_id: Q5402844, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q6066244, title: "Patatas a lo pobre", wikidata_id: Q6066244, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q23907623, title: "Pate acha", wikidata_id: Q23907623, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q120176394, title: "Peanuts and Coke", wikidata_id: Q120176394, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q5261363, title: "Pecel", wikidata_id: Q5261363, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3898528, title: "Pecora alla callara", wikidata_id: Q3898528, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q742173, title: "Peixinhos da horta", wikidata_id: Q742173}
+  - {id: wikidata_q4348190, title: "Pelamushi", wikidata_id: Q4348190, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q473271, title: "Pepernoot", wikidata_id: Q473271, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q181572, title: "Peperoncino", wikidata_id: Q181572, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q353391, title: "Peppermint extract", wikidata_id: Q353391}
+  - {id: wikidata_q3303325, title: "Pepsi Twist", wikidata_id: Q3303325, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q29944733, title: "Persimmon leaf tea", wikidata_id: Q29944733, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q1929741, title: "Persipan", wikidata_id: Q1929741, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q21781581, title: "Peruvian pollada", wikidata_id: Q21781581, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q2754255, title: "Perú Cola", wikidata_id: Q2754255, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q7171328, title: "Pesarattu", wikidata_id: Q7171328}
+  - {id: wikidata_q7178377, title: "Petit salé", wikidata_id: Q7178377}
+  - {id: wikidata_q15840444, title: "Pholourie", wikidata_id: Q15840444, country_ids: [Q668, Q730, Q734, Q754], categories: [americas, asia]}
+  - {id: wikidata_q124617888, title: "Piada dei morti", wikidata_id: Q124617888, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q387673, title: "Pignolata", wikidata_id: Q387673, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q7193747, title: "Pilaki", wikidata_id: Q7193747}
+  - {id: wikidata_q1452513, title: "Pincho", wikidata_id: Q1452513}
+  - {id: wikidata_q30043825, title: "Pine needle tea", wikidata_id: Q30043825}
+  - {id: wikidata_q7504329, title: "Piper retrofractum", wikidata_id: Q7504329}
+  - {id: wikidata_q1555816, title: "Piperade", wikidata_id: Q1555816}
+  - {id: wikidata_q3905790, title: "Pistiddu", wikidata_id: Q3905790, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3905837, title: "Pitina", wikidata_id: Q3905837, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q6662503, title: "Pitzuchim", wikidata_id: Q6662503}
+  - {id: wikidata_q2916235, title: "Piyaz", wikidata_id: Q2916235, country_ids: [Q43, Q794, Q796], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q18542598, title: "Pizza quattro stagioni", wikidata_id: Q18542598, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q86665833, title: "Pizza Rossini", wikidata_id: Q86665833}
+  - {id: wikidata_q2905237, title: "Pkaila", wikidata_id: Q2905237, country_ids: [Q948], categories: [africa]}
+  - {id: wikidata_q4368184, title: "Podpiwek", wikidata_id: Q4368184, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q7207180, title: "Poduthol", wikidata_id: Q7207180}
+  - {id: wikidata_q12492824, title: "Pohulpohul", wikidata_id: Q12492824, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2101181, title: "Polbo á feira", wikidata_id: Q2101181, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q96317965, title: "Poloo", wikidata_id: Q96317965, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q10350921, title: "Polvo à lagareiro", wikidata_id: Q10350921, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q2482979, title: "Pom (dish)", wikidata_id: Q2482979, country_ids: [Q730], categories: [americas]}
+  - {id: wikidata_q135083928, title: "Poorman's Meal", wikidata_id: Q135083928}
+  - {id: wikidata_q16242929, title: "Popo (drink)", wikidata_id: Q16242929, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q81615502, title: "Poqui poqui", wikidata_id: Q81615502, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q2255703, title: "Pork tail", wikidata_id: Q2255703, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q85794168, title: "Potato kugel", wikidata_id: Q85794168}
+  - {id: wikidata_q3182313, title: "Powers (whiskey)", wikidata_id: Q3182313, country_ids: [Q27], categories: [europe]}
+  - {id: wikidata_q57205077, title: "Prawn Rougaille", wikidata_id: Q57205077}
+  - {id: wikidata_q11826942, title: "Prażonki", wikidata_id: Q11826942, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q56307726, title: "Pudim Molotov", wikidata_id: Q56307726, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q28154814, title: "Pundi", wikidata_id: Q28154814, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q6441849, title: "Putu piring", wikidata_id: Q6441849, country_ids: [Q334], categories: [asia]}
+  - {id: wikidata_q60977870, title: "Pâte à bombe", wikidata_id: Q60977870}
+  - {id: wikidata_q12575016, title: "Qarta", wikidata_id: Q12575016}
+  - {id: wikidata_q1063792, title: "Qoo", wikidata_id: Q1063792}
+  - {id: wikidata_q3107885, title: "Quindim", wikidata_id: Q3107885, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q5556748, title: "Ragda pattice", wikidata_id: Q5556748, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q13186, title: "Raisin", wikidata_id: Q13186, country_ids: [Q148, Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q13644362, title: "Ramazan pidesi", wikidata_id: Q13644362, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q1067261, title: "Ras el hanout", wikidata_id: Q1067261, country_ids: [Q28227], categories: [africa]}
+  - {id: wikidata_q4390491, title: "Rasstegai", wikidata_id: Q4390491, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q489703, title: "Red beans and rice", wikidata_id: Q489703, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q7305495, title: "Redbreast (whiskey)", wikidata_id: Q7305495, country_ids: [Q27], categories: [europe]}
+  - {id: wikidata_q18393991, title: "Rellenitos de plátano", wikidata_id: Q18393991, country_ids: [Q774], categories: [americas]}
+  - {id: wikidata_q21004069, title: "Relleno negro", wikidata_id: Q21004069}
+  - {id: wikidata_q5254542, title: "Rengginang", wikidata_id: Q5254542, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4393706, title: "Retort pouch", wikidata_id: Q4393706}
+  - {id: wikidata_q6107288, title: "Revuelto Gramajo", wikidata_id: Q6107288, country_ids: [Q414], categories: [americas]}
+  - {id: wikidata_q1559248, title: "Ribollita", wikidata_id: Q1559248, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q5364840, title: "Robatayaki", wikidata_id: Q5364840, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q19958364, title: "Rollò", wikidata_id: Q19958364, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q605444, title: "Romeritos", wikidata_id: Q605444, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q16673189, title: "Ros bratel", wikidata_id: Q16673189}
+  - {id: wikidata_q19747511, title: "Roti gambang", wikidata_id: Q19747511, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q16307825, title: "Roti sai mai", wikidata_id: Q16307825, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q3443152, title: "Rougaille", wikidata_id: Q3443152, country_ids: [Q1027, Q142], categories: [africa, europe]}
+  - {id: wikidata_q17017829, title: "Royal Stag", wikidata_id: Q17017829, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q7374933, title: "Royal Tru", wikidata_id: Q7374933, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q356346, title: "Rumford's Soup", wikidata_id: Q356346}
+  - {id: wikidata_q35586024, title: "Rummaniyeh", wikidata_id: Q35586024, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q11249757, title: "Saeukkang", wikidata_id: Q11249757, country_ids: [Q884], categories: [asia]}
+  - {id: wikidata_q3042275, title: "Sahti", wikidata_id: Q3042275, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q209486, title: "Salade niçoise", wikidata_id: Q209486, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q2718953, title: "Salmiakki Koskenkorva", wikidata_id: Q2718953, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q249114, title: "Salsa (food)", wikidata_id: Q249114, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q5204114, title: "Salsa criolla", wikidata_id: Q5204114}
+  - {id: wikidata_q20747642, title: "Salsa verde", wikidata_id: Q20747642, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q17017114, title: "Samay baji", wikidata_id: Q17017114}
+  - {id: wikidata_q3948384, title: "Sangrecita", wikidata_id: Q3948384, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q1117173, title: "Sarde in saor", wikidata_id: Q1117173, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q13096825, title: "Sate klatak", wikidata_id: Q13096825, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q31173508, title: "Sate taichan", wikidata_id: Q31173508, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q29886971, title: "Satsebeli", wikidata_id: Q29886971, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q882556, title: "Saure Zipfel", wikidata_id: Q882556, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q929487, title: "Schlachteplatte", wikidata_id: Q929487}
+  - {id: wikidata_q131737431, title: "Scraps (batter)", wikidata_id: Q131737431}
+  - {id: wikidata_q1934690, title: "Sea cucumbers as food", wikidata_id: Q1934690}
+  - {id: wikidata_q3953541, title: "Seada", wikidata_id: Q3953541, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q7440441, title: "Seagram's Seven Crown", wikidata_id: Q7440441}
+  - {id: wikidata_q5955106, title: "Sekanjabin", wikidata_id: Q5955106, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q28163759, title: "Sekba", wikidata_id: Q28163759, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12513153, title: "Sekoteng", wikidata_id: Q12513153, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q21188661, title: "Select (apéritif)", wikidata_id: Q21188661, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q109312469, title: "Sevillian bollo", wikidata_id: Q109312469, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q116172687, title: "Sfințișori", wikidata_id: Q116172687}
+  - {id: wikidata_q137375176, title: "Shagorana", wikidata_id: Q137375176, country_ids: [Q902], categories: [asia]}
+  - {id: wikidata_q12817265, title: "Shakarap", wikidata_id: Q12817265, country_ids: [Q265, Q813, Q863], categories: [asia]}
+  - {id: wikidata_q7488624, title: "Shani (drink)", wikidata_id: Q7488624}
+  - {id: wikidata_q7489821, title: "Shark chutney", wikidata_id: Q7489821, country_ids: [Q1042], categories: [africa]}
+  - {id: wikidata_q13114957, title: "Sharkarapuratti", wikidata_id: Q13114957, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q2961907, title: "Shebakia", wikidata_id: Q2961907, country_ids: [Q12560], categories: [africa, asia, europe]}
+  - {id: wikidata_q55700816, title: "Sheki halva", wikidata_id: Q55700816, country_ids: [Q227], categories: [asia]}
+  - {id: wikidata_q85800897, title: "Shirin polo", wikidata_id: Q85800897, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q2920132, title: "Shoti", wikidata_id: Q2920132, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q11269155, title: "Shoyumame", wikidata_id: Q11269155, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q7504007, title: "Shrimp creole", wikidata_id: Q7504007, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q9696648, title: "Shrimp curry", wikidata_id: Q9696648}
+  - {id: wikidata_q12172497, title: "Shulyky", wikidata_id: Q12172497, country_ids: [Q212], categories: [europe]}
+  - {id: wikidata_q443687, title: "Sima (mead)", wikidata_id: Q443687}
+  - {id: wikidata_q28197119, title: "Sinangag", wikidata_id: Q28197119, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q7522199, title: "Sindhi biryani", wikidata_id: Q7522199, country_ids: [Q843], categories: [asia]}
+  - {id: wikidata_q7525342, title: "Siomay", wikidata_id: Q7525342, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q25043326, title: "Sirabij", wikidata_id: Q25043326}
+  - {id: wikidata_q16242200, title: "Siu haau sauce", wikidata_id: Q16242200, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q12758929, title: "Slavski kolač", wikidata_id: Q12758929}
+  - {id: wikidata_q707788, title: "Small sausage in large sausage", wikidata_id: Q707788, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q113114616, title: "Snail pepper soup", wikidata_id: Q113114616, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q1051852, title: "Soki", wikidata_id: Q1051852, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q17485383, title: "Soparnik", wikidata_id: Q17485383, country_ids: [Q224], categories: [europe]}
+  - {id: wikidata_q7185336, title: "Sorrowful Rice", wikidata_id: Q7185336, country_ids: [Q1054923], categories: [asia]}
+  - {id: wikidata_q7231310, title: "Sosis Bandari", wikidata_id: Q7231310, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q7571549, title: "Souvla", wikidata_id: Q7571549}
+  - {id: wikidata_q3965857, title: "Spaghetti alla carrettiera", wikidata_id: Q3965857}
+  - {id: wikidata_q5971200, title: "Spam musubi", wikidata_id: Q5971200, country_ids: [Q782], categories: [oceania]}
+  - {id: wikidata_q41534, title: "Starch", wikidata_id: Q41534}
+  - {id: wikidata_q15975258, title: "Stella (beer)", wikidata_id: Q15975258}
+  - {id: wikidata_q3499431, title: "Stigghiola", wikidata_id: Q3499431, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q24906818, title: "Stir-fried water spinach", wikidata_id: Q24906818}
+  - {id: wikidata_q2250736, title: "Struffoli", wikidata_id: Q2250736, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q87840119, title: "Stuffat tal-Fenek", wikidata_id: Q87840119, country_ids: [Q233], categories: [europe]}
+  - {id: wikidata_q124317521, title: "Stuffed turnips", wikidata_id: Q124317521, country_ids: [Q23792], categories: [asia]}
+  - {id: wikidata_q718680, title: "Sugarcane juice", wikidata_id: Q718680, country_ids: [Q148, Q155], categories: [americas, asia]}
+  - {id: wikidata_q3976730, title: "Sugolo", wikidata_id: Q3976730, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q1145039, title: "Sujebi", wikidata_id: Q1145039, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q1065607, title: "Sungnyung", wikidata_id: Q1065607}
+  - {id: wikidata_q1566840, title: "Supersize", wikidata_id: Q1566840}
+  - {id: wikidata_q104844158, title: "Sushi burrito", wikidata_id: Q104844158, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q7648934, title: "Sushi pizza", wikidata_id: Q7648934, country_ids: [Q16], categories: [americas]}
+  - {id: wikidata_q477103, title: "Svan salt", wikidata_id: Q477103, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q14128832, title: "Sì (dessert)", wikidata_id: Q14128832}
+  - {id: wikidata_q46070600, title: "Sườn nướng", wikidata_id: Q46070600, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q3360607, title: "Tabouna bread", wikidata_id: Q3360607, country_ids: [Q948], categories: [africa]}
+  - {id: wikidata_q123015196, title: "Tagine malsouka", wikidata_id: Q123015196, country_ids: [Q948], categories: [africa]}
+  - {id: wikidata_q2827721, title: "Tahricht", wikidata_id: Q2827721, country_ids: [Q1028], categories: [africa]}
+  - {id: wikidata_q7476075, title: "Tahu sumedang", wikidata_id: Q7476075, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q27962923, title: "Taktouka", wikidata_id: Q27962923, country_ids: [Q1028], categories: [africa]}
+  - {id: wikidata_q7680906, title: "Tamarindo (drink)", wikidata_id: Q7680906, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q133752251, title: "Tamr hindi", wikidata_id: Q133752251}
+  - {id: wikidata_q17164196, title: "Tang bu shuai", wikidata_id: Q17164196, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q19727660, title: "Tapioca chips", wikidata_id: Q19727660, country_ids: [Q155, Q252], categories: [americas, asia]}
+  - {id: wikidata_q1150150, title: "Taralli", wikidata_id: Q1150150, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q2120172, title: "Tarkhuna", wikidata_id: Q2120172, country_ids: [Q191, Q230, Q265, Q34266, Q399], categories: [americas, asia, europe]}
+  - {id: wikidata_q96407845, title: "Tarua", wikidata_id: Q96407845}
+  - {id: wikidata_q7695361, title: "Tekka", wikidata_id: Q7695361}
+  - {id: wikidata_q7695520, title: "Tekwan", wikidata_id: Q7695520, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q97179718, title: "Telera (Spanish bread)", wikidata_id: Q97179718, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q97227974, title: "Telur gulung", wikidata_id: Q97227974, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1163791, title: "Tequila sunrise", wikidata_id: Q1163791, country_ids: [Q816], categories: [americas]}
+  - {id: wikidata_q108366890, title: "Tfaya", wikidata_id: Q108366890, country_ids: [Q1028], categories: [africa]}
+  - {id: wikidata_q7796150, title: "Thoran", wikidata_id: Q7796150}
+  - {id: wikidata_q13015322, title: "Thua nao", wikidata_id: Q13015322}
+  - {id: wikidata_q7808550, title: "Tinutuan", wikidata_id: Q7808550, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7808813, title: "Tipatipa", wikidata_id: Q7808813, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3530197, title: "Tocană", wikidata_id: Q3530197, country_ids: [Q218], categories: [europe]}
+  - {id: wikidata_q106091180, title: "Tom som", wikidata_id: Q106091180, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q787325, title: "Tomato juice", wikidata_id: Q787325, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q1499073, title: "Tomato paste", wikidata_id: Q1499073}
+  - {id: wikidata_q1760470, title: "Tramezzino", wikidata_id: Q1760470, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q12522244, title: "Trancam", wikidata_id: Q12522244, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q25454785, title: "Trida", wikidata_id: Q25454785}
+  - {id: wikidata_q7194518, title: "Trujillo (beer)", wikidata_id: Q7194518}
+  - {id: wikidata_q491222, title: "Tucupi", wikidata_id: Q491222, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q111381747, title: "Tumact me tulez", wikidata_id: Q111381747}
+  - {id: wikidata_q1243795, title: "Tuna pot", wikidata_id: Q1243795}
+  - {id: wikidata_q12522818, title: "Tutug oncom", wikidata_id: Q12522818, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q25041417, title: "Tuwon masara", wikidata_id: Q25041417, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q83603766, title: "Tuwon shinkafa", wikidata_id: Q83603766, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q712031, title: "Tàⁿ-á-mī", wikidata_id: Q712031, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q55632427, title: "Udang balado", wikidata_id: Q55632427, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q30646347, title: "Ugeoji", wikidata_id: Q30646347, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q17109441, title: "Ukodo", wikidata_id: Q17109441, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q112911886, title: "Ukwa (food)", wikidata_id: Q112911886, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q845376, title: "Ulmyeon", wikidata_id: Q845376, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q1352897, title: "Unadon", wikidata_id: Q1352897, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q2725826, title: "Undhiyu", wikidata_id: Q2725826, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q5702275, title: "Unleavened bread", wikidata_id: Q5702275}
+  - {id: wikidata_q7898449, title: "Upper 10", wikidata_id: Q7898449}
+  - {id: wikidata_q10710162, title: "Upplandskubb", wikidata_id: Q10710162, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q4206002, title: "Urap", wikidata_id: Q4206002, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3051726, title: "Usban", wikidata_id: Q3051726, country_ids: [Q1016, Q262], categories: [africa]}
+  - {id: wikidata_q17109463, title: "Usi (food)", wikidata_id: Q17109463, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q7914788, title: "Vangibath", wikidata_id: Q7914788, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q10749869, title: "Vanilla extract", wikidata_id: Q10749869}
+  - {id: wikidata_q3492989, title: "Vanilla sugar", wikidata_id: Q3492989}
+  - {id: wikidata_q7919751, title: "Venetian sauce", wikidata_id: Q7919751}
+  - {id: wikidata_q107308168, title: "Vepřo knedlo zelo", wikidata_id: Q107308168, country_ids: [Q213], categories: [europe]}
+  - {id: wikidata_q4013610, title: "Vincisgrassi", wikidata_id: Q4013610, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q15220576, title: "Vinegret", wikidata_id: Q15220576, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q10391691, title: "Virado", wikidata_id: Q10391691, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q1086747, title: "Virgin boy egg", wikidata_id: Q1086747}
+  - {id: wikidata_q7937441, title: "Viva Backus", wikidata_id: Q7937441, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q135921159, title: "Walleye sandwich", wikidata_id: Q135921159, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q7968279, title: "Wappameshi", wikidata_id: Q7968279}
+  - {id: wikidata_q16966417, title: "Wedding cabbage", wikidata_id: Q16966417}
+  - {id: wikidata_q2039015, title: "White Horse (whisky)", wikidata_id: Q2039015}
+  - {id: wikidata_q25105527, title: "Xidoufen", wikidata_id: Q25105527}
+  - {id: wikidata_q8042633, title: "XXXX Gold", wikidata_id: Q8042633, country_ids: [Q408]}
+  - {id: wikidata_q705123, title: "Yaksik", wikidata_id: Q705123, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q113070599, title: "Yam pepper soup", wikidata_id: Q113070599, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q31179347, title: "Yangnyeom chicken", wikidata_id: Q31179347, country_ids: [Q884], categories: [asia]}
+  - {id: wikidata_q2611017, title: "Yaupon tea", wikidata_id: Q2611017}
+  - {id: wikidata_q127785002, title: "Yazdi coffee", wikidata_id: Q127785002, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q17048447, title: "Yellow rice", wikidata_id: Q17048447}
+  - {id: wikidata_q8051987, title: "Yellowstone Bourbon", wikidata_id: Q8051987, country_ids: [Q1603], categories: [americas]}
+  - {id: wikidata_q28699531, title: "Yeolmu", wikidata_id: Q28699531}
+  - {id: wikidata_q860170, title: "Yin yang fried rice", wikidata_id: Q860170, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q1966883, title: "Yorsh", wikidata_id: Q1966883, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q4024125, title: "Zelten", wikidata_id: Q4024125, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q16934667, title: "Zeroa", wikidata_id: Q16934667}
+  - {id: wikidata_q5684811, title: "Zeytoon parvardeh", wikidata_id: Q5684811, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q8071955, title: "Zima (drink)", wikidata_id: Q8071955, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q107357156, title: "Zobo (drink)", wikidata_id: Q107357156}
+  - {id: wikidata_q2625025, title: "Zosui", wikidata_id: Q2625025, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q4024941, title: "Zucchine alla scapece", wikidata_id: Q4024941, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3232406, title: "Æbleflæsk", wikidata_id: Q3232406}
+  - {id: wikidata_q8077757, title: "Çoban salatası", wikidata_id: Q8077757, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q5642869, title: "Étouffée", wikidata_id: Q5642869, country_ids: [Q30], categories: [americas]}
+  # Previously excluded topics rechecked under the cattle-meat-only policy.
+  - {id: injera, title: "Injera", wikidata_id: Q935807, country_ids: [Q115], categories: [africa]}
+  - {id: tibs, title: "Tibs", wikidata_id: Q257508, country_ids: [Q115], categories: [africa]}
+  - {id: ful_medames, title: "Ful medames", wikidata_id: Q1473422, country_ids: [Q79], categories: [africa]}
+  - {id: koshary, title: "Koshary", wikidata_id: Q1197104, country_ids: [Q79], categories: [africa]}
+  - {id: couscous, title: "Couscous", wikidata_id: Q76605, country_ids: [Q1016, Q1025, Q262, Q28227, Q948], categories: [africa]}
+  - {id: shakshouka, title: "Shakshouka", wikidata_id: Q2474644, country_ids: [Q79], categories: [africa]}
+  - {id: jollof_rice, title: "Jollof rice", wikidata_id: Q816663, country_ids: [Q1033, Q1041, Q117], categories: [africa]}
+  - {id: thieboudienne, title: "Thieboudienne", wikidata_id: Q1810575, country_ids: [Q1041], categories: [africa]}
+  - {id: egusi, title: "Egusi", wikidata_id: Q10771593, country_ids: [Q1033], categories: [africa]}
+  - {id: moi_moi, title: "Moin moin", wikidata_id: Q6894609, country_ids: [Q1033], categories: [africa]}
+  - {id: waakye, title: "Waakye", wikidata_id: Q14783691, country_ids: [Q117], categories: [africa]}
+  - {id: poulet_yassa, title: "Yassa", wikidata_id: Q1051307, country_ids: [Q12557], categories: [africa]}
+  - {id: ugali, title: "Ugali", wikidata_id: Q1435874, country_ids: [Q114], categories: [africa]}
+  - {id: sukuma_wiki, title: "Sukuma wiki", wikidata_id: Q12070251, categories: [africa]}
+  - {id: mandazi, title: "Mandazi", wikidata_id: Q9027344, country_ids: [Q924], categories: [africa]}
+  - {id: pilau, title: "Pilaf", wikidata_id: Q485796, country_ids: [Q265, Q794, Q863], categories: [africa, asia, middle_east]}
+  - {id: bobotie, title: "Bobotie", wikidata_id: Q888832, country_ids: [Q258], categories: [africa]}
+  - {id: bunny_chow, title: "Bunny chow", wikidata_id: Q4997887, country_ids: [Q258], categories: [africa]}
+  - {id: matoke, title: "Matoke", wikidata_id: Q1626853, country_ids: [Q1036], categories: [africa]}
+  - {id: moambe, title: "Moambe chicken", wikidata_id: Q3400317, country_ids: [Q916, Q971, Q974], categories: [africa]}
+  - {id: romazava, title: "Romazava", wikidata_id: Q3441149, country_ids: [Q1019], categories: [africa]}
+  - {id: ravitoto, title: "Ravitoto", wikidata_id: Q3420368, country_ids: [Q1019], categories: [africa]}
+  - {id: chapati, title: "Chapati", wikidata_id: Q752006, country_ids: [Q668], categories: [africa, asia]}
+  - {id: sushi, title: "Sushi", wikidata_id: Q46383, country_ids: [Q17], categories: [asia]}
+  - {id: ramen, title: "Ramen", wikidata_id: Q234646, country_ids: [Q148, Q17], categories: [asia]}
+  - {id: tempura, title: "Tempura", wikidata_id: Q328709, categories: [asia]}
+  - {id: natto, title: "Nattō", wikidata_id: Q505711, country_ids: [Q17], categories: [asia]}
+  - {id: onigiri, title: "Onigiri", wikidata_id: Q13393, country_ids: [Q17], categories: [asia]}
+  - {id: okonomiyaki, title: "Okonomiyaki", wikidata_id: Q701075, country_ids: [Q17], categories: [asia]}
+  - {id: mochi, title: "Mochi", wikidata_id: Q470519, country_ids: [Q11708, Q17], categories: [asia]}
+  - {id: kaiseki, title: "Kaiseki", wikidata_id: Q175595, country_ids: [Q17], categories: [asia]}
+  - {id: kimchi, title: "Kimchi", wikidata_id: Q141898, country_ids: [Q18097], categories: [asia]}
+  - {id: tteokbokki, title: "Tteokbokki", wikidata_id: Q1190475, country_ids: [Q18097], categories: [asia]}
+  - {id: dim_sum, title: "Dim sum", wikidata_id: Q339836, country_ids: [Q148], categories: [asia]}
+  - {id: jiaozi, title: "Jiaozi", wikidata_id: Q640769, country_ids: [Q148], categories: [asia]}
+  - {id: baozi, title: "Baozi", wikidata_id: Q1137679, country_ids: [Q148, Q29520], categories: [asia]}
+  - {id: hot_pot, title: "Hot pot", wikidata_id: Q846849, country_ids: [Q29520], categories: [asia]}
+  - {id: congee, title: "Congee", wikidata_id: Q878624, country_ids: [Q29520], categories: [asia]}
+  - {id: mooncake, title: "Mooncake", wikidata_id: Q197969, country_ids: [Q148, Q865], categories: [asia]}
+  - {id: century_egg, title: "Century egg", wikidata_id: Q622547, country_ids: [Q148, Q29520], categories: [asia]}
+  - {id: malatang, title: "Malatang", wikidata_id: Q3436095, country_ids: [Q148], categories: [asia]}
+  - {id: xiaolongbao, title: "Xiaolongbao", wikidata_id: Q702662, country_ids: [Q148], categories: [asia]}
+  - {id: banh_mi, title: "Bánh mì", wikidata_id: Q615392, country_ids: [Q180573], categories: [asia]}
+  - {id: tom_yum, title: "Tom yum", wikidata_id: Q1052469, country_ids: [Q869], categories: [asia]}
+  - {id: som_tam, title: "Green papaya salad", wikidata_id: Q106768821, country_ids: [Q11708], categories: [asia]}
+  - {id: nasi_goreng, title: "Nasi goreng", wikidata_id: Q510666, country_ids: [Q252, Q833], categories: [asia]}
+  - {id: tempeh, title: "Tempeh", wikidata_id: Q120096, country_ids: [Q252], categories: [asia]}
+  - {id: gado_gado, title: "Gado-gado", wikidata_id: Q209304, country_ids: [Q252], categories: [asia]}
+  - {id: nasi_lemak, title: "Nasi lemak", wikidata_id: Q1420553, country_ids: [Q833], categories: [asia]}
+  - {id: laksa, title: "Laksa", wikidata_id: Q934095, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: kaya_toast, title: "Kaya toast", wikidata_id: Q6380358, country_ids: [Q334], categories: [asia]}
+  - {id: lechon, title: "Lechon", wikidata_id: Q23015, categories: [americas, asia]}
+  - {id: halo_halo, title: "Halo-halo", wikidata_id: Q1572040, country_ids: [Q928], categories: [asia]}
+  - {id: pancit, title: "Pancit", wikidata_id: Q2597003, country_ids: [Q928], categories: [asia]}
+  - {id: laphet, title: "Lahpet", wikidata_id: Q52666405, country_ids: [Q836], categories: [asia]}
+  - {id: amok_trei, title: "Fish amok", wikidata_id: Q4350424, country_ids: [Q424], categories: [asia]}
+  - {id: biryani, title: "Biryani", wikidata_id: Q271555, categories: [asia]}
+  - {id: dosa, title: "Dosa (food)", wikidata_id: Q920940, country_ids: [Q668], categories: [asia]}
+  - {id: idli, title: "Idli", wikidata_id: Q956595, country_ids: [Q668, Q854], categories: [asia]}
+  - {id: samosa, title: "Samosa", wikidata_id: Q491517, country_ids: [Q7204], categories: [africa, asia, europe]}
+  - {id: dal, title: "Dal", wikidata_id: Q1139389, categories: [asia]}
+  - {id: khichdi, title: "Khichdi", wikidata_id: Q2478703, country_ids: [Q60140], categories: [asia]}
+  - {id: naan, title: "Naan", wikidata_id: Q689950, country_ids: [Q60140], categories: [asia]}
+  - {id: paratha, title: "Paratha", wikidata_id: Q59707, country_ids: [Q60140], categories: [asia]}
+  - {id: butter_chicken, title: "Butter chicken", wikidata_id: Q1322549, country_ids: [Q668], categories: [asia]}
+  - {id: dhokla, title: "Dhokla", wikidata_id: Q171983, country_ids: [Q668], categories: [asia]}
+  - {id: pani_puri, title: "Panipuri", wikidata_id: Q2722122, country_ids: [Q668], categories: [asia]}
+  - {id: jalebi, title: "Jalebi", wikidata_id: Q59139, country_ids: [Q1049, Q28227, Q7204, Q79], categories: [africa, asia, europe]}
+  - {id: gulab_jamun, title: "Gulab jamun", wikidata_id: Q1554207, country_ids: [Q668, Q843], categories: [asia]}
+  - {id: rasgulla, title: "Rasgulla", wikidata_id: Q3349224, country_ids: [Q668], categories: [asia]}
+  - {id: chai, title: "Masala chai", wikidata_id: Q877661, country_ids: [Q668], categories: [asia]}
+  - {id: lassi, title: "Lassi", wikidata_id: Q827654, country_ids: [Q668, Q843], categories: [asia]}
+  - {id: momo, title: "Momo (food)", wikidata_id: Q134092, categories: [asia]}
+  - {id: dal_bhat, title: "Dal bhat", wikidata_id: Q929364, country_ids: [Q668, Q837, Q902], categories: [asia]}
+  - {id: hoppers, title: "Appam", wikidata_id: Q2548021, country_ids: [Q668, Q854], categories: [asia]}
+  - {id: harrisah, title: "Harees", wikidata_id: Q16841203, country_ids: [Q842, Q846, Q851, Q878], categories: [asia, middle_east]}
+  - {id: beshbarmak, title: "Beshbarmak", wikidata_id: Q663306, categories: [asia]}
+  - {id: plov, title: "Uzbek cuisine", wikidata_id: Q1640414, country_ids: [Q265], categories: [asia]}
+  - {id: kumis, title: "Kumis", wikidata_id: Q61081, country_ids: [Q232, Q711, Q813, Q845909], categories: [asia, europe]}
+  - {id: hummus, title: "Hummus", wikidata_id: Q241987, country_ids: [Q48214], categories: [middle_east]}
+  - {id: falafel, title: "Falafel", wikidata_id: Q188788, country_ids: [Q79], categories: [africa, middle_east]}
+  - {id: tahini, title: "Tahini", wikidata_id: Q383389, categories: [middle_east]}
+  - {id: pita, title: "Pita", wikidata_id: Q211340, categories: [europe, middle_east]}
+  - {id: baklava, title: "Baklava", wikidata_id: Q187495, country_ids: [Q12560], categories: [africa, asia, europe, middle_east]}
+  - {id: kunafa, title: "Knafeh", wikidata_id: Q219123, country_ids: [Q7204], categories: [africa, asia, europe, middle_east]}
+  - {id: mansaf, title: "Mansaf", wikidata_id: Q3273642, country_ids: [Q810], categories: [asia, middle_east]}
+  - {id: maqluba, title: "Maqluba", wikidata_id: Q2474403, country_ids: [Q23792, Q81483], categories: [asia, middle_east]}
+  - {id: kubba, title: "Kibbeh", wikidata_id: Q1644022, country_ids: [Q796, Q822, Q858], categories: [asia, middle_east]}
+  - {id: dolma, title: "Dolma", wikidata_id: Q339193, country_ids: [Q12560, Q227], categories: [africa, asia, europe, middle_east]}
+  - {id: lavash, title: "Lavash", wikidata_id: Q909438, country_ids: [Q399, Q7204], categories: [africa, asia, europe, middle_east]}
+  - {id: ghormeh_sabzi, title: "Ghormeh sabzi", wikidata_id: Q1305079, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: zaatar, title: "Za'atar", wikidata_id: Q148306, country_ids: [Q7204], categories: [africa, asia, europe, middle_east]}
+  - {id: pizza, title: "Pizza", wikidata_id: Q177, country_ids: [Q38], categories: [europe]}
+  - {id: pasta, title: "Pasta", wikidata_id: Q178, country_ids: [Q172579], categories: [europe]}
+  - {id: lasagne, title: "Lasagne", wikidata_id: Q20034, country_ids: [Q38], categories: [europe]}
+  - {id: risotto, title: "Risotto", wikidata_id: Q208105, country_ids: [Q38], categories: [europe]}
+  - {id: gnocchi, title: "Gnocchi", wikidata_id: Q20063, country_ids: [Q142, Q38], categories: [europe]}
+  - {id: pesto, title: "Pesto", wikidata_id: Q9896, country_ids: [Q38], categories: [europe]}
+  - {id: gelato, title: "Gelato", wikidata_id: Q1362405, country_ids: [Q38], categories: [europe]}
+  - {id: tiramisu, title: "Tiramisu", wikidata_id: Q131582, country_ids: [Q38], categories: [europe]}
+  - {id: croissant, title: "Croissant", wikidata_id: Q207832, country_ids: [Q142], categories: [europe]}
+  - {id: baguette, title: "Baguette", wikidata_id: Q208172, country_ids: [Q142], categories: [europe]}
+  - {id: crepe, title: "Crêpe", wikidata_id: Q12200, country_ids: [Q142], categories: [europe]}
+  - {id: ratatouille, title: "Ratatouille", wikidata_id: Q183095, country_ids: [Q142], categories: [europe]}
+  - {id: bouillabaisse, title: "Bouillabaisse", wikidata_id: Q828043, country_ids: [Q142], categories: [europe]}
+  - {id: paella, title: "Paella", wikidata_id: Q212121, country_ids: [Q29], categories: [europe]}
+  - {id: gazpacho, title: "Gazpacho", wikidata_id: Q202677, country_ids: [Q29], categories: [europe]}
+  - {id: churros, title: "Churro", wikidata_id: Q727605, country_ids: [Q29, Q45], categories: [europe]}
+  - {id: pastel_de_nata, title: "Pastel de nata", wikidata_id: Q1421401, country_ids: [Q45], categories: [europe]}
+  - {id: bacalhau, title: "Bacalhau", wikidata_id: Q10989778, country_ids: [Q45], categories: [europe]}
+  - {id: fish_and_chips, title: "Fish and chips", wikidata_id: Q203925, country_ids: [Q145, Q16, Q20, Q21, Q258, Q30, Q408, Q664, Q668], categories: [africa, americas, asia, europe]}
+  - {id: haggis, title: "Haggis", wikidata_id: Q209500, country_ids: [Q22], categories: [europe]}
+  - {id: soda_bread, title: "Soda bread", wikidata_id: Q2336063, categories: [europe]}
+  - {id: scones, title: "Scone", wikidata_id: Q869660, country_ids: [Q145], categories: [europe]}
+  - {id: welsh_rarebit, title: "Welsh rarebit", wikidata_id: Q1210230, country_ids: [Q145, Q25], categories: [europe]}
+  - {id: pretzel, title: "Pretzel", wikidata_id: Q160525, country_ids: [Q183], categories: [europe]}
+  - {id: sauerkraut, title: "Sauerkraut", wikidata_id: Q154166, categories: [europe]}
+  - {id: strudel, title: "Strudel", wikidata_id: Q59170, country_ids: [Q28, Q40], categories: [europe]}
+  - {id: fondue, title: "Fondue", wikidata_id: Q190531, country_ids: [Q39], categories: [europe]}
+  - {id: raclette, title: "Raclette", wikidata_id: Q20748, country_ids: [Q39], categories: [europe]}
+  - {id: waffles, title: "Waffle", wikidata_id: Q375, country_ids: [Q142], categories: [europe]}
+  - {id: stroopwafel, title: "Stroopwafel", wikidata_id: Q267877, country_ids: [Q55], categories: [europe]}
+  - {id: smorrebrod, title: "Smørrebrød", wikidata_id: Q275621, country_ids: [Q35], categories: [europe]}
+  - {id: surstromming, title: "Surströmming", wikidata_id: Q778396, country_ids: [Q34], categories: [europe]}
+  - {id: pierogi, title: "Pierogi", wikidata_id: Q697800, country_ids: [Q148, Q212, Q36], categories: [asia, europe]}
+  - {id: borscht, title: "Borscht", wikidata_id: Q4551, country_ids: [Q1108445], categories: [europe]}
+  - {id: goulash, title: "Goulash", wikidata_id: Q205762, country_ids: [Q171150, Q28], categories: [europe]}
+  - {id: moussaka, title: "Moussaka", wikidata_id: Q206918, country_ids: [Q41], categories: [europe, middle_east]}
+  - {id: souvlaki, title: "Souvlaki", wikidata_id: Q240923, country_ids: [Q229, Q41], categories: [europe]}
+  - {id: khachapuri, title: "Khachapuri", wikidata_id: Q279575, country_ids: [Q230], categories: [europe]}
+  - {id: balkan_burek, title: "Börek", wikidata_id: Q8196212, country_ids: [Q12560], categories: [africa, asia, europe, middle_east]}
+  - {id: tortilla, title: "Corn tortilla", wikidata_id: Q15660894, categories: [americas]}
+  - {id: tamale, title: "Tamale", wikidata_id: Q1147853, categories: [americas]}
+  - {id: chiles_en_nogada, title: "Chiles en nogada", wikidata_id: Q1072902, country_ids: [Q96], categories: [americas]}
+  - {id: quesadilla, title: "Quesadilla", wikidata_id: Q865325, country_ids: [Q96], categories: [americas]}
+  - {id: cacao, title: "Cocoa bean", wikidata_id: Q208008, categories: [americas, ingredients]}
+  - {id: chocolate, title: "History of chocolate", wikidata_id: Q2899948, categories: [americas, ingredients]}
+  - {id: vanilla, title: "Vanilla", wikidata_id: Q13241, categories: [americas, ingredients]}
+  - {id: chili_pepper, title: "Chili pepper", wikidata_id: Q165199, categories: [americas, ingredients]}
+  - {id: tomato, title: "Tomato", wikidata_id: Q23501, categories: [americas, ingredients]}
+  - {id: potato, title: "Potato", wikidata_id: Q10998, categories: [americas, ingredients]}
+  - {id: maize, title: "Maize", wikidata_id: Q11575, categories: [americas, ingredients]}
+  - {id: quinoa, title: "Quinoa", wikidata_id: Q139925, categories: [americas, ingredients]}
+  - {id: ceviche, title: "Ceviche", wikidata_id: Q1057953, country_ids: [Q419], categories: [americas]}
+  - {id: arepa, title: "Arepa", wikidata_id: Q642702, country_ids: [Q717, Q739], categories: [americas]}
+  - {id: empanada, title: "Empanada", wikidata_id: Q747457, categories: [americas, europe]}
+  - {id: moqueca, title: "Moqueca", wikidata_id: Q1929676, country_ids: [Q155], categories: [americas]}
+  - {id: pao_de_queijo, title: "Pão de queijo", wikidata_id: Q2065278, country_ids: [Q155], categories: [americas]}
+  - {id: brigadeiro, title: "Brigadeiro", wikidata_id: Q2914862, country_ids: [Q155], categories: [americas]}
+  - {id: chimichurri, title: "Chimichurri", wikidata_id: Q1073142, country_ids: [Q414, Q77], categories: [americas]}
+  - {id: dulce_de_leche, title: "Dulce de leche", wikidata_id: Q917761, country_ids: [Q155, Q414, Q77], categories: [americas]}
+  - {id: mate, title: "Mate (drink)", wikidata_id: Q203540, country_ids: [Q155, Q414, Q733, Q77], categories: [americas]}
+  - {id: pupusa, title: "Pupusa", wikidata_id: Q612128, country_ids: [Q792], categories: [americas]}
+  - {id: gallo_pinto, title: "Gallo pinto", wikidata_id: Q1492566, country_ids: [Q800, Q811], categories: [americas]}
+  - {id: mofongo, title: "Mofongo", wikidata_id: Q908963, country_ids: [Q1183], categories: [americas]}
+  - {id: jerk, title: "Jamaican jerk spice", wikidata_id: Q6127463, categories: [americas]}
+  - {id: callaloo, title: "Callaloo", wikidata_id: Q5021734, categories: [americas]}
+  - {id: roti_caribbean, title: "Roti", wikidata_id: Q2204450, country_ids: [Q771405], categories: [americas, asia]}
+  - {id: gumbo, title: "Gumbo", wikidata_id: Q1160522, country_ids: [Q30], categories: [americas]}
+  - {id: barbecue, title: "Barbecue in the United States", wikidata_id: Q4859544, country_ids: [Q30], categories: [americas]}
+  - {id: bagel, title: "Bagel", wikidata_id: Q272502, country_ids: [Q36, Q49683], categories: [americas, europe]}
+  - {id: cornbread, title: "Cornbread", wikidata_id: Q1108866, country_ids: [Q30], categories: [americas]}
+  - {id: maple_syrup, title: "Maple syrup", wikidata_id: Q402563, categories: [americas, ingredients]}
+  - {id: bannock, title: "Bannock (Indigenous American food)", wikidata_id: Q109827446, categories: [americas]}
+  - {id: pemmican, title: "Pemmican", wikidata_id: Q130097, categories: [americas]}
+  - {id: poke, title: "Poke (Hawaiian dish)", wikidata_id: Q7208574, country_ids: [Q30], categories: [americas, oceania]}
+  - {id: poi, title: "Poi (Hawaiian food)", wikidata_id: Q2036693, categories: [oceania]}
+  - {id: laulau, title: "Laulau", wikidata_id: Q2561177, country_ids: [Q35942], categories: [oceania]}
+  - {id: pavlova, title: "Pavlova (dessert)", wikidata_id: Q1419824, country_ids: [Q664], categories: [oceania]}
+  - {id: damper, title: "Damper (food)", wikidata_id: Q260765, country_ids: [Q408], categories: [oceania]}
+  - {id: lamington, title: "Lamington", wikidata_id: Q341707, country_ids: [Q408], categories: [oceania]}
+  - {id: anzac_biscuit, title: "Anzac biscuit", wikidata_id: Q2560689, country_ids: [Q408, Q664], categories: [oceania]}
+  - {id: kokoda, title: "Kokoda (food)", wikidata_id: Q3393853, categories: [oceania]}
+  - {id: taro, title: "Taro", wikidata_id: Q227997, categories: [asia, ingredients, oceania]}
+  - {id: breadfruit, title: "Breadfruit", wikidata_id: Q14677, categories: [ingredients, oceania]}
+  - {id: kava, title: "Kava", wikidata_id: Q161067, categories: [ingredients, oceania]}
+  - {id: coffee, title: "History of coffee", wikidata_id: Q2635744, categories: [ingredients]}
+  - {id: tea, title: "History of tea", wikidata_id: Q3137951, categories: [ingredients]}
+  - {id: sugar, title: "History of sugar", wikidata_id: Q12453731, categories: [ingredients]}
+  - {id: salt, title: "History of salt", wikidata_id: Q2031940, categories: [ingredients]}
+  - {id: cheese, title: "History of cheese", wikidata_id: Q471230, categories: [ingredients]}
+  - {id: rice, title: "Rice", wikidata_id: Q5090, categories: [ingredients]}
+  - {id: wheat, title: "Wheat", wikidata_id: Q15645384, categories: [ingredients]}
+  - {id: black_pepper, title: "Black pepper", wikidata_id: Q43084, categories: [ingredients]}
+  - {id: nutmeg, title: "Nutmeg", wikidata_id: Q83165, country_ids: [Q252], categories: [asia, ingredients]}
+  - {id: sugarcane, title: "Sugarcane", wikidata_id: Q36940, categories: [ingredients]}
+  - {id: fermentation, title: "Fermentation in food processing", wikidata_id: Q6950796, categories: [ingredients]}
+  - {id: spice_trade, title: "Spice trade", wikidata_id: Q1778604, categories: [ingredients]}
+  - {id: columbian_exchange, title: "Columbian exchange", wikidata_id: Q767253, categories: [ingredients]}
+  - {id: wikidata_q2818849, title: "A&W Cream Soda", wikidata_id: Q2818849, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q107358883, title: "Abacha (food)", wikidata_id: Q107358883, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q3603155, title: "Abbamele", wikidata_id: Q3603155, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q97358694, title: "Achira (biscuit)", wikidata_id: Q97358694, country_ids: [Q739], categories: [americas]}
+  - {id: wikidata_q4073388, title: "Achma", wikidata_id: Q4073388, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q85739611, title: "Achu (soup)", wikidata_id: Q85739611, country_ids: [Q1009], categories: [africa]}
+  - {id: wikidata_q343276, title: "Actimel", wikidata_id: Q343276, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q1196125, title: "Acıbadem kurabiyesi", wikidata_id: Q1196125, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q30599785, title: "Afang soup", wikidata_id: Q30599785, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q25055799, title: "Afghan salad", wikidata_id: Q25055799, country_ids: [Q889], categories: [asia]}
+  - {id: wikidata_q177998, title: "Agar", wikidata_id: Q177998}
+  - {id: wikidata_q21210955, title: "Agnolini", wikidata_id: Q21210955, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q138413232, title: "Ajmokac", wikidata_id: Q138413232}
+  - {id: wikidata_q2386967, title: "Al pastor", wikidata_id: Q2386967, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q96371762, title: "Aligue fried rice", wikidata_id: Q96371762}
+  - {id: wikidata_q975953, title: "Almond milk", wikidata_id: Q975953}
+  - {id: wikidata_q2631692, title: "Almond paste", wikidata_id: Q2631692, country_ids: [Q38, Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q2624505, title: "Aloo tikki", wikidata_id: Q2624505, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q4739207, title: "Amala (food)", wikidata_id: Q4739207, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q997633, title: "Amatriciana", wikidata_id: Q997633, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q864174, title: "Ants climbing a tree", wikidata_id: Q864174}
+  - {id: wikidata_q25064159, title: "Apfelküchle", wikidata_id: Q25064159, country_ids: [Q183, Q40], categories: [europe]}
+  - {id: wikidata_q96755250, title: "Apéritif", wikidata_id: Q96755250}
+  - {id: wikidata_q19820584, title: "Aquafaba", wikidata_id: Q19820584, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q845813, title: "Aquafina", wikidata_id: Q845813, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q1150728, title: "Arabic coffee", wikidata_id: Q1150728, country_ids: [Q796, Q805, Q878], categories: [asia, middle_east]}
+  - {id: wikidata_q227984, title: "Arenga pinnata", wikidata_id: Q227984}
+  - {id: wikidata_q4069888, title: "Arrowroot", wikidata_id: Q4069888}
+  - {id: wikidata_q19872588, title: "Arroz negro (Mexican cuisine)", wikidata_id: Q19872588, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q65554426, title: "Asaana", wikidata_id: Q65554426, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q4803469, title: "Asam pedas", wikidata_id: Q4803469, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q137217603, title: "Ashoka Halwa", wikidata_id: Q137217603, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q136922, title: "Ashure", wikidata_id: Q136922}
+  - {id: wikidata_q2984652, title: "Asida", wikidata_id: Q2984652, country_ids: [Q1028, Q262, Q79, Q822, Q948], categories: [africa, asia, middle_east]}
+  - {id: wikidata_q837480, title: "Aspic", wikidata_id: Q837480}
+  - {id: wikidata_q4815653, title: "Atholl brose", wikidata_id: Q4815653}
+  - {id: wikidata_q2312651, title: "Atole", wikidata_id: Q2312651, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q4822752, title: "Aushak", wikidata_id: Q4822752, country_ids: [Q889], categories: [asia]}
+  - {id: wikidata_q951525, title: "Avial", wikidata_id: Q951525, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q17998502, title: "Ayam goreng kalasan", wikidata_id: Q17998502, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q28163731, title: "Ayam kecap", wikidata_id: Q28163731, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q85744456, title: "Ayam kodok", wikidata_id: Q85744456, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q65210405, title: "Ayam panggang", wikidata_id: Q65210405, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q192892, title: "Ayran", wikidata_id: Q192892, country_ids: [Q43, Q794], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q7272094, title: "Ayva tatlısı", wikidata_id: Q7272094, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q84564532, title: "Baba de camelo", wikidata_id: Q84564532, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q139377324, title: "Baba-sharpanyna", wikidata_id: Q139377324, country_ids: [Q212], categories: [europe]}
+  - {id: wikidata_q28163754, title: "Babi kecap", wikidata_id: Q28163754, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4838579, title: "Bacalhau com natas", wikidata_id: Q4838579, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q4838584, title: "Bacalhau à Gomes de Sá", wikidata_id: Q4838584, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q4838586, title: "Bacalhau à Zé do Pipo", wikidata_id: Q4838586, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q63228690, title: "Baccalà mantecato", wikidata_id: Q63228690, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3632533, title: "Baci di dama", wikidata_id: Q3632533, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q103301764, title: "Badak", wikidata_id: Q103301764, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q111317807, title: "Bagharj", wikidata_id: Q111317807, country_ids: [Q399], categories: [asia]}
+  - {id: wikidata_q2141977, title: "Bai ye", wikidata_id: Q2141977, country_ids: [Q148, Q252], categories: [asia]}
+  - {id: wikidata_q4201867, title: "Bajigur", wikidata_id: Q4201867, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q540289, title: "Baked Alaska", wikidata_id: Q540289, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q7220887, title: "Baked pork chop rice", wikidata_id: Q7220887, country_ids: [Q1054923], categories: [asia]}
+  - {id: wikidata_q3379588, title: "Baked ziti", wikidata_id: Q3379588}
+  - {id: wikidata_q911712, title: "Baker's yeast", wikidata_id: Q911712}
+  - {id: wikidata_q29476, title: "Baking powder", wikidata_id: Q29476}
+  - {id: wikidata_q1293258, title: "Bakmi", wikidata_id: Q1293258, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q16241452, title: "Bakpia", wikidata_id: Q16241452, country_ids: [Q148, Q252], categories: [asia]}
+  - {id: wikidata_q4850911, title: "Balila (dish)", wikidata_id: Q4850911, country_ids: [Q822], categories: [asia, middle_east]}
+  - {id: wikidata_q3633458, title: "Ballokume", wikidata_id: Q3633458, country_ids: [Q222], categories: [europe]}
+  - {id: wikidata_q106653772, title: "Balparmak tatlısı", wikidata_id: Q106653772}
+  - {id: wikidata_q1083840, title: "Balti (food)", wikidata_id: Q1083840, country_ids: [Q145], categories: [europe]}
+  - {id: wikidata_q1349413, title: "Bamba (snack)", wikidata_id: Q1349413, country_ids: [Q801], categories: [asia, middle_east]}
+  - {id: wikidata_q962957, title: "Bamiyeh", wikidata_id: Q962957, country_ids: [Q12560, Q79], categories: [africa, asia, europe]}
+  - {id: wikidata_q16172783, title: "Banana cake", wikidata_id: Q16172783}
+  - {id: wikidata_q18356389, title: "Banana flour", wikidata_id: Q18356389}
+  - {id: wikidata_q2564638, title: "Bananas Foster", wikidata_id: Q2564638, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q4854701, title: "Bandrek", wikidata_id: Q4854701, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2882471, title: "Bangers and mash", wikidata_id: Q2882471, country_ids: [Q145], categories: [europe]}
+  - {id: wikidata_q10404947, title: "Baodu", wikidata_id: Q10404947, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q12197801, title: "Barazek", wikidata_id: Q12197801, country_ids: [Q858], categories: [asia]}
+  - {id: wikidata_q2294743, title: "Barbajuan", wikidata_id: Q2294743, country_ids: [Q235], categories: [europe]}
+  - {id: wikidata_q85745394, title: "Barbecue spaghetti", wikidata_id: Q85745394}
+  - {id: wikidata_q3485291, title: "Barley malt syrup", wikidata_id: Q3485291}
+  - {id: wikidata_q2317875, title: "Basbousa", wikidata_id: Q2317875, country_ids: [Q79], categories: [africa]}
+  - {id: wikidata_q88462839, title: "Basque cheesecake", wikidata_id: Q88462839, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q2722375, title: "Basundi", wikidata_id: Q2722375, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q534420, title: "Bauernfrühstück", wikidata_id: Q534420, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q379813, title: "Bean", wikidata_id: Q379813}
+  - {id: wikidata_q4876265, title: "Bean pie", wikidata_id: Q4876265, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q133270012, title: "Beans on toast", wikidata_id: Q133270012}
+  - {id: wikidata_q1533470, title: "Beer cocktail", wikidata_id: Q1533470}
+  - {id: wikidata_q62271704, title: "Belgian waffle", wikidata_id: Q62271704, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q490759, title: "Beondegi", wikidata_id: Q490759, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q26806341, title: "Beyran soup", wikidata_id: Q26806341, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q2721562, title: "Bhel puri", wikidata_id: Q2721562, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q16498169, title: "Bibikkan", wikidata_id: Q16498169, country_ids: [Q854], categories: [asia]}
+  - {id: wikidata_q5728276, title: "Bienmesabe", wikidata_id: Q5728276, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q598222, title: "Bigos", wikidata_id: Q598222, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q4907305, title: "Bika ambon", wikidata_id: Q4907305, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q493784, title: "Bingsu", wikidata_id: Q493784, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q865598, title: "Birch sap", wikidata_id: Q865598}
+  - {id: wikidata_q3640406, title: "Bisciola", wikidata_id: Q3640406, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q85747395, title: "Biscuit cake", wikidata_id: Q85747395, country_ids: [Q219], categories: [europe]}
+  - {id: wikidata_q15545507, title: "Bitter almond", wikidata_id: Q15545507}
+  - {id: wikidata_q4835804, title: "BK Chicken Fries", wikidata_id: Q4835804}
+  - {id: wikidata_q551514, title: "Blancmange", wikidata_id: Q551514, country_ids: [Q142, Q38], categories: [europe]}
+  - {id: wikidata_q27855, title: "Blue mussel", wikidata_id: Q27855}
+  - {id: wikidata_q16984729, title: "Boddingtons Bitter", wikidata_id: Q16984729}
+  - {id: wikidata_q20826672, title: "Boeber", wikidata_id: Q20826672, country_ids: [Q258], categories: [africa]}
+  - {id: wikidata_q25098851, title: "Bogobe jwa lerotse", wikidata_id: Q25098851, country_ids: [Q963], categories: [africa]}
+  - {id: wikidata_q1062531, title: "Boiled egg", wikidata_id: Q1062531}
+  - {id: wikidata_q3565924, title: "Bolo do caco", wikidata_id: Q3565924, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q97360429, title: "Bolu kukus", wikidata_id: Q97360429, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4940616, title: "Bombe glacée", wikidata_id: Q4940616, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q892952, title: "Boodog", wikidata_id: Q892952, country_ids: [Q711], categories: [asia]}
+  - {id: wikidata_q893318, title: "Borani", wikidata_id: Q893318, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q13059094, title: "Borhani", wikidata_id: Q13059094, country_ids: [Q902], categories: [asia]}
+  - {id: wikidata_q4197759, title: "Botok", wikidata_id: Q4197759, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12199101, title: "Boulaghmane", wikidata_id: Q12199101}
+  - {id: wikidata_q112568435, title: "Boulfaf", wikidata_id: Q112568435}
+  - {id: wikidata_q12881337, title: "Bouyiourdi", wikidata_id: Q12881337, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q31740176, title: "Braaibroodjie", wikidata_id: Q31740176, country_ids: [Q258], categories: [africa]}
+  - {id: wikidata_q2072130, title: "Broeder", wikidata_id: Q2072130, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q53844640, title: "Broodje gezond", wikidata_id: Q53844640}
+  - {id: wikidata_q27765, title: "Brown shrimp as food", wikidata_id: Q27765}
+  - {id: wikidata_q65050192, title: "Brukina", wikidata_id: Q65050192, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q995299, title: "Bryndzové halušky", wikidata_id: Q995299, country_ids: [Q214], categories: [europe]}
+  - {id: wikidata_q2527136, title: "Bsisa", wikidata_id: Q2527136, country_ids: [Q27381], categories: [africa]}
+  - {id: wikidata_q25041872, title: "Bua loi", wikidata_id: Q25041872}
+  - {id: wikidata_q715858, title: "Bubble tea", wikidata_id: Q715858, country_ids: [Q865], categories: [asia]}
+  - {id: wikidata_q30587715, title: "Bubur cha cha", wikidata_id: Q30587715, country_ids: [Q252, Q833], categories: [asia]}
+  - {id: wikidata_q4197962, title: "Bubur kacang hijau", wikidata_id: Q4197962, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q16773515, title: "Bubur ketan hitam", wikidata_id: Q16773515, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q16847884, title: "Bubur pedas", wikidata_id: Q16847884, country_ids: [Q252, Q833], categories: [asia]}
+  - {id: wikidata_q132734, title: "Buckwheat flour", wikidata_id: Q132734}
+  - {id: wikidata_q2402333, title: "Buddha's delight", wikidata_id: Q2402333, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q1004735, title: "Bulz (food)", wikidata_id: Q1004735}
+  - {id: wikidata_q50634, title: "Bun cha", wikidata_id: Q50634, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q4997935, title: "Buntil", wikidata_id: Q4997935, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q60761467, title: "Burgo (food)", wikidata_id: Q60761467, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3094709, title: "Bánh tráng", wikidata_id: Q3094709, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q5004813, title: "Bánh tét", wikidata_id: Q5004813, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q48880901, title: "Bánh đậu xanh", wikidata_id: Q48880901, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q4818958, title: "Bülbül yuvası", wikidata_id: Q4818958, country_ids: [Q43, Q858], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q5016033, title: "Cacio e pepe", wikidata_id: Q5016033, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q2933003, title: "Café gourmand", wikidata_id: Q2933003}
+  - {id: wikidata_q2080641, title: "Café liégeois", wikidata_id: Q2080641, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q19704237, title: "Cameline sauce", wikidata_id: Q19704237}
+  - {id: wikidata_q4027534, title: "Cane sugar", wikidata_id: Q4027534}
+  - {id: wikidata_q568364, title: "Caprese salad", wikidata_id: Q568364, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q26811, title: "Caraway seed", wikidata_id: Q26811}
+  - {id: wikidata_q876624, title: "Carbonara", wikidata_id: Q876624, country_ids: [Q30, Q38], categories: [americas, europe]}
+  - {id: wikidata_q2751223, title: "Carp", wikidata_id: Q2751223}
+  - {id: wikidata_q421991, title: "Carrageenan", wikidata_id: Q421991}
+  - {id: wikidata_q9185291, title: "Casabe", wikidata_id: Q9185291, country_ids: [Q142, Q155, Q241, Q419, Q717, Q739], categories: [americas, europe]}
+  - {id: wikidata_q1048282, title: "Cassata", wikidata_id: Q1048282, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3661969, title: "Cassatella di sant'Agata", wikidata_id: Q3661969, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q111084204, title: "Catatos", wikidata_id: Q111084204}
+  - {id: wikidata_q5051989, title: "Catfish stew", wikidata_id: Q5051989, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q5759083, title: "Cayeye", wikidata_id: Q5759083, country_ids: [Q739], categories: [americas]}
+  - {id: wikidata_q109353074, title: "Cemita", wikidata_id: Q109353074, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q867426, title: "Cendol", wikidata_id: Q867426, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q5484859, title: "Chajá", wikidata_id: Q5484859, country_ids: [Q77], categories: [americas]}
+  - {id: wikidata_q16935381, title: "Chakery", wikidata_id: Q16935381}
+  - {id: wikidata_q16247382, title: "Chakkavaratti", wikidata_id: Q16247382, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q15656515, title: "Chaku (Newari cuisine)", wikidata_id: Q15656515}
+  - {id: wikidata_q1045836, title: "Chal", wikidata_id: Q1045836, country_ids: [Q232, Q874], categories: [asia, europe]}
+  - {id: wikidata_q2955932, title: "Champurrado", wikidata_id: Q2955932, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q5070230, title: "Champús", wikidata_id: Q5070230, country_ids: [Q419, Q736, Q739], categories: [americas]}
+  - {id: wikidata_q1061604, title: "Chana masala", wikidata_id: Q1061604, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q2378108, title: "Chanakhi", wikidata_id: Q2378108, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q625957, title: "Chantilly cream", wikidata_id: Q625957}
+  - {id: wikidata_q610130, title: "Charoset", wikidata_id: Q610130}
+  - {id: wikidata_q1068339, title: "Chaudfroid sauce", wikidata_id: Q1068339, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q861293, title: "Cheese on toast", wikidata_id: Q861293, country_ids: [Q145], categories: [europe]}
+  - {id: wikidata_q1795470, title: "Cheese straw", wikidata_id: Q1795470}
+  - {id: wikidata_q1069097, title: "Chelow kabab", wikidata_id: Q1069097, country_ids: [Q63158027], categories: [asia]}
+  - {id: wikidata_q5092519, title: "Cherry pie", wikidata_id: Q5092519}
+  - {id: wikidata_q85751900, title: "Chicha de piña", wikidata_id: Q85751900}
+  - {id: wikidata_q118288330, title: "Chicken breast steak with peach", wikidata_id: Q118288330}
+  - {id: wikidata_q30324437, title: "Chicken chasseur", wikidata_id: Q30324437, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q93189, title: "Chicken egg", wikidata_id: Q93189}
+  - {id: wikidata_q5099514, title: "Chin chin", wikidata_id: Q5099514, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q1038134, title: "Chinese herb tea", wikidata_id: Q1038134, country_ids: [Q1368026, Q148], categories: [asia]}
+  - {id: wikidata_q9748820, title: "Chipa", wikidata_id: Q9748820, country_ids: [Q414, Q733], categories: [americas]}
+  - {id: wikidata_q30186, title: "Chocolate cake", wikidata_id: Q30186}
+  - {id: wikidata_q1721876, title: "Chocolate liquor", wikidata_id: Q1721876}
+  - {id: wikidata_q5103662, title: "Chocolate marquise", wikidata_id: Q5103662, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q25038426, title: "Chocolate pizza", wikidata_id: Q25038426, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q202989, title: "Chocolate salami", wikidata_id: Q202989, country_ids: [Q218, Q38, Q45], categories: [europe]}
+  - {id: wikidata_q15985102, title: "Chocolate-covered fruit", wikidata_id: Q15985102}
+  - {id: wikidata_q15794115, title: "Cholera (food)", wikidata_id: Q15794115, country_ids: [Q39], categories: [europe]}
+  - {id: wikidata_q2468860, title: "Chè trôi nước", wikidata_id: Q2468860, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q65589417, title: "Chèvre chaud", wikidata_id: Q65589417, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q16247693, title: "Ciambella", wikidata_id: Q16247693, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q11142810, title: "Cilok", wikidata_id: Q11142810, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q29019793, title: "Clam pie", wikidata_id: Q29019793}
+  - {id: wikidata_q1093380, title: "Club sandwich", wikidata_id: Q1093380, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q503494, title: "Cobbler (food)", wikidata_id: Q503494, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q868158, title: "Cocido", wikidata_id: Q868158, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q1062396, title: "Cocoa powder", wikidata_id: Q1062396}
+  - {id: wikidata_q3342808, title: "Coconut", wikidata_id: Q3342808}
+  - {id: wikidata_q841779, title: "Coconut milk", wikidata_id: Q841779}
+  - {id: wikidata_q5139852, title: "Coconut milk powder", wikidata_id: Q5139852}
+  - {id: wikidata_q70241, title: "Cold beet soup", wikidata_id: Q70241, country_ids: [Q172107], categories: [europe]}
+  - {id: wikidata_q41415, title: "Cold Soup", wikidata_id: Q41415}
+  - {id: wikidata_q2390770, title: "Comb as food", wikidata_id: Q2390770}
+  - {id: wikidata_q11680825, title: "Completo", wikidata_id: Q11680825, country_ids: [Q298], categories: [americas]}
+  - {id: wikidata_q3395987, title: "Cooking apple", wikidata_id: Q3395987}
+  - {id: wikidata_q5171049, title: "Corn crab soup", wikidata_id: Q5171049, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q1133127, title: "Corn dog", wikidata_id: Q1133127, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q5171054, title: "Corn fritter", wikidata_id: Q5171054, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3393961, title: "Corn starch", wikidata_id: Q3393961}
+  - {id: wikidata_q1195324, title: "Corn tea", wikidata_id: Q1195324, country_ids: [Q884], categories: [asia]}
+  - {id: wikidata_q531184, title: "Coronation chicken", wikidata_id: Q531184, country_ids: [Q145], categories: [europe]}
+  - {id: wikidata_q5175528, title: "Cottage pudding", wikidata_id: Q5175528, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q1138371, title: "Crab cake", wikidata_id: Q1138371, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q12421702, title: "Crab curry", wikidata_id: Q12421702}
+  - {id: wikidata_q2628185, title: "Cranachan", wikidata_id: Q2628185, country_ids: [Q22], categories: [europe]}
+  - {id: wikidata_q18745, title: "Cream of tartar", wikidata_id: Q18745}
+  - {id: wikidata_q5183356, title: "Cream stew", wikidata_id: Q5183356, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q12812242, title: "Cream tubes", wikidata_id: Q12812242, country_ids: [Q219, Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q3697035, title: "Crescentina modenese", wikidata_id: Q3697035, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q70125, title: "Crocchè", wikidata_id: Q70125}
+  - {id: wikidata_q1141574, title: "Crostini", wikidata_id: Q1141574, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q6027402, title: "Crus (lower leg)", wikidata_id: Q6027402}
+  - {id: wikidata_q1142807, title: "Cuajada", wikidata_id: Q1142807, country_ids: [Q47588], categories: [europe]}
+  - {id: wikidata_q773895, title: "Cuccìa", wikidata_id: Q773895, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3847532, title: "Cuchifritos", wikidata_id: Q3847532, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q613665, title: "Cullen skink", wikidata_id: Q613665, country_ids: [Q22], categories: [europe]}
+  - {id: wikidata_q2634430, title: "Curd rice", wikidata_id: Q2634430, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q5194809, title: "Curl (Japanese snack)", wikidata_id: Q5194809, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q2610074, title: "Custard bun", wikidata_id: Q2610074, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q2307239, title: "Custard tart", wikidata_id: Q2307239, country_ids: [Q142, Q159, Q183], categories: [asia, europe]}
+  - {id: wikidata_q19725078, title: "Dadar gulung", wikidata_id: Q19725078, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2785975, title: "Dagobert (sandwich)", wikidata_id: Q2785975, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q5208692, title: "Dagwood sandwich", wikidata_id: Q5208692, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q5208800, title: "Dahi baigana", wikidata_id: Q5208800, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q15724277, title: "Dahibara Aloodum", wikidata_id: Q15724277, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q762285, title: "Dakos", wikidata_id: Q762285, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q2723206, title: "Dal bati", wikidata_id: Q2723206}
+  - {id: wikidata_q7780958, title: "Dali ni horbo", wikidata_id: Q7780958, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1137315, title: "Dame blanche (dessert)", wikidata_id: Q1137315, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q124620814, title: "Dek Ngor", wikidata_id: Q124620814, country_ids: [Q1036], categories: [africa]}
+  - {id: wikidata_q5256658, title: "Dendeng", wikidata_id: Q5256658, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q104864044, title: "Desperation pie", wikidata_id: Q104864044, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q60764509, title: "Dinamita", wikidata_id: Q60764509, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q62018789, title: "Discada", wikidata_id: Q62018789, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q5286688, title: "Dobrada (food)", wikidata_id: Q5286688, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q2877740, title: "Dole Whip", wikidata_id: Q2877740, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q141293, title: "Dondurma", wikidata_id: Q141293, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q5296979, title: "Doodhpak", wikidata_id: Q5296979, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q105653630, title: "Doogh", wikidata_id: Q105653630}
+  - {id: wikidata_q16180623, title: "Dosirac", wikidata_id: Q16180623, country_ids: [Q884], categories: [asia]}
+  - {id: wikidata_q5305996, title: "Draw soup", wikidata_id: Q5305996, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q16937041, title: "Duck à l'orange", wikidata_id: Q16937041, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q2920546, title: "Dulce de batata", wikidata_id: Q2920546, country_ids: [Q12585]}
+  - {id: wikidata_q2877510, title: "Dutchie (doughnut)", wikidata_id: Q2877510, country_ids: [Q16], categories: [americas]}
+  - {id: wikidata_q12593636, title: "Dwaeji-gukbap", wikidata_id: Q12593636, country_ids: [Q884], categories: [asia]}
+  - {id: wikidata_q116745181, title: "Edo traditional food", wikidata_id: Q116745181, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q5347044, title: "Eel as food", wikidata_id: Q5347044}
+  - {id: wikidata_q300959, title: "Eel soup", wikidata_id: Q300959}
+  - {id: wikidata_q1076874, title: "Egg fried rice", wikidata_id: Q1076874, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q5347861, title: "Egg wash", wikidata_id: Q5347861, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q115217655, title: "Eggplant salads and appetizers", wikidata_id: Q115217655}
+  - {id: wikidata_q28000941, title: "Eiernockerl", wikidata_id: Q28000941, country_ids: [Q40], categories: [europe]}
+  - {id: wikidata_q4811799, title: "Ekmek kadayıfı", wikidata_id: Q4811799, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q2565922, title: "Ema datshi", wikidata_id: Q2565922, country_ids: [Q917], categories: [asia]}
+  - {id: wikidata_q876096, title: "Enchilada", wikidata_id: Q876096, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q5832771, title: "Enfrijoladas", wikidata_id: Q5832771, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q13110689, title: "Erissery", wikidata_id: Q13110689}
+  - {id: wikidata_q16975890, title: "Es buah", wikidata_id: Q16975890, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3909175, title: "Es doger", wikidata_id: Q3909175, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q16942586, title: "Es goyobod", wikidata_id: Q16942586, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q5396648, title: "Es teler", wikidata_id: Q5396648, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q995376, title: "Fabada asturiana", wikidata_id: Q995376, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q10985350, title: "Fakhfakhina", wikidata_id: Q10985350, country_ids: [Q79], categories: [africa]}
+  - {id: wikidata_q1397036, title: "Farofa", wikidata_id: Q1397036, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q1397169, title: "Farsu magru", wikidata_id: Q1397169}
+  - {id: wikidata_q1398251, title: "Fattoush", wikidata_id: Q1398251, country_ids: [Q23792, Q43, Q79, Q796, Q801, Q810, Q822, Q858], categories: [africa, asia, europe, middle_east]}
+  - {id: wikidata_q59208435, title: "Festival (food)", wikidata_id: Q59208435, country_ids: [Q766], categories: [americas]}
+  - {id: wikidata_q2915859, title: "Fettuccine Alfredo", wikidata_id: Q2915859, country_ids: [Q30, Q38], categories: [americas, europe]}
+  - {id: wikidata_q24460908, title: "Fig cake", wikidata_id: Q24460908}
+  - {id: wikidata_q60763218, title: "Filipino spaghetti", wikidata_id: Q60763218, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q124519924, title: "Firinda", wikidata_id: Q124519924, country_ids: [Q1036], categories: [africa]}
+  - {id: wikidata_q5454629, title: "Fish heads as food", wikidata_id: Q5454629}
+  - {id: wikidata_q316849, title: "Flammekueche", wikidata_id: Q316849, country_ids: [Q142, Q183], categories: [europe]}
+  - {id: wikidata_q62449, title: "Flat white", wikidata_id: Q62449, country_ids: [Q408, Q664]}
+  - {id: wikidata_q36465, title: "Flour", wikidata_id: Q36465}
+  - {id: wikidata_q3080164, title: "Fouée", wikidata_id: Q3080164}
+  - {id: wikidata_q681770, title: "Frankfurter Würstchen", wikidata_id: Q681770, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q152088, title: "French fries", wikidata_id: Q152088, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q18164838, title: "French onion dip", wikidata_id: Q18164838, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q30737843, title: "French tacos", wikidata_id: Q30737843, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q1756289, title: "Fried bread", wikidata_id: Q1756289, country_ids: [Q39193], categories: [europe]}
+  - {id: wikidata_q5503619, title: "Fried eggplant", wikidata_id: Q5503619}
+  - {id: wikidata_q1465330, title: "Fried ice cream", wikidata_id: Q1465330, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q5503628, title: "Fried plantain", wikidata_id: Q5503628}
+  - {id: wikidata_q1464898, title: "Frikandel", wikidata_id: Q1464898, country_ids: [Q142, Q29999, Q31, Q476033], categories: [europe]}
+  - {id: wikidata_q152834, title: "Fruit salad", wikidata_id: Q152834}
+  - {id: wikidata_q10499831, title: "Fugazza", wikidata_id: Q10499831, country_ids: [Q414], categories: [americas]}
+  - {id: wikidata_q1479596, title: "Fërgesë", wikidata_id: Q1479596, country_ids: [Q222], categories: [europe]}
+  - {id: wikidata_q950976, title: "Gachas", wikidata_id: Q950976, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q5317729, title: "Gajar ka halwa", wikidata_id: Q5317729, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q109820549, title: "Galician bread", wikidata_id: Q109820549, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q3083513, title: "Garbure", wikidata_id: Q3083513, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q9266, title: "Garden salad", wikidata_id: Q9266}
+  - {id: wikidata_q5523464, title: "Garlic fingers", wikidata_id: Q5523464, country_ids: [Q16], categories: [americas]}
+  - {id: wikidata_q15121455, title: "Garlic soup", wikidata_id: Q15121455}
+  - {id: wikidata_q2364865, title: "Gazelle ankles", wikidata_id: Q2364865, country_ids: [Q28227], categories: [africa]}
+  - {id: wikidata_q3759296, title: "Gelo di melone", wikidata_id: Q3759296, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q5262528, title: "Gethuk", wikidata_id: Q5262528, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3104777, title: "Ghapama", wikidata_id: Q3104777, country_ids: [Q399], categories: [asia]}
+  - {id: wikidata_q5560177, title: "Gigantes plaki", wikidata_id: Q5560177}
+  - {id: wikidata_q495360, title: "Gimbap", wikidata_id: Q495360, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q1061187, title: "Ginger tea", wikidata_id: Q1061187, country_ids: [Q252, Q334, Q833], categories: [asia]}
+  - {id: wikidata_q5565095, title: "Githeri", wikidata_id: Q5565095, country_ids: [Q114], categories: [africa]}
+  - {id: wikidata_q1533235, title: "Gnocchi alla romana", wikidata_id: Q1533235, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q30957551, title: "Gombovtsi", wikidata_id: Q30957551}
+  - {id: wikidata_q122723474, title: "Goose as food", wikidata_id: Q122723474}
+  - {id: wikidata_q5584732, title: "Gordita", wikidata_id: Q5584732, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q12097130, title: "Gorohlianyky", wikidata_id: Q12097130}
+  - {id: wikidata_q16573500, title: "Goshtaab", wikidata_id: Q16573500, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q10507704, title: "Gotlandsdricka", wikidata_id: Q10507704, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q1420371, title: "Goxua", wikidata_id: Q1420371, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q70612, title: "Granita", wikidata_id: Q70612, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q5597348, title: "Grapico", wikidata_id: Q5597348}
+  - {id: wikidata_q713869, title: "Grass jelly", wikidata_id: Q713869, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q137217631, title: "Grated coconut", wikidata_id: Q137217631}
+  - {id: wikidata_q240801, title: "Greek salad", wikidata_id: Q240801, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q51796021, title: "Grilled cheese", wikidata_id: Q51796021}
+  - {id: wikidata_q980840, title: "Gudeg", wikidata_id: Q980840, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q5615325, title: "Gui (food)", wikidata_id: Q5615325}
+  - {id: wikidata_q702692, title: "Gujeolpan", wikidata_id: Q702692}
+  - {id: wikidata_q4189322, title: "Gulai", wikidata_id: Q4189322, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q30607840, title: "Gulgula (doughnut)", wikidata_id: Q30607840, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q7202578, title: "Guoba cuisine", wikidata_id: Q7202578, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q104651406, title: "Gwaramari", wikidata_id: Q104651406}
+  - {id: wikidata_q683495, title: "Gâteau Basque", wikidata_id: Q683495}
+  - {id: wikidata_q1501043, title: "Güllaç", wikidata_id: Q1501043, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q7799573, title: "Gỏi cuốn", wikidata_id: Q7799573, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q12208569, title: "Halawet el jibn", wikidata_id: Q12208569, country_ids: [Q858], categories: [asia]}
+  - {id: wikidata_q170486, title: "Ham", wikidata_id: Q170486}
+  - {id: wikidata_q5643900, title: "Ham and egg bun", wikidata_id: Q5643900, country_ids: [Q155, Q8646], categories: [americas, asia]}
+  - {id: wikidata_q1572563, title: "Ham and eggs", wikidata_id: Q1572563, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q3269528, title: "Haupia", wikidata_id: Q3269528, country_ids: [Q782], categories: [oceania]}
+  - {id: wikidata_q590076, title: "Hawaiian pizza", wikidata_id: Q590076, country_ids: [Q16], categories: [americas]}
+  - {id: wikidata_q5684686, title: "Hawawshi", wikidata_id: Q5684686, country_ids: [Q79], categories: [africa]}
+  - {id: wikidata_q13099103, title: "Hemp milk", wikidata_id: Q13099103}
+  - {id: wikidata_q11422173, title: "High-fructose corn syrup", wikidata_id: Q11422173}
+  - {id: wikidata_q4497819, title: "Hingel", wikidata_id: Q4497819}
+  - {id: wikidata_q10987, title: "Honey", wikidata_id: Q10987}
+  - {id: wikidata_q11326596, title: "Honey toast", wikidata_id: Q11326596, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q496999, title: "Hotteok", wikidata_id: Q496999, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q2681008, title: "Huevos rancheros", wikidata_id: Q2681008, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q1703796, title: "Hákarl", wikidata_id: Q1703796, country_ids: [Q189], categories: [europe]}
+  - {id: wikidata_q1156634, title: "Ice cream cone", wikidata_id: Q1156634, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q6022264, title: "Indian filter coffee", wikidata_id: Q6022264, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q1227144, title: "Intxaursaltsa", wikidata_id: Q1227144}
+  - {id: wikidata_q2580257, title: "Ipoh white coffee", wikidata_id: Q2580257, country_ids: [Q833], categories: [asia]}
+  - {id: wikidata_q16566432, title: "Iris (pastry)", wikidata_id: Q16566432, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q18464639, title: "Ishlykly", wikidata_id: Q18464639}
+  - {id: wikidata_q6080770, title: "Isi ewu", wikidata_id: Q6080770, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q1255331, title: "Isinglass", wikidata_id: Q1255331}
+  - {id: wikidata_q134817183, title: "Isombe", wikidata_id: Q134817183}
+  - {id: wikidata_q2904240, title: "Israeli salad", wikidata_id: Q2904240, country_ids: [Q801], categories: [asia, middle_east]}
+  - {id: wikidata_q12812924, title: "İzmir Bomb Kurabiye", wikidata_id: Q12812924, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q48734368, title: "Jaffna crab curry", wikidata_id: Q48734368, country_ids: [Q854], categories: [asia]}
+  - {id: wikidata_q11269372, title: "Jagarico", wikidata_id: Q11269372, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q120961670, title: "Jam tart", wikidata_id: Q120961670, country_ids: [Q145], categories: [europe]}
+  - {id: wikidata_q4200773, title: "Jamu", wikidata_id: Q4200773, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q121037170, title: "Japanese milk bread", wikidata_id: Q121037170, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q715040, title: "Japchae", wikidata_id: Q715040, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q43050441, title: "Jarma (drink)", wikidata_id: Q43050441, country_ids: [Q813], categories: [asia]}
+  - {id: wikidata_q2023763, title: "Jian dui", wikidata_id: Q2023763, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6192239, title: "Jif (peanut butter)", wikidata_id: Q6192239}
+  - {id: wikidata_q2974872, title: "Jugging", wikidata_id: Q2974872}
+  - {id: wikidata_q6934262, title: "Julekake", wikidata_id: Q6934262}
+  - {id: wikidata_q1720986, title: "Kadu bouranee", wikidata_id: Q1720986}
+  - {id: wikidata_q6345995, title: "Kaeng pa", wikidata_id: Q6345995, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q45344116, title: "Kafbikh", wikidata_id: Q45344116, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q22689325, title: "Kahi (food)", wikidata_id: Q22689325, country_ids: [Q796], categories: [asia, middle_east]}
+  - {id: wikidata_q612661, title: "Kalakukko", wikidata_id: Q612661, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q3043512, title: "Kalamay", wikidata_id: Q3043512, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q19943522, title: "Kalio", wikidata_id: Q19943522, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7262811, title: "Kanda kachori", wikidata_id: Q7262811, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q85773496, title: "Kanika (food)", wikidata_id: Q85773496, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q96385320, title: "Kanji (food)", wikidata_id: Q96385320, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q6363439, title: "Kanjika", wikidata_id: Q6363439}
+  - {id: wikidata_q578473, title: "Kapsalon", wikidata_id: Q578473, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q12489250, title: "Kapurung", wikidata_id: Q12489250, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q48730021, title: "Kasundi", wikidata_id: Q48730021}
+  - {id: wikidata_q890105, title: "Kateh", wikidata_id: Q890105, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q12236379, title: "Kawareʻ", wikidata_id: Q12236379}
+  - {id: wikidata_q1737564, title: "Kazunoko", wikidata_id: Q1737564}
+  - {id: wikidata_q5690994, title: "Kelane (bread)", wikidata_id: Q5690994, country_ids: [Q41470], categories: [asia]}
+  - {id: wikidata_q18043321, title: "Kemal Pasha dessert", wikidata_id: Q18043321, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q17079448, title: "Keshi yena", wikidata_id: Q17079448}
+  - {id: wikidata_q28454364, title: "Khanom babin", wikidata_id: Q28454364}
+  - {id: wikidata_q13360715, title: "Khanom chin", wikidata_id: Q13360715, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q13013252, title: "Khanom tan", wikidata_id: Q13013252, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q17000111, title: "Khanom thuai", wikidata_id: Q17000111, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q5954806, title: "Khoresh karafs", wikidata_id: Q5954806}
+  - {id: wikidata_q10369989, title: "Khoresht mast", wikidata_id: Q10369989}
+  - {id: wikidata_q6404116, title: "Kichadi", wikidata_id: Q6404116, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q430583, title: "Kkakdugi", wikidata_id: Q430583, country_ids: [Q423, Q884], categories: [asia]}
+  - {id: wikidata_q3391647, title: "Klappertaart", wikidata_id: Q3391647, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1152783, title: "Klenät", wikidata_id: Q1152783}
+  - {id: wikidata_q5262436, title: "Klepon", wikidata_id: Q5262436, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q842187, title: "Koala's March", wikidata_id: Q842187, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q227830, title: "Kogel mogel", wikidata_id: Q227830}
+  - {id: wikidata_q65050205, title: "Koko (millet porridge)", wikidata_id: Q65050205, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q6426801, title: "Kokoro (snack food)", wikidata_id: Q6426801, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q104849442, title: "Kola kanda", wikidata_id: Q104849442}
+  - {id: wikidata_q5257857, title: "Kolak (food)", wikidata_id: Q5257857, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q540837, title: "Kopanisti", wikidata_id: Q540837, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q12491347, title: "Krupuk kulit", wikidata_id: Q12491347, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3476509, title: "Kuai (dish)", wikidata_id: Q3476509}
+  - {id: wikidata_q19728050, title: "Kue ape", wikidata_id: Q19728050, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q10964995, title: "Kue bingka", wikidata_id: Q10964995, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q17997299, title: "Kue cucur", wikidata_id: Q17997299, country_ids: [Q252, Q833, Q869, Q921], categories: [asia]}
+  - {id: wikidata_q21014439, title: "Kue gapit", wikidata_id: Q21014439, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7377183, title: "Kue leker", wikidata_id: Q7377183, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q19944109, title: "Kue pukis", wikidata_id: Q19944109, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q16773140, title: "Kue putri salju", wikidata_id: Q16773140, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q97178289, title: "Kue putu mayang", wikidata_id: Q97178289, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q17997301, title: "Kue rangi", wikidata_id: Q17997301, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7307455, title: "Kue semprong", wikidata_id: Q7307455, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12518675, title: "Kue talam", wikidata_id: Q12518675, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1639621, title: "Kugel", wikidata_id: Q1639621}
+  - {id: wikidata_q15427731, title: "Kumpir", wikidata_id: Q15427731, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q6445113, title: "Kunu", wikidata_id: Q6445113, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q1124851, title: "Käsespätzle", wikidata_id: Q1124851, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q518601, title: "Kūčiukai", wikidata_id: Q518601, country_ids: [Q37], categories: [europe]}
+  - {id: wikidata_q17067824, title: "Laban rayeb", wikidata_id: Q17067824}
+  - {id: wikidata_q6469786, title: "Ladob", wikidata_id: Q6469786, country_ids: [Q1042], categories: [africa]}
+  - {id: wikidata_q60739784, title: "Laing (food)", wikidata_id: Q60739784, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q6478911, title: "Lakerda", wikidata_id: Q6478911, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q30587986, title: "Lamprais", wikidata_id: Q30587986, country_ids: [Q854], categories: [asia]}
+  - {id: wikidata_q613717, title: "Lampredotto", wikidata_id: Q613717, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q43514443, title: "Lao Gan Ma", wikidata_id: Q43514443, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q17068380, title: "Laung lata", wikidata_id: Q17068380}
+  - {id: wikidata_q4199436, title: "Lawar (food)", wikidata_id: Q4199436, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12237734, title: "Layali lubnan", wikidata_id: Q12237734, country_ids: [Q822], categories: [asia, middle_east]}
+  - {id: wikidata_q2632589, title: "Lazanki", wikidata_id: Q2632589, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q1684997, title: "Lemang", wikidata_id: Q1684997, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2414031, title: "Lemper", wikidata_id: Q2414031, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1827035, title: "Lentil soup", wikidata_id: Q1827035}
+  - {id: wikidata_q6543536, title: "Licor de oro", wikidata_id: Q6543536, country_ids: [Q298], categories: [americas]}
+  - {id: wikidata_q283, title: "Liquid water", wikidata_id: Q283}
+  - {id: wikidata_q19839599, title: "List of apple dishes", wikidata_id: Q19839599}
+  - {id: wikidata_q3257494, title: "Llapingacho", wikidata_id: Q3257494, country_ids: [Q736], categories: [americas]}
+  - {id: wikidata_q121027105, title: "Loaded fries", wikidata_id: Q121027105}
+  - {id: wikidata_q12408621, title: "Lobster Newberg", wikidata_id: Q12408621, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q2894864, title: "Lobster Thermidor", wikidata_id: Q2894864, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q2771664, title: "Locho", wikidata_id: Q2771664, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q1420442, title: "Lohikeitto", wikidata_id: Q1420442, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q586307, title: "Lokma", wikidata_id: Q586307, country_ids: [Q41, Q43, Q79, Q796, Q858], categories: [africa, asia, europe, middle_east]}
+  - {id: wikidata_q12033864, title: "Lokša", wikidata_id: Q12033864, country_ids: [Q214], categories: [europe]}
+  - {id: wikidata_q24945601, title: "Lonavala chikki", wikidata_id: Q24945601, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q1683716, title: "Lontong", wikidata_id: Q1683716, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7212986, title: "Lou fo tong", wikidata_id: Q7212986, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q1105512, title: "Lula kebab", wikidata_id: Q1105512, country_ids: [Q200173, Q227, Q27275, Q399, Q7204], categories: [africa, asia, europe]}
+  - {id: wikidata_q1094305, title: "Luther Burger", wikidata_id: Q1094305, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q10910138, title: "Luzhu huoshao", wikidata_id: Q10910138, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q575790, title: "Lángos", wikidata_id: Q575790, country_ids: [Q28], categories: [europe]}
+  - {id: wikidata_q378341, title: "Macaroni and cheese", wikidata_id: Q378341, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q2495505, title: "Macaroni casserole", wikidata_id: Q2495505}
+  - {id: wikidata_q11339918, title: "Macaroni salad", wikidata_id: Q11339918}
+  - {id: wikidata_q12971248, title: "Macaroni soup", wikidata_id: Q12971248, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q6729605, title: "Maghaz", wikidata_id: Q6729605, country_ids: [Q668, Q843, Q902], categories: [asia]}
+  - {id: wikidata_q1886687, title: "Malakoff (food)", wikidata_id: Q1886687, country_ids: [Q39], categories: [europe]}
+  - {id: wikidata_q1887892, title: "Maluns", wikidata_id: Q1887892, country_ids: [Q39, Q40], categories: [europe]}
+  - {id: wikidata_q20081987, title: "Mandryky", wikidata_id: Q20081987, country_ids: [Q212], categories: [europe]}
+  - {id: wikidata_q284983, title: "Mandu (food)", wikidata_id: Q284983, country_ids: [Q28208], categories: [asia]}
+  - {id: wikidata_q60740781, title: "Mango float", wikidata_id: Q60740781, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q13013369, title: "Mango sticky rice", wikidata_id: Q13013369}
+  - {id: wikidata_q3286616, title: "Mantecada", wikidata_id: Q3286616, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q11128412, title: "Mao xue wang", wikidata_id: Q11128412, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q10894961, title: "Maocai", wikidata_id: Q10894961, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q6754314, title: "Maque choux", wikidata_id: Q6754314}
+  - {id: wikidata_q77501769, title: "Marquesita", wikidata_id: Q77501769, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q24931479, title: "Masala puri", wikidata_id: Q24931479, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q12553023, title: "Mastava", wikidata_id: Q12553023}
+  - {id: wikidata_q96742694, title: "Matapa", wikidata_id: Q96742694, country_ids: [Q1029], categories: [africa]}
+  - {id: wikidata_q6789614, title: "Matar paneer", wikidata_id: Q6789614, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q22570090, title: "Mathura peda", wikidata_id: Q22570090, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q6789778, title: "Mattha", wikidata_id: Q6789778, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q2654880, title: "Matzah brei", wikidata_id: Q2654880}
+  - {id: wikidata_q1131897, title: "Mazamorra", wikidata_id: Q1131897, country_ids: [Q1183, Q12585, Q29, Q298, Q414, Q419, Q717, Q733, Q739, Q800, Q804], categories: [americas, europe]}
+  - {id: wikidata_q111940640, title: "McPlant", wikidata_id: Q111940640}
+  - {id: wikidata_q3058650, title: "McRib", wikidata_id: Q3058650}
+  - {id: wikidata_q85784605, title: "McVeggie", wikidata_id: Q85784605}
+  - {id: wikidata_q5367573, title: "Meat pie", wikidata_id: Q5367573, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q20726175, title: "Medfouna", wikidata_id: Q20726175}
+  - {id: wikidata_q1920415, title: "Menemen (food)", wikidata_id: Q1920415, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q18595468, title: "Merveilleux (dessert)", wikidata_id: Q18595468, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q16706914, title: "Mett", wikidata_id: Q16706914, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q19746250, title: "Meuseukat", wikidata_id: Q19746250, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3686403, title: "Mexican pizza", wikidata_id: Q3686403}
+  - {id: wikidata_q47005562, title: "Mfarakeh", wikidata_id: Q47005562}
+  - {id: wikidata_q16664232, title: "Mhancha", wikidata_id: Q16664232, country_ids: [Q1028, Q262], categories: [africa]}
+  - {id: wikidata_q6827710, title: "Mianwo", wikidata_id: Q6827710, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q97101726, title: "Mie bakso", wikidata_id: Q97101726, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q21087825, title: "Mie caluk", wikidata_id: Q21087825, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q4208661, title: "Mie celor", wikidata_id: Q4208661, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q19738539, title: "Mie gomak", wikidata_id: Q19738539, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q957776, title: "Migas", wikidata_id: Q957776, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q935937, title: "Miguelitos", wikidata_id: Q935937, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q12491, title: "Mille-feuille", wikidata_id: Q12491, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q4293923, title: "Mimosa salad", wikidata_id: Q4293923, country_ids: [Q15180], categories: [asia, europe]}
+  - {id: wikidata_q12287205, title: "Mish-mash (food)", wikidata_id: Q12287205, country_ids: [Q219], categories: [europe]}
+  - {id: wikidata_q1038556, title: "Misu", wikidata_id: Q1038556, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q2485491, title: "Mitraillette", wikidata_id: Q2485491, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q60760520, title: "Moche (food)", wikidata_id: Q60760520, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q415766, title: "Modified starch", wikidata_id: Q415766}
+  - {id: wikidata_q872611, title: "Mohr im Hemd", wikidata_id: Q872611}
+  - {id: wikidata_q2227032, title: "Mojo (sauce)", wikidata_id: Q2227032, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q110953641, title: "Mollete", wikidata_id: Q110953641, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q110533119, title: "Mollete de Antequera", wikidata_id: Q110533119, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q6868659, title: "Mombar", wikidata_id: Q6868659}
+  - {id: wikidata_q1141370, title: "Monkey brains", wikidata_id: Q1141370}
+  - {id: wikidata_q6904753, title: "Monte Cristo sandwich", wikidata_id: Q6904753, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q2234053, title: "Moorkop", wikidata_id: Q2234053, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q2463769, title: "Mornay sauce", wikidata_id: Q2463769, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q31739973, title: "Mosbolletjies", wikidata_id: Q31739973, country_ids: [Q258], categories: [africa]}
+  - {id: wikidata_q6024679, title: "Mote de queso", wikidata_id: Q6024679, country_ids: [Q739], categories: [americas]}
+  - {id: wikidata_q1200514, title: "Moules-frites", wikidata_id: Q1200514, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q52406, title: "Muesli", wikidata_id: Q52406, country_ids: [Q39], categories: [europe]}
+  - {id: wikidata_q655235, title: "Muffuletta", wikidata_id: Q655235, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q3327455, title: "Mug Root Beer", wikidata_id: Q3327455, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q11343150, title: "Muhallebi", wikidata_id: Q11343150, country_ids: [Q794, Q81483], categories: [asia, middle_east]}
+  - {id: wikidata_q2721752, title: "Murukku", wikidata_id: Q2721752, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q4305901, title: "Muzhuzhi", wikidata_id: Q4305901, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q641945, title: "Myma", wikidata_id: Q641945, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q15730394, title: "Mücver", wikidata_id: Q15730394, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q4189615, title: "Nagasari", wikidata_id: Q4189615, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1062144, title: "Namul", wikidata_id: Q1062144, country_ids: [Q18097], categories: [asia]}
+  - {id: wikidata_q6967046, title: "Nasi bogana", wikidata_id: Q6967046, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3273951, title: "Nasi campur", wikidata_id: Q3273951, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3234514, title: "Nasi dagang", wikidata_id: Q3234514}
+  - {id: wikidata_q56413999, title: "Nasi katok", wikidata_id: Q56413999, country_ids: [Q921], categories: [asia]}
+  - {id: wikidata_q4205452, title: "Nasi kebuli", wikidata_id: Q4205452, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3269818, title: "Nasi kuning", wikidata_id: Q3269818, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6967048, title: "Nasi liwet", wikidata_id: Q6967048, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q17054040, title: "Nasi padang", wikidata_id: Q17054040, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6967056, title: "Nasi tim", wikidata_id: Q6967056, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3236175, title: "Nasi uduk", wikidata_id: Q3236175, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2135193, title: "Natas do Céu", wikidata_id: Q2135193, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q12555954, title: "Nauryz kozhe", wikidata_id: Q12555954, country_ids: [Q232, Q813], categories: [asia, europe]}
+  - {id: wikidata_q26693028, title: "Nazook", wikidata_id: Q26693028, country_ids: [Q399], categories: [asia]}
+  - {id: wikidata_q3874120, title: "Neccio", wikidata_id: Q3874120, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q129900296, title: "Nesselrode pudding", wikidata_id: Q129900296}
+  - {id: wikidata_q7000528, title: "Nettle soup", wikidata_id: Q7000528, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q15647777, title: "Nièr beurre", wikidata_id: Q15647777, country_ids: [Q785], categories: [europe]}
+  - {id: wikidata_q4822464, title: "Nokul", wikidata_id: Q4822464, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q170883, title: "Noon chai", wikidata_id: Q170883}
+  - {id: wikidata_q3320037, title: "Nut (food)", wikidata_id: Q3320037}
+  - {id: wikidata_q1786540, title: "Nutritional yeast", wikidata_id: Q1786540}
+  - {id: wikidata_q1324118, title: "Nước chấm", wikidata_id: Q1324118, country_ids: [Q881], categories: [asia]}
+  - {id: wikidata_q20972637, title: "Oat milk", wikidata_id: Q20972637}
+  - {id: wikidata_q595744, title: "Oatmeal ball", wikidata_id: Q595744, country_ids: [Q34, Q35], categories: [europe]}
+  - {id: wikidata_q1226651, title: "Oblea", wikidata_id: Q1226651, country_ids: [Q183, Q213, Q214, Q29, Q36, Q37, Q38, Q739, Q96], categories: [americas, europe]}
+  - {id: wikidata_q111046463, title: "Obwarzanek krakowski", wikidata_id: Q111046463, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q2013570, title: "Ochsenblut", wikidata_id: Q2013570}
+  - {id: wikidata_q3594122, title: "Oeufs en meurette", wikidata_id: Q3594122}
+  - {id: wikidata_q113002838, title: "Ofe Achara", wikidata_id: Q113002838, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q138854971, title: "Ofe akwụ", wikidata_id: Q138854971, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q7080021, title: "Ogi (food)", wikidata_id: Q7080021, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q19573431, title: "Okra soup", wikidata_id: Q19573431, country_ids: [Q1033, Q148, Q17, Q252], categories: [africa, asia]}
+  - {id: wikidata_q152536, title: "Oliebol", wikidata_id: Q152536, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q3881787, title: "Olive all'ascolana", wikidata_id: Q3881787, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q111283137, title: "Olive bread", wikidata_id: Q111283137, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q281278, title: "Olivier salad", wikidata_id: Q281278, country_ids: [Q159, Q34266], categories: [americas, asia, europe]}
+  - {id: wikidata_q4192299, title: "Oncom", wikidata_id: Q4192299, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q244611, title: "Onion ring", wikidata_id: Q244611, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q65119827, title: "Oodkac", wikidata_id: Q65119827, country_ids: [Q1045], categories: [africa]}
+  - {id: wikidata_q902582, title: "Orange flower water", wikidata_id: Q902582}
+  - {id: wikidata_q1853883, title: "Ostkaka", wikidata_id: Q1853883, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q3234931, title: "Otak-otak", wikidata_id: Q3234931, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q17109263, title: "Owo soup", wikidata_id: Q17109263, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q1304390, title: "Oyakodon", wikidata_id: Q1304390, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q107411, title: "Oyster", wikidata_id: Q107411}
+  - {id: wikidata_q17051646, title: "P'tcha", wikidata_id: Q17051646}
+  - {id: wikidata_q60762918, title: "Paelya", wikidata_id: Q60762918, country_ids: [Q29, Q928], categories: [asia, europe]}
+  - {id: wikidata_q7124365, title: "Pagit-pagit", wikidata_id: Q7124365, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2626283, title: "Pain à la grecque", wikidata_id: Q2626283, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q1126275, title: "Pakora", wikidata_id: Q1126275, country_ids: [Q668, Q843], categories: [asia]}
+  - {id: wikidata_q17005230, title: "Palm nut soup", wikidata_id: Q17005230, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q231458, title: "Palm oil", wikidata_id: Q231458, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q839492, title: "Palm wine", wikidata_id: Q839492, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q28668258, title: "Pan meino", wikidata_id: Q28668258, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q44541, title: "Pancake", wikidata_id: Q44541, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q3893200, title: "Pane fratau", wikidata_id: Q3893200, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3350783, title: "Panta bhat", wikidata_id: Q3350783, country_ids: [Q668, Q902], categories: [asia]}
+  - {id: wikidata_q3396255, title: "Pantxineta", wikidata_id: Q3396255}
+  - {id: wikidata_q7132009, title: "Panzerotti", wikidata_id: Q7132009, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q432308, title: "Papa a la huancaína", wikidata_id: Q432308, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q3127593, title: "Paprika", wikidata_id: Q3127593}
+  - {id: wikidata_q61002164, title: "Paprika oleoresin", wikidata_id: Q61002164}
+  - {id: wikidata_q3897472, title: "Pasta 'ncasciata", wikidata_id: Q3897472}
+  - {id: wikidata_q55641393, title: "Pasta alla gricia", wikidata_id: Q55641393, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3897489, title: "Pasta mollicata", wikidata_id: Q3897489, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q131819894, title: "Pasta with strawberries", wikidata_id: Q131819894, country_ids: [Q36], categories: [europe]}
+  - {id: wikidata_q9056693, title: "Pastafrola", wikidata_id: Q9056693, country_ids: [Q414, Q77], categories: [americas]}
+  - {id: wikidata_q126370082, title: "Pastasciutta antifascista", wikidata_id: Q126370082, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q17084248, title: "Pastelón", wikidata_id: Q17084248, country_ids: [Q1183], categories: [americas]}
+  - {id: wikidata_q7143001, title: "Pasteurized eggs", wikidata_id: Q7143001}
+  - {id: wikidata_q60769823, title: "Pata tim", wikidata_id: Q60769823, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q16962929, title: "Patoleo", wikidata_id: Q16962929, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q3368845, title: "Patranque", wikidata_id: Q3368845}
+  - {id: wikidata_q3629971, title: "Pav bhaji", wikidata_id: Q3629971, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q10346967, title: "Pavê", wikidata_id: Q10346967, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q367225, title: "Pea soup", wikidata_id: Q367225, country_ids: [Q11772], categories: [europe]}
+  - {id: wikidata_q7157936, title: "Peanut flour", wikidata_id: Q7157936}
+  - {id: wikidata_q25005338, title: "Peanut pie", wikidata_id: Q25005338, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q10978475, title: "Pekasam", wikidata_id: Q10978475, country_ids: [Q252, Q833], categories: [asia]}
+  - {id: wikidata_q4200659, title: "Pempek", wikidata_id: Q4200659, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1062816, title: "Pepero", wikidata_id: Q1062816, country_ids: [Q884], categories: [asia]}
+  - {id: wikidata_q4887922, title: "Pepes", wikidata_id: Q4887922, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2641023, title: "Peremech", wikidata_id: Q2641023}
+  - {id: wikidata_q20128299, title: "Perkedel", wikidata_id: Q20128299, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7170363, title: "Persimmon pudding", wikidata_id: Q7170363, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q17051739, title: "Pfeffernüsse", wikidata_id: Q17051739, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q55629806, title: "Phat kaphrao", wikidata_id: Q55629806, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q65087240, title: "Philippine asado", wikidata_id: Q65087240, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q110894306, title: "Phirni", wikidata_id: Q110894306, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q59260812, title: "Picada (Rioplatense cuisine)", wikidata_id: Q59260812, country_ids: [Q414, Q77], categories: [americas]}
+  - {id: wikidata_q17085540, title: "Pichi-pichi", wikidata_id: Q17085540, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q3382650, title: "Pieds paquets", wikidata_id: Q3382650, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q19738844, title: "Pindang", wikidata_id: Q19738844, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2497744, title: "Pink peppercorn", wikidata_id: Q2497744}
+  - {id: wikidata_q7197643, title: "Piracaldo", wikidata_id: Q7197643, country_ids: [Q733], categories: [americas]}
+  - {id: wikidata_q7197775, title: "Pirate's Booty", wikidata_id: Q7197775}
+  - {id: wikidata_q1815839, title: "Pissaladière", wikidata_id: Q1815839, country_ids: [Q142, Q38], categories: [europe]}
+  - {id: wikidata_q6502741, title: "Pitepalt", wikidata_id: Q6502741, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q3389336, title: "Pithivier", wikidata_id: Q3389336, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q500724, title: "Pizza Margherita", wikidata_id: Q500724, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q91908928, title: "Pizza quattro formaggi", wikidata_id: Q91908928, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q65077962, title: "Pizzarello (food)", wikidata_id: Q65077962, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q839910, title: "Pişmaniye", wikidata_id: Q839910, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q7200291, title: "Placenta cake", wikidata_id: Q7200291, country_ids: [Q2277], categories: [europe]}
+  - {id: wikidata_q12372598, title: "Plum", wikidata_id: Q12372598}
+  - {id: wikidata_q1328767, title: "Polonaise sauce", wikidata_id: Q1328767}
+  - {id: wikidata_q3907671, title: "Polpettone di melanzane", wikidata_id: Q3907671, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q2671459, title: "Polvorón", wikidata_id: Q2671459, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q712748, title: "Poon choi", wikidata_id: Q712748, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q7228863, title: "Poornalu", wikidata_id: Q7228863, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q7228884, title: "Pootharekulu", wikidata_id: Q7228884, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q165112, title: "Popcorn", wikidata_id: Q165112}
+  - {id: wikidata_q3695900, title: "Pork rind", wikidata_id: Q3695900}
+  - {id: wikidata_q1137574, title: "Porkkanalaatikko", wikidata_id: Q1137574, country_ids: [Q33], categories: [europe]}
+  - {id: wikidata_q665982, title: "Posca", wikidata_id: Q665982}
+  - {id: wikidata_q173265, title: "Potato chips", wikidata_id: Q173265, country_ids: [Q21], categories: [europe]}
+  - {id: wikidata_q152981, title: "Potato pancake", wikidata_id: Q152981}
+  - {id: wikidata_q152964, title: "Potato salad", wikidata_id: Q152964}
+  - {id: wikidata_q122154, title: "Puffed rice cakes", wikidata_id: Q122154}
+  - {id: wikidata_q4699710, title: "Pulp (juice)", wikidata_id: Q4699710, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q118574754, title: "Pundut Nasi", wikidata_id: Q118574754, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q60760831, title: "Puto bumbong", wikidata_id: Q60760831, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q12969705, title: "Putok", wikidata_id: Q12969705, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q12507493, title: "Pyeonsu", wikidata_id: Q12507493, country_ids: [Q423], categories: [asia]}
+  - {id: wikidata_q108887239, title: "Pyzy (dish)", wikidata_id: Q108887239}
+  - {id: wikidata_q5910696, title: "Párek v rohlíku", wikidata_id: Q5910696}
+  - {id: wikidata_q3373858, title: "Qingtuan", wikidata_id: Q3373858, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q7268510, title: "Quail as food", wikidata_id: Q7268510}
+  - {id: wikidata_q141814171, title: "Quaking pudding", wikidata_id: Q141814171}
+  - {id: wikidata_q597044, title: "Quesada pasiega", wikidata_id: Q597044, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q13202368, title: "Qurutob", wikidata_id: Q13202368}
+  - {id: wikidata_q57243997, title: "Raf coffee", wikidata_id: Q57243997, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q5571808, title: "Ragù", wikidata_id: Q5571808, country_ids: [Q142, Q38], categories: [europe]}
+  - {id: wikidata_q7285800, title: "Rajas con crema", wikidata_id: Q7285800, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q21424783, title: "Rakott krumpli", wikidata_id: Q21424783, country_ids: [Q28], categories: [europe]}
+  - {id: wikidata_q20009781, title: "Raviola di ricotta di Caltanissetta", wikidata_id: Q20009781, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3420363, title: "Raviole du Dauphiné", wikidata_id: Q3420363, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q20053, title: "Ravioli", wikidata_id: Q20053, country_ids: [Q142, Q38], categories: [europe]}
+  - {id: wikidata_q103169, title: "Red algae", wikidata_id: Q103169}
+  - {id: wikidata_q700074, title: "Red bean ice", wikidata_id: Q700074, country_ids: [Q148, Q8646], categories: [asia]}
+  - {id: wikidata_q1284887, title: "Red velvet cake", wikidata_id: Q1284887, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q596215, title: "Refried beans", wikidata_id: Q596215, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q643225, title: "Rempeyek", wikidata_id: Q643225, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12508588, title: "Rica-rica", wikidata_id: Q12508588, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7323065, title: "Rice and curry (Sri Lanka)", wikidata_id: Q7323065}
+  - {id: wikidata_q1269205, title: "Rice flour", wikidata_id: Q1269205}
+  - {id: wikidata_q154043, title: "Rijstevlaai", wikidata_id: Q154043, country_ids: [Q31, Q55], categories: [europe]}
+  - {id: wikidata_q689134, title: "Rivella", wikidata_id: Q689134, country_ids: [Q39], categories: [europe]}
+  - {id: wikidata_q16672930, title: "Riz à l'impératrice", wikidata_id: Q16672930, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q1135831, title: "Rogan josh", wikidata_id: Q1135831, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q720230, title: "Rojak", wikidata_id: Q720230, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q84578333, title: "Romeu e Julieta", wikidata_id: Q84578333, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q96402831, title: "Roti bolen", wikidata_id: Q96402831, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7370536, title: "Roti buaya", wikidata_id: Q7370536, country_ids: [Q252, Q3630], categories: [asia]}
+  - {id: wikidata_q7370537, title: "Roti john", wikidata_id: Q7370537, country_ids: [Q334], categories: [asia]}
+  - {id: wikidata_q39057643, title: "Roust", wikidata_id: Q39057643, country_ids: [Q902], categories: [asia]}
+  - {id: wikidata_q746427, title: "Roux", wikidata_id: Q746427, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q54874469, title: "RumChata", wikidata_id: Q54874469}
+  - {id: wikidata_q14943090, title: "Run down", wikidata_id: Q14943090, country_ids: [Q766], categories: [americas]}
+  - {id: wikidata_q12099, title: "Rye flour", wikidata_id: Q12099}
+  - {id: wikidata_q95433527, title: "Ryžový nákyp", wikidata_id: Q95433527}
+  - {id: wikidata_q1506811, title: "Rød pølse", wikidata_id: Q1506811}
+  - {id: wikidata_q2339814, title: "S'more", wikidata_id: Q2339814, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q10659978, title: "Saffranspannkaka", wikidata_id: Q10659978, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q1244010, title: "Saganaki", wikidata_id: Q1244010, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q64864188, title: "Sagu (dessert)", wikidata_id: Q64864188, country_ids: [Q155], categories: [americas]}
+  - {id: wikidata_q3469334, title: "Saka saka", wikidata_id: Q3469334}
+  - {id: wikidata_q4205456, title: "Saksang", wikidata_id: Q4205456, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q97171945, title: "Salt bread", wikidata_id: Q97171945}
+  - {id: wikidata_q2216156, title: "Salt potatoes", wikidata_id: Q2216156, country_ids: [Q183, Q30], categories: [americas, europe]}
+  - {id: wikidata_q60748979, title: "Salukara", wikidata_id: Q60748979, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q1056554, title: "Sambal tuktuk", wikidata_id: Q1056554, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q19716651, title: "Sang amb ceba", wikidata_id: Q19716651, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q3472373, title: "Sanquette", wikidata_id: Q3472373, country_ids: [Q104285], categories: [europe]}
+  - {id: wikidata_q3950519, title: "Sardenaira", wikidata_id: Q3950519, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q13434162, title: "Sarmale", wikidata_id: Q13434162, country_ids: [Q12560, Q229, Q41], categories: [africa, asia, europe]}
+  - {id: wikidata_q2425845, title: "Sate kambing", wikidata_id: Q2425845, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q12535119, title: "Sauce bercy", wikidata_id: Q12535119, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q3474126, title: "Sauce Robert", wikidata_id: Q3474126, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q574483, title: "Saumagen", wikidata_id: Q574483, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q3505757, title: "Sautéed reindeer", wikidata_id: Q3505757, country_ids: [Q159, Q20, Q33, Q34], categories: [asia, europe]}
+  - {id: wikidata_q1190165, title: "Savory spinach pie", wikidata_id: Q1190165, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q2457455, title: "Sayur asem", wikidata_id: Q2457455, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q690165, title: "Scaccia", wikidata_id: Q690165, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q13479641, title: "Scorcolga", wikidata_id: Q13479641, country_ids: [Q217, Q218], categories: [europe]}
+  - {id: wikidata_q282694, title: "Sea salt", wikidata_id: Q282694}
+  - {id: wikidata_q18356332, title: "Seafood pizza", wikidata_id: Q18356332, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3477693, title: "Seffa", wikidata_id: Q3477693}
+  - {id: wikidata_q381350, title: "Semolina", wikidata_id: Q381350}
+  - {id: wikidata_q5162437, title: "Serabi", wikidata_id: Q5162437, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q59361662, title: "Serinakaker", wikidata_id: Q59361662}
+  - {id: wikidata_q2274269, title: "Serviettenknödel", wikidata_id: Q2274269, country_ids: [Q183, Q213, Q40], categories: [europe]}
+  - {id: wikidata_q7458108, title: "Sev puri", wikidata_id: Q7458108, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q7457147, title: "Seven-layer salad", wikidata_id: Q7457147, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q3090471, title: "Sfenj", wikidata_id: Q3090471}
+  - {id: wikidata_q7461448, title: "Shahan ful", wikidata_id: Q7461448}
+  - {id: wikidata_q12218191, title: "Shakriyeh", wikidata_id: Q12218191, country_ids: [Q81483], categories: [asia]}
+  - {id: wikidata_q26081, title: "Shark's fin", wikidata_id: Q26081, country_ids: [Q9903], categories: [asia]}
+  - {id: wikidata_q19702102, title: "Shemai", wikidata_id: Q19702102, country_ids: [Q668, Q902], categories: [asia]}
+  - {id: wikidata_q905204, title: "Shirokuma", wikidata_id: Q905204, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q623247, title: "Shkedei marak", wikidata_id: Q623247, country_ids: [Q801], categories: [asia, middle_east]}
+  - {id: wikidata_q15801159, title: "Shkmeruli", wikidata_id: Q15801159, country_ids: [Q230], categories: [europe]}
+  - {id: wikidata_q20987994, title: "Sholezard", wikidata_id: Q20987994, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q756800, title: "Sichuan pepper", wikidata_id: Q756800}
+  - {id: wikidata_q124343367, title: "Sili ice cream", wikidata_id: Q124343367, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q65040984, title: "Silog", wikidata_id: Q65040984, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q107358612, title: "Sinasir", wikidata_id: Q107358612, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q3032267, title: "Sirop de Liège", wikidata_id: Q3032267, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q3962539, title: "Skippy (peanut butter)", wikidata_id: Q3962539}
+  - {id: wikidata_q1753265, title: "Skordalia", wikidata_id: Q1753265, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q54952474, title: "Snack Wrap", wikidata_id: Q54952474}
+  - {id: wikidata_q3594113, title: "Snail caviar", wikidata_id: Q3594113, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q7548429, title: "Snow skin mooncake", wikidata_id: Q7548429, country_ids: [Q148, Q8646], categories: [asia]}
+  - {id: wikidata_q7548366, title: "Snow White salad", wikidata_id: Q7548366, country_ids: [Q219], categories: [europe]}
+  - {id: wikidata_q61366482, title: "Soft Khichuri", wikidata_id: Q61366482, country_ids: [Q902], categories: [asia]}
+  - {id: wikidata_q30325343, title: "Sopa de fideo", wikidata_id: Q30325343, country_ids: [Q29, Q928, Q96], categories: [americas, asia, europe]}
+  - {id: wikidata_q2635144, title: "Sorrel soup", wikidata_id: Q2635144}
+  - {id: wikidata_q924689, title: "Soto ayam", wikidata_id: Q924689, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q2919934, title: "Sou (pastry)", wikidata_id: Q2919934, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q703313, title: "Sour cereal soup", wikidata_id: Q703313, country_ids: [Q36, Q39193], categories: [europe]}
+  - {id: wikidata_q1236601, title: "Spaghetti alle vongole", wikidata_id: Q1236601, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q7572829, title: "Spaghetti and meatballs", wikidata_id: Q7572829, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q17119279, title: "Spaghetti taco", wikidata_id: Q17119279}
+  - {id: wikidata_q7573059, title: "Spanakorizo", wikidata_id: Q7573059, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q1967823, title: "Spare ribs", wikidata_id: Q1967823}
+  - {id: wikidata_q12219244, title: "Spinach soup", wikidata_id: Q12219244}
+  - {id: wikidata_q949948, title: "Sports drink", wikidata_id: Q949948, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q879133, title: "Spundekäs", wikidata_id: Q879133, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q20065, title: "Spätzle", wikidata_id: Q20065}
+  - {id: wikidata_q3051500, title: "Sticky rice in bamboo", wikidata_id: Q3051500}
+  - {id: wikidata_q3075310, title: "Stock (food)", wikidata_id: Q3075310}
+  - {id: wikidata_q305329, title: "Stoemp", wikidata_id: Q305329, country_ids: [Q142, Q31], categories: [europe]}
+  - {id: wikidata_q15042119, title: "Stracciatella (soup)", wikidata_id: Q15042119, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q12884882, title: "Strapatsada", wikidata_id: Q12884882, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q14916156, title: "Strapačky", wikidata_id: Q14916156, country_ids: [Q214], categories: [europe]}
+  - {id: wikidata_q1504300, title: "Streusel", wikidata_id: Q1504300, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q3848253, title: "Stroganina", wikidata_id: Q3848253, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q61074537, title: "Stuffed cookie", wikidata_id: Q61074537, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q12203234, title: "Stuffed dates", wikidata_id: Q12203234}
+  - {id: wikidata_q16951552, title: "Stuffed mallow", wikidata_id: Q16951552, country_ids: [Q219060, Q225, Q43, Q801, Q822, Q858], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q29887669, title: "Stuffed mushrooms", wikidata_id: Q29887669}
+  - {id: wikidata_q702104, title: "Stuffed peppers", wikidata_id: Q702104}
+  - {id: wikidata_q6434737, title: "Stuffed squash", wikidata_id: Q6434737, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q6778637, title: "Stuffed tomatoes", wikidata_id: Q6778637}
+  - {id: wikidata_q24930064, title: "Subric", wikidata_id: Q24930064}
+  - {id: wikidata_q6004351, title: "Suji ka halwa", wikidata_id: Q6004351}
+  - {id: wikidata_q2449874, title: "Sultsina", wikidata_id: Q2449874, country_ids: [Q159, Q33], categories: [asia, europe]}
+  - {id: wikidata_q94787, title: "Sunflower oil", wikidata_id: Q94787}
+  - {id: wikidata_q61360738, title: "Sunga pitha", wikidata_id: Q61360738, country_ids: [Q902], categories: [asia]}
+  - {id: wikidata_q936620, title: "Suprême sauce", wikidata_id: Q936620, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q11269912, title: "Surimi", wikidata_id: Q11269912, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q3823549, title: "Suspiro de limeña", wikidata_id: Q3823549, country_ids: [Q419], categories: [americas]}
+  - {id: wikidata_q913411, title: "Svele", wikidata_id: Q913411}
+  - {id: wikidata_q1757401, title: "Svið", wikidata_id: Q1757401}
+  - {id: wikidata_q1367718, title: "Sweet and sour pork", wikidata_id: Q1367718, country_ids: [Q148], categories: [asia]}
+  - {id: wikidata_q5528400, title: "Sweet shells", wikidata_id: Q5528400, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q7656154, title: "Swikee", wikidata_id: Q7656154, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q1726195, title: "Syrniki", wikidata_id: Q1726195, country_ids: [Q159, Q184, Q211, Q212, Q37, Q403], categories: [asia, europe]}
+  - {id: wikidata_q7666782, title: "Sütlü Nuriye", wikidata_id: Q7666782, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q7673644, title: "Taboon bread", wikidata_id: Q7673644}
+  - {id: wikidata_q111705550, title: "Taco pizza", wikidata_id: Q111705550, country_ids: [Q30, Q96], categories: [americas]}
+  - {id: wikidata_q865004, title: "Tagine", wikidata_id: Q865004, country_ids: [Q1028], categories: [africa]}
+  - {id: wikidata_q5864774, title: "Tahchin", wikidata_id: Q5864774, country_ids: [Q794], categories: [asia, middle_east]}
+  - {id: wikidata_q3548107, title: "Taho", wikidata_id: Q3548107, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q22929120, title: "Tajine lham-lahlou", wikidata_id: Q22929120, country_ids: [Q1028, Q262, Q28227], categories: [africa]}
+  - {id: wikidata_q110101486, title: "Takjil", wikidata_id: Q110101486}
+  - {id: wikidata_q905527, title: "Takoyaki", wikidata_id: Q905527, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q19711295, title: "Talabaw", wikidata_id: Q19711295, country_ids: [Q836], categories: [asia]}
+  - {id: wikidata_q25327105, title: "Tamale pie", wikidata_id: Q25327105, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q80235, title: "Tamarind", wikidata_id: Q80235}
+  - {id: wikidata_q138329556, title: "Tan ngang", wikidata_id: Q138329556}
+  - {id: wikidata_q34715, title: "Tarta de Santiago", wikidata_id: Q34715, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q2550270, title: "Tarte al d'jote", wikidata_id: Q2550270, country_ids: [Q31], categories: [europe]}
+  - {id: wikidata_q109045517, title: "Tarte à l'badrée", wikidata_id: Q109045517, country_ids: [Q142], categories: [europe]}
+  - {id: wikidata_q48792394, title: "Tartelette", wikidata_id: Q48792394, country_ids: [Q142, Q183, Q213, Q36], categories: [europe]}
+  - {id: wikidata_q1505500, title: "Tavukgöğsü", wikidata_id: Q1505500, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q7691183, title: "Teacher's Highland Cream", wikidata_id: Q7691183, country_ids: [Q22], categories: [europe]}
+  - {id: wikidata_q12338859, title: "Tebirkes", wikidata_id: Q12338859}
+  - {id: wikidata_q2314952, title: "Teh Botol", wikidata_id: Q2314952, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q7447857, title: "Teh talua", wikidata_id: Q7447857, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q3174775, title: "Teh tarik", wikidata_id: Q3174775, country_ids: [Q833], categories: [asia]}
+  - {id: wikidata_q4748563, title: "Tempoyak", wikidata_id: Q4748563, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q24944542, title: "Teochew porridge", wikidata_id: Q24944542, country_ids: [Q833], categories: [asia]}
+  - {id: wikidata_q7706778, title: "Tetrazzini", wikidata_id: Q7706778, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q25339635, title: "Texas Tommy (food)", wikidata_id: Q25339635}
+  - {id: wikidata_q21605556, title: "Thattai (Indian food)", wikidata_id: Q21605556, country_ids: [Q668, Q854], categories: [asia]}
+  - {id: wikidata_q2739210, title: "Thirteen desserts", wikidata_id: Q2739210}
+  - {id: wikidata_q1199019, title: "Thousand Island dressing", wikidata_id: Q1199019, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q60763456, title: "Tibok-tibok", wikidata_id: Q60763456, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q104829802, title: "Tigelada", wikidata_id: Q104829802, country_ids: [Q45], categories: [europe]}
+  - {id: wikidata_q56278726, title: "Tihlo", wikidata_id: Q56278726, country_ids: [Q115], categories: [africa]}
+  - {id: wikidata_q10971166, title: "Timphan", wikidata_id: Q10971166, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q6379127, title: "Tirit", wikidata_id: Q6379127}
+  - {id: wikidata_q7809258, title: "Tirokafteri", wikidata_id: Q7809258, country_ids: [Q41], categories: [europe]}
+  - {id: wikidata_q7811421, title: "Toasted ravioli", wikidata_id: Q7811421}
+  - {id: wikidata_q2876944, title: "Tojorí", wikidata_id: Q2876944, country_ids: [Q750], categories: [americas]}
+  - {id: wikidata_q332781, title: "Tolkusha", wikidata_id: Q332781}
+  - {id: wikidata_q31352561, title: "Tom yum kung", wikidata_id: Q31352561, country_ids: [Q869], categories: [asia]}
+  - {id: wikidata_q1066260, title: "Tomato soup", wikidata_id: Q1066260}
+  - {id: wikidata_q1142841, title: "Tonkatsu", wikidata_id: Q1142841, country_ids: [Q17], categories: [asia]}
+  - {id: wikidata_q13519276, title: "Torcetti", wikidata_id: Q13519276, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q2739989, title: "Toro (sushi)", wikidata_id: Q2739989, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q86674159, title: "Torta 900", wikidata_id: Q86674159, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q21210965, title: "Torta delle rose", wikidata_id: Q21210965, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q3280441, title: "Tostada (tortilla)", wikidata_id: Q3280441, country_ids: [Q96], categories: [americas]}
+  - {id: wikidata_q1095315, title: "Toum", wikidata_id: Q1095315}
+  - {id: wikidata_q16230436, title: "Traditional rice of Sri Lanka", wikidata_id: Q16230436}
+  - {id: wikidata_q18943775, title: "Trileçe", wikidata_id: Q18943775}
+  - {id: wikidata_q17023518, title: "Tsoureki", wikidata_id: Q17023518, country_ids: [Q399, Q41, Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q3180750, title: "Tsvikli", wikidata_id: Q3180750}
+  - {id: wikidata_q12007834, title: "Tubâ", wikidata_id: Q12007834, country_ids: [Q928], categories: [asia]}
+  - {id: wikidata_q2746599, title: "Tumpeng", wikidata_id: Q2746599, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q182339, title: "Turkish delight", wikidata_id: Q182339, country_ids: [Q12560], categories: [africa, asia, europe]}
+  - {id: wikidata_q7858563, title: "Twistees", wikidata_id: Q7858563, country_ids: [Q233], categories: [europe]}
+  - {id: wikidata_q3747526, title: "Twisties", wikidata_id: Q3747526}
+  - {id: wikidata_q55831465, title: "U' pastizz 'rtunnar", wikidata_id: Q55831465, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q113002647, title: "Ukazi soup", wikidata_id: Q113002647, country_ids: [Q1033], categories: [africa]}
+  - {id: wikidata_q120280461, title: "Ulaniv-style potatoes", wikidata_id: Q120280461}
+  - {id: wikidata_q7897138, title: "Unnakai", wikidata_id: Q7897138, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q2723131, title: "Vada (food)", wikidata_id: Q2723131, country_ids: [Q60140], categories: [asia]}
+  - {id: wikidata_q951361, title: "Vatrushka", wikidata_id: Q951361, country_ids: [Q159], categories: [asia, europe]}
+  - {id: wikidata_q115766697, title: "Vieta (dish)", wikidata_id: Q115766697, country_ids: [Q5187], categories: [europe]}
+  - {id: wikidata_q17104228, title: "Vigorón", wikidata_id: Q17104228}
+  - {id: wikidata_q5402225, title: "Vio (American drink)", wikidata_id: Q5402225, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q3292757, title: "Vori vori", wikidata_id: Q3292757, country_ids: [Q733], categories: [americas]}
+  - {id: wikidata_q12523907, title: "Wajik", wikidata_id: Q12523907, country_ids: [Q252], categories: [asia]}
+  - {id: wikidata_q209464, title: "Waldorf salad", wikidata_id: Q209464, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q208021, title: "Walnut", wikidata_id: Q208021}
+  - {id: wikidata_q85814488, title: "Wasawasa", wikidata_id: Q85814488, country_ids: [Q117], categories: [africa]}
+  - {id: wikidata_q112339256, title: "Water pie", wikidata_id: Q112339256}
+  - {id: wikidata_q28455447, title: "Watercress soup", wikidata_id: Q28455447}
+  - {id: wikidata_q130283954, title: "Watermelon milk", wikidata_id: Q130283954}
+  - {id: wikidata_q7974369, title: "Watermelon steak", wikidata_id: Q7974369}
+  - {id: wikidata_q2249305, title: "Wheat flour", wikidata_id: Q2249305}
+  - {id: wikidata_q185009, title: "Whey", wikidata_id: Q185009}
+  - {id: wikidata_q11338139, title: "White Christmas (food)", wikidata_id: Q11338139, country_ids: [Q408]}
+  - {id: wikidata_q8031737, title: "Wonder Bread", wikidata_id: Q8031737, country_ids: [Q30], categories: [americas]}
+  - {id: wikidata_q19851800, title: "Wu geng chang wang", wikidata_id: Q19851800}
+  - {id: wikidata_q10394334, title: "Xarém", wikidata_id: Q10394334, country_ids: [Q1011, Q155, Q45], categories: [africa, americas, europe]}
+  - {id: wikidata_q3027539, title: "Xuixo", wikidata_id: Q3027539, country_ids: [Q29], categories: [europe]}
+  - {id: wikidata_q6027777, title: "Yayla çorbası", wikidata_id: Q6027777, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q84239181, title: "Yayık ayranı", wikidata_id: Q84239181, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q45422, title: "Yeast", wikidata_id: Q45422}
+  - {id: wikidata_q1593672, title: "Yeast extract", wikidata_id: Q1593672, country_ids: [Q183], categories: [europe]}
+  - {id: wikidata_q181409, title: "Yolk", wikidata_id: Q181409}
+  - {id: wikidata_q8055123, title: "Yoo-hoo", wikidata_id: Q8055123}
+  - {id: wikidata_q2748300, title: "Yuenyeung", wikidata_id: Q2748300}
+  - {id: wikidata_q136701, title: "Zabaione", wikidata_id: Q136701, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q2902532, title: "Zagorski štrukli", wikidata_id: Q2902532, country_ids: [Q224], categories: [europe]}
+  - {id: wikidata_q96067581, title: "Zalabiyeh", wikidata_id: Q96067581, country_ids: [Q81483], categories: [asia]}
+  - {id: wikidata_q8066663, title: "Zarda (food)", wikidata_id: Q8066663, country_ids: [Q668], categories: [asia]}
+  - {id: wikidata_q12106077, title: "Zatiruha", wikidata_id: Q12106077}
+  - {id: wikidata_q3382504, title: "Zeeuws spek", wikidata_id: Q3382504, country_ids: [Q55], categories: [europe]}
+  - {id: wikidata_q5858980, title: "Zereshk polo", wikidata_id: Q5858980}
+  - {id: wikidata_q227658, title: "Zuccotto", wikidata_id: Q227658, country_ids: [Q38], categories: [europe]}
+  - {id: wikidata_q131914017, title: "Zû (beverage)", wikidata_id: Q131914017}
+  - {id: wikidata_q10725547, title: "Äggakaka", wikidata_id: Q10725547, country_ids: [Q34], categories: [europe]}
+  - {id: wikidata_q254807, title: "Älplermagronen", wikidata_id: Q254807, country_ids: [Q39], categories: [europe]}
+  - {id: wikidata_q3678059, title: "Çılbır", wikidata_id: Q3678059, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q14481657, title: "Čokolešnik", wikidata_id: Q14481657}
+  - {id: wikidata_q6018744, title: "Şambali", wikidata_id: Q6018744}
+  - {id: wikidata_q4823701, title: "Şekerpare", wikidata_id: Q4823701, country_ids: [Q12560], categories: [africa, asia, europe]}
+  - {id: wikidata_q12250866, title: "Şöbiyet", wikidata_id: Q12250866}
+  - {id: wikidata_q264558, title: "Žganci", wikidata_id: Q264558}
+  - {id: bento, title: "Bento", wikidata_id: Q380532, country_ids: [Q17], categories: [asia]}
+  - {id: hangi, title: "Hāngī", wikidata_id: Q1186334, categories: [oceania]}
+  - {id: wikidata_q20113734, title: "Ciğer kebabı", wikidata_id: Q20113734, country_ids: [Q43], categories: [asia, europe, middle_east]}
+  - {id: wikidata_q6009729, title: "Kağıt kebabı", wikidata_id: Q6009729, country_ids: [Q43], categories: [asia, europe, middle_east]}

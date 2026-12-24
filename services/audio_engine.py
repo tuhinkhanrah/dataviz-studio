@@ -59,9 +59,26 @@ async def prepare_timed_narration(
     timings = [audio_dir / f"scene_{index:02d}.boundaries.jsonl" for index in range(1, len(scenes) + 1)]
     if all(path.is_file() for path in audio + timings):
         return audio, timings
-    if (output_dir / "continuous_visuals").exists():
-        raise ValueError("Cannot resume continuous video with missing narration or timing files.")
+    if any((output_dir / name).exists() for name in (
+        "continuous_visuals", "scene_images", "image_story", "hybrid_visuals",
+    )):
+        raise ValueError("Cannot resume paid visuals with missing narration or timing files.")
     return await engine.synthesize_scenes_timed(scenes, audio_dir)
+
+
+async def prepare_narration(
+    engine: SpeechSynthesizer, scenes: list[ScriptScene], output_dir: Path, *,
+    timed: bool, reuse_existing: bool,
+) -> tuple[list[Path], list[Path] | None]:
+    if timed:
+        return await prepare_timed_narration(engine, scenes, output_dir)
+    audio_dir = output_dir / "audio"
+    audio = [audio_dir / f"scene_{index:02d}.mp3" for index in range(1, len(scenes) + 1)]
+    if reuse_existing and all(path.is_file() for path in audio):
+        return audio, None
+    if reuse_existing and (output_dir / "narration_provenance.json").exists():
+        raise ValueError("Cannot resume saved narration with missing audio files.")
+    return await engine.synthesize_scenes(scenes, audio_dir), None
 
 
 class EdgeSpeechSynthesizer(SpeechSynthesizer):

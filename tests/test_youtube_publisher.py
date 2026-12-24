@@ -192,6 +192,89 @@ def test_list_uses_owned_uploads_playlist_and_page_token(api: MagicMock) -> None
     }
 
 
+def _channel_branding_responses(
+    api: MagicMock, channel: dict, *, channel_id="channel-one", snippet=None,
+) -> None:
+    identity = api.channels.return_value.list.return_value.execute.return_value
+    api.channels.return_value.list.return_value.execute.side_effect = [
+        identity,
+        {"items": [{
+            "id": channel_id,
+            "snippet": {"defaultLanguage": "en-US"} if snippet is None else snippet,
+            "brandingSettings": {"channel": channel, "image": {"bannerExternalUrl": "read-only"}},
+        }]},
+    ]
+    api.channels.return_value.update.return_value.execute.return_value = {"id": "channel-one"}
+
+
+def test_channel_description_update_preserves_writable_branding(api: MagicMock) -> None:
+    _channel_branding_responses(api, {
+        "title": "Read-only title", "description": "Original", "keywords": '"old keyword"',
+        "country": "US", "defaultLanguage": "en-US", "unsubscribedTrailer": "trailer",
+        "trackingAnalyticsAccountId": "tracking",
+    })
+
+    YouTubePublisher(api, "channel-one").update_channel(description="Updated description")
+
+    assert api.channels.return_value.update.call_args.kwargs == {
+        "part": "brandingSettings",
+        "body": {"id": "channel-one", "brandingSettings": {"channel": {
+            "description": "Updated description", "keywords": '"old keyword"',
+            "country": "US", "defaultLanguage": "en-US", "unsubscribedTrailer": "trailer",
+            "trackingAnalyticsAccountId": "tracking",
+        }}},
+    }
+
+
+def test_channel_keywords_merge_without_duplicates_and_preserve_description(api: MagicMock) -> None:
+    _channel_branding_responses(api, {
+        "description": "Original", "keywords": '"Big Tech Earnings" existing',
+        "defaultLanguage": "en-US",
+    })
+
+    YouTubePublisher(api, "channel-one").update_channel(
+        keywords=["big tech earnings", "SEC filings", "existing"],
+    )
+
+    channel = api.channels.return_value.update.call_args.kwargs["body"]["brandingSettings"]["channel"]
+    assert channel["description"] == "Original"
+    assert channel["keywords"] == '"Big Tech Earnings" existing "SEC filings"'
+
+
+@pytest.mark.parametrize("channel", [
+    {"defaultLanguage": "en-US", "keywords": "a" * 499},
+    {"defaultLanguage": "en-US", "keywords": '"unfinished'},
+])
+def test_channel_keywords_reject_overflow_or_malformed_existing_values(api: MagicMock, channel) -> None:
+    _channel_branding_responses(api, channel)
+    with pytest.raises(ValueError):
+        YouTubePublisher(api, "channel-one").update_channel(keywords=["new keyword"])
+    api.channels.return_value.update.assert_not_called()
+
+
+def test_channel_update_rejects_mismatched_branding_response(api: MagicMock) -> None:
+    _channel_branding_responses(api, {"defaultLanguage": "en-US"}, channel_id="other")
+    with pytest.raises(ValueError, match="different or ambiguous"):
+        YouTubePublisher(api, "channel-one").update_channel(description="Updated")
+    api.channels.return_value.update.assert_not_called()
+
+
+def test_channel_update_requires_known_default_language(api: MagicMock) -> None:
+    _channel_branding_responses(api, {}, snippet={})
+    with pytest.raises(RuntimeError, match="default language"):
+        YouTubePublisher(api, "channel-one").update_channel(description="Updated")
+    api.channels.return_value.update.assert_not_called()
+
+
+def test_channel_update_preserves_language_from_snippet_when_branding_omits_it(api: MagicMock) -> None:
+    _channel_branding_responses(api, {"description": "Original"})
+
+    YouTubePublisher(api, "channel-one").update_channel(description="Updated")
+
+    channel = api.channels.return_value.update.call_args.kwargs["body"]["brandingSettings"]["channel"]
+    assert channel["defaultLanguage"] == "en-US"
+
+
 def test_update_preserves_metadata_and_does_not_send_read_only_fields(api: MagicMock) -> None:
     publisher = YouTubePublisher(api, "channel-one")
     publisher.update_video("video-one", description="Updated")
@@ -204,6 +287,14 @@ def test_update_preserves_metadata_and_does_not_send_read_only_fields(api: Magic
             "categoryId": "27", "defaultLanguage": "en-US", "defaultAudioLanguage": "en-US",
         },
     }
+
+
+def test_video_update_rejects_changed_description(api: MagicMock) -> None:
+    with pytest.raises(RuntimeError, match="description changed"):
+        YouTubePublisher(api, "channel-one").update_video(
+            "video-one", description="With hashtags", expected_description="Outdated description",
+        )
+    api.videos.return_value.update.assert_not_called()
 
 
 def test_status_update_preserves_schedule_and_other_settings(api: MagicMock) -> None:

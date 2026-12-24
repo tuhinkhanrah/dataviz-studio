@@ -1,0 +1,7386 @@
+topics:
+- id: midway_games
+  title: Midway Games
+  wikidata_id: Q149947
+- id: wikidata_q3787735
+  title: 3 Italy
+  wikidata_id: Q3787735
+- id: wikidata_q229329
+  title: 3Com
+  wikidata_id: Q229329
+- id: wikidata_q229698
+  title: 3dfx
+  wikidata_id: Q229698
+- id: wikidata_q4646294
+  title: 99 Cents Only Stores
+  wikidata_id: Q4646294
+- id: wikidata_q2166420
+  title: A&P
+  wikidata_id: Q2166420
+- id: wikidata_q279389
+  title: A123 Systems
+  wikidata_id: Q279389
+- id: wikidata_q303710
+  title: Aastra Technologies
+  wikidata_id: Q303710
+- id: wikidata_q287757
+  title: AB Flygindustri
+  wikidata_id: Q287757
+- id: wikidata_q4650452
+  title: AB Landsverk
+  wikidata_id: Q4650452
+- id: wikidata_q4411829
+  title: AB Svenska Järnvägsverkstädernas Aeroplanavdelning
+  wikidata_id: Q4411829
+- id: wikidata_q4650107
+  title: ABC (1906 automobile)
+  wikidata_id: Q4650107
+- id: wikidata_q2819014
+  title: Abir Congo Company
+  wikidata_id: Q2819014
+- id: wikidata_q2821643
+  title: Abitibi-Consolidated
+  wikidata_id: Q2821643
+- id: wikidata_q3603767
+  title: Abraham & Straus
+  wikidata_id: Q3603767
+- id: wikidata_q2822030
+  title: Absolute Entertainment
+  wikidata_id: Q2822030
+- id: wikidata_q339228
+  title: Acclaim Entertainment
+  wikidata_id: Q339228
+- id: wikidata_q1131147
+  title: Acclaim Games
+  wikidata_id: Q1131147
+- id: wikidata_q1165626
+  title: Accoona
+  wikidata_id: Q1165626
+- id: wikidata_q18018449
+  title: Ace (1920 automobile)
+  wikidata_id: Q18018449
+- id: wikidata_q288253
+  title: ACE Aviation Holdings
+  wikidata_id: Q288253
+- id: wikidata_q466086
+  title: Aceralia
+  wikidata_id: Q466086
+- id: wikidata_q1476368
+  title: Acergy
+  wikidata_id: Q1476368
+- id: wikidata_q289795
+  title: ACeS
+  wikidata_id: Q289795
+- id: wikidata_q342149
+  title: Acorn Computers
+  wikidata_id: Q342149
+- id: wikidata_q343204
+  title: Actavis
+  wikidata_id: Q343204
+- id: wikidata_q348607
+  title: Adam Aircraft Industries
+  wikidata_id: Q348607
+- id: wikidata_q53098
+  title: Adler (cars and motorcycle)
+  wikidata_id: Q53098
+- id: wikidata_q352464
+  title: Administration for Soviet Property in Austria
+  wikidata_id: Q352464
+- id: wikidata_q378767
+  title: Adtranz
+  wikidata_id: Q378767
+- id: wikidata_q379112
+  title: Advance-Rumely
+  wikidata_id: Q379112
+- id: wikidata_q158276
+  title: AEG (German company)
+  wikidata_id: Q158276
+- id: wikidata_q4651313
+  title: AEKKEA-RAAB
+  wikidata_id: Q4651313
+- id: wikidata_q381078
+  title: Aer Arann
+  wikidata_id: Q381078
+- id: wikidata_q2825562
+  title: Aer Lualdi
+  wikidata_id: Q2825562
+- id: wikidata_q381134
+  title: Aerion
+  wikidata_id: Q381134
+- id: wikidata_q381279
+  title: Aero Commander
+  wikidata_id: Q381279
+- id: wikidata_q4688208
+  title: Aerocar (1905 automobile)
+  wikidata_id: Q4688208
+- id: wikidata_q381498
+  title: Aerojet
+  wikidata_id: Q381498
+- id: wikidata_q16970526
+  title: Aerojet Rocketdyne
+  wikidata_id: Q16970526
+- id: wikidata_q381564
+  title: Aeronaut (company)
+  wikidata_id: Q381564
+- id: wikidata_q2743506
+  title: Aeronáutica Industrial S.A.
+  wikidata_id: Q2743506
+- id: wikidata_q381781
+  title: Aerotec S/A Indústria Aeronáutica
+  wikidata_id: Q381781
+- id: wikidata_q2061280
+  title: Aerotécnica
+  wikidata_id: Q2061280
+- id: wikidata_q2660708
+  title: Affliction Entertainment
+  wikidata_id: Q2660708
+- id: wikidata_q392357
+  title: Ageia
+  wikidata_id: Q392357
+- id: wikidata_q1415690
+  title: Agenzia Stefani
+  wikidata_id: Q1415690
+- id: wikidata_q377915
+  title: Agip
+  wikidata_id: Q377915
+- id: wikidata_q292622
+  title: AGO Flugzeugwerke
+  wikidata_id: Q292622
+- id: wikidata_q398845
+  title: Agusta
+  wikidata_id: Q398845
+- id: wikidata_q398878
+  title: AgustaWestland
+  wikidata_id: Q398878
+- id: wikidata_q795473
+  title: Ahold
+  wikidata_id: Q795473
+- id: wikidata_q39586
+  title: Ahtium
+  wikidata_id: Q39586
+- id: wikidata_q248036
+  title: Ailsa Shipbuilding Company
+  wikidata_id: Q248036
+- id: wikidata_q407255
+  title: Air Gabon
+  wikidata_id: Q407255
+- id: wikidata_q888608
+  title: Airbus Military
+  wikidata_id: Q888608
+- id: wikidata_q3533647
+  title: Aircel
+  wikidata_id: Q3533647
+- id: wikidata_q586940
+  title: Aircraft Designs
+  wikidata_id: Q586940
+- id: wikidata_q411186
+  title: Aiwa
+  wikidata_id: Q411186
+- id: wikidata_q415294
+  title: Akai
+  wikidata_id: Q415294
+- id: wikidata_q625391
+  title: Al Yah Satellite Communications
+  wikidata_id: Q625391
+- id: wikidata_q2916067
+  title: Aladdin Knowledge Systems
+  wikidata_id: Q2916067
+- id: wikidata_q2693351
+  title: Alawwal Bank
+  wikidata_id: Q2693351
+- id: wikidata_q3246988
+  title: Albani Brewery
+  wikidata_id: Q3246988
+- id: wikidata_q1574066
+  title: Alberto-Culver
+  wikidata_id: Q1574066
+- id: wikidata_q2832082
+  title: Alcan
+  wikidata_id: Q2832082
+- id: wikidata_q885235
+  title: Alcatel
+  wikidata_id: Q885235
+- id: wikidata_q2623410
+  title: Aldebaran (company)
+  wikidata_id: Q2623410
+- id: wikidata_q1339044
+  title: Aldus Corporation
+  wikidata_id: Q1339044
+- id: wikidata_q956756
+  title: Alenia Aermacchi
+  wikidata_id: Q956756
+- id: wikidata_q1359377
+  title: Alenia Aeronautica
+  wikidata_id: Q1359377
+- id: wikidata_q4716150
+  title: Alenia Marconi Systems
+  wikidata_id: Q4716150
+- id: wikidata_q230051
+  title: Alexa Internet
+  wikidata_id: Q230051
+- id: wikidata_q2833076
+  title: Alexander Aircraft Company
+  wikidata_id: Q2833076
+- id: wikidata_q617597
+  title: Alexander Stephen and Sons
+  wikidata_id: Q617597
+- id: wikidata_q2576816
+  title: Alfred McAlpine
+  wikidata_id: Q2576816
+- id: wikidata_q536029
+  title: Alias Systems Corporation
+  wikidata_id: Q536029
+- id: wikidata_q2612451
+  title: All Russian Co-operative Society
+  wikidata_id: Q2612451
+- id: wikidata_q2018840
+  title: Allahabad Bank
+  wikidata_id: Q2018840
+- id: wikidata_q4033763
+  title: Allaire Corporation
+  wikidata_id: Q4033763
+- id: wikidata_q4731490
+  title: Allen & Ginter
+  wikidata_id: Q4731490
+- id: wikidata_q2648305
+  title: Allen-Bradley
+  wikidata_id: Q2648305
+- id: wikidata_q505866
+  title: Allergan, Inc.
+  wikidata_id: Q505866
+- id: wikidata_q2648846
+  title: Allgemeine Gesellschaft der Schweizerischen Uhrenindustrie
+  wikidata_id: Q2648846
+- id: wikidata_q665940
+  title: Allgemeiner Deutscher Nachrichtendienst
+  wikidata_id: Q665940
+- id: wikidata_q1781081
+  title: Alliance & Leicester
+  wikidata_id: Q1781081
+- id: wikidata_q676238
+  title: Alliance Boots
+  wikidata_id: Q676238
+- id: wikidata_q2838293
+  title: Allied Corporation
+  wikidata_id: Q2838293
+- id: wikidata_q2838301
+  title: Allied Domecq
+  wikidata_id: Q2838301
+- id: wikidata_q2255004
+  title: AlliedSignal
+  wikidata_id: Q2255004
+- id: wikidata_q598758
+  title: Allison Engine Company
+  wikidata_id: Q598758
+- id: wikidata_q684083
+  title: Alltel
+  wikidata_id: Q684083
+- id: wikidata_q2078381
+  title: Alrosa-Avia
+  wikidata_id: Q2078381
+- id: wikidata_q2738829
+  title: Alstom Ferroviaria
+  wikidata_id: Q2738829
+- id: wikidata_q2367199
+  title: Altia
+  wikidata_id: Q2367199
+- id: wikidata_q441619
+  title: Altiris
+  wikidata_id: Q441619
+- id: wikidata_q444469
+  title: Altos Hornos de Vizcaya
+  wikidata_id: Q444469
+- id: wikidata_q20827062
+  title: Aluminium Plant Podgorica
+  wikidata_id: Q20827062
+- id: wikidata_q281506
+  title: Alvis plc
+  wikidata_id: Q281506
+- id: wikidata_q449727
+  title: Alweg
+  wikidata_id: Q449727
+- id: wikidata_q521489
+  title: Amaze Entertainment
+  wikidata_id: Q521489
+- id: wikidata_q4032946
+  title: Ambra Computer Corporation
+  wikidata_id: Q4032946
+- id: wikidata_q2842504
+  title: Amdahl Corporation
+  wikidata_id: Q2842504
+- id: wikidata_q295118
+  title: Amec Foster Wheeler
+  wikidata_id: Q295118
+- id: wikidata_q2251870
+  title: America's Best Comics
+  wikidata_id: Q2251870
+- id: wikidata_q113084421
+  title: American Bantam
+  wikidata_id: Q113084421
+- id: wikidata_q1439125
+  title: American Brands
+  wikidata_id: Q1439125
+- id: wikidata_q2842903
+  title: American Cyanamid
+  wikidata_id: Q2842903
+- id: wikidata_q4743646
+  title: American Eagle Aircraft Corporation
+  wikidata_id: Q4743646
+- id: wikidata_q202791
+  title: American LaFrance
+  wikidata_id: Q202791
+- id: wikidata_q1705063
+  title: American Laser Games
+  wikidata_id: Q1705063
+- id: wikidata_q383589
+  title: American Locomotive Company
+  wikidata_id: Q383589
+- id: wikidata_q466007
+  title: American Overseas Airlines
+  wikidata_id: Q466007
+- id: wikidata_q466986
+  title: American Standard Companies
+  wikidata_id: Q466986
+- id: wikidata_q467075
+  title: American Tobacco Company
+  wikidata_id: Q467075
+- id: wikidata_q2843050
+  title: American Type Founders
+  wikidata_id: Q2843050
+- id: wikidata_q628652
+  title: American Video Entertainment
+  wikidata_id: Q628652
+- id: wikidata_q467330
+  title: American Wrestling Association
+  wikidata_id: Q467330
+- id: wikidata_q1967101
+  title: Amiga Corporation
+  wikidata_id: Q1967101
+- id: wikidata_q295280
+  title: AMR Corporation
+  wikidata_id: Q295280
+- id: wikidata_q478825
+  title: Amstrad
+  wikidata_id: Q478825
+- id: wikidata_q2845063
+  title: Anaconda Copper
+  wikidata_id: Q2845063
+- id: wikidata_q483637
+  title: Anadarko Petroleum
+  wikidata_id: Q483637
+- id: wikidata_q1814507
+  title: Anadol
+  wikidata_id: Q1814507
+- id: wikidata_q4751786
+  title: Anasagasti
+  wikidata_id: Q4751786
+- id: wikidata_q489187
+  title: Anchor Brewing Company
+  wikidata_id: Q489187
+- id: wikidata_q2003476
+  title: Andhra Bank
+  wikidata_id: Q2003476
+- id: wikidata_q4582044
+  title: Andino
+  wikidata_id: Q4582044
+- id: wikidata_q2415397
+  title: Andrew Handyside and Company
+  wikidata_id: Q2415397
+- id: wikidata_q15622264
+  title: Andrée & Rosenqvist
+  wikidata_id: Q15622264
+- id: wikidata_q541461
+  title: Anglo Irish Bank
+  wikidata_id: Q541461
+- id: wikidata_q267380
+  title: Anglo-Persian Oil Company
+  wikidata_id: Q267380
+- id: wikidata_q2850205
+  title: Anivision
+  wikidata_id: Q2850205
+- id: wikidata_q290188
+  title: Ansaldo (1853–1993)
+  wikidata_id: Q290188
+- id: wikidata_q4653155
+  title: AOL TV
+  wikidata_id: Q4653155
+- id: wikidata_q466448
+  title: APC by Schneider Electric
+  wikidata_id: Q466448
+- id: wikidata_q618909
+  title: Apollinaris (brand)
+  wikidata_id: Q618909
+- id: wikidata_q688366
+  title: Apollo Automobil
+  wikidata_id: Q688366
+- id: wikidata_q619107
+  title: Apollo Computer
+  wikidata_id: Q619107
+- id: wikidata_q262292
+  title: Appaloosa Interactive
+  wikidata_id: Q262292
+- id: wikidata_q3780477
+  title: Apple Boutique
+  wikidata_id: Q3780477
+- id: wikidata_q4781525
+  title: Applied Data Research
+  wikidata_id: Q4781525
+- id: wikidata_q4781558
+  title: Applied Micro Circuits Corporation
+  wikidata_id: Q4781558
+- id: wikidata_q2858969
+  title: Apricot Computers
+  wikidata_id: Q2858969
+- id: wikidata_q624652
+  title: Aracruz Celulose
+  wikidata_id: Q624652
+- id: wikidata_q626955
+  title: ARBED
+  wikidata_id: Q626955
+- id: wikidata_q2700243
+  title: Arbusto Energy
+  wikidata_id: Q2700243
+- id: wikidata_q4785140
+  title: Arcadia Group
+  wikidata_id: Q4785140
+- id: wikidata_q106271285
+  title: Archegos Capital Management
+  wikidata_id: Q106271285
+- id: wikidata_q637786
+  title: Arcor (telecommunications)
+  wikidata_id: Q637786
+- id: wikidata_q11958588
+  title: Arcus (company)
+  wikidata_id: Q11958588
+- id: wikidata_q604565
+  title: Aricent
+  wikidata_id: Q604565
+- id: wikidata_q689159
+  title: Armstrong Whitworth
+  wikidata_id: Q689159
+- id: wikidata_q655596
+  title: Arnold (models)
+  wikidata_id: Q655596
+- id: wikidata_q12302194
+  title: Arnold Busck (bookstore)
+  wikidata_id: Q12302194
+- id: wikidata_q319035
+  title: Arnold Jung Lokomotivfabrik
+  wikidata_id: Q319035
+- id: wikidata_q697932
+  title: Arola (microcar)
+  wikidata_id: Q697932
+- id: wikidata_q296878
+  title: ARP Instruments
+  wikidata_id: Q296878
+- id: wikidata_q702968
+  title: Arrow Dynamics
+  wikidata_id: Q702968
+- id: wikidata_q2569246
+  title: Arsenal de l'Aéronautique
+  wikidata_id: Q2569246
+- id: wikidata_q664267
+  title: Artaria
+  wikidata_id: Q664267
+- id: wikidata_q392730
+  title: Arthur Andersen
+  wikidata_id: Q392730
+- id: wikidata_q2865801
+  title: Artisan Entertainment
+  wikidata_id: Q2865801
+- id: wikidata_q1469961
+  title: ASC Games
+  wikidata_id: Q1469961
+- id: wikidata_q297303
+  title: ASCII Corporation
+  wikidata_id: Q297303
+- id: wikidata_q52665
+  title: ASEA
+  wikidata_id: Q52665
+- id: wikidata_q726342
+  title: Ashton-Tate
+  wikidata_id: Q726342
+- id: wikidata_q4807118
+  title: Askam (trucks)
+  wikidata_id: Q4807118
+- id: wikidata_q2183093
+  title: ASPA (car)
+  wikidata_id: Q2183093
+- id: wikidata_q2867223
+  title: Associated Artists Productions
+  wikidata_id: Q2867223
+- id: wikidata_q200976
+  title: Associated British Picture Corporation
+  wikidata_id: Q200976
+- id: wikidata_q3268043
+  title: AST Research
+  wikidata_id: Q3268043
+- id: wikidata_q2271469
+  title: Astaldi
+  wikidata_id: Q2271469
+- id: wikidata_q655256
+  title: Astra Arad
+  wikidata_id: Q655256
+- id: wikidata_q750438
+  title: Astral Media
+  wikidata_id: Q750438
+- id: wikidata_q2843047
+  title: AT&T Corporation
+  wikidata_id: Q2843047
+- id: wikidata_q3627870
+  title: Atari Corporation
+  wikidata_id: Q3627870
+- id: wikidata_q848270
+  title: Ateliers de Constructions Electriques de Charleroi
+  wikidata_id: Q848270
+- id: wikidata_q754093
+  title: Ateliers Germain
+  wikidata_id: Q754093
+- id: wikidata_q213849
+  title: ATI Technologies
+  wikidata_id: Q213849
+- id: wikidata_q4816282
+  title: Atlantic Aircraft
+  wikidata_id: Q4816282
+- id: wikidata_q2066966
+  title: Atlantic Coast Line Railroad
+  wikidata_id: Q2066966
+- id: wikidata_q2869434
+  title: Atlas Comics (1950s)
+  wikidata_id: Q2869434
+- id: wikidata_q2205021
+  title: Atlas Werke
+  wikidata_id: Q2205021
+- id: wikidata_q757489
+  title: Atmel
+  wikidata_id: Q757489
+- id: wikidata_q757850
+  title: Attachmate
+  wikidata_id: Q757850
+- id: wikidata_q758549
+  title: Auburn Automobile Company
+  wikidata_id: Q758549
+- id: wikidata_q4821178
+  title: Augustine Heard & Co.
+  wikidata_id: Q4821178
+- id: wikidata_q4034580
+  title: Aureal Semiconductor
+  wikidata_id: Q4034580
+- id: wikidata_q780756
+  title: Auster Aircraft
+  wikidata_id: Q780756
+- id: wikidata_q4822978
+  title: Austin Automobile Company
+  wikidata_id: Q4822978
+- id: wikidata_q1093795
+  title: Austin Rover Group
+  wikidata_id: Q1093795
+- id: wikidata_q781589
+  title: Australian Motor Industries
+  wikidata_id: Q781589
+- id: wikidata_q4056136
+  title: Austro-Hungarian Bank
+  wikidata_id: Q4056136
+- id: wikidata_q27152
+  title: Auto Union
+  wikidata_id: Q27152
+- id: wikidata_q27110
+  title: Autobianchi
+  wikidata_id: Q27110
+- id: wikidata_q56326976
+  title: Autodromo (company)
+  wikidata_id: Q56326976
+- id: wikidata_q27778640
+  title: Automobiles Talbot France
+  wikidata_id: Q27778640
+- id: wikidata_q4655028
+  title: AVA Radio Company
+  wikidata_id: Q4655028
+- id: wikidata_q2266483
+  title: AVG Technologies
+  wikidata_id: Q2266483
+- id: wikidata_q4828512
+  title: Avia Vehicles
+  wikidata_id: Q4828512
+- id: wikidata_q476992
+  title: Aviatik
+  wikidata_id: Q476992
+- id: wikidata_q4828918
+  title: Avions Amiot
+  wikidata_id: Q4828918
+- id: wikidata_q3498746
+  title: Avions Voisin
+  wikidata_id: Q3498746
+- id: wikidata_q4828944
+  title: Aviron Aviation Company
+  wikidata_id: Q4828944
+- id: wikidata_q4056150
+  title: AvtoKuban
+  wikidata_id: Q4056150
+- id: wikidata_q791744
+  title: Awilco Offshore
+  wikidata_id: Q791744
+- id: wikidata_q5938144
+  title: Ayandeh Bank
+  wikidata_id: Q5938144
+- id: wikidata_q2875013
+  title: Ayres Corporation
+  wikidata_id: Q2875013
+- id: wikidata_q2383052
+  title: Azermarka
+  wikidata_id: Q2383052
+- id: wikidata_q336478
+  title: Baan Corporation
+  wikidata_id: Q336478
+- id: wikidata_q4034754
+  title: Babcock Electric Carriage Company
+  wikidata_id: Q4034754
+- id: wikidata_q3787625
+  title: BAe Dynamics
+  wikidata_id: Q3787625
+- id: wikidata_q804351
+  title: Baker Motor Vehicle
+  wikidata_id: Q804351
+- id: wikidata_q804868
+  title: Baldwin Locomotive Works
+  wikidata_id: Q804868
+- id: wikidata_q2802210
+  title: Balkan (motorcycle)
+  wikidata_id: Q2802210
+- id: wikidata_q805757
+  title: Baltimore and Ohio Railroad
+  wikidata_id: Q805757
+- id: wikidata_q795397
+  title: BAM! Entertainment
+  wikidata_id: Q795397
+- id: wikidata_q4853365
+  title: Bamberger's
+  wikidata_id: Q4853365
+- id: wikidata_q3633689
+  title: Banca Antonveneta
+  wikidata_id: Q3633689
+- id: wikidata_q3633693
+  title: Banca Cattolica del Veneto
+  wikidata_id: Q3633693
+- id: wikidata_q613682
+  title: Banca Civica
+  wikidata_id: Q613682
+- id: wikidata_q2882013
+  title: Banca Commerciale Italiana
+  wikidata_id: Q2882013
+- id: wikidata_q647092
+  title: Banca Intesa
+  wikidata_id: Q647092
+- id: wikidata_q2576521
+  title: Banca per l'Africa Orientale
+  wikidata_id: Q2576521
+- id: wikidata_q806154
+  title: Banca Popolare di Milano
+  wikidata_id: Q806154
+- id: wikidata_q806155
+  title: Banca Rasini
+  wikidata_id: Q806155
+- id: wikidata_q4854052
+  title: Banca Românească
+  wikidata_id: Q4854052
+- id: wikidata_q4854073
+  title: Banco Atlántico
+  wikidata_id: Q4854073
+- id: wikidata_q2882060
+  title: Banco Central Hispano
+  wikidata_id: Q2882060
+- id: wikidata_q195024
+  title: Banco de Valencia
+  wikidata_id: Q195024
+- id: wikidata_q17622298
+  title: Banco del Giro
+  wikidata_id: Q17622298
+- id: wikidata_q3633835
+  title: Banco di Napoli
+  wikidata_id: Q3633835
+- id: wikidata_q3633836
+  title: Banco di Roma
+  wikidata_id: Q3633836
+- id: wikidata_q2520872
+  title: Banco di Santo Spirito
+  wikidata_id: Q2520872
+- id: wikidata_q3633842
+  title: Banco di Sicilia
+  wikidata_id: Q3633842
+- id: wikidata_q806425
+  title: Banco Español de Crédito
+  wikidata_id: Q806425
+- id: wikidata_q806188
+  title: Banco Espírito Santo
+  wikidata_id: Q806188
+- id: wikidata_q2747836
+  title: Banco Etcheverría
+  wikidata_id: Q2747836
+- id: wikidata_q10805197
+  title: Banco Gallego
+  wikidata_id: Q10805197
+- id: wikidata_q4854095
+  title: Banco Intercontinental
+  wikidata_id: Q4854095
+- id: wikidata_q13582383
+  title: Banco Itaú
+  wikidata_id: Q13582383
+- id: wikidata_q4854096
+  title: Banco Itaú Argentina
+  wikidata_id: Q4854096
+- id: wikidata_q4854104
+  title: Banco Nacional
+  wikidata_id: Q4854104
+- id: wikidata_q806194
+  title: Banco Popolare
+  wikidata_id: Q806194
+- id: wikidata_q9178143
+  title: Bancorex
+  wikidata_id: Q9178143
+- id: wikidata_q507269
+  title: Bandai
+  wikidata_id: Q507269
+- id: wikidata_q806323
+  title: Bandini Automobili
+  wikidata_id: Q806323
+- id: wikidata_q141336431
+  title: Banijay Entertainment S.A.
+  wikidata_id: Q141336431
+- id: wikidata_q2383524
+  title: Bank Brussels Lambert
+  wikidata_id: Q2383524
+- id: wikidata_q3634312
+  title: Bank of America (1904–1998)
+  wikidata_id: Q3634312
+- id: wikidata_q1137260
+  title: Bank of America Home Loans
+  wikidata_id: Q1137260
+- id: wikidata_q478744
+  title: Bank of Amsterdam
+  wikidata_id: Q478744
+- id: wikidata_q799052
+  title: Bank of Baden
+  wikidata_id: Q799052
+- id: wikidata_q4856057
+  title: Bank of Bombay
+  wikidata_id: Q4856057
+- id: wikidata_q711604
+  title: Bank of Chōsen
+  wikidata_id: Q711604
+- id: wikidata_q806677
+  title: Bank of Credit and Commerce International
+  wikidata_id: Q806677
+- id: wikidata_q878301
+  title: Bank of Hamburg
+  wikidata_id: Q878301
+- id: wikidata_q767946
+  title: Bank of Moscow
+  wikidata_id: Q767946
+- id: wikidata_q806686
+  title: Bank of New York
+  wikidata_id: Q806686
+- id: wikidata_q806209
+  title: Bank of Saint George
+  wikidata_id: Q806209
+- id: wikidata_q2881919
+  title: Bank of the West
+  wikidata_id: Q2881919
+- id: wikidata_q4856191
+  title: Bank of Toronto
+  wikidata_id: Q4856191
+- id: wikidata_q4855883
+  title: BankBoston
+  wikidata_id: Q4855883
+- id: wikidata_q806807
+  title: Bankia
+  wikidata_id: Q806807
+- id: wikidata_q2882984
+  title: Banque Commerciale du Maroc
+  wikidata_id: Q2882984
+- id: wikidata_q2883419
+  title: Banque Nationale pour le Commerce et l'Industrie
+  wikidata_id: Q2883419
+- id: wikidata_q122143900
+  title: Banque Rothschild
+  wikidata_id: Q122143900
+- id: wikidata_q662894
+  title: Barcelona Traction
+  wikidata_id: Q662894
+- id: wikidata_q790455
+  title: Barings Bank
+  wikidata_id: Q790455
+- id: wikidata_q59465
+  title: Barneys New York
+  wikidata_id: Q59465
+- id: wikidata_q2980329
+  title: Bataafse Petroleum Maatschappij
+  wikidata_id: Q2980329
+- id: wikidata_q795469
+  title: BATS Global Markets
+  wikidata_id: Q795469
+- id: wikidata_q393125
+  title: Batschari
+  wikidata_id: Q393125
+- id: wikidata_q310499
+  title: Baumax
+  wikidata_id: Q310499
+- id: wikidata_q630777
+  title: Bavarian Auto Group
+  wikidata_id: Q630777
+- id: wikidata_q3637059
+  title: Bay Networks
+  wikidata_id: Q3637059
+- id: wikidata_q812237
+  title: Bayerische Hypotheken- und Wechsel-Bank
+  wikidata_id: Q812237
+- id: wikidata_q812300
+  title: Bayerische Vereinsbank
+  wikidata_id: Q812300
+- id: wikidata_q2071905
+  title: BBC Worldwide
+  wikidata_id: Q2071905
+- id: wikidata_q4034686
+  title: BBK Electronics
+  wikidata_id: Q4034686
+- id: wikidata_q812785
+  title: Bburago
+  wikidata_id: Q812785
+- id: wikidata_q4835088
+  title: BBVA USA
+  wikidata_id: Q4835088
+- id: wikidata_q791615
+  title: Be Inc.
+  wikidata_id: Q791615
+- id: wikidata_q2892639
+  title: Be TV (Belgium)
+  wikidata_id: Q2892639
+- id: wikidata_q787324
+  title: BEA Systems
+  wikidata_id: Q787324
+- id: wikidata_q812907
+  title: Beagle Aircraft
+  wikidata_id: Q812907
+- id: wikidata_q813018
+  title: Bear Stearns
+  wikidata_id: Q813018
+- id: wikidata_q813248
+  title: Beatrice Foods
+  wikidata_id: Q813248
+- id: wikidata_q4879610
+  title: Beecham Group
+  wikidata_id: Q4879610
+- id: wikidata_q116136354
+  title: Beijing Jeep
+  wikidata_id: Q116136354
+- id: wikidata_q810071
+  title: Beijnes
+  wikidata_id: Q810071
+- id: wikidata_q657296
+  title: Bell Pottinger
+  wikidata_id: Q657296
+- id: wikidata_q4883269
+  title: Bell System
+  wikidata_id: Q4883269
+- id: wikidata_q4883277
+  title: Bell Telephone Company
+  wikidata_id: Q4883277
+- id: wikidata_q815817
+  title: Bellator MMA
+  wikidata_id: Q815817
+- id: wikidata_q729754
+  title: Belo Corporation
+  wikidata_id: Q729754
+- id: wikidata_q816186
+  title: Belsize Motors
+  wikidata_id: Q816186
+- id: wikidata_q4887136
+  title: Bendix Aviation
+  wikidata_id: Q4887136
+- id: wikidata_q4887137
+  title: Bendix Corporation
+  wikidata_id: Q4887137
+- id: wikidata_q662623
+  title: BenQ Mobile
+  wikidata_id: Q662623
+- id: wikidata_q819014
+  title: Berendsen plc
+  wikidata_id: Q819014
+- id: wikidata_q820840
+  title: Berkeley Cars
+  wikidata_id: Q820840
+- id: wikidata_q629470
+  title: Berkeley Software Design
+  wikidata_id: Q629470
+- id: wikidata_q529531
+  title: Berliner Maschinenbau
+  wikidata_id: Q529531
+- id: wikidata_q826482
+  title: Bernheim-Jeune
+  wikidata_id: Q826482
+- id: wikidata_q386428
+  title: Berol
+  wikidata_id: Q386428
+- id: wikidata_q318732
+  title: Berthold Type Foundry
+  wikidata_id: Q318732
+- id: wikidata_q27432
+  title: Bethlehem Steel
+  wikidata_id: Q27432
+- id: wikidata_q832434
+  title: Better Place (company)
+  wikidata_id: Q832434
+- id: wikidata_q853110
+  title: Beyer, Peacock and Company
+  wikidata_id: Q853110
+- id: wikidata_q795865
+  title: BFG Technologies
+  wikidata_id: Q795865
+- id: wikidata_q795933
+  title: BG Group
+  wikidata_id: Q795933
+- id: wikidata_q3639365
+  title: Bialetti
+  wikidata_id: Q3639365
+- id: wikidata_q314219
+  title: Bibliographisches Institut
+  wikidata_id: Q314219
+- id: wikidata_q862718
+  title: Billabong (clothing)
+  wikidata_id: Q862718
+- id: wikidata_q3500308
+  title: Bing & Grøndahl
+  wikidata_id: Q3500308
+- id: wikidata_q863731
+  title: Bing (company)
+  wikidata_id: Q863731
+- id: wikidata_q4346374
+  title: Birka Cruises
+  wikidata_id: Q4346374
+- id: wikidata_q45600
+  title: Bitstream Inc.
+  wikidata_id: Q45600
+- id: wikidata_q628852
+  title: Blackhill Enterprises
+  wikidata_id: Q628852
+- id: wikidata_q693304
+  title: Blaupunkt
+  wikidata_id: Q693304
+- id: wikidata_q884711
+  title: Blockbuster (retailer)
+  wikidata_id: Q884711
+- id: wikidata_q569343
+  title: Blue Byte Mainz
+  wikidata_id: Q569343
+- id: wikidata_q302784
+  title: Blue Line International
+  wikidata_id: Q302784
+- id: wikidata_q773404
+  title: Blue Star Line
+  wikidata_id: Q773404
+- id: wikidata_q886896
+  title: Blyth Shipbuilding Company
+  wikidata_id: Q886896
+- id: wikidata_q796316
+  title: BMG Rights Management
+  wikidata_id: Q796316
+- id: wikidata_q4931022
+  title: Bnito
+  wikidata_id: Q4931022
+- id: wikidata_q900198
+  title: BOC (company)
+  wikidata_id: Q900198
+- id: wikidata_q890353
+  title: Bofors
+  wikidata_id: Q890353
+- id: wikidata_q891353
+  title: Bolinder-Munktell
+  wikidata_id: Q891353
+- id: wikidata_q573890
+  title: Bollack Netter and Co
+  wikidata_id: Q573890
+- id: wikidata_q935818
+  title: Bomis
+  wikidata_id: Q935818
+- id: wikidata_q892419
+  title: Bongo Comics
+  wikidata_id: Q892419
+- id: wikidata_q4944479
+  title: Borden (company)
+  wikidata_id: Q4944479
+- id: wikidata_q893430
+  title: Borders (retailer)
+  wikidata_id: Q893430
+- id: wikidata_q27377
+  title: Borgward
+  wikidata_id: Q27377
+- id: wikidata_q23787343
+  title: Borgward Group
+  wikidata_id: Q23787343
+- id: wikidata_q823360
+  title: Boulton Paul Aircraft
+  wikidata_id: Q823360
+- id: wikidata_q3816631
+  title: Bow porcelain factory
+  wikidata_id: Q3816631
+- id: wikidata_q866857
+  title: Bradford & Bingley
+  wikidata_id: Q866857
+- id: wikidata_q2306052
+  title: Branobel
+  wikidata_id: Q2306052
+- id: wikidata_q644625
+  title: Brasil Kirin
+  wikidata_id: Q644625
+- id: wikidata_q899130
+  title: Brasil Telecom
+  wikidata_id: Q899130
+- id: wikidata_q4957834
+  title: Brasinca Uirapuru
+  wikidata_id: Q4957834
+- id: wikidata_q904561
+  title: BredaMenarinibus
+  wikidata_id: Q904561
+- id: wikidata_q3633200
+  title: Breisgau-S-Bahn GmbH
+  wikidata_id: Q3633200
+- id: wikidata_q527466
+  title: Bremer Vulkan
+  wikidata_id: Q527466
+- id: wikidata_q2924503
+  title: Brentano's
+  wikidata_id: Q2924503
+- id: wikidata_q2070661
+  title: Breuvages Kiri
+  wikidata_id: Q2070661
+- id: wikidata_q4962734
+  title: Brewster & Co.
+  wikidata_id: Q4962734
+- id: wikidata_q723423
+  title: Bricostore
+  wikidata_id: Q723423
+- id: wikidata_q105085729
+  title: BrightDrop
+  wikidata_id: Q105085729
+- id: wikidata_q16926358
+  title: Brilliant Animation Studios
+  wikidata_id: Q16926358
+- id: wikidata_q917600
+  title: Brionvega
+  wikidata_id: Q917600
+- id: wikidata_q495830
+  title: British Energy
+  wikidata_id: Q495830
+- id: wikidata_q919591
+  title: British India Steam Navigation Company
+  wikidata_id: Q919591
+- id: wikidata_q2046187
+  title: British Leyland
+  wikidata_id: Q2046187
+- id: wikidata_q861218
+  title: British Motor Holdings
+  wikidata_id: Q861218
+- id: wikidata_q598882
+  title: British Phosphate Commission
+  wikidata_id: Q598882
+- id: wikidata_q2621563
+  title: British Shipbuilders
+  wikidata_id: Q2621563
+- id: wikidata_q920223
+  title: British Steel (1967–1999)
+  wikidata_id: Q920223
+- id: wikidata_q2925915
+  title: Brockway Motor Company
+  wikidata_id: Q2925915
+- id: wikidata_q191313
+  title: Bronica
+  wikidata_id: Q191313
+- id: wikidata_q2926166
+  title: Brooklyn Rapid Transit Company
+  wikidata_id: Q2926166
+- id: wikidata_q2926164
+  title: Brooklyn–Manhattan Transit Corporation
+  wikidata_id: Q2926164
+- id: wikidata_q2926338
+  title: Brown & Williamson
+  wikidata_id: Q2926338
+- id: wikidata_q664420
+  title: Brown, Boveri & Cie
+  wikidata_id: Q664420
+- id: wikidata_q20009913
+  title: Bubba Trattori
+  wikidata_id: Q20009913
+- id: wikidata_q4983420
+  title: Buckmobile
+  wikidata_id: Q4983420
+- id: wikidata_q766417
+  title: Bucyrus-Erie
+  wikidata_id: Q766417
+- id: wikidata_q27493463
+  title: Budapest Bank
+  wikidata_id: Q27493463
+- id: wikidata_q1003606
+  title: Bulgaralpine
+  wikidata_id: Q1003606
+- id: wikidata_q1004060
+  title: Bulgarrenault
+  wikidata_id: Q1004060
+- id: wikidata_q12270598
+  title: Bulsatcom
+  wikidata_id: Q12270598
+- id: wikidata_q4998530
+  title: Burger Chef
+  wikidata_id: Q4998530
+- id: wikidata_q924995
+  title: Burlington Industries
+  wikidata_id: Q924995
+- id: wikidata_q865030
+  title: Burmah Oil Company
+  wikidata_id: Q865030
+- id: wikidata_q1016699
+  title: Burmeister & Wain
+  wikidata_id: Q1016699
+- id: wikidata_q256593
+  title: Burroughs Corporation
+  wikidata_id: Q256593
+- id: wikidata_q1017523
+  title: Busicom
+  wikidata_id: Q1017523
+- id: wikidata_q1017587
+  title: BusinessObjects
+  wikidata_id: Q1017587
+- id: wikidata_q47313237
+  title: Byton (company)
+  wikidata_id: Q47313237
+- id: wikidata_q1019705
+  title: Böhmerland (motorcycle)
+  wikidata_id: Q1019705
+- id: wikidata_q173778
+  title: Bölkow
+  wikidata_id: Q173778
+- id: wikidata_q565053
+  title: Bücker Flugzeugbau
+  wikidata_id: Q565053
+- id: wikidata_q784898
+  title: Büssing
+  wikidata_id: Q784898
+- id: wikidata_q5006254
+  title: C. A. Parsons and Company
+  wikidata_id: Q5006254
+- id: wikidata_q911958
+  title: C. Lorenz AG
+  wikidata_id: Q911958
+- id: wikidata_q422260
+  title: C.O.R.E. Digital Pictures
+  wikidata_id: Q422260
+- id: wikidata_q3648415
+  title: C2 Pictures
+  wikidata_id: Q3648415
+- id: wikidata_q2257015
+  title: Cabinet Entertainment
+  wikidata_id: Q2257015
+- id: wikidata_q1024869
+  title: Cable & Wireless plc
+  wikidata_id: Q1024869
+- id: wikidata_q3085094
+  title: Calcutta Tramways Company
+  wikidata_id: Q3085094
+- id: wikidata_q5019031
+  title: Caldera (company)
+  wikidata_id: Q5019031
+- id: wikidata_q24083484
+  title: Cambridge Analytica
+  wikidata_id: Q24083484
+- id: wikidata_q2934754
+  title: Camerica
+  wikidata_id: Q2934754
+- id: wikidata_q2935768
+  title: Canada Company
+  wikidata_id: Q2935768
+- id: wikidata_q4035806
+  title: Canadian Locomotive Company
+  wikidata_id: Q4035806
+- id: wikidata_q458001
+  title: Canadian Pacific Steamship Company
+  wikidata_id: Q458001
+- id: wikidata_q1032384
+  title: Canadian Vickers
+  wikidata_id: Q1032384
+- id: wikidata_q2703272
+  title: Canal Digital
+  wikidata_id: Q2703272
+- id: wikidata_q4845890
+  title: Canal+ (Polish TV provider)
+  wikidata_id: Q4845890
+- id: wikidata_q5823281
+  title: Canal+ (Spanish TV provider)
+  wikidata_id: Q5823281
+- id: wikidata_q99482082
+  title: Canoo
+  wikidata_id: Q99482082
+- id: wikidata_q1153446
+  title: Cantieri Riuniti dell'Adriatico
+  wikidata_id: Q1153446
+- id: wikidata_q1034433
+  title: Cape Government Railways
+  wikidata_id: Q1034433
+- id: wikidata_q498606
+  title: Capio
+  wikidata_id: Q498606
+- id: wikidata_q2937389
+  title: Capital Cities/ABC
+  wikidata_id: Q2937389
+- id: wikidata_q1034670
+  title: Capitalia
+  wikidata_id: Q1034670
+- id: wikidata_q17514388
+  title: Capitol Wrestling Corporation
+  wikidata_id: Q17514388
+- id: wikidata_q1902
+  title: Car2go
+  wikidata_id: Q1902
+- id: wikidata_q2714773
+  title: Caravan Pictures
+  wikidata_id: Q2714773
+- id: wikidata_q2033209
+  title: Carels Frères
+  wikidata_id: Q2033209
+- id: wikidata_q5039561
+  title: Carillion
+  wikidata_id: Q5039561
+- id: wikidata_q690124
+  title: Carlsson (car company)
+  wikidata_id: Q690124
+- id: wikidata_q2940197
+  title: Carrefour Planet
+  wikidata_id: Q2940197
+- id: wikidata_q1045225
+  title: Carrosserie Hermann Graber
+  wikidata_id: Q1045225
+- id: wikidata_q1045275
+  title: Carrozzeria Allemano
+  wikidata_id: Q1045275
+- id: wikidata_q2884181
+  title: Carrozzeria Barbi
+  wikidata_id: Q2884181
+- id: wikidata_q2291030
+  title: Carrozzeria Castagna
+  wikidata_id: Q2291030
+- id: wikidata_q3660779
+  title: Carrozzeria Colli
+  wikidata_id: Q3660779
+- id: wikidata_q1045282
+  title: Carrozzeria Fissore
+  wikidata_id: Q1045282
+- id: wikidata_q17264587
+  title: Carrozzeria Francis Lombardi
+  wikidata_id: Q17264587
+- id: wikidata_q50808579
+  title: Carrozzeria Garavini
+  wikidata_id: Q50808579
+- id: wikidata_q1045302
+  title: Carrozzeria Marazzi
+  wikidata_id: Q1045302
+- id: wikidata_q3660784
+  title: Carrozzeria Sports Cars
+  wikidata_id: Q3660784
+- id: wikidata_q1045332
+  title: Carrozzeria Touring Superleggera
+  wikidata_id: Q1045332
+- id: wikidata_q1045890
+  title: Cartercar
+  wikidata_id: Q1045890
+- id: wikidata_q1468611
+  title: Case Corporation
+  wikidata_id: Q1468611
+- id: wikidata_q323830
+  title: Caspar-Werke
+  wikidata_id: Q323830
+- id: wikidata_q321312
+  title: Cassella
+  wikidata_id: Q321312
+- id: wikidata_q3128976
+  title: Cassidian
+  wikidata_id: Q3128976
+- id: wikidata_q3750952
+  title: CatalunyaCaixa
+  wikidata_id: Q3750952
+- id: wikidata_q950380
+  title: CBS Corporation
+  wikidata_id: Q950380
+- id: wikidata_q1022995
+  title: CBS Radio
+  wikidata_id: Q1022995
+- id: wikidata_q5009206
+  title: CBS/Fox Video
+  wikidata_id: Q5009206
+- id: wikidata_q1023212
+  title: CDP.pl
+  wikidata_id: Q1023212
+- id: wikidata_q28255
+  title: CDV Software
+  wikidata_id: Q28255
+- id: wikidata_q657648
+  title: Cedar Fair
+  wikidata_id: Q657648
+- id: wikidata_q1343622
+  title: Cegedel
+  wikidata_id: Q1343622
+- id: wikidata_q836827
+  title: Celcom
+  wikidata_id: Q836827
+- id: wikidata_q1053192
+  title: Celtel
+  wikidata_id: Q1053192
+- id: wikidata_q5058814
+  title: Cendant
+  wikidata_id: Q5058814
+- id: wikidata_q628275
+  title: CenterTelecom
+  wikidata_id: Q628275
+- id: wikidata_q701721
+  title: Central and Eastern Europe Stock Exchange Group
+  wikidata_id: Q701721
+- id: wikidata_q11363609
+  title: Central Reserve Bank of China
+  wikidata_id: Q11363609
+- id: wikidata_q2734325
+  title: Centronics
+  wikidata_id: Q2734325
+- id: wikidata_q2946291
+  title: Centuri
+  wikidata_id: Q2946291
+- id: wikidata_q2292518
+  title: Ceres Brewery
+  wikidata_id: Q2292518
+- id: wikidata_q1965703
+  title: Cesare Sala
+  wikidata_id: Q1965703
+- id: wikidata_q1749536
+  title: CFRNA
+  wikidata_id: Q1749536
+- id: wikidata_q2931421
+  title: CH2M
+  wikidata_id: Q2931421
+- id: wikidata_q2947462
+  title: Chadwick Pictures
+  wikidata_id: Q2947462
+- id: wikidata_q12054567
+  title: Champion Aircraft
+  wikidata_id: Q12054567
+- id: wikidata_q840399
+  title: Championship Auto Racing Teams
+  wikidata_id: Q840399
+- id: wikidata_q10564479
+  title: Changan Ford Mazda
+  wikidata_id: Q10564479
+- id: wikidata_q28127238
+  title: Changan PSA
+  wikidata_id: Q28127238
+- id: wikidata_q5072163
+  title: Changzhou Changjiang Bus
+  wikidata_id: Q5072163
+- id: wikidata_q1609501
+  title: Chantiers Aéro-Maritimes de la Seine
+  wikidata_id: Q1609501
+- id: wikidata_q5073272
+  title: Chapman Entertainment
+  wikidata_id: Q5073272
+- id: wikidata_q1063973
+  title: Charles Connell and Company
+  wikidata_id: Q1063973
+- id: wikidata_q5078631
+  title: Charles H. Roe
+  wikidata_id: Q5078631
+- id: wikidata_q2279731
+  title: Charlton Comics
+  wikidata_id: Q2279731
+- id: wikidata_q908945
+  title: Charron-Laycock
+  wikidata_id: Q908945
+- id: wikidata_q5086790
+  title: Chartered Bank of India, Australia and China
+  wikidata_id: Q5086790
+- id: wikidata_q5087093
+  title: Chase Aircraft
+  wikidata_id: Q5087093
+- id: wikidata_q2036915
+  title: Chavdar (company)
+  wikidata_id: Q2036915
+- id: wikidata_q5090395
+  title: Chemical Bank
+  wikidata_id: Q5090395
+- id: wikidata_q2962458
+  title: Cheminova
+  wikidata_id: Q2962458
+- id: wikidata_q1121125
+  title: Chemins de fer Orientaux
+  wikidata_id: Q1121125
+- id: wikidata_q488238
+  title: Chemins de fer Ottomans d'Anatolie
+  wikidata_id: Q488238
+- id: wikidata_q709535
+  title: Cheung Kong Holdings
+  wikidata_id: Q709535
+- id: wikidata_q2963207
+  title: Chi-Chi's
+  wikidata_id: Q2963207
+- id: wikidata_q1072021
+  title: Chicago and North Western Railway
+  wikidata_id: Q1072021
+- id: wikidata_q5095516
+  title: Chicago Bridge & Iron Company
+  wikidata_id: Q5095516
+- id: wikidata_q365751
+  title: Chicago Great Western Railway
+  wikidata_id: Q365751
+- id: wikidata_q305200
+  title: Chicago Surface Lines
+  wikidata_id: Q305200
+- id: wikidata_q498404
+  title: Chicago, Rock Island and Pacific Railroad
+  wikidata_id: Q498404
+- id: wikidata_q1072620
+  title: Chikara (professional wrestling)
+  wikidata_id: Q1072620
+- id: wikidata_q3849462
+  title: China CNR
+  wikidata_id: Q3849462
+- id: wikidata_q5099790
+  title: China Motor Bus
+  wikidata_id: Q5099790
+- id: wikidata_q1073344
+  title: China Netcom
+  wikidata_id: Q1073344
+- id: wikidata_q39158
+  title: Chinese Eastern Railway
+  wikidata_id: Q39158
+- id: wikidata_q679027
+  title: Chinon Industries
+  wikidata_id: Q679027
+- id: wikidata_q1074631
+  title: Chips and Technologies
+  wikidata_id: Q1074631
+- id: wikidata_q1074705
+  title: Chiribiri
+  wikidata_id: Q1074705
+- id: wikidata_q4036151
+  title: Chloride Group
+  wikidata_id: Q4036151
+- id: wikidata_q2964274
+  title: Chocolat Suchard
+  wikidata_id: Q2964274
+- id: wikidata_q494819
+  title: Chohung Bank
+  wikidata_id: Q494819
+- id: wikidata_q16448649
+  title: Chonghaejin Marine
+  wikidata_id: Q16448649
+- id: wikidata_q5105605
+  title: Chr. Hansen
+  wikidata_id: Q5105605
+- id: wikidata_q5105654
+  title: Chris-Craft Industries
+  wikidata_id: Q5105654
+- id: wikidata_q4566389
+  title: Christian Salvesen
+  wikidata_id: Q4566389
+- id: wikidata_q3355154
+  title: Christiania Bank
+  wikidata_id: Q3355154
+- id: wikidata_q1088671
+  title: Chrysler Europe
+  wikidata_id: Q1088671
+- id: wikidata_q674277
+  title: Ciba Specialty Chemicals
+  wikidata_id: Q674277
+- id: wikidata_q3389958
+  title: Cierva Autogiro Company
+  wikidata_id: Q3389958
+- id: wikidata_q5120324
+  title: Cincinnati Time Store
+  wikidata_id: Q5120324
+- id: wikidata_q5120851
+  title: Cinematronics, LLC
+  wikidata_id: Q5120851
+- id: wikidata_q1163034
+  title: Cinergi Pictures
+  wikidata_id: Q1163034
+- id: wikidata_q477848
+  title: Cirquent
+  wikidata_id: Q477848
+- id: wikidata_q961065
+  title: Cisco Videoscape
+  wikidata_id: Q961065
+- id: wikidata_q1093218
+  title: Cisitalia
+  wikidata_id: Q1093218
+- id: wikidata_q2974368
+  title: Citadel Broadcasting
+  wikidata_id: Q2974368
+- id: wikidata_q4574835
+  title: CityMail
+  wikidata_id: Q4574835
+- id: wikidata_q4353405
+  title: Clock (restaurant)
+  wikidata_id: Q4353405
+- id: wikidata_q119469
+  title: Clénet Coachworks
+  wikidata_id: Q119469
+- id: wikidata_q695329
+  title: CNH Global
+  wikidata_id: Q695329
+- id: wikidata_q5138648
+  title: Coats Steam Car
+  wikidata_id: Q5138648
+- id: wikidata_q2981139
+  title: Cobalt Networks
+  wikidata_id: Q2981139
+- id: wikidata_q2981188
+  title: Coca-Cola Enterprises
+  wikidata_id: Q2981188
+- id: wikidata_q845786
+  title: Cockerill-Sambre
+  wikidata_id: Q845786
+- id: wikidata_q1934630
+  title: Coda Automotive
+  wikidata_id: Q1934630
+- id: wikidata_q541277
+  title: Cofinimmo
+  wikidata_id: Q541277
+- id: wikidata_q795446
+  title: Cognis
+  wikidata_id: Q795446
+- id: wikidata_q1107048
+  title: Cognos
+  wikidata_id: Q1107048
+- id: wikidata_q1107983
+  title: Cole Motor Car Company
+  wikidata_id: Q1107983
+- id: wikidata_q954124
+  title: Coleco
+  wikidata_id: Q954124
+- id: wikidata_q1339055
+  title: Coles Group
+  wikidata_id: Q1339055
+- id: wikidata_q1109806
+  title: Collins Line
+  wikidata_id: Q1109806
+- id: wikidata_q1112388
+  title: Columbia (automobile brand)
+  wikidata_id: Q1112388
+- id: wikidata_q5149791
+  title: Columbia Pictures Television
+  wikidata_id: Q5149791
+- id: wikidata_q5149883
+  title: Columbia TriStar Television
+  wikidata_id: Q5149883
+- id: wikidata_q679172
+  title: Com Hem
+  wikidata_id: Q679172
+- id: wikidata_q374773
+  title: Comarit
+  wikidata_id: Q374773
+- id: wikidata_q2985173
+  title: Comercial Mexicana
+  wikidata_id: Q2985173
+- id: wikidata_q294849
+  title: Comet (retailer)
+  wikidata_id: Q294849
+- id: wikidata_q860390
+  title: Commer
+  wikidata_id: Q860390
+- id: wikidata_q208305
+  title: Commodore International
+  wikidata_id: Q208305
+- id: wikidata_q2989876
+  title: Compagnie de l'Ouest algérien
+  wikidata_id: Q2989876
+- id: wikidata_q2990217
+  title: Compagnie Marocaine de Navigation
+  wikidata_id: Q2990217
+- id: wikidata_q3625240
+  title: Company of Merchant Adventurers to New Lands
+  wikidata_id: Q3625240
+- id: wikidata_q324603
+  title: Compaq
+  wikidata_id: Q324603
+- id: wikidata_q4566559
+  title: Compañía Argentina de Pesca
+  wikidata_id: Q4566559
+- id: wikidata_q1773085
+  title: Compañía Colombiana Automotriz
+  wikidata_id: Q1773085
+- id: wikidata_q2990875
+  title: Comptoir national d'escompte de Paris
+  wikidata_id: Q2990875
+- id: wikidata_q5155261
+  title: CompUSA
+  wikidata_id: Q5155261
+- id: wikidata_q1122074
+  title: CompuServe
+  wikidata_id: Q1122074
+- id: wikidata_q1122329
+  title: Computer Sciences Corporation
+  wikidata_id: Q1122329
+- id: wikidata_q5157637
+  title: Computing-Tabulating-Recording Company
+  wikidata_id: Q5157637
+- id: wikidata_q1977883
+  title: COMSAT
+  wikidata_id: Q1977883
+- id: wikidata_q2388717
+  title: Comverse Technology
+  wikidata_id: Q2388717
+- id: wikidata_q1123366
+  title: Con-way
+  wikidata_id: Q1123366
+- id: wikidata_q5158829
+  title: Concord Music Group
+  wikidata_id: Q5158829
+- id: wikidata_q319358
+  title: Conergy
+  wikidata_id: Q319358
+- id: wikidata_q1124769
+  title: Conexant
+  wikidata_id: Q1124769
+- id: wikidata_q5160123
+  title: Confinity
+  wikidata_id: Q5160123
+- id: wikidata_q825991
+  title: Connectix
+  wikidata_id: Q825991
+- id: wikidata_q442001
+  title: Conner Peripherals
+  wikidata_id: Q442001
+- id: wikidata_q649411
+  title: Connolly Leather
+  wikidata_id: Q649411
+- id: wikidata_q1127527
+  title: Consolidated Aircraft
+  wikidata_id: Q1127527
+- id: wikidata_q5163271
+  title: Consolidated Film Industries
+  wikidata_id: Q5163271
+- id: wikidata_q5165293
+  title: Continental Illinois
+  wikidata_id: Q5165293
+- id: wikidata_q1128816
+  title: Continental Motors Company
+  wikidata_id: Q1128816
+- id: wikidata_q1128866
+  title: Continental Wrestling Association
+  wikidata_id: Q1128866
+- id: wikidata_q1129191
+  title: Control Data Corporation
+  wikidata_id: Q1129191
+- id: wikidata_q5166513
+  title: Convex Computer
+  wikidata_id: Q5166513
+- id: wikidata_q3356783
+  title: Coop Norden
+  wikidata_id: Q3356783
+- id: wikidata_q1129806
+  title: Cooper Industries
+  wikidata_id: Q1129806
+- id: wikidata_q869084
+  title: Cord (automobile)
+  wikidata_id: Q869084
+- id: wikidata_q2593507
+  title: Corgi Classics
+  wikidata_id: Q2593507
+- id: wikidata_q60988
+  title: Corpet-Louvet
+  wikidata_id: Q60988
+- id: wikidata_q14918648
+  title: Corporate Commercial Bank
+  wikidata_id: Q14918648
+- id: wikidata_q2003387
+  title: Corporation Bank
+  wikidata_id: Q2003387
+- id: wikidata_q2628754
+  title: Corporation for Public Broadcasting
+  wikidata_id: Q2628754
+- id: wikidata_q954827
+  title: Corre La Licorne
+  wikidata_id: Q954827
+- id: wikidata_q5172836
+  title: Correios de Moçambique
+  wikidata_id: Q5172836
+- id: wikidata_q708240
+  title: Corus Group plc
+  wikidata_id: Q708240
+- id: wikidata_q458355
+  title: Cosmic Air
+  wikidata_id: Q458355
+- id: wikidata_q4036605
+  title: Cosmos Engineering
+  wikidata_id: Q4036605
+- id: wikidata_q1136203
+  title: Cosmote
+  wikidata_id: Q1136203
+- id: wikidata_q609449
+  title: Cosulich Line
+  wikidata_id: Q609449
+- id: wikidata_q951761
+  title: Cottin & Desgouttes
+  wikidata_id: Q951761
+- id: wikidata_q1137690
+  title: Cournil
+  wikidata_id: Q1137690
+- id: wikidata_q2133858
+  title: Courtaulds
+  wikidata_id: Q2133858
+- id: wikidata_q173016
+  title: Coventry Climax
+  wikidata_id: Q173016
+- id: wikidata_q1138113
+  title: Covert (automobile)
+  wikidata_id: Q1138113
+- id: wikidata_q908172
+  title: Covidien
+  wikidata_id: Q908172
+- id: wikidata_q740034
+  title: Creative Micro Designs
+  wikidata_id: Q740034
+- id: wikidata_q694468
+  title: Creditanstalt
+  wikidata_id: Q694468
+- id: wikidata_q596970
+  title: Credito Italiano
+  wikidata_id: Q596970
+- id: wikidata_q1140841
+  title: Cromemco
+  wikidata_id: Q1140841
+- id: wikidata_q1141056
+  title: Crosley Motors
+  wikidata_id: Q1141056
+- id: wikidata_q2602885
+  title: Crossley Motors
+  wikidata_id: Q2602885
+- id: wikidata_q5189941
+  title: Cruise & Maritime Voyages
+  wikidata_id: Q5189941
+- id: wikidata_q2440785
+  title: Crumar
+  wikidata_id: Q2440785
+- id: wikidata_q665539
+  title: Crypto AG
+  wikidata_id: Q665539
+- id: wikidata_q3006240
+  title: Crédit National
+  wikidata_id: Q3006240
+- id: wikidata_q733978
+  title: Csepel Automobile Factory
+  wikidata_id: Q733978
+- id: wikidata_q5014255
+  title: CSR plc
+  wikidata_id: Q5014255
+- id: wikidata_q4845476
+  title: Cuisinart
+  wikidata_id: Q4845476
+- id: wikidata_q5194199
+  title: Cunard-White Star Line
+  wikidata_id: Q5194199
+- id: wikidata_q5194334
+  title: Cunningham Car Company
+  wikidata_id: Q5194334
+- id: wikidata_q1144898
+  title: Currier and Ives
+  wikidata_id: Q1144898
+- id: wikidata_q1000076
+  title: Custom Coasters International
+  wikidata_id: Q1000076
+- id: wikidata_q4352696
+  title: Cuyamel Fruit Company
+  wikidata_id: Q4352696
+- id: wikidata_q5197770
+  title: Cyberdreams
+  wikidata_id: Q5197770
+- id: wikidata_q2074158
+  title: Cygnus Solutions
+  wikidata_id: Q2074158
+- id: wikidata_q478354
+  title: Cypress Semiconductor
+  wikidata_id: Q478354
+- id: wikidata_q930857
+  title: Cyprus Popular Bank
+  wikidata_id: Q930857
+- id: wikidata_q747489
+  title: Cyrix
+  wikidata_id: Q747489
+- id: wikidata_q905456
+  title: Dadi Auto
+  wikidata_id: Q905456
+- id: wikidata_q321772
+  title: Daewoo
+  wikidata_id: Q321772
+- id: wikidata_q11602127
+  title: Dai-Ichi Bank
+  wikidata_id: Q11602127
+- id: wikidata_q3012112
+  title: Daimaru
+  wikidata_id: Q3012112
+- id: wikidata_q5797550
+  title: DaimlerChrysler
+  wikidata_id: Q5797550
+- id: wikidata_q1158005
+  title: Dallas Semiconductor
+  wikidata_id: Q1158005
+- id: wikidata_q1159192
+  title: Dan Wesson Firearms
+  wikidata_id: Q1159192
+- id: wikidata_q597020
+  title: Danger Close Games
+  wikidata_id: Q597020
+- id: wikidata_q614227
+  title: Danisco
+  wikidata_id: Q614227
+- id: wikidata_q81704
+  title: Danske Bank (Norway)
+  wikidata_id: Q81704
+- id: wikidata_q384138
+  title: Danske Færger
+  wikidata_id: Q384138
+- id: wikidata_q5221477
+  title: Danziger Werft
+  wikidata_id: Q5221477
+- id: wikidata_q704874
+  title: DASA
+  wikidata_id: Q704874
+- id: wikidata_q1172222
+  title: Data General
+  wikidata_id: Q1172222
+- id: wikidata_q2438718
+  title: Datapoint
+  wikidata_id: Q2438718
+- id: wikidata_q52619587
+  title: DC Universe (streaming service)
+  wikidata_id: Q52619587
+- id: wikidata_q498363
+  title: De Havilland Engine Company
+  wikidata_id: Q498363
+- id: wikidata_q3028386
+  title: De Laurentiis Entertainment Group
+  wikidata_id: Q3028386
+- id: wikidata_q4037085
+  title: De Simon
+  wikidata_id: Q4037085
+- id: wikidata_q1857899
+  title: De Volksbank
+  wikidata_id: Q1857899
+- id: wikidata_q204914
+  title: DEA AG
+  wikidata_id: Q204914
+- id: wikidata_q598867
+  title: Deberny & Peignot
+  wikidata_id: Q598867
+- id: wikidata_q3700496
+  title: Deep Space Industries
+  wikidata_id: Q3700496
+- id: wikidata_q819391
+  title: DEFA
+  wikidata_id: Q819391
+- id: wikidata_q4461132
+  title: Degussa
+  wikidata_id: Q4461132
+- id: wikidata_q459819
+  title: Dehomag
+  wikidata_id: Q459819
+- id: wikidata_q783891
+  title: Delahaye
+  wikidata_id: Q783891
+- id: wikidata_q11090234
+  title: Delco Electronics
+  wikidata_id: Q11090234
+- id: wikidata_q14903417
+  title: Delhaize Group
+  wikidata_id: Q14903417
+- id: wikidata_q2289818
+  title: Dell Comics
+  wikidata_id: Q2289818
+- id: wikidata_q4037168
+  title: Delrina
+  wikidata_id: Q4037168
+- id: wikidata_q94743
+  title: Delta Lloyd Group
+  wikidata_id: Q94743
+- id: wikidata_q465370
+  title: Demag
+  wikidata_id: Q465370
+- id: wikidata_q4817574
+  title: Demirbank
+  wikidata_id: Q4817574
+- id: wikidata_q5256505
+  title: Den norske Bank
+  wikidata_id: Q5256505
+- id: wikidata_q5256504
+  title: Den norske Creditbank
+  wikidata_id: Q5256504
+- id: wikidata_q1188992
+  title: Dennis Specialist Vehicles
+  wikidata_id: Q1188992
+- id: wikidata_q1189838
+  title: Dent & Co.
+  wikidata_id: Q1189838
+- id: wikidata_q2701539
+  title: DePatie–Freleng Enterprises
+  wikidata_id: Q2701539
+- id: wikidata_q5264880
+  title: Desoutter Aircraft Company
+  wikidata_id: Q5264880
+- id: wikidata_q1201537
+  title: Detroit Electric Car Company
+  wikidata_id: Q1201537
+- id: wikidata_q324434
+  title: Deutsch-Asiatische Bank
+  wikidata_id: Q324434
+- id: wikidata_q1112802
+  title: Deutsche Orientbank
+  wikidata_id: Q1112802
+- id: wikidata_q316296
+  title: Deutsche Post of the GDR
+  wikidata_id: Q316296
+- id: wikidata_q475539
+  title: Deutsche Waffen- und Munitionsfabriken
+  wikidata_id: Q475539
+- id: wikidata_q316438
+  title: Deutsche Werft
+  wikidata_id: Q316438
+- id: wikidata_q5244167
+  title: DeWind
+  wikidata_id: Q5244167
+- id: wikidata_q1881288
+  title: Dexerials
+  wikidata_id: Q1881288
+- id: wikidata_q12750852
+  title: Dečje novine
+  wikidata_id: Q12750852
+- id: wikidata_q329847
+  title: DFDS Lisco
+  wikidata_id: Q329847
+- id: wikidata_q1208459
+  title: Dialog Semiconductor
+  wikidata_id: Q1208459
+- id: wikidata_q5270794
+  title: Diamond Foods
+  wikidata_id: Q5270794
+- id: wikidata_q2051649
+  title: Diamond-Star Motors
+  wikidata_id: Q2051649
+- id: wikidata_q5271725
+  title: Diantong
+  wikidata_id: Q5271725
+- id: wikidata_q5272768
+  title: Dick Clark Productions
+  wikidata_id: Q5272768
+- id: wikidata_q5274925
+  title: Diemaco
+  wikidata_id: Q5274925
+- id: wikidata_q1224647
+  title: DigiCube
+  wikidata_id: Q1224647
+- id: wikidata_q690079
+  title: Digital Equipment Corporation
+  wikidata_id: Q690079
+- id: wikidata_q4037348
+  title: Digital Pictures
+  wikidata_id: Q4037348
+- id: wikidata_q185608
+  title: Digital Research
+  wikidata_id: Q185608
+- id: wikidata_q1224697
+  title: DigitalGlobe
+  wikidata_id: Q1224697
+- id: wikidata_q5277214
+  title: Dime Savings Bank of New York
+  wikidata_id: Q5277214
+- id: wikidata_q1225703
+  title: Dimension Data
+  wikidata_id: Q1225703
+- id: wikidata_q3326460
+  title: Dinamic Multimedia
+  wikidata_id: Q3326460
+- id: wikidata_q3028255
+  title: Dinamic Software
+  wikidata_id: Q3028255
+- id: wikidata_q896587
+  title: Disconto-Gesellschaft
+  wikidata_id: Q896587
+- id: wikidata_q621592
+  title: Discovery, Inc.
+  wikidata_id: Q621592
+- id: wikidata_q3030458
+  title: Disney Mobile
+  wikidata_id: Q3030458
+- id: wikidata_q5283845
+  title: Divco
+  wikidata_id: Q5283845
+- id: wikidata_q19864
+  title: Dixons Retail
+  wikidata_id: Q19864
+- id: wikidata_q3820529
+  title: Doble steam car
+  wikidata_id: Q3820529
+- id: wikidata_q450599
+  title: Dockwise
+  wikidata_id: Q450599
+- id: wikidata_q844992
+  title: Dodgeball (service)
+  wikidata_id: Q844992
+- id: wikidata_q5289685
+  title: Dolson
+  wikidata_id: Q5289685
+- id: wikidata_q7636396
+  title: Don Bluth Entertainment
+  wikidata_id: Q7636396
+- id: wikidata_q1129749
+  title: Donald Healey Motor Company
+  wikidata_id: Q1129749
+- id: wikidata_q697026
+  title: Donaudampfschiffahrtsgesellschaft
+  wikidata_id: Q697026
+- id: wikidata_q18816188
+  title: Dongfeng Renault
+  wikidata_id: Q18816188
+- id: wikidata_q3739919
+  title: Dongfeng Yangtse
+  wikidata_id: Q3739919
+- id: wikidata_q13404094
+  title: Dongfeng Yulon
+  wikidata_id: Q13404094
+- id: wikidata_q18588958
+  title: Donuts (company)
+  wikidata_id: Q18588958
+- id: wikidata_q3037245
+  title: Dorris Motors Corporation
+  wikidata_id: Q3037245
+- id: wikidata_q2381309
+  title: Douala Stock Exchange
+  wikidata_id: Q2381309
+- id: wikidata_q651778
+  title: Douglas Aircraft Company
+  wikidata_id: Q651778
+- id: wikidata_q2134675
+  title: Douro Wine Company
+  wikidata_id: Q2134675
+- id: wikidata_q855639
+  title: Dow Chemical Company
+  wikidata_id: Q855639
+- id: wikidata_q1254149
+  title: Dr Pepper Snapple Group
+  wikidata_id: Q1254149
+- id: wikidata_q846571
+  title: Dragon Data
+  wikidata_id: Q846571
+- id: wikidata_q652782
+  title: Dragon Gate USA
+  wikidata_id: Q652782
+- id: wikidata_q606349
+  title: Dream (mixed martial arts)
+  wikidata_id: Q606349
+- id: wikidata_q1135607
+  title: DreamCatcher Interactive
+  wikidata_id: Q1135607
+- id: wikidata_q1258529
+  title: Dresdner Bank
+  wikidata_id: Q1258529
+- id: wikidata_q177404
+  title: Drexel Burnham Lambert
+  wikidata_id: Q177404
+- id: wikidata_q4688630
+  title: DriveNow
+  wikidata_id: Q4688630
+- id: wikidata_q376105
+  title: DSB Bank
+  wikidata_id: Q376105
+- id: wikidata_q877200
+  title: Dual (brand)
+  wikidata_id: Q877200
+- id: wikidata_q822381
+  title: Duewag
+  wikidata_id: Q822381
+- id: wikidata_q4037686
+  title: Dunkin' Brands
+  wikidata_id: Q4037686
+- id: wikidata_q5315458
+  title: Dunlop Rubber
+  wikidata_id: Q5315458
+- id: wikidata_q2892665
+  title: Duryea Motor Wagon Company
+  wikidata_id: Q2892665
+- id: wikidata_q159766
+  title: Dutch East India Company
+  wikidata_id: Q159766
+- id: wikidata_q1156042
+  title: DVB Bank
+  wikidata_id: Q1156042
+- id: wikidata_q830846
+  title: Dyckerhoff & Widmann
+  wikidata_id: Q830846
+- id: wikidata_q2562782
+  title: Dyn (company)
+  wikidata_id: Q2562782
+- id: wikidata_q872866
+  title: Dynamit Nobel
+  wikidata_id: Q872866
+- id: wikidata_q1269170
+  title: Dynegy
+  wikidata_id: Q1269170
+- id: wikidata_q5319328
+  title: Dysan
+  wikidata_id: Q5319328
+- id: wikidata_q4037736
+  title: Dzintars (company)
+  wikidata_id: Q4037736
+- id: wikidata_q4037739
+  title: Dübs and Company
+  wikidata_id: Q4037739
+- id: wikidata_q1273181
+  title: E-mu Systems
+  wikidata_id: Q1273181
+- id: wikidata_q675046
+  title: E-Plus
+  wikidata_id: Q675046
+- id: wikidata_q707442
+  title: E-TEN
+  wikidata_id: Q707442
+- id: wikidata_q1611073
+  title: E.G. Records
+  wikidata_id: Q1611073
+- id: wikidata_q4150730
+  title: E4 Group
+  wikidata_id: Q4150730
+- id: wikidata_q573337
+  title: EA Phenomic
+  wikidata_id: Q573337
+- id: wikidata_q3505627
+  title: Earle's Shipbuilding
+  wikidata_id: Q3505627
+- id: wikidata_q5328144
+  title: East Coast State Railway
+  wikidata_id: Q5328144
+- id: wikidata_q83164
+  title: East India Company
+  wikidata_id: Q83164
+- id: wikidata_q11528005
+  title: East Manchuria Railway
+  wikidata_id: Q11528005
+- id: wikidata_q3046643
+  title: Eaton's
+  wikidata_id: Q3046643
+- id: wikidata_q4993686
+  title: EB Games
+  wikidata_id: Q4993686
+- id: wikidata_q1083470
+  title: Echelon Corporation
+  wikidata_id: Q1083470
+- id: wikidata_q289410
+  title: Eclipse Aviation
+  wikidata_id: Q289410
+- id: wikidata_q1281957
+  title: Eclipse Comics
+  wikidata_id: Q1281957
+- id: wikidata_q1749905
+  title: EDB Business Partner
+  wikidata_id: Q1749905
+- id: wikidata_q1786254
+  title: Edda Media
+  wikidata_id: Q1786254
+- id: wikidata_q3719127
+  title: Ediciones Zinco
+  wikidata_id: Q3719127
+- id: wikidata_q5338393
+  title: Edison Illuminating Company
+  wikidata_id: Q5338393
+- id: wikidata_q21022090
+  title: Edison Manufacturing Company
+  wikidata_id: Q21022090
+- id: wikidata_q5818650
+  title: Editorial Haynes
+  wikidata_id: Q5818650
+- id: wikidata_q663901
+  title: Eidgenoessische Konstruktionswerkstaette
+  wikidata_id: Q663901
+- id: wikidata_q988464
+  title: Eidos Hungary
+  wikidata_id: Q988464
+- id: wikidata_q679933
+  title: Eidos Interactive
+  wikidata_id: Q679933
+- id: wikidata_q329553
+  title: Elbewerft Boizenburg
+  wikidata_id: Q329553
+- id: wikidata_q1325489
+  title: Elcat Electric Vehicles
+  wikidata_id: Q1325489
+- id: wikidata_q3042429
+  title: Elcoteq
+  wikidata_id: Q3042429
+- id: wikidata_q17539938
+  title: Electric Vehicle Company
+  wikidata_id: Q17539938
+- id: wikidata_q3512266
+  title: Electronic Arts Victor
+  wikidata_id: Q3512266
+- id: wikidata_q691126
+  title: Electronic Data Systems
+  wikidata_id: Q691126
+- id: wikidata_q1156461
+  title: Electronic Industries Alliance
+  wikidata_id: Q1156461
+- id: wikidata_q4570341
+  title: Elektrisk Bureau
+  wikidata_id: Q4570341
+- id: wikidata_q5323286
+  title: ELF Corporation
+  wikidata_id: Q5323286
+- id: wikidata_q1057121
+  title: Elgin National Watch Company
+  wikidata_id: Q1057121
+- id: wikidata_q1152164
+  title: Elliott Brothers (computer company)
+  wikidata_id: Q1152164
+- id: wikidata_q731862
+  title: Elva (car manufacturer)
+  wikidata_id: Q731862
+- id: wikidata_q930816
+  title: EMachines
+  wikidata_id: Q930816
+- id: wikidata_q877536
+  title: EMC Corporation
+  wikidata_id: Q877536
+- id: wikidata_q462045
+  title: Emden Company
+  wikidata_id: Q462045
+- id: wikidata_q679985
+  title: Emporiki Bank
+  wikidata_id: Q679985
+- id: wikidata_q704560
+  title: Emporis
+  wikidata_id: Q704560
+- id: wikidata_q5375251
+  title: Enasa
+  wikidata_id: Q5375251
+- id: wikidata_q96862697
+  title: EncroChat
+  wikidata_id: Q96862697
+- id: wikidata_q11291407
+  title: Endeavor Talent Agency
+  wikidata_id: Q11291407
+- id: wikidata_q851184
+  title: Endemol
+  wikidata_id: Q851184
+- id: wikidata_q23837644
+  title: Endemol Shine Group
+  wikidata_id: Q23837644
+- id: wikidata_q1342313
+  title: Engesa
+  wikidata_id: Q1342313
+- id: wikidata_q22671567
+  title: Englon
+  wikidata_id: Q22671567
+- id: wikidata_q327646
+  title: Enron
+  wikidata_id: Q327646
+- id: wikidata_q952362
+  title: Ensoniq
+  wikidata_id: Q952362
+- id: wikidata_q445659
+  title: Enstrom Helicopter Corporation
+  wikidata_id: Q445659
+- id: wikidata_q5324124
+  title: Ente Scambi Coloniali Internazionali
+  wikidata_id: Q5324124
+- id: wikidata_q322498
+  title: Entwicklungsring Nord
+  wikidata_id: Q322498
+- id: wikidata_q880195
+  title: Entwicklungsring Süd
+  wikidata_id: Q880195
+- id: wikidata_q2465548
+  title: Epic Comics
+  wikidata_id: Q2465548
+- id: wikidata_q5383224
+  title: Epirotiki Line
+  wikidata_id: Q5383224
+- id: wikidata_q1347787
+  title: Epyx
+  wikidata_id: Q1347787
+- id: wikidata_q834363
+  title: Erdmann & Rossi
+  wikidata_id: Q834363
+- id: wikidata_q76847
+  title: Erhard Seminars Training
+  wikidata_id: Q76847
+- id: wikidata_q1353770
+  title: Erie Railroad
+  wikidata_id: Q1353770
+- id: wikidata_q5388516
+  title: Erik Buell Racing
+  wikidata_id: Q5388516
+- id: wikidata_q5389052
+  title: Eriksbergs Mekaniska Verkstad
+  wikidata_id: Q5389052
+- id: wikidata_q672038
+  title: Escher Wyss & Cie.
+  wikidata_id: Q672038
+- id: wikidata_q30093000
+  title: Essential Products
+  wikidata_id: Q30093000
+- id: wikidata_q3735309
+  title: Estline
+  wikidata_id: Q3735309
+- id: wikidata_q641422
+  title: Estonian Air
+  wikidata_id: Q641422
+- id: wikidata_q1370564
+  title: Estrada de Ferro Central do Brasil
+  wikidata_id: Q1370564
+- id: wikidata_q5324443
+  title: ETA Systems
+  wikidata_id: Q5324443
+- id: wikidata_q1373952
+  title: Eumig
+  wikidata_id: Q1373952
+- id: wikidata_q449646
+  title: Eurohypo
+  wikidata_id: Q449646
+- id: wikidata_q1869814
+  title: Europay International
+  wikidata_id: Q1869814
+- id: wikidata_q65310
+  title: Euroset
+  wikidata_id: Q65310
+- id: wikidata_q5413853
+  title: Eurotel
+  wikidata_id: Q5413853
+- id: wikidata_q1124601
+  title: Euroway
+  wikidata_id: Q1124601
+- id: wikidata_q44960346
+  title: Everipedia
+  wikidata_id: Q44960346
+- id: wikidata_q1382473
+  title: Evinrude Outboard Motors
+  wikidata_id: Q1382473
+- id: wikidata_q4921457
+  title: Evolve (professional wrestling)
+  wikidata_id: Q4921457
+- id: wikidata_q1760838
+  title: Evry
+  wikidata_id: Q1760838
+- id: wikidata_q81134
+  title: Excalibur Almaz
+  wikidata_id: Q81134
+- id: wikidata_q636926
+  title: Exidy
+  wikidata_id: Q636926
+- id: wikidata_q321316
+  title: Express Werke
+  wikidata_id: Q321316
+- id: wikidata_q73002
+  title: Extreme Championship Wrestling
+  wikidata_id: Q73002
+- id: wikidata_q4781944
+  title: Exxon
+  wikidata_id: Q4781944
+- id: wikidata_q2671836
+  title: Eye-Fi
+  wikidata_id: Q2671836
+- id: wikidata_q1128687
+  title: Fablok
+  wikidata_id: Q1128687
+- id: wikidata_q28529
+  title: Fabryka Samochodów Rolniczych "Polmo" w Poznaniu
+  wikidata_id: Q28529
+- id: wikidata_q743344
+  title: Facel Vega
+  wikidata_id: Q743344
+- id: wikidata_q1349735
+  title: Facit
+  wikidata_id: Q1349735
+- id: wikidata_q1391894
+  title: Fadesa
+  wikidata_id: Q1391894
+- id: wikidata_q1781090
+  title: Fageol
+  wikidata_id: Q1781090
+- id: wikidata_q775153
+  title: Fagor
+  wikidata_id: Q775153
+- id: wikidata_q1393054
+  title: Fairbanks-Morse
+  wikidata_id: Q1393054
+- id: wikidata_q1096013
+  title: Fairchild Semiconductor
+  wikidata_id: Q1096013
+- id: wikidata_q1393142
+  title: Fairey Aviation Company
+  wikidata_id: Q1393142
+- id: wikidata_q965130
+  title: Falconbridge Nickel Mines
+  wikidata_id: Q965130
+- id: wikidata_q3066286
+  title: Famous Studios
+  wikidata_id: Q3066286
+- id: wikidata_q1396593
+  title: Farfisa
+  wikidata_id: Q1396593
+- id: wikidata_q1396615
+  title: Fargo Trucks
+  wikidata_id: Q1396615
+- id: wikidata_q3066966
+  title: Farmitalia
+  wikidata_id: Q3066966
+- id: wikidata_q4575663
+  title: Farstad Shipping
+  wikidata_id: Q4575663
+- id: wikidata_q1386529
+  title: FASA
+  wikidata_id: Q1386529
+- id: wikidata_q727963
+  title: Fegyver- és Gépgyár
+  wikidata_id: Q727963
+- id: wikidata_q481234
+  title: Fella-Werke
+  wikidata_id: Q481234
+- id: wikidata_q17069613
+  title: Fenosa
+  wikidata_id: Q17069613
+- id: wikidata_q1772892
+  title: Ferguson-Brown Company
+  wikidata_id: Q1772892
+- id: wikidata_q1407586
+  title: Ferranti
+  wikidata_id: Q1407586
+- id: wikidata_q1408048
+  title: Ferrovie della Sardegna
+  wikidata_id: Q1408048
+- id: wikidata_q3247305
+  title: Festival Cruises
+  wikidata_id: Q3247305
+- id: wikidata_q994879
+  title: FHB Mortgage Bank
+  wikidata_id: Q994879
+- id: wikidata_q15678788
+  title: Fiat Chrysler Automobiles
+  wikidata_id: Q15678788
+- id: wikidata_q3071239
+  title: Fiat Concord
+  wikidata_id: Q3071239
+- id: wikidata_q950054
+  title: Fiat Industrial
+  wikidata_id: Q950054
+- id: wikidata_q1410621
+  title: Fiat Powertrain Technologies
+  wikidata_id: Q1410621
+- id: wikidata_q940689
+  title: Fiat S.p.A.
+  wikidata_id: Q940689
+- id: wikidata_q478440
+  title: Fiction House
+  wikidata_id: Q478440
+- id: wikidata_q692309
+  title: Figoni et Falaschi
+  wikidata_id: Q692309
+- id: wikidata_q1414304
+  title: Film Booking Offices of America
+  wikidata_id: Q1414304
+- id: wikidata_q1296313
+  title: Finland Steamship Company
+  wikidata_id: Q1296313
+- id: wikidata_q18150728
+  title: Firebase
+  wikidata_id: Q18150728
+- id: wikidata_q1419271
+  title: First Air
+  wikidata_id: Q1419271
+- id: wikidata_q5452563
+  title: First Boston
+  wikidata_id: Q5452563
+- id: wikidata_q906406
+  title: First Data
+  wikidata_id: Q906406
+- id: wikidata_q5453752
+  title: First Republic Bank
+  wikidata_id: Q5453752
+- id: wikidata_q3072973
+  title: First Union
+  wikidata_id: Q3072973
+- id: wikidata_q3525312
+  title: Fischer Air
+  wikidata_id: Q3525312
+- id: wikidata_q5455210
+  title: Fisons
+  wikidata_id: Q5455210
+- id: wikidata_q2265309
+  title: Fixstars Solutions
+  wikidata_id: Q2265309
+- id: wikidata_q1427443
+  title: Flattr
+  wikidata_id: Q1427443
+- id: wikidata_q1427696
+  title: Fleer
+  wikidata_id: Q1427696
+- id: wikidata_q3073513
+  title: FleetBoston Financial
+  wikidata_id: Q3073513
+- id: wikidata_q16992227
+  title: Fleetway Publications
+  wikidata_id: Q16992227
+- id: wikidata_q320012
+  title: Flender Werke
+  wikidata_id: Q320012
+- id: wikidata_q5458853
+  title: Flettner
+  wikidata_id: Q5458853
+- id: wikidata_q2329918
+  title: Flight-Plan
+  wikidata_id: Q2329918
+- id: wikidata_q836064
+  title: Flugzeugbau Friedrichshafen
+  wikidata_id: Q836064
+- id: wikidata_q105720709
+  title: Flyr (airline)
+  wikidata_id: Q105720709
+- id: wikidata_q3074749
+  title: Foca camera
+  wikidata_id: Q3074749
+- id: wikidata_q2569618
+  title: Focke-Achgelis
+  wikidata_id: Q2569618
+- id: wikidata_q829543
+  title: Fon Wireless
+  wikidata_id: Q829543
+- id: wikidata_q3075745
+  title: Fonderie Olive
+  wikidata_id: Q3075745
+- id: wikidata_q4353824
+  title: Ford Aerospace
+  wikidata_id: Q4353824
+- id: wikidata_q1436863
+  title: Ford Motor Company of Japan
+  wikidata_id: Q1436863
+- id: wikidata_q1117972
+  title: Ford SAF
+  wikidata_id: Q1117972
+- id: wikidata_q1142074
+  title: Ford Union
+  wikidata_id: Q1142074
+- id: wikidata_q1436726
+  title: Ford-Vairogs
+  wikidata_id: Q1436726
+- id: wikidata_q1437195
+  title: Forest Laboratories
+  wikidata_id: Q1437195
+- id: wikidata_q3077286
+  title: Forges de la Providence
+  wikidata_id: Q3077286
+- id: wikidata_q844726
+  title: Fornasari
+  wikidata_id: Q844726
+- id: wikidata_q1027252
+  title: Forte Group
+  wikidata_id: Q1027252
+- id: wikidata_q478799
+  title: Forum Media Group
+  wikidata_id: Q478799
+- id: wikidata_q669977
+  title: Foster Wheeler
+  wikidata_id: Q669977
+- id: wikidata_q498410
+  title: Foundry Networks
+  wikidata_id: Q498410
+- id: wikidata_q5475619
+  title: Four Wheel Drive
+  wikidata_id: Q5475619
+- id: wikidata_q5474890
+  title: Four-Phase Systems
+  wikidata_id: Q5474890
+- id: wikidata_q354737
+  title: Foveon
+  wikidata_id: Q354737
+- id: wikidata_q64572603
+  title: Fox 2000 Pictures
+  wikidata_id: Q64572603
+- id: wikidata_q3080177
+  title: Fox Animation Studios
+  wikidata_id: Q3080177
+- id: wikidata_q2295089
+  title: Fox Atomic
+  wikidata_id: Q2295089
+- id: wikidata_q3080183
+  title: Fox Feature Syndicate
+  wikidata_id: Q3080183
+- id: wikidata_q3750890
+  title: Franchise Pictures
+  wikidata_id: Q3750890
+- id: wikidata_q3751095
+  title: Franco-British Aviation
+  wikidata_id: Q3751095
+- id: wikidata_q1444929
+  title: Frankfurter Bank
+  wikidata_id: Q1444929
+- id: wikidata_q5491225
+  title: Franklin (automobile)
+  wikidata_id: Q5491225
+- id: wikidata_q3082939
+  title: Franklin Engine Company
+  wikidata_id: Q3082939
+- id: wikidata_q371989
+  title: Franz Brozincevic Wetzikon
+  wikidata_id: Q371989
+- id: wikidata_q644689
+  title: Fratelli Alinari
+  wikidata_id: Q644689
+- id: wikidata_q1452093
+  title: Frazer Nash
+  wikidata_id: Q1452093
+- id: wikidata_q2327548
+  title: Free Record Shop
+  wikidata_id: Q2327548
+- id: wikidata_q5503567
+  title: Friden, Inc.
+  wikidata_id: Q5503567
+- id: wikidata_q3427739
+  title: Friends Life Group
+  wikidata_id: Q3427739
+- id: wikidata_q1873138
+  title: Friesland Bank
+  wikidata_id: Q1873138
+- id: wikidata_q1332311
+  title: Friesland Foods
+  wikidata_id: Q1332311
+- id: wikidata_q3087840
+  title: Frigidaire
+  wikidata_id: Q3087840
+- id: wikidata_q5505179
+  title: Frog (models)
+  wikidata_id: Q5505179
+- id: wikidata_q1814605
+  title: Frontier Martial-Arts Wrestling
+  wikidata_id: Q1814605
+- id: wikidata_q5506545
+  title: Fry's Electronics
+  wikidata_id: Q5506545
+- id: wikidata_q338583
+  title: FTL Games
+  wikidata_id: Q338583
+- id: wikidata_q312590
+  title: Fujitsu Siemens Computers
+  wikidata_id: Q312590
+- id: wikidata_q1475054
+  title: Furness Withy
+  wikidata_id: Q1475054
+- id: wikidata_q1475349
+  title: Fusion-io
+  wikidata_id: Q1475349
+- id: wikidata_q2043303
+  title: Future Games (video game developer)
+  wikidata_id: Q2043303
+- id: wikidata_q5510617
+  title: FutureWave Software
+  wikidata_id: Q5510617
+- id: wikidata_q1483988
+  title: G&L Musical Instruments
+  wikidata_id: Q1483988
+- id: wikidata_q1484450
+  title: G7 Teams
+  wikidata_id: Q1484450
+- id: wikidata_q1164191
+  title: GAC Fiat Chrysler
+  wikidata_id: Q1164191
+- id: wikidata_q1771015
+  title: Gaia Trafikk
+  wikidata_id: Q1771015
+- id: wikidata_q1492213
+  title: Gallaher Group
+  wikidata_id: Q1492213
+- id: wikidata_q520694
+  title: Galoob
+  wikidata_id: Q520694
+- id: wikidata_q3757895
+  title: Gama Toys
+  wikidata_id: Q3757895
+- id: wikidata_q490480
+  title: Game Park
+  wikidata_id: Q490480
+- id: wikidata_q626084
+  title: GamePark Holdings
+  wikidata_id: Q626084
+- id: wikidata_q5519804
+  title: GameTek
+  wikidata_id: Q5519804
+- id: wikidata_q369524
+  title: Ganz Works
+  wikidata_id: Q369524
+- id: wikidata_q1494132
+  title: Gardner Denver
+  wikidata_id: Q1494132
+- id: wikidata_q3098689
+  title: Gas Light and Coke Company
+  wikidata_id: Q3098689
+- id: wikidata_q5526970
+  title: GateHouse Media
+  wikidata_id: Q5526970
+- id: wikidata_q2167391
+  title: Gateway, Inc.
+  wikidata_id: Q2167391
+- id: wikidata_q1495819
+  title: Gathering of Developers
+  wikidata_id: Q1495819
+- id: wikidata_q2756503
+  title: Gaumont-British
+  wikidata_id: Q2756503
+- id: wikidata_q3054437
+  title: Gawker Media
+  wikidata_id: Q3054437
+- id: wikidata_q168311
+  title: Gaz de France
+  wikidata_id: Q168311
+- id: wikidata_q969390
+  title: GE Capital
+  wikidata_id: Q969390
+- id: wikidata_q31830
+  title: GE Energy
+  wikidata_id: Q31830
+- id: wikidata_q1397449
+  title: Geeknet
+  wikidata_id: Q1397449
+- id: wikidata_q3759306
+  title: Geloso
+  wikidata_id: Q3759306
+- id: wikidata_q3100482
+  title: General Aircraft Limited
+  wikidata_id: Q3100482
+- id: wikidata_q1208203
+  title: General Electric Company
+  wikidata_id: Q1208203
+- id: wikidata_q4272111
+  title: General Foods
+  wikidata_id: Q4272111
+- id: wikidata_q1501629
+  title: General Magic
+  wikidata_id: Q1501629
+- id: wikidata_q5532029
+  title: General Micro-electronics
+  wikidata_id: Q5532029
+- id: wikidata_q5532044
+  title: General Motors Diesel
+  wikidata_id: Q5532044
+- id: wikidata_q2509797
+  title: General Motors Europe
+  wikidata_id: Q2509797
+- id: wikidata_q5532140
+  title: General Railway Signal
+  wikidata_id: Q5532140
+- id: wikidata_q1502740
+  title: Genzyme
+  wikidata_id: Q1502740
+- id: wikidata_q1999438
+  title: Geo D. Whitcomb Company
+  wikidata_id: Q1999438
+- id: wikidata_q3892482
+  title: GeoEye
+  wikidata_id: Q3892482
+- id: wikidata_q638487
+  title: Georgia Championship Wrestling
+  wikidata_id: Q638487
+- id: wikidata_q5533927
+  title: GeoTrust
+  wikidata_id: Q5533927
+- id: wikidata_q1513638
+  title: Gericom
+  wikidata_id: Q1513638
+- id: wikidata_q705587
+  title: German East Africa Company
+  wikidata_id: Q705587
+- id: wikidata_q15157507
+  title: German West African Company
+  wikidata_id: Q15157507
+- id: wikidata_q452720
+  title: Germanischer Lloyd
+  wikidata_id: Q452720
+- id: wikidata_q3495733
+  title: Gestetner
+  wikidata_id: Q3495733
+- id: wikidata_q3104680
+  title: Getty Oil
+  wikidata_id: Q3104680
+- id: wikidata_q28134994
+  title: Gfycat
+  wikidata_id: Q28134994
+- id: wikidata_q1523653
+  title: Gigaset
+  wikidata_id: Q1523653
+- id: wikidata_q646832
+  title: Gilbern
+  wikidata_id: Q646832
+- id: wikidata_q5562675
+  title: Gimbels
+  wikidata_id: Q5562675
+- id: wikidata_q869901
+  title: Giovanola
+  wikidata_id: Q869901
+- id: wikidata_q5564747
+  title: Girobank
+  wikidata_id: Q5564747
+- id: wikidata_q693184
+  title: Glass Sport Motors
+  wikidata_id: Q693184
+- id: wikidata_q291823
+  title: Glitnir (bank)
+  wikidata_id: Q291823
+- id: wikidata_q597681
+  title: Global Crossing
+  wikidata_id: Q597681
+- id: wikidata_q2713910
+  title: Global Village Telecom
+  wikidata_id: Q2713910
+- id: wikidata_q3109033
+  title: Globosat
+  wikidata_id: Q3109033
+- id: wikidata_q12014467
+  title: Gluster
+  wikidata_id: Q12014467
+- id: wikidata_q4039161
+  title: GMM Tai Hub
+  wikidata_id: Q4039161
+- id: wikidata_q1931214
+  title: Go Fish Pictures
+  wikidata_id: Q1931214
+- id: wikidata_q16840318
+  title: Go! Mokulele
+  wikidata_id: Q16840318
+- id: wikidata_q118686
+  title: Goerz (company)
+  wikidata_id: Q118686
+- id: wikidata_q766765
+  title: GolAZ
+  wikidata_id: Q766765
+- id: wikidata_q5579817
+  title: Golden Star Bank
+  wikidata_id: Q5579817
+- id: wikidata_q2068771
+  title: Golden Telecom
+  wikidata_id: Q2068771
+- id: wikidata_q494683
+  title: GoldStar
+  wikidata_id: Q494683
+- id: wikidata_q1537591
+  title: Goodrich Corporation
+  wikidata_id: Q1537591
+- id: wikidata_q5582413
+  title: GoodTimes Entertainment
+  wikidata_id: Q5582413
+- id: wikidata_q696016
+  title: Gothaer Waggonfabrik
+  wikidata_id: Q696016
+- id: wikidata_q1151411
+  title: Gottlieb
+  wikidata_id: Q1151411
+- id: wikidata_q3111700
+  title: Gourdou-Leseurre
+  wikidata_id: Q3111700
+- id: wikidata_q1540429
+  title: Govan Shipbuilders
+  wikidata_id: Q1540429
+- id: wikidata_q5591015
+  title: Grace Bros
+  wikidata_id: Q5591015
+- id: wikidata_q315774
+  title: Graetz AG
+  wikidata_id: Q315774
+- id: wikidata_q1420855
+  title: Graflex
+  wikidata_id: Q1420855
+- id: wikidata_q740559
+  title: Graftgold
+  wikidata_id: Q740559
+- id: wikidata_q1541900
+  title: Graham-Paige
+  wikidata_id: Q1541900
+- id: wikidata_q5594123
+  title: Granada plc
+  wikidata_id: Q5594123
+- id: wikidata_q3113660
+  title: Grand Metropolitan
+  wikidata_id: Q3113660
+- id: wikidata_q2645718
+  title: Grand Trunk Railway
+  wikidata_id: Q2645718
+- id: wikidata_q5596873
+  title: Granville Brothers Aircraft
+  wikidata_id: Q5596873
+- id: wikidata_q3360189
+  title: Great Indian Peninsula Railway
+  wikidata_id: Q3360189
+- id: wikidata_q1272318
+  title: Great Northern Railway (U.S.)
+  wikidata_id: Q1272318
+- id: wikidata_q5602462
+  title: Green Cross (Japanese company)
+  wikidata_id: Q5602462
+- id: wikidata_q5607341
+  title: Gremlin Industries
+  wikidata_id: Q5607341
+- id: wikidata_q5611342
+  title: Grout (automobile)
+  wikidata_id: Q5611342
+- id: wikidata_q2289932
+  title: Grubb Parsons
+  wikidata_id: Q2289932
+- id: wikidata_q1550314
+  title: Gruen Watch Company
+  wikidata_id: Q1550314
+- id: wikidata_q463261
+  title: Grumman
+  wikidata_id: Q463261
+- id: wikidata_q680019
+  title: Grundig
+  wikidata_id: Q680019
+- id: wikidata_q1256909
+  title: Grupa Lotos
+  wikidata_id: Q1256909
+- id: wikidata_q694690
+  title: Gräf & Stift
+  wikidata_id: Q694690
+- id: wikidata_q3759492
+  title: GTE
+  wikidata_id: Q3759492
+- id: wikidata_q1552779
+  title: Guangzhou Peugeot Automobile Company
+  wikidata_id: Q1552779
+- id: wikidata_q1555774
+  title: Gustaf Ericssons Automobilfabrik
+  wikidata_id: Q1555774
+- id: wikidata_q568913
+  title: H. C. Stülcken Sohn
+  wikidata_id: Q568913
+- id: wikidata_q1562593
+  title: H. J. Merck & Co.
+  wikidata_id: Q1562593
+- id: wikidata_q690674
+  title: H. J. Mulliner & Co.
+  wikidata_id: Q690674
+- id: wikidata_q3136281
+  title: H.K. Porter, Inc.
+  wikidata_id: Q3136281
+- id: wikidata_q5637276
+  title: Hackett (automobile)
+  wikidata_id: Q5637276
+- id: wikidata_q17020270
+  title: HackingTeam
+  wikidata_id: Q17020270
+- id: wikidata_q5400319
+  title: Hackman (company)
+  wikidata_id: Q5400319
+- id: wikidata_q1494782
+  title: Hafei
+  wikidata_id: Q1494782
+- id: wikidata_q469594
+  title: Hagemeyer
+  wikidata_id: Q469594
+- id: wikidata_q11610362
+  title: Hagoromo Bungu
+  wikidata_id: Q11610362
+- id: wikidata_q1568749
+  title: Hagström
+  wikidata_id: Q1568749
+- id: wikidata_q5642960
+  title: Hallicrafters
+  wikidata_id: Q5642960
+- id: wikidata_q3126360
+  title: Hambros Bank
+  wikidata_id: Q3126360
+- id: wikidata_q696056
+  title: Hamburg America Line
+  wikidata_id: Q696056
+- id: wikidata_q565047
+  title: Hamburger Flugzeugbau
+  wikidata_id: Q565047
+- id: wikidata_q1562727
+  title: Hameg
+  wikidata_id: Q1562727
+- id: wikidata_q17067885
+  title: Hamilton Sundstrand
+  wikidata_id: Q17067885
+- id: wikidata_q319047
+  title: Handelsorganisation
+  wikidata_id: Q319047
+- id: wikidata_q1575227
+  title: Handspring, Inc.
+  wikidata_id: Q1575227
+- id: wikidata_q494904
+  title: Hanjin Shipping
+  wikidata_id: Q494904
+- id: wikidata_q736464
+  title: Hanna-Barbera
+  wikidata_id: Q736464
+- id: wikidata_q1433308
+  title: Harris Corporation
+  wikidata_id: Q1433308
+- id: wikidata_q173241
+  title: Hart Racing Engines
+  wikidata_id: Q173241
+- id: wikidata_q640558
+  title: Hartge
+  wikidata_id: Q640558
+- id: wikidata_q20973435
+  title: Harvey Comics
+  wikidata_id: Q20973435
+- id: wikidata_q5684421
+  title: Hawaii Superferry
+  wikidata_id: Q5684421
+- id: wikidata_q5684984
+  title: Hawker Siddeley Canada
+  wikidata_id: Q5684984
+- id: wikidata_q905009
+  title: Hawtai
+  wikidata_id: Q905009
+- id: wikidata_q1591901
+  title: Hayes Microcomputer Products
+  wikidata_id: Q1591901
+- id: wikidata_q1591974
+  title: Haynes Automobile Company
+  wikidata_id: Q1591974
+- id: wikidata_q1538443
+  title: HBOS
+  wikidata_id: Q1538443
+- id: wikidata_q2688985
+  title: Hearst, Haggin, Tevis and Co.
+  wikidata_id: Q2688985
+- id: wikidata_q5699658
+  title: Heine-Velox
+  wikidata_id: Q5699658
+- id: wikidata_q684612
+  title: Heliswiss
+  wikidata_id: Q684612
+- id: wikidata_q5706184
+  title: Helitrans
+  wikidata_id: Q5706184
+- id: wikidata_q365948
+  title: Helixe
+  wikidata_id: Q365948
+- id: wikidata_q302502
+  title: Hellmuth Walter Kommanditgesellschaft
+  wikidata_id: Q302502
+- id: wikidata_q443992
+  title: Helmut Mauell GmbH
+  wikidata_id: Q443992
+- id: wikidata_q163580
+  title: Henschel & Son
+  wikidata_id: Q163580
+- id: wikidata_q766486
+  title: Hercules Inc.
+  wikidata_id: Q766486
+- id: wikidata_q634677
+  title: Hewson Consultants
+  wikidata_id: Q634677
+- id: wikidata_q775196
+  title: HGST
+  wikidata_id: Q775196
+- id: wikidata_q16864631
+  title: Hillshire Brands
+  wikidata_id: Q16864631
+- id: wikidata_q2340213
+  title: Hispano Aviación
+  wikidata_id: Q2340213
+- id: wikidata_q5772831
+  title: Hispano-Argentina
+  wikidata_id: Q5772831
+- id: wikidata_q29068
+  title: Hispano-Suiza
+  wikidata_id: Q29068
+- id: wikidata_q3243165
+  title: HIT Entertainment
+  wikidata_id: Q3243165
+- id: wikidata_q422111
+  title: Hohenzollern Locomotive Works
+  wikidata_id: Q422111
+- id: wikidata_q3139207
+  title: Hokkaido Takushoku Bank
+  wikidata_id: Q3139207
+- id: wikidata_q3139227
+  title: Hokuto Corporation
+  wikidata_id: Q3139227
+- id: wikidata_q267818
+  title: Holcim
+  wikidata_id: Q267818
+- id: wikidata_q3139370
+  title: Hollinger Inc.
+  wikidata_id: Q3139370
+- id: wikidata_q5883012
+  title: Hollywood Video
+  wikidata_id: Q5883012
+- id: wikidata_q460206
+  title: Holsten Brewery
+  wikidata_id: Q460206
+- id: wikidata_q3435384
+  title: Holy Land Foundation for Relief and Development
+  wikidata_id: Q3435384
+- id: wikidata_q16984703
+  title: Home Lines
+  wikidata_id: Q16984703
+- id: wikidata_q1985872
+  title: Homestead Steel Works
+  wikidata_id: Q1985872
+- id: wikidata_q5892144
+  title: Honda Automobile (China)
+  wikidata_id: Q5892144
+- id: wikidata_q3736837
+  title: Honest Ed's
+  wikidata_id: Q3736837
+- id: wikidata_q3205940
+  title: Hong Kong Cable Television
+  wikidata_id: Q3205940
+- id: wikidata_q1628603
+  title: Hornung & Møller
+  wikidata_id: Q1628603
+- id: wikidata_q5906990
+  title: Hortonworks
+  wikidata_id: Q5906990
+- id: wikidata_q1630793
+  title: Hotchkiss et Cie
+  wikidata_id: Q1630793
+- id: wikidata_q3564541
+  title: House of Bolin
+  wikidata_id: Q3564541
+- id: wikidata_q5917098
+  title: Hoverlloyd
+  wikidata_id: Q5917098
+- id: wikidata_q1631636
+  title: Hoverspeed
+  wikidata_id: Q1631636
+- id: wikidata_q873015
+  title: Howden Turbo
+  wikidata_id: Q873015
+- id: wikidata_q147224
+  title: HRG Group
+  wikidata_id: Q147224
+- id: wikidata_q5414064
+  title: HSBC Bank Argentina
+  wikidata_id: Q5414064
+- id: wikidata_q1542166
+  title: Huawei Symantec
+  wikidata_id: Q1542166
+- id: wikidata_q1313428
+  title: Hudson Motor Car Company
+  wikidata_id: Q1313428
+- id: wikidata_q1049502
+  title: Hudson Soft
+  wikidata_id: Q1049502
+- id: wikidata_q641129
+  title: Hudson's Bay (department store)
+  wikidata_id: Q641129
+- id: wikidata_q76039
+  title: Hudson's Bay Company
+  wikidata_id: Q76039
+- id: wikidata_q2411424
+  title: Hughes Helicopters
+  wikidata_id: Q2411424
+- id: wikidata_q444411
+  title: Hughes Tool Company
+  wikidata_id: Q444411
+- id: wikidata_q1636194
+  title: Humber Limited
+  wikidata_id: Q1636194
+- id: wikidata_q9005394
+  title: Humble Oil
+  wikidata_id: Q9005394
+- id: wikidata_q2011465
+  title: Humbrol
+  wikidata_id: Q2011465
+- id: wikidata_q5944885
+  title: Hunting Aerosurveys
+  wikidata_id: Q5944885
+- id: wikidata_q1638351
+  title: Hupmobile
+  wikidata_id: Q1638351
+- id: wikidata_q702049
+  title: Husky Energy
+  wikidata_id: Q702049
+- id: wikidata_q551330
+  title: HUSS Park Attractions
+  wikidata_id: Q551330
+- id: wikidata_q2703126
+  title: Hustle (professional wrestling)
+  wikidata_id: Q2703126
+- id: wikidata_q15805
+  title: Hutchison Whampoa
+  wikidata_id: Q15805
+- id: wikidata_q3143670
+  title: Hyder Consulting
+  wikidata_id: Q3143670
+- id: wikidata_q19605534
+  title: Hyperloop One
+  wikidata_id: Q19605534
+- id: wikidata_q699447
+  title: Hypo Alpe Adria Bank
+  wikidata_id: Q699447
+- id: wikidata_q2525834
+  title: I-mate
+  wikidata_id: Q2525834
+- id: wikidata_q2605526
+  title: I.DE.A Institute
+  wikidata_id: Q2605526
+- id: wikidata_q1540263
+  title: Iberdrola Renovables
+  wikidata_id: Q1540263
+- id: wikidata_q2919219
+  title: Iberduero
+  wikidata_id: Q2919219
+- id: wikidata_q2061548
+  title: Ibero Cruises
+  wikidata_id: Q2061548
+- id: wikidata_q96381927
+  title: Idea Cellular
+  wikidata_id: Q96381927
+- id: wikidata_q3293839
+  title: Ideal Toy Company
+  wikidata_id: Q3293839
+- id: wikidata_q156152
+  title: IG Farben
+  wikidata_id: Q156152
+- id: wikidata_q756669
+  title: Ikarus (Hungarian company)
+  wikidata_id: Q756669
+- id: wikidata_q2010141
+  title: ILPAP
+  wikidata_id: Q2010141
+- id: wikidata_q1659227
+  title: Ilseder Hütte
+  wikidata_id: Q1659227
+- id: wikidata_q3796545
+  title: Image Works
+  wikidata_id: Q3796545
+- id: wikidata_q2405352
+  title: ImageMovers Digital
+  wikidata_id: Q2405352
+- id: wikidata_q14233069
+  title: Imaginarium SA
+  wikidata_id: Q14233069
+- id: wikidata_q3148930
+  title: Imagine Software
+  wikidata_id: Q3148930
+- id: wikidata_q783905
+  title: IMAM
+  wikidata_id: Q783905
+- id: wikidata_q591797
+  title: Imperial Airways
+  wikidata_id: Q591797
+- id: wikidata_q13637712
+  title: Imperial Bank of India
+  wikidata_id: Q13637712
+- id: wikidata_q1660286
+  title: Imperial Bank of Persia
+  wikidata_id: Q1660286
+- id: wikidata_q248462
+  title: Imperial Continental Gas Association
+  wikidata_id: Q248462
+- id: wikidata_q787624
+  title: Impéria Automobiles
+  wikidata_id: Q787624
+- id: wikidata_q3447416
+  title: IMS Associates, Inc.
+  wikidata_id: Q3447416
+- id: wikidata_q1543633
+  title: IMS Health
+  wikidata_id: Q1543633
+- id: wikidata_q1416717
+  title: InBev
+  wikidata_id: Q1416717
+- id: wikidata_q1041597
+  title: Indesit
+  wikidata_id: Q1041597
+- id: wikidata_q4119349
+  title: Industrial Bank of Japan
+  wikidata_id: Q4119349
+- id: wikidata_q1621378
+  title: Industrias Kaiser Argentina
+  wikidata_id: Q1621378
+- id: wikidata_q9025335
+  title: Industry of Machinery and Tractors
+  wikidata_id: Q9025335
+- id: wikidata_q19647924
+  title: IndyMac
+  wikidata_id: Q19647924
+- id: wikidata_q10302066
+  title: Indústrias Reunidas Fábricas Matarazzo
+  wikidata_id: Q10302066
+- id: wikidata_q742561
+  title: Infocom
+  wikidata_id: Q742561
+- id: wikidata_q48800487
+  title: Infostrada
+  wikidata_id: Q48800487
+- id: wikidata_q1663844
+  title: Inmos
+  wikidata_id: Q1663844
+- id: wikidata_q1664128
+  title: Innocenti
+  wikidata_id: Q1664128
+- id: wikidata_q1134510
+  title: Inoki Genome Federation
+  wikidata_id: Q1134510
+- id: wikidata_q3799165
+  title: Insight Technology
+  wikidata_id: Q3799165
+- id: wikidata_q671421
+  title: Institute for Scientific Information
+  wikidata_id: Q671421
+- id: wikidata_q1665429
+  title: Integrated Device Technology
+  wikidata_id: Q1665429
+- id: wikidata_q860842
+  title: Interchannel
+  wikidata_id: Q860842
+- id: wikidata_q1424984
+  title: Intergraph
+  wikidata_id: Q1424984
+- id: wikidata_q3799482
+  title: Interleaf
+  wikidata_id: Q3799482
+- id: wikidata_q1413338
+  title: International Computers Limited
+  wikidata_id: Q1413338
+- id: wikidata_q1666600
+  title: International Game Technology (1975–2015)
+  wikidata_id: Q1666600
+- id: wikidata_q263800
+  title: International Harvester
+  wikidata_id: Q263800
+- id: wikidata_q137011
+  title: International Lease Finance Corporation
+  wikidata_id: Q137011
+- id: wikidata_q1499462
+  title: International Mercantile Marine Company
+  wikidata_id: Q1499462
+- id: wikidata_q1666782
+  title: International Navigation Company
+  wikidata_id: Q1666782
+- id: wikidata_q1666805
+  title: International Petroleum Investment Company
+  wikidata_id: Q1666805
+- id: wikidata_q20098781
+  title: 'International Pro Wrestling: United Kingdom'
+  wikidata_id: Q20098781
+- id: wikidata_q1666928
+  title: International Sport and Leisure
+  wikidata_id: Q1666928
+- id: wikidata_q3153311
+  title: International Steel Group
+  wikidata_id: Q3153311
+- id: wikidata_q6056696
+  title: Interscope Communications
+  wikidata_id: Q6056696
+- id: wikidata_q445413
+  title: Intershop
+  wikidata_id: Q445413
+- id: wikidata_q1065090
+  title: Intersil
+  wikidata_id: Q1065090
+- id: wikidata_q1630598
+  title: Interstate Bakeries
+  wikidata_id: Q1630598
+- id: wikidata_q685641
+  title: Interxion
+  wikidata_id: Q685641
+- id: wikidata_q9009067
+  title: Intratec
+  wikidata_id: Q9009067
+- id: wikidata_q211464
+  title: Invensys
+  wikidata_id: Q211464
+- id: wikidata_q1581434
+  title: Invitrogen
+  wikidata_id: Q1581434
+- id: wikidata_q1070755
+  title: Ion Storm
+  wikidata_id: Q1070755
+- id: wikidata_q1672068
+  title: Ionian Bank
+  wikidata_id: Q1672068
+- id: wikidata_q3788748
+  title: IP Gruppo API
+  wikidata_id: Q3788748
+- id: wikidata_q1748814
+  title: Iraq Petroleum Company
+  wikidata_id: Q1748814
+- id: wikidata_q1365227
+  title: Iron Crown Enterprises
+  wikidata_id: Q1365227
+- id: wikidata_q6072264
+  title: IronPort
+  wikidata_id: Q6072264
+- id: wikidata_q1674581
+  title: Isotta Fraschini
+  wikidata_id: Q1674581
+- id: wikidata_q580720
+  title: Israel Broadcasting Authority
+  wikidata_id: Q580720
+- id: wikidata_q1674879
+  title: Istituto per la Ricostruzione Industriale
+  wikidata_id: Q1674879
+- id: wikidata_q1130218
+  title: It's Showtime (kickboxing)
+  wikidata_id: Q1130218
+- id: wikidata_q29852
+  title: Itala (company)
+  wikidata_id: Q29852
+- id: wikidata_q3155852
+  title: Italian Line
+  wikidata_id: Q3155852
+- id: wikidata_q1654997
+  title: ITI Group
+  wikidata_id: Q1654997
+- id: wikidata_q1675312
+  title: Ittefaq Group
+  wikidata_id: Q1675312
+- id: wikidata_q1676325
+  title: J. G. Brill Company
+  wikidata_id: Q1676325
+- id: wikidata_q1676408
+  title: J. Samuel White
+  wikidata_id: Q1676408
+- id: wikidata_q6107394
+  title: J. W. Robinson's
+  wikidata_id: Q6107394
+- id: wikidata_q872879
+  title: J. W. Spear & Sons
+  wikidata_id: Q872879
+- id: wikidata_q2633403
+  title: J.P. Morgan & Co.
+  wikidata_id: Q2633403
+- id: wikidata_q3139151
+  title: J.W. Cappelens Forlag
+  wikidata_id: Q3139151
+- id: wikidata_q1139551
+  title: Jaiku
+  wikidata_id: Q1139551
+- id: wikidata_q2573852
+  title: Jakarta Stock Exchange
+  wikidata_id: Q2573852
+- id: wikidata_q4354482
+  title: Jamo (company)
+  wikidata_id: Q4354482
+- id: wikidata_q1053653
+  title: Janssen Biotech
+  wikidata_id: Q1053653
+- id: wikidata_q1683034
+  title: Janus Capital Group
+  wikidata_id: Q1683034
+- id: wikidata_q1372543
+  title: Japan Post
+  wikidata_id: Q1372543
+- id: wikidata_q6157881
+  title: Japan Trustee Services Bank
+  wikidata_id: Q6157881
+- id: wikidata_q384011
+  title: Japanese National Railways
+  wikidata_id: Q384011
+- id: wikidata_q6159625
+  title: Jarden
+  wikidata_id: Q6159625
+- id: wikidata_q1683742
+  title: Jasc Software
+  wikidata_id: Q1683742
+- id: wikidata_q6167312
+  title: Jay Ward Productions
+  wikidata_id: Q6167312
+- id: wikidata_q354438
+  title: JBoss (company)
+  wikidata_id: Q354438
+- id: wikidata_q1808939
+  title: JBS USA
+  wikidata_id: Q1808939
+- id: wikidata_q2456368
+  title: JD Edwards
+  wikidata_id: Q2456368
+- id: wikidata_q3156887
+  title: JDSU
+  wikidata_id: Q3156887
+- id: wikidata_q1931754
+  title: Jim Crockett Promotions
+  wikidata_id: Q1931754
+- id: wikidata_q675331
+  title: Jive (publisher)
+  wikidata_id: Q675331
+- id: wikidata_q1699428
+  title: John Brown & Company
+  wikidata_id: Q1699428
+- id: wikidata_q133190091
+  title: John Law's Bank
+  wikidata_id: Q133190091
+- id: wikidata_q930989
+  title: Johnson Outboards
+  wikidata_id: Q930989
+- id: wikidata_q62299
+  title: Jolla
+  wikidata_id: Q62299
+- id: wikidata_q3178589
+  title: Jonsereds Fabrikers AB
+  wikidata_id: Q3178589
+- id: wikidata_q1129919
+  title: Jowett Cars
+  wikidata_id: Q1129919
+- id: wikidata_q696625
+  title: JoWooD
+  wikidata_id: Q696625
+- id: wikidata_q3187203
+  title: Joy Global
+  wikidata_id: Q3187203
+- id: wikidata_q3156949
+  title: JPX (Brazilian company)
+  wikidata_id: Q3156949
+- id: wikidata_q3805414
+  title: JT Storage
+  wikidata_id: Q3805414
+- id: wikidata_q616729
+  title: Jösse Car
+  wikidata_id: Q616729
+- id: wikidata_q2191718
+  title: K-R-I-T Motor Car Company
+  wikidata_id: Q2191718
+- id: wikidata_q1721596
+  title: Kaiser Jeep
+  wikidata_id: Q1721596
+- id: wikidata_q1126231
+  title: Kaiser-Frazer
+  wikidata_id: Q1126231
+- id: wikidata_q531348
+  title: Kaiserliche Werft Danzig
+  wikidata_id: Q531348
+- id: wikidata_q463858
+  title: Kaiserliche Werft Kiel
+  wikidata_id: Q463858
+- id: wikidata_q317300
+  title: Kaiserliche Werft Wilhelmshaven
+  wikidata_id: Q317300
+- id: wikidata_q625975
+  title: Kakao M
+  wikidata_id: Q625975
+- id: wikidata_q6351949
+  title: Kaleida Labs
+  wikidata_id: Q6351949
+- id: wikidata_q1567755
+  title: Kalmar Verkstad
+  wikidata_id: Q1567755
+- id: wikidata_q2727352
+  title: Kalpana, Inc.
+  wikidata_id: Q2727352
+- id: wikidata_q1437185
+  title: Kansallis-Osake-Pankki
+  wikidata_id: Q1437185
+- id: wikidata_q14555035
+  title: Kansas City Board of Trade
+  wikidata_id: Q14555035
+- id: wikidata_q1812865
+  title: Kantar TNS
+  wikidata_id: Q1812865
+- id: wikidata_q698588
+  title: Karmann
+  wikidata_id: Q698588
+- id: wikidata_q35305
+  title: Karosa
+  wikidata_id: Q35305
+- id: wikidata_q860703
+  title: Karrier
+  wikidata_id: Q860703
+- id: wikidata_q14505904
+  title: Kaufmann's
+  wikidata_id: Q14505904
+- id: wikidata_q965594
+  title: Kaupthing Bank
+  wikidata_id: Q965594
+- id: wikidata_q6379829
+  title: Kawasaki Steel Corporation
+  wikidata_id: Q6379829
+- id: wikidata_q914171
+  title: Kaypro
+  wikidata_id: Q914171
+- id: wikidata_q1168179
+  title: Kazkommertsbank
+  wikidata_id: Q1168179
+- id: wikidata_q1738830
+  title: Kenner Products
+  wikidata_id: Q1738830
+- id: wikidata_q6392758
+  title: Kenya and Uganda Railways and Harbours
+  wikidata_id: Q6392758
+- id: wikidata_q1739299
+  title: Kern & Co.
+  wikidata_id: Q1739299
+- id: wikidata_q6394305
+  title: Kerr-McGee
+  wikidata_id: Q6394305
+- id: wikidata_q1740372
+  title: Keystone Studios
+  wikidata_id: Q1740372
+- id: wikidata_q256456
+  title: Kika (retailer)
+  wikidata_id: Q256456
+- id: wikidata_q878363
+  title: Kirch Group
+  wikidata_id: Q878363
+- id: wikidata_q11137489
+  title: Kisha Seizo
+  wikidata_id: Q11137489
+- id: wikidata_q4578488
+  title: Kjeller Flyfabrikk
+  wikidata_id: Q4578488
+- id: wikidata_q6420139
+  title: Klein Bicycle Corporation
+  wikidata_id: Q6420139
+- id: wikidata_q1777063
+  title: Knickerbocker Trust Company
+  wikidata_id: Q1777063
+- id: wikidata_q3197996
+  title: Knight Capital Group
+  wikidata_id: Q3197996
+- id: wikidata_q5573308
+  title: Koch Entertainment
+  wikidata_id: Q5573308
+- id: wikidata_q354375
+  title: Konica
+  wikidata_id: Q354375
+- id: wikidata_q902650
+  title: Koninklijke DSM N.V.
+  wikidata_id: Q902650
+- id: wikidata_q6435354
+  title: Kozmo.com
+  wikidata_id: Q6435354
+- id: wikidata_q1352946
+  title: Kreenholm Manufacturing Company
+  wikidata_id: Q1352946
+- id: wikidata_q6436710
+  title: Kremikovtzi AD
+  wikidata_id: Q6436710
+- id: wikidata_q6438022
+  title: Kristiania Elektriske Sporvei
+  wikidata_id: Q6438022
+- id: wikidata_q3438273
+  title: Kristiania Sporveisselskab
+  wikidata_id: Q3438273
+- id: wikidata_q679201
+  title: Krupp
+  wikidata_id: Q679201
+- id: wikidata_q1759732
+  title: Kuhn, Loeb & Co.
+  wikidata_id: Q1759732
+- id: wikidata_q4248074
+  title: Kurgan Wheel Tractor Plant
+  wikidata_id: Q4248074
+- id: wikidata_q6340295
+  title: KVS (France)
+  wikidata_id: Q6340295
+- id: wikidata_q6449839
+  title: Kværner
+  wikidata_id: Q6449839
+- id: wikidata_q460036
+  title: Kystlink
+  wikidata_id: Q460036
+- id: wikidata_q2405234
+  title: Kyushu Hikoki
+  wikidata_id: Q2405234
+- id: wikidata_q3206012
+  title: L.F. Rothschild
+  wikidata_id: Q3206012
+- id: wikidata_q1781428
+  title: L3 Technologies
+  wikidata_id: Q1781428
+- id: wikidata_q600414
+  title: La Brugeoise et Nivelles
+  wikidata_id: Q600414
+- id: wikidata_q2741037
+  title: Labtec
+  wikidata_id: Q2741037
+- id: wikidata_q4042552
+  title: Ladeco
+  wikidata_id: Q4042552
+- id: wikidata_q4042573
+  title: Lambrakis Press Group
+  wikidata_id: Q4042573
+- id: wikidata_q860807
+  title: Lanchester Motor Company
+  wikidata_id: Q860807
+- id: wikidata_q1063464
+  title: Landsbanki
+  wikidata_id: Q1063464
+- id: wikidata_q1126499
+  title: Laraki
+  wikidata_id: Q1126499
+- id: wikidata_q16327992
+  title: LARCO
+  wikidata_id: Q16327992
+- id: wikidata_q35914
+  title: Laurin & Klement
+  wikidata_id: Q35914
+- id: wikidata_q1510610
+  title: Leaf International
+  wikidata_id: Q1510610
+- id: wikidata_q1336983
+  title: Learjet
+  wikidata_id: Q1336983
+- id: wikidata_q598067
+  title: LeBaron Incorporated
+  wikidata_id: Q598067
+- id: wikidata_q3425315
+  title: Lefdal
+  wikidata_id: Q3425315
+- id: wikidata_q11046493
+  title: Legiobanka
+  wikidata_id: Q11046493
+- id: wikidata_q212900
+  title: Lehman Brothers
+  wikidata_id: Q212900
+- id: wikidata_q1998186
+  title: Lemminkäinen Group
+  wikidata_id: Q1998186
+- id: wikidata_q1817423
+  title: Lenci doll
+  wikidata_id: Q1817423
+- id: wikidata_q6522313
+  title: Lenco Turntables
+  wikidata_id: Q6522313
+- id: wikidata_q1809862
+  title: Lernout & Hauspie
+  wikidata_id: Q1809862
+- id: wikidata_q3236927
+  title: Letourneur et Marchand
+  wikidata_id: Q3236927
+- id: wikidata_q322320
+  title: Level 3 Communications
+  wikidata_id: Q322320
+- id: wikidata_q357536
+  title: Lever Brothers
+  wikidata_id: Q357536
+- id: wikidata_q466615
+  title: LEW Hennigsdorf
+  wikidata_id: Q466615
+- id: wikidata_q6538051
+  title: Leyland Bus
+  wikidata_id: Q6538051
+- id: wikidata_q2891018
+  title: Liberbank
+  wikidata_id: Q2891018
+- id: wikidata_q35927
+  title: Liberecké Automobilové Závody
+  wikidata_id: Q35927
+- id: wikidata_q3831673
+  title: Libero (web portal)
+  wikidata_id: Q3831673
+- id: wikidata_q6322020
+  title: Liberty Reserve
+  wikidata_id: Q6322020
+- id: wikidata_q6544620
+  title: LifeLock
+  wikidata_id: Q6544620
+- id: wikidata_q15825861
+  title: Light Car Company
+  wikidata_id: Q15825861
+- id: wikidata_q574206
+  title: Lima (models)
+  wikidata_id: Q574206
+- id: wikidata_q999567
+  title: Linear Technology
+  wikidata_id: Q999567
+- id: wikidata_q3032117
+  title: Lionel Corporation
+  wikidata_id: Q3032117
+- id: wikidata_q1634317
+  title: Lioré et Olivier
+  wikidata_id: Q1634317
+- id: wikidata_q4803884
+  title: Litostroj Power
+  wikidata_id: Q4803884
+- id: wikidata_q2058311
+  title: Litton Industries
+  wikidata_id: Q2058311
+- id: wikidata_q3206072
+  title: LJN
+  wikidata_id: Q3206072
+- id: wikidata_q1825413
+  title: Llama Firearms
+  wikidata_id: Q1825413
+- id: wikidata_q2878113
+  title: Lloyd Sabaudo
+  wikidata_id: Q2878113
+- id: wikidata_q111945979
+  title: Lloyd Triestino
+  wikidata_id: Q111945979
+- id: wikidata_q1392436
+  title: Load, haul, dump machine
+  wikidata_id: Q1392436
+- id: wikidata_q915979
+  title: Lockheed Shipbuilding and Construction Company
+  wikidata_id: Q915979
+- id: wikidata_q495061
+  title: Loening
+  wikidata_id: Q495061
+- id: wikidata_q738883
+  title: Loews Cineplex Entertainment
+  wikidata_id: Q738883
+- id: wikidata_q477501
+  title: Lokomotivfabrik der StEG
+  wikidata_id: Q477501
+- id: wikidata_q477493
+  title: Lokomotivfabrik Floridsdorf
+  wikidata_id: Q477493
+- id: wikidata_q1092839
+  title: London and North Eastern Railway
+  wikidata_id: Q1092839
+- id: wikidata_q6670347
+  title: London Electricity Board
+  wikidata_id: Q6670347
+- id: wikidata_q4266465
+  title: London Penny Post
+  wikidata_id: Q4266465
+- id: wikidata_q12061362
+  title: London Stereoscopic and Photographic Company
+  wikidata_id: Q12061362
+- id: wikidata_q6672702
+  title: Long Island Lighting Company
+  wikidata_id: Q6672702
+- id: wikidata_q1140654
+  title: Long-Term Capital Management
+  wikidata_id: Q1140654
+- id: wikidata_q3259363
+  title: Lord & Burnham
+  wikidata_id: Q3259363
+- id: wikidata_q3259566
+  title: Lorillard Tobacco Company
+  wikidata_id: Q3259566
+- id: wikidata_q6681211
+  title: Lorimar-Telepictures
+  wikidata_id: Q6681211
+- id: wikidata_q574579
+  title: Lorraine-Dietrich
+  wikidata_id: Q574579
+- id: wikidata_q918747
+  title: Louisville and Nashville Railroad
+  wikidata_id: Q918747
+- id: wikidata_q481464
+  title: LoveFilm
+  wikidata_id: Q481464
+- id: wikidata_q1587129
+  title: LSI Logic
+  wikidata_id: Q1587129
+- id: wikidata_q1569355
+  title: LTI (London Taxis International)
+  wikidata_id: Q1569355
+- id: wikidata_q574425
+  title: Lucas Industries
+  wikidata_id: Q574425
+- id: wikidata_q1873176
+  title: Lucent Technologies
+  wikidata_id: Q1873176
+- id: wikidata_q2105490
+  title: Ludwigsburg porcelain
+  wikidata_id: Q2105490
+- id: wikidata_q289728
+  title: Luhanskteplovoz
+  wikidata_id: Q289728
+- id: wikidata_q48505
+  title: Luxor AB
+  wikidata_id: Q48505
+- id: wikidata_q1878364
+  title: Luxottica
+  wikidata_id: Q1878364
+- id: wikidata_q474400
+  title: LVG
+  wikidata_id: Q474400
+- id: wikidata_q2621897
+  title: Lviv Bus Factory
+  wikidata_id: Q2621897
+- id: wikidata_q2984629
+  title: Lytro
+  wikidata_id: Q2984629
+- id: wikidata_q1426044
+  title: Länderbank
+  wikidata_id: Q1426044
+- id: wikidata_q4043527
+  title: Mac's
+  wikidata_id: Q4043527
+- id: wikidata_q123133638
+  title: Macro BMA
+  wikidata_id: Q123133638
+- id: wikidata_q234946
+  title: Macromedia
+  wikidata_id: Q234946
+- id: wikidata_q3843040
+  title: Maffei (company)
+  wikidata_id: Q3843040
+- id: wikidata_q1884071
+  title: Magic Bytes
+  wikidata_id: Q1884071
+- id: wikidata_q545107
+  title: Magirus
+  wikidata_id: Q545107
+- id: wikidata_q1405782
+  title: Mahindra Satyam
+  wikidata_id: Q1405782
+- id: wikidata_q4346282
+  title: Malaco
+  wikidata_id: Q4346282
+- id: wikidata_q1414981
+  title: Malibu Comics
+  wikidata_id: Q1414981
+- id: wikidata_q659651
+  title: MAN Diesel
+  wikidata_id: Q659651
+- id: wikidata_q1689556
+  title: MAN Turbo
+  wikidata_id: Q1689556
+- id: wikidata_q1152357
+  title: Mandalay Resort Group
+  wikidata_id: Q1152357
+- id: wikidata_q5368270
+  title: Mandate Pictures
+  wikidata_id: Q5368270
+- id: wikidata_q4856207
+  title: Manhattan Company
+  wikidata_id: Q4856207
+- id: wikidata_q6750675
+  title: Mann Egerton
+  wikidata_id: Q6750675
+- id: wikidata_q674911
+  title: Mannesmann
+  wikidata_id: Q674911
+- id: wikidata_q5965211
+  title: Manning Wardle
+  wikidata_id: Q5965211
+- id: wikidata_q265004
+  title: Manroland
+  wikidata_id: Q265004
+- id: wikidata_q3287033
+  title: Manufacture d'armes de Bayonne
+  wikidata_id: Q3287033
+- id: wikidata_q6753088
+  title: Manufacturers Hanover Corporation
+  wikidata_id: Q6753088
+- id: wikidata_q1577587
+  title: Marathon Oil
+  wikidata_id: Q1577587
+- id: wikidata_q6757783
+  title: Marconi Communications
+  wikidata_id: Q6757783
+- id: wikidata_q2989830
+  title: Marconi Company
+  wikidata_id: Q2989830
+- id: wikidata_q6757785
+  title: Marconi Electronic Systems
+  wikidata_id: Q6757785
+- id: wikidata_q1884343
+  title: Marelli Europe
+  wikidata_id: Q1884343
+- id: wikidata_q5023967
+  title: Marelli Holdings
+  wikidata_id: Q5023967
+- id: wikidata_q1897596
+  title: Mariella Burani Fashion Group
+  wikidata_id: Q1897596
+- id: wikidata_q5257681
+  title: Marinens Flyvebaatfabrikk
+  wikidata_id: Q5257681
+- id: wikidata_q1517756
+  title: Marmon Motor Car Company
+  wikidata_id: Q1517756
+- id: wikidata_q3849896
+  title: Marshall Field's
+  wikidata_id: Q3849896
+- id: wikidata_q626800
+  title: Martin Marietta
+  wikidata_id: Q626800
+- id: wikidata_q680184
+  title: Martini (automobile company)
+  wikidata_id: Q680184
+- id: wikidata_q2523890
+  title: Marusho
+  wikidata_id: Q2523890
+- id: wikidata_q647737
+  title: Marussia Motors
+  wikidata_id: Q647737
+- id: wikidata_q1200552
+  title: Marvel Entertainment
+  wikidata_id: Q1200552
+- id: wikidata_q3296046
+  title: Marvel Productions
+  wikidata_id: Q3296046
+- id: wikidata_q534384
+  title: Maschinenbau Kiel
+  wikidata_id: Q534384
+- id: wikidata_q861290
+  title: Maschinenfabrik Christian Hagans
+  wikidata_id: Q861290
+- id: wikidata_q314543
+  title: Maschinenfabrik Esslingen
+  wikidata_id: Q314543
+- id: wikidata_q1906878
+  title: Maschinenfabrik Oerlikon
+  wikidata_id: Q1906878
+- id: wikidata_q3048991
+  title: Masten Space Systems
+  wikidata_id: Q3048991
+- id: wikidata_q4284278
+  title: Master Bank
+  wikidata_id: Q4284278
+- id: wikidata_q1615297
+  title: Mastertronic
+  wikidata_id: Q1615297
+- id: wikidata_q1724639
+  title: Mastretta
+  wikidata_id: Q1724639
+- id: wikidata_q5927253
+  title: Materfer
+  wikidata_id: Q5927253
+- id: wikidata_q129729
+  title: Mathematical Applications Group
+  wikidata_id: Q129729
+- id: wikidata_q4043809
+  title: Mathsoft
+  wikidata_id: Q4043809
+- id: wikidata_q6787769
+  title: Matra Marconi Space
+  wikidata_id: Q6787769
+- id: wikidata_q164604
+  title: Maxdata
+  wikidata_id: Q164604
+- id: wikidata_q1784671
+  title: Maxim Integrated
+  wikidata_id: Q1784671
+- id: wikidata_q960876
+  title: Maxtor
+  wikidata_id: Q960876
+- id: wikidata_q1476861
+  title: Maxwell Motor Company
+  wikidata_id: Q1476861
+- id: wikidata_q921302
+  title: Mayfair Games
+  wikidata_id: Q921302
+- id: wikidata_q6798004
+  title: Maytag
+  wikidata_id: Q6798004
+- id: wikidata_q2343772
+  title: McDonald's Championship
+  wikidata_id: Q2343772
+- id: wikidata_q16529035
+  title: McDonald's in Russia
+  wikidata_id: Q16529035
+- id: wikidata_q4273386
+  title: MDM Bank
+  wikidata_id: Q4273386
+- id: wikidata_q17113675
+  title: Meccano Ltd
+  wikidata_id: Q17113675
+- id: wikidata_q1810338
+  title: Mecom Group
+  wikidata_id: Q1810338
+- id: wikidata_q1246399
+  title: MediaWorks (publisher)
+  wikidata_id: Q1246399
+- id: wikidata_q806191
+  title: Medici Bank
+  wikidata_id: Q806191
+- id: wikidata_q1790286
+  title: Mediolanum (company)
+  wikidata_id: Q1790286
+- id: wikidata_q7277802
+  title: Mega PX Mart
+  wikidata_id: Q7277802
+- id: wikidata_q2516736
+  title: Melantrich
+  wikidata_id: Q2516736
+- id: wikidata_q3305204
+  title: Mellon Financial
+  wikidata_id: Q3305204
+- id: wikidata_q25907
+  title: Memorex
+  wikidata_id: Q25907
+- id: wikidata_q1920134
+  title: Memotech
+  wikidata_id: Q1920134
+- id: wikidata_q599969
+  title: MeMZ
+  wikidata_id: Q599969
+- id: wikidata_q806779
+  title: Mendelssohn & Co.
+  wikidata_id: Q806779
+- id: wikidata_q1153205
+  title: Mentor Graphics
+  wikidata_id: Q1153205
+- id: wikidata_q1921055
+  title: Meopta
+  wikidata_id: Q1921055
+- id: wikidata_q1921410
+  title: Mercer (automobile)
+  wikidata_id: Q1921410
+- id: wikidata_q6818597
+  title: Mercury Asset Management
+  wikidata_id: Q6818597
+- id: wikidata_q1921579
+  title: Meredith Corporation
+  wikidata_id: Q1921579
+- id: wikidata_q6820949
+  title: Mervyn's
+  wikidata_id: Q6820949
+- id: wikidata_q17079550
+  title: Meta (academic company)
+  wikidata_id: Q17079550
+- id: wikidata_q739029
+  title: Metacafe
+  wikidata_id: Q739029
+- id: wikidata_q847445
+  title: Metals-banka
+  wikidata_id: Q847445
+- id: wikidata_q1575434
+  title: Metaweb
+  wikidata_id: Q1575434
+- id: wikidata_q386823
+  title: Meteor (mobile network)
+  wikidata_id: Q386823
+- id: wikidata_q1571643
+  title: Metro Cammell Weymann
+  wikidata_id: Q1571643
+- id: wikidata_q650331
+  title: Metro Pictures
+  wikidata_id: Q650331
+- id: wikidata_q3567087
+  title: Metro-Goldwyn-Mayer cartoon department
+  wikidata_id: Q3567087
+- id: wikidata_q1761478
+  title: Metronet (British infrastructure company)
+  wikidata_id: Q1761478
+- id: wikidata_q2468032
+  title: Metropolitan-Vickers
+  wikidata_id: Q2468032
+- id: wikidata_q339318
+  title: Metso
+  wikidata_id: Q339318
+- id: wikidata_q322712
+  title: Metzeler
+  wikidata_id: Q322712
+- id: wikidata_q124669148
+  title: Mexia Supermarket
+  wikidata_id: Q124669148
+- id: wikidata_q12010087
+  title: MG Rover Group
+  wikidata_id: Q12010087
+- id: wikidata_q4043414
+  title: MGM Holdings
+  wikidata_id: Q4043414
+- id: wikidata_q4044197
+  title: Micro Genius
+  wikidata_id: Q4044197
+- id: wikidata_q1029222
+  title: Micro Instrumentation and Telemetry Systems
+  wikidata_id: Q1029222
+- id: wikidata_q1144696
+  title: Micro-Vett
+  wikidata_id: Q1144696
+- id: wikidata_q4348557
+  title: Microcabin
+  wikidata_id: Q4348557
+- id: wikidata_q205883
+  title: Micrografx
+  wikidata_id: Q205883
+- id: wikidata_q3740177
+  title: MicroLink
+  wikidata_id: Q3740177
+- id: wikidata_q6840048
+  title: Microsemi
+  wikidata_id: Q6840048
+- id: wikidata_q572502
+  title: Microsoft Development Center Norway
+  wikidata_id: Q572502
+- id: wikidata_q16538568
+  title: Microsoft Mobile
+  wikidata_id: Q16538568
+- id: wikidata_q994112
+  title: Midland Bank
+  wikidata_id: Q994112
+- id: wikidata_q898825
+  title: Mil Moscow Helicopter Plant
+  wikidata_id: Q898825
+- id: wikidata_q1780728
+  title: Miles Aircraft
+  wikidata_id: Q1780728
+- id: wikidata_q2442127
+  title: Miles Gordon Technology
+  wikidata_id: Q2442127
+- id: wikidata_q2150493
+  title: Milton Bradley Company
+  wikidata_id: Q2150493
+- id: wikidata_q1071804
+  title: Milwaukee Road
+  wikidata_id: Q1071804
+- id: wikidata_q249654
+  title: Ministry of Railways (Japan)
+  wikidata_id: Q249654
+- id: wikidata_q15458970
+  title: Minneapolis, St. Paul and Sault Ste. Marie Railroad
+  wikidata_id: Q15458970
+- id: wikidata_q354578
+  title: Minolta
+  wikidata_id: Q354578
+- id: wikidata_q3359700
+  title: Mint of Finland
+  wikidata_id: Q3359700
+- id: wikidata_q6869688
+  title: Mintons
+  wikidata_id: Q6869688
+- id: wikidata_q1631366
+  title: MIPS Technologies
+  wikidata_id: Q1631366
+- id: wikidata_q2623393
+  title: Mirage Studios
+  wikidata_id: Q2623393
+- id: wikidata_q583567
+  title: Miranda Camera Company
+  wikidata_id: Q583567
+- id: wikidata_q3316179
+  title: Mirrorsoft
+  wikidata_id: Q3316179
+- id: wikidata_q1245875
+  title: Missouri Pacific Railroad
+  wikidata_id: Q1245875
+- id: wikidata_q925995
+  title: Missouri–Kansas–Texas Railroad
+  wikidata_id: Q925995
+- id: wikidata_q12061903
+  title: Mitchell (automobile)
+  wikidata_id: Q12061903
+- id: wikidata_q647863
+  title: Mitropa
+  wikidata_id: Q647863
+- id: wikidata_q11357162
+  title: Mitsubishi Bank
+  wikidata_id: Q11357162
+- id: wikidata_q474373
+  title: Mitsubishi Chemical Corporation (1950–2017)
+  wikidata_id: Q474373
+- id: wikidata_q11354322
+  title: Mitsui Bank
+  wikidata_id: Q11354322
+- id: wikidata_q27879
+  title: Mittal Steel Company
+  wikidata_id: Q27879
+- id: wikidata_q697933
+  title: Mittelwerk
+  wikidata_id: Q697933
+- id: wikidata_q1940842
+  title: Mix & Genest
+  wikidata_id: Q1940842
+- id: wikidata_q8192312
+  title: Mizuho Corporate Bank
+  wikidata_id: Q8192312
+- id: wikidata_q916185
+  title: MKB Bank
+  wikidata_id: Q916185
+- id: wikidata_q3088656
+  title: Mobil Oil Corporation
+  wikidata_id: Q3088656
+- id: wikidata_q1941622
+  title: Mobipocket
+  wikidata_id: Q1941622
+- id: wikidata_q6896190
+  title: Moline Automobile Company
+  wikidata_id: Q6896190
+- id: wikidata_q6897991
+  title: Monarch (automobile)
+  wikidata_id: Q6897991
+- id: wikidata_q15957046
+  title: Mondia (bicycle company)
+  wikidata_id: Q15957046
+- id: wikidata_q11344441
+  title: Monogram (company)
+  wikidata_id: Q11344441
+- id: wikidata_q3322603
+  title: Montecatini (company)
+  wikidata_id: Q3322603
+- id: wikidata_q3246929
+  title: Montgomery Ward
+  wikidata_id: Q3246929
+- id: wikidata_q2076679
+  title: Montreal Locomotive Works
+  wikidata_id: Q2076679
+- id: wikidata_q1426699
+  title: Morinda, Inc.
+  wikidata_id: Q1426699
+- id: wikidata_q6913993
+  title: Morrison–Knudsen
+  wikidata_id: Q6913993
+- id: wikidata_q852174
+  title: MOS Technology
+  wikidata_id: Q852174
+- id: wikidata_q474249
+  title: Moser Baer
+  wikidata_id: Q474249
+- id: wikidata_q9035311
+  title: Mossack Fonseca
+  wikidata_id: Q9035311
+- id: wikidata_q259011
+  title: Motorola
+  wikidata_id: Q259011
+- id: wikidata_q6926834
+  title: Movie Gallery
+  wikidata_id: Q6926834
+- id: wikidata_q6926815
+  title: MoviePass
+  wikidata_id: Q6926815
+- id: wikidata_q1121236
+  title: Mozambique Company
+  wikidata_id: Q1121236
+- id: wikidata_q3079321
+  title: Mozilla Taiwan
+  wikidata_id: Q3079321
+- id: wikidata_q11292289
+  title: Mt. Gox
+  wikidata_id: Q11292289
+- id: wikidata_q4043490
+  title: MTM Enterprises
+  wikidata_id: Q4043490
+- id: wikidata_q2069082
+  title: MTS India
+  wikidata_id: Q2069082
+- id: wikidata_q502709
+  title: Mucky Foot Productions
+  wikidata_id: Q502709
+- id: wikidata_q1442804
+  title: MUFG Union Bank
+  wikidata_id: Q1442804
+- id: wikidata_q1952198
+  title: Mullard
+  wikidata_id: Q1952198
+- id: wikidata_q606799
+  title: Mulliner Park Ward
+  wikidata_id: Q606799
+- id: wikidata_q4394530
+  title: Musical Instrument Factory of Riga
+  wikidata_id: Q4394530
+- id: wikidata_q540590
+  title: Mutual Film
+  wikidata_id: Q540590
+- id: wikidata_q17155557
+  title: Muzak
+  wikidata_id: Q17155557
+- id: wikidata_q899010
+  title: Mylan
+  wikidata_id: Q899010
+- id: wikidata_q1956341
+  title: MyTravel Airways
+  wikidata_id: Q1956341
+- id: wikidata_q25657
+  title: MÁVAG
+  wikidata_id: Q25657
+- id: wikidata_q1212752
+  title: Médiaszolgáltatás-támogató és Vagyonkezelő Alap
+  wikidata_id: Q1212752
+- id: wikidata_q287662
+  title: N (Poland)
+  wikidata_id: Q287662
+- id: wikidata_q2052419
+  title: Namesys
+  wikidata_id: Q2052419
+- id: wikidata_q944220
+  title: Nan'yō Kōhatsu
+  wikidata_id: Q944220
+- id: wikidata_q1964599
+  title: Nanjing Fiat Automobile
+  wikidata_id: Q1964599
+- id: wikidata_q1081459
+  title: Nash Motors
+  wikidata_id: Q1081459
+- id: wikidata_q176629
+  title: Nash-Kelvinator
+  wikidata_id: Q176629
+- id: wikidata_q2413030
+  title: National Bank of New Zealand
+  wikidata_id: Q2413030
+- id: wikidata_q4045073
+  title: National City Corp.
+  wikidata_id: Q4045073
+- id: wikidata_q1967466
+  title: National Motor Vehicle Company
+  wikidata_id: Q1967466
+- id: wikidata_q3336926
+  title: National Power
+  wikidata_id: Q3336926
+- id: wikidata_q3336928
+  title: National Provincial Bank
+  wikidata_id: Q3336928
+- id: wikidata_q432492
+  title: National Semiconductor
+  wikidata_id: Q432492
+- id: wikidata_q3336947
+  title: National String Instrument Corporation
+  wikidata_id: Q3336947
+- id: wikidata_q3337010
+  title: NationsBank
+  wikidata_id: Q3337010
+- id: wikidata_q1410948
+  title: Nauru Pacific Line
+  wikidata_id: Q1410948
+- id: wikidata_q3873449
+  title: Navigazione Generale Italiana
+  wikidata_id: Q3873449
+- id: wikidata_q1972420
+  title: Navteq
+  wikidata_id: Q1972420
+- id: wikidata_q3334277
+  title: NCIX
+  wikidata_id: Q3334277
+- id: wikidata_q2615597
+  title: Neafie & Levy
+  wikidata_id: Q2615597
+- id: wikidata_q6984593
+  title: Nebiolo Printech
+  wikidata_id: Q6984593
+- id: wikidata_q450034
+  title: Neckermann (company)
+  wikidata_id: Q450034
+- id: wikidata_q4355332
+  title: NEG Micon
+  wikidata_id: Q4355332
+- id: wikidata_q1092174
+  title: Neilson and Company
+  wikidata_id: Q1092174
+- id: wikidata_q5381780
+  title: Neolith (company)
+  wikidata_id: Q5381780
+- id: wikidata_q316636
+  title: Neoman Bus
+  wikidata_id: Q316636
+- id: wikidata_q3535019
+  title: Nera (company)
+  wikidata_id: Q3535019
+- id: wikidata_q1475683
+  title: NET (telecommunications)
+  wikidata_id: Q1475683
+- id: wikidata_q4045248
+  title: NetSuite
+  wikidata_id: Q4045248
+- id: wikidata_q4045257
+  title: Network Computing Devices
+  wikidata_id: Q4045257
+- id: wikidata_q599359
+  title: Neve Electronics
+  wikidata_id: Q599359
+- id: wikidata_q10594777
+  title: NEVS
+  wikidata_id: Q10594777
+- id: wikidata_q7009854
+  title: New Line Television
+  wikidata_id: Q7009854
+- id: wikidata_q1371464
+  title: New York Central Railroad
+  wikidata_id: Q1371464
+- id: wikidata_q426695
+  title: New York Shipbuilding Corporation
+  wikidata_id: Q426695
+- id: wikidata_q185278
+  title: News Corporation
+  wikidata_id: Q185278
+- id: wikidata_q2585499
+  title: Nex Entertainment
+  wikidata_id: Q2585499
+- id: wikidata_q1053326
+  title: NexGen
+  wikidata_id: Q1053326
+- id: wikidata_q308993
+  title: NeXT
+  wikidata_id: Q308993
+- id: wikidata_q7021083
+  title: Next Digital
+  wikidata_id: Q7021083
+- id: wikidata_q17071758
+  title: Nextel
+  wikidata_id: Q17071758
+- id: wikidata_q429312
+  title: Niassa Company
+  wikidata_id: Q429312
+- id: wikidata_q3341315
+  title: Nieuport & General Aircraft
+  wikidata_id: Q3341315
+- id: wikidata_q7034277
+  title: Nihon Aircraft Manufacturing Corporation
+  wikidata_id: Q7034277
+- id: wikidata_q2744486
+  title: NII Holdings
+  wikidata_id: Q2744486
+- id: wikidata_q18154768
+  title: Nik Software
+  wikidata_id: Q18154768
+- id: wikidata_q3341541
+  title: Nikko Cordial
+  wikidata_id: Q3341541
+- id: wikidata_q7038456
+  title: Nine West
+  wikidata_id: Q7038456
+- id: wikidata_q539508
+  title: Nixdorf Computer
+  wikidata_id: Q539508
+- id: wikidata_q1073100
+  title: NOHAB
+  wikidata_id: Q1073100
+- id: wikidata_q3823199
+  title: Non-Linear Systems
+  wikidata_id: Q3823199
+- id: wikidata_q2474424
+  title: Noordsche Compagnie
+  wikidata_id: Q2474424
+- id: wikidata_q2076889
+  title: Nord-Sud Company
+  wikidata_id: Q2076889
+- id: wikidata_q537943
+  title: Nordmende
+  wikidata_id: Q537943
+- id: wikidata_q560947
+  title: Nordseewerke
+  wikidata_id: Q560947
+- id: wikidata_q913879
+  title: Norfolkline
+  wikidata_id: Q913879
+- id: wikidata_q7051386
+  title: Norkring
+  wikidata_id: Q7051386
+- id: wikidata_q644961
+  title: Norris Locomotive Works
+  wikidata_id: Q644961
+- id: wikidata_q107300119
+  title: Norse Atlantic Airways
+  wikidata_id: Q107300119
+- id: wikidata_q4704023
+  title: Norse Energy
+  wikidata_id: Q4704023
+- id: wikidata_q205312
+  title: Norsk Data
+  wikidata_id: Q205312
+- id: wikidata_q18228638
+  title: Norsk Musikforlag
+  wikidata_id: Q18228638
+- id: wikidata_q464996
+  title: Nortel
+  wikidata_id: Q464996
+- id: wikidata_q751979
+  title: North American Bus Industries
+  wikidata_id: Q751979
+- id: wikidata_q751494
+  title: North British Locomotive Company
+  wikidata_id: Q751494
+- id: wikidata_q3308417
+  title: North Star Computers
+  wikidata_id: Q3308417
+- id: wikidata_q654857
+  title: North-West Telecom
+  wikidata_id: Q654857
+- id: wikidata_q7058270
+  title: Northern Counties (bus manufacturer)
+  wikidata_id: Q7058270
+- id: wikidata_q1135434
+  title: Northern Pacific Railway
+  wikidata_id: Q1135434
+- id: wikidata_q1130757
+  title: Northern Rock
+  wikidata_id: Q1130757
+- id: wikidata_q2499404
+  title: Northern Songs
+  wikidata_id: Q2499404
+- id: wikidata_q912979
+  title: Northrop Corporation
+  wikidata_id: Q912979
+- id: wikidata_q7061260
+  title: Norwegian Centre for Research Data
+  wikidata_id: Q7061260
+- id: wikidata_q3345246
+  title: Nouvelles Galeries
+  wikidata_id: Q3345246
+- id: wikidata_q223407
+  title: Novell
+  wikidata_id: Q223407
+- id: wikidata_q829558
+  title: Npower (United Kingdom)
+  wikidata_id: Q829558
+- id: wikidata_q86681792
+  title: Nu Ride Inc.
+  wikidata_id: Q86681792
+- id: wikidata_q385572
+  title: Nullsoft
+  wikidata_id: Q385572
+- id: wikidata_q3274742
+  title: NUMMI
+  wikidata_id: Q3274742
+- id: wikidata_q673595
+  title: Numonyx
+  wikidata_id: Q673595
+- id: wikidata_q3346522
+  title: Nutrexpa
+  wikidata_id: Q3346522
+- id: wikidata_q2104662
+  title: Nutricia
+  wikidata_id: Q2104662
+- id: wikidata_q3879935
+  title: Nutting Associates
+  wikidata_id: Q3879935
+- id: wikidata_q670264
+  title: NV Ingenieurskantoor voor Scheepsbouw
+  wikidata_id: Q670264
+- id: wikidata_q667442
+  title: Nycomed
+  wikidata_id: Q667442
+- id: wikidata_q6956079
+  title: NYNEX
+  wikidata_id: Q6956079
+- id: wikidata_q13683
+  title: NYSE Euronext
+  wikidata_id: Q13683
+- id: wikidata_q3880025
+  title: Nòverca
+  wikidata_id: Q3880025
+- id: wikidata_q7073242
+  title: O Entertainment
+  wikidata_id: Q7073242
+- id: wikidata_q936574
+  title: O.S.C.A.
+  wikidata_id: Q936574
+- id: wikidata_q3347484
+  title: O3b Networks
+  wikidata_id: Q3347484
+- id: wikidata_q2009864
+  title: Oberheim Electronics
+  wikidata_id: Q2009864
+- id: wikidata_q33105235
+  title: OBike
+  wikidata_id: Q33105235
+- id: wikidata_q1458074
+  title: Ocean Village (company)
+  wikidata_id: Q1458074
+- id: wikidata_q377674
+  title: Oderwerke
+  wikidata_id: Q377674
+- id: wikidata_q3031783
+  title: Odwalla
+  wikidata_id: Q3031783
+- id: wikidata_q765583
+  title: Officine Meccaniche
+  wikidata_id: Q765583
+- id: wikidata_q29011371
+  title: Ofo (company)
+  wikidata_id: Q29011371
+- id: wikidata_q2007491
+  title: OGK-1
+  wikidata_id: Q2007491
+- id: wikidata_q1476995
+  title: OGK-3
+  wikidata_id: Q1476995
+- id: wikidata_q747052
+  title: Ogle Design
+  wikidata_id: Q747052
+- id: wikidata_q7081159
+  title: Ohta Jidosha
+  wikidata_id: Q7081159
+- id: wikidata_q2016854
+  title: Oil Search
+  wikidata_id: Q2016854
+- id: wikidata_q319205
+  title: Olau Line
+  wikidata_id: Q319205
+- id: wikidata_q3350680
+  title: Oliver Typewriter Company
+  wikidata_id: Q3350680
+- id: wikidata_q40963
+  title: Oltcit
+  wikidata_id: Q40963
+- id: wikidata_q787501
+  title: Oltena
+  wikidata_id: Q787501
+- id: wikidata_q1237422
+  title: Olympia-Werke
+  wikidata_id: Q1237422
+- id: wikidata_q2021591
+  title: Olympic Airlines
+  wikidata_id: Q2021591
+- id: wikidata_q2545559
+  title: OMEGA Championship Wrestling
+  wikidata_id: Q2545559
+- id: wikidata_q324670
+  title: Omegle
+  wikidata_id: Q324670
+- id: wikidata_q3117513
+  title: ONA Group
+  wikidata_id: Q3117513
+- id: wikidata_q3106410
+  title: Ono (Spain)
+  wikidata_id: Q3106410
+- id: wikidata_q910426
+  title: Ontario Hydro
+  wikidata_id: Q910426
+- id: wikidata_q1499607
+  title: Opel Performance Center
+  wikidata_id: Q1499607
+- id: wikidata_q1817568
+  title: Optimus Comunicações
+  wikidata_id: Q1817568
+- id: wikidata_q1148202
+  title: OQO
+  wikidata_id: Q1148202
+- id: wikidata_q3355200
+  title: Orbit Communications Company
+  wikidata_id: Q3355200
+- id: wikidata_q870714
+  title: Orbitel (Bulgarian company)
+  wikidata_id: Q870714
+- id: wikidata_q652491
+  title: Orenstein & Koppel
+  wikidata_id: Q652491
+- id: wikidata_q367008
+  title: Oriental Bank of Commerce
+  wikidata_id: Q367008
+- id: wikidata_q7102333
+  title: Oriental Development Company
+  wikidata_id: Q7102333
+- id: wikidata_q1573283
+  title: Orion Bus Industries
+  wikidata_id: Q1573283
+- id: wikidata_q566399
+  title: ORWO
+  wikidata_id: Q566399
+- id: wikidata_q2455678
+  title: Osborne Computer Corporation
+  wikidata_id: Q2455678
+- id: wikidata_q1769909
+  title: Oslo Sporveier
+  wikidata_id: Q1769909
+- id: wikidata_q7106999
+  title: Oslo-Fergene
+  wikidata_id: Q7106999
+- id: wikidata_q2035649
+  title: Ostindustrie
+  wikidata_id: Q2035649
+- id: wikidata_q880958
+  title: Otavi Mining and Railway Company
+  wikidata_id: Q880958
+- id: wikidata_q1391676
+  title: OTC Bulletin Board
+  wikidata_id: Q1391676
+- id: wikidata_q4327204
+  title: Otkritie FC Bank
+  wikidata_id: Q4327204
+- id: wikidata_q1889710
+  title: OTO Melara
+  wikidata_id: Q1889710
+- id: wikidata_q7108983
+  title: Otomo (automobile)
+  wikidata_id: Q7108983
+- id: wikidata_q573713
+  title: OTRAG
+  wikidata_id: Q573713
+- id: wikidata_q2041453
+  title: Ottoman Bank
+  wikidata_id: Q2041453
+- id: wikidata_q2790822
+  title: Ougrée-Marihaye
+  wikidata_id: Q2790822
+- id: wikidata_q1507020
+  title: Outotec
+  wikidata_id: Q1507020
+- id: wikidata_q7113638
+  title: Overend, Gurney and Company
+  wikidata_id: Q7113638
+- id: wikidata_q616328
+  title: Overland Automobile
+  wikidata_id: Q616328
+- id: wikidata_q7114554
+  title: Owen Magnetic
+  wikidata_id: Q7114554
+- id: wikidata_q1491836
+  title: P&O
+  wikidata_id: Q1491836
+- id: wikidata_q453793
+  title: P&O Nedlloyd
+  wikidata_id: Q453793
+- id: wikidata_q2355591
+  title: P.A. Semi
+  wikidata_id: Q2355591
+- id: wikidata_q7121914
+  title: Pace plc
+  wikidata_id: Q7121914
+- id: wikidata_q533547
+  title: Pacific Data Images
+  wikidata_id: Q533547
+- id: wikidata_q40971
+  title: Packard
+  wikidata_id: Q40971
+- id: wikidata_q1129996
+  title: Packard Bell
+  wikidata_id: Q1129996
+- id: wikidata_q3888718
+  title: Paddy Power
+  wikidata_id: Q3888718
+- id: wikidata_q17098552
+  title: Pafawag
+  wikidata_id: Q17098552
+- id: wikidata_q2046417
+  title: Paige automobile
+  wikidata_id: Q2046417
+- id: wikidata_q7126061
+  title: Pakshiraja Studios
+  wikidata_id: Q7126061
+- id: wikidata_q854437
+  title: Palm, Inc.
+  wikidata_id: Q854437
+- id: wikidata_q1139597
+  title: Palmers Shipbuilding and Iron Company
+  wikidata_id: Q1139597
+- id: wikidata_q4046361
+  title: Pamida
+  wikidata_id: Q4046361
+- id: wikidata_q8681
+  title: Pan Am
+  wikidata_id: Q8681
+- id: wikidata_q610089
+  title: PanAmSat
+  wikidata_id: Q610089
+- id: wikidata_q731471
+  title: Panhard
+  wikidata_id: Q731471
+- id: wikidata_q493163
+  title: Pantech
+  wikidata_id: Q493163
+- id: wikidata_q76846862
+  title: Paramount Global
+  wikidata_id: Q76846862
+- id: wikidata_q3302175
+  title: Paramount Parks
+  wikidata_id: Q3302175
+- id: wikidata_q2033921
+  title: Parex Bank
+  wikidata_id: Q2033921
+- id: wikidata_q1501379
+  title: Parker Brothers
+  wikidata_id: Q1501379
+- id: wikidata_q2052654
+  title: Parker-Hale
+  wikidata_id: Q2052654
+- id: wikidata_q197494
+  title: Parsons Marine Steam Turbine Company
+  wikidata_id: Q197494
+- id: wikidata_q4356911
+  title: Partek Oyj Abp
+  wikidata_id: Q4356911
+- id: wikidata_q2793276
+  title: Participant (company)
+  wikidata_id: Q2793276
+- id: wikidata_q321594
+  title: Pascha (brothel)
+  wikidata_id: Q321594
+- id: wikidata_q3368737
+  title: Pathé Exchange
+  wikidata_id: Q3368737
+- id: wikidata_q7157103
+  title: Państwowe Zakłady Inżynierii
+  wikidata_id: Q7157103
+- id: wikidata_q495007
+  title: Pechiney
+  wikidata_id: Q495007
+- id: wikidata_q1783748
+  title: Peerless Motor Company
+  wikidata_id: Q1783748
+- id: wikidata_q1477881
+  title: Pegaso
+  wikidata_id: Q1477881
+- id: wikidata_q2068881
+  title: Penguin Software
+  wikidata_id: Q2068881
+- id: wikidata_q1197895
+  title: Pennsylvania Railroad
+  wikidata_id: Q1197895
+- id: wikidata_q503673
+  title: Pentax
+  wikidata_id: Q503673
+- id: wikidata_q1928814
+  title: PeopleSoft
+  wikidata_id: Q1928814
+- id: wikidata_q9058233
+  title: PepsiAmericas
+  wikidata_id: Q9058233
+- id: wikidata_q2743865
+  title: Perdigão S.A.
+  wikidata_id: Q2743865
+- id: wikidata_q7169031
+  title: Perkins Bacon
+  wikidata_id: Q7169031
+- id: wikidata_q7170548
+  title: Personal Software Services
+  wikidata_id: Q7170548
+- id: wikidata_q2072547
+  title: Pertec
+  wikidata_id: Q2072547
+- id: wikidata_q2077322
+  title: Peter Norton Computing
+  wikidata_id: Q2077322
+- id: wikidata_q918156
+  title: Petersburg Tram Mechanical Factory
+  wikidata_id: Q918156
+- id: wikidata_q7178241
+  title: Peterson (company)
+  wikidata_id: Q7178241
+- id: wikidata_q2044874
+  title: Petri Camera
+  wikidata_id: Q2044874
+- id: wikidata_q1658505
+  title: Petrofina
+  wikidata_id: Q1658505
+- id: wikidata_q1475657
+  title: Petroleum Geo-Services
+  wikidata_id: Q1475657
+- id: wikidata_q663955
+  title: Petroplus
+  wikidata_id: Q663955
+- id: wikidata_q3377647
+  title: Petrotrin
+  wikidata_id: Q3377647
+- id: wikidata_q898992
+  title: Pharmacia
+  wikidata_id: Q898992
+- id: wikidata_q10626651
+  title: Pharmacia & Upjohn
+  wikidata_id: Q10626651
+- id: wikidata_q984130
+  title: Phelps Dodge
+  wikidata_id: Q984130
+- id: wikidata_q2714331
+  title: Philco
+  wikidata_id: Q2714331
+- id: wikidata_q884680
+  title: Philipp Holzmann
+  wikidata_id: Q884680
+- id: wikidata_q1476277
+  title: Phillips Petroleum Company
+  wikidata_id: Q1476277
+- id: wikidata_q879808
+  title: Phoenix AG
+  wikidata_id: Q879808
+- id: wikidata_q708349
+  title: Phoenix Solar
+  wikidata_id: Q708349
+- id: wikidata_q7190498
+  title: Picanol
+  wikidata_id: Q7190498
+- id: wikidata_q1390929
+  title: Piczo
+  wikidata_id: Q1390929
+- id: wikidata_q2206530
+  title: Piedboeuf Brewery
+  wikidata_id: Q2206530
+- id: wikidata_q40978
+  title: Pierce-Arrow Motor Car Company
+  wikidata_id: Q40978
+- id: wikidata_q1423726
+  title: Pillsbury (brand)
+  wikidata_id: Q1423726
+- id: wikidata_q1699941
+  title: Pinfari
+  wikidata_id: Q1699941
+- id: wikidata_q2096356
+  title: Piotr i Paweł
+  wikidata_id: Q2096356
+- id: wikidata_q3905627
+  title: Pirin-Fiat
+  wikidata_id: Q3905627
+- id: wikidata_q7199321
+  title: Pittsburgh Locomotive and Car Works
+  wikidata_id: Q7199321
+- id: wikidata_q2944088
+  title: Pixar Canada
+  wikidata_id: Q2944088
+- id: wikidata_q1628503
+  title: Platform HD
+  wikidata_id: Q1628503
+- id: wikidata_q946514
+  title: Plaxo
+  wikidata_id: Q946514
+- id: wikidata_q7204713
+  title: Plessey
+  wikidata_id: Q7204713
+- id: wikidata_q1936789
+  title: Plextor
+  wikidata_id: Q1936789
+- id: wikidata_q3182693
+  title: Polistil
+  wikidata_id: Q3182693
+- id: wikidata_q618466
+  title: Polski Fiat
+  wikidata_id: Q618466
+- id: wikidata_q11822475
+  title: PolskiBus.com
+  wikidata_id: Q11822475
+- id: wikidata_q1332937
+  title: Poly Implant Prothèse
+  wikidata_id: Q1332937
+- id: wikidata_q24930461
+  title: Post Bank (Russia)
+  wikidata_id: Q24930461
+- id: wikidata_q248909
+  title: Post Office Savings Bank (New Zealand)
+  wikidata_id: Q248909
+- id: wikidata_q404617
+  title: Postbank N.V.
+  wikidata_id: Q404617
+- id: wikidata_q892309
+  title: Posterous
+  wikidata_id: Q892309
+- id: wikidata_q2454299
+  title: Power Jets
+  wikidata_id: Q2454299
+- id: wikidata_q376399
+  title: PR Newswire
+  wikidata_id: Q376399
+- id: wikidata_q680214
+  title: Praktiker
+  wikidata_id: Q680214
+- id: wikidata_q968710
+  title: Pratt & Whitney Rocketdyne
+  wikidata_id: Q968710
+- id: wikidata_q902780
+  title: Praxair
+  wikidata_id: Q902780
+- id: wikidata_q7240330
+  title: Premier Motor Manufacturing Company
+  wikidata_id: Q7240330
+- id: wikidata_q820428
+  title: Pressed Steel Company
+  wikidata_id: Q820428
+- id: wikidata_q458778
+  title: Preussag
+  wikidata_id: Q458778
+- id: wikidata_q521096
+  title: Pride Fighting Championships
+  wikidata_id: Q521096
+- id: wikidata_q1270618
+  title: Prime Computer
+  wikidata_id: Q1270618
+- id: wikidata_q2110378
+  title: Prince Motor Company
+  wikidata_id: Q2110378
+- id: wikidata_q2095445
+  title: PRISA TV
+  wikidata_id: Q2095445
+- id: wikidata_q2129658
+  title: Privatbanen Sønderjylland
+  wikidata_id: Q2129658
+- id: wikidata_q3922428
+  title: Processor Technology
+  wikidata_id: Q3922428
+- id: wikidata_q928657
+  title: Prometheus Global Media
+  wikidata_id: Q928657
+- id: wikidata_q562686
+  title: Proto Motors
+  wikidata_id: Q562686
+- id: wikidata_q846601
+  title: ProtoStar
+  wikidata_id: Q846601
+- id: wikidata_q7252188
+  title: Protram
+  wikidata_id: Q7252188
+- id: wikidata_q2005282
+  title: Proximus
+  wikidata_id: Q2005282
+- id: wikidata_q275623
+  title: PSA Group
+  wikidata_id: Q275623
+- id: wikidata_q916365
+  title: Psikyo
+  wikidata_id: Q916365
+- id: wikidata_q7120660
+  title: PSINet
+  wikidata_id: Q7120660
+- id: wikidata_q1756771
+  title: Psion (company)
+  wikidata_id: Q1756771
+- id: wikidata_q750172
+  title: Publishing and Broadcasting Limited
+  wikidata_id: Q750172
+- id: wikidata_q2002710
+  title: Pullman Company
+  wikidata_id: Q2002710
+- id: wikidata_q3110506
+  title: Pullmantur Cruises
+  wikidata_id: Q3110506
+- id: wikidata_q7259822
+  title: Pumper Nic
+  wikidata_id: Q7259822
+- id: wikidata_q22674663
+  title: Pundt & Kohnert
+  wikidata_id: Q22674663
+- id: wikidata_q7262958
+  title: Pye (electronics company)
+  wikidata_id: Q7262958
+- id: wikidata_q2120895
+  title: Pöyry
+  wikidata_id: Q2120895
+- id: wikidata_q682533
+  title: Qimonda
+  wikidata_id: Q682533
+- id: wikidata_q3412590
+  title: Quadrics (company)
+  wikidata_id: Q3412590
+- id: wikidata_q23680099
+  title: Quadriga (cryptocurrency exchange)
+  wikidata_id: Q23680099
+- id: wikidata_q1648355
+  title: Quality Comics
+  wikidata_id: Q1648355
+- id: wikidata_q2737049
+  title: Quest Corporation
+  wikidata_id: Q2737049
+- id: wikidata_q282501
+  title: Quest Software
+  wikidata_id: Q282501
+- id: wikidata_q2123113
+  title: Quicksilva
+  wikidata_id: Q2123113
+- id: wikidata_q765680
+  title: Qwest
+  wikidata_id: Q765680
+- id: wikidata_q477459
+  title: Qype
+  wikidata_id: Q477459
+- id: wikidata_q1548575
+  title: R. & W. Hawthorn, Leslie and Company
+  wikidata_id: Q1548575
+- id: wikidata_q7278840
+  title: Racal
+  wikidata_id: Q7278840
+- id: wikidata_q16411699
+  title: Radio Factory RET
+  wikidata_id: Q16411699
+- id: wikidata_q11996863
+  title: Radionette
+  wikidata_id: Q11996863
+- id: wikidata_q3049360
+  title: Radiotelevisió Valenciana
+  wikidata_id: Q3049360
+- id: wikidata_q505846
+  title: Radiotjänst i Kiruna
+  wikidata_id: Q505846
+- id: wikidata_q630917
+  title: Rainier Motor Car Company
+  wikidata_id: Q630917
+- id: wikidata_q7287039
+  title: Rallet
+  wikidata_id: Q7287039
+- id: wikidata_q1122373
+  title: Ralliart
+  wikidata_id: Q1122373
+- id: wikidata_q17081865
+  title: Ralston Purina
+  wikidata_id: Q17081865
+- id: wikidata_q1145004
+  title: Randgold Resources
+  wikidata_id: Q1145004
+- id: wikidata_q3418995
+  title: Rank Xerox
+  wikidata_id: Q3418995
+- id: wikidata_q12066903
+  title: Ransomes, Sims & Jefferies
+  wikidata_id: Q12066903
+- id: wikidata_q1636892
+  title: RAO UES
+  wikidata_id: Q1636892
+- id: wikidata_q7294171
+  title: Rapid Motor Vehicle Company
+  wikidata_id: Q7294171
+- id: wikidata_q1493633
+  title: Rational Software
+  wikidata_id: Q1493633
+- id: wikidata_q3041294
+  title: RatPac Entertainment
+  wikidata_id: Q3041294
+- id: wikidata_q2095671
+  title: Rautaruukki
+  wikidata_id: Q2095671
+- id: wikidata_q218038
+  title: RCA Corporation
+  wikidata_id: Q218038
+- id: wikidata_q3928241
+  title: RDI Video Systems
+  wikidata_id: Q3928241
+- id: wikidata_q3421537
+  title: Reaction Motors
+  wikidata_id: Q3421537
+- id: wikidata_q1683930
+  title: Real3D
+  wikidata_id: Q1683930
+- id: wikidata_q2642863
+  title: Red Orb Entertainment
+  wikidata_id: Q2642863
+- id: wikidata_q498804
+  title: Redback Networks
+  wikidata_id: Q498804
+- id: wikidata_q7305489
+  title: Redbox
+  wikidata_id: Q7305489
+- id: wikidata_q7305794
+  title: Rederi Ab Sally
+  wikidata_id: Q7305794
+- id: wikidata_q7305826
+  title: Redfern (couture)
+  wikidata_id: Q7305826
+- id: wikidata_q3120829
+  title: RedOctane
+  wikidata_id: Q3120829
+- id: wikidata_q1747841
+  title: Reggiane
+  wikidata_id: Q1747841
+- id: wikidata_q928216
+  title: Regnecentralen
+  wikidata_id: Q928216
+- id: wikidata_q473334
+  title: Reichs-Rundfunk-Gesellschaft
+  wikidata_id: Q473334
+- id: wikidata_q566448
+  title: Reichswerke Hermann Göring
+  wikidata_id: Q566448
+- id: wikidata_q644813
+  title: Reliant Motors
+  wikidata_id: Q644813
+- id: wikidata_q1122504
+  title: Remington Arms
+  wikidata_id: Q1122504
+- id: wikidata_q1372129
+  title: Remington Rand
+  wikidata_id: Q1372129
+- id: wikidata_q768353
+  title: Renault Russia
+  wikidata_id: Q768353
+- id: wikidata_q1983591
+  title: Renegade Software
+  wikidata_id: Q1983591
+- id: wikidata_q1584348
+  title: REO Motor Car Company
+  wikidata_id: Q1584348
+- id: wikidata_q445331
+  title: Replay Studios
+  wikidata_id: Q445331
+- id: wikidata_q1487172
+  title: Republic Steel
+  wikidata_id: Q1487172
+- id: wikidata_q503564
+  title: Resolution plc
+  wikidata_id: Q503564
+- id: wikidata_q645558
+  title: Restorffs Bryggjarí
+  wikidata_id: Q645558
+- id: wikidata_q3458237
+  title: Revillon Frères
+  wikidata_id: Q3458237
+- id: wikidata_q1160868
+  title: Revolution Studios
+  wikidata_id: Q1160868
+- id: wikidata_q1781087
+  title: Rexam
+  wikidata_id: Q1781087
+- id: wikidata_q173601
+  title: Reynard Motorsport
+  wikidata_id: Q173601
+- id: wikidata_q3428914
+  title: Reynolds Group Holdings
+  wikidata_id: Q3428914
+- id: wikidata_q11069710
+  title: Rheinmetall Air Defence
+  wikidata_id: Q11069710
+- id: wikidata_q906828
+  title: Rhodia (company)
+  wikidata_id: Q906828
+- id: wikidata_q185334
+  title: Rhône-Poulenc
+  wikidata_id: Q185334
+- id: wikidata_q821172
+  title: RIA Novosti
+  wikidata_id: Q821172
+- id: wikidata_q7323147
+  title: Rich's (department store)
+  wikidata_id: Q7323147
+- id: wikidata_q7326545
+  title: Richard Hornsby & Sons
+  wikidata_id: Q7326545
+- id: wikidata_q4048297
+  title: Richmond Locomotive Works
+  wikidata_id: Q4048297
+- id: wikidata_q7333095
+  title: Rieger–Kloss
+  wikidata_id: Q7333095
+- id: wikidata_q106170
+  title: Riggs Bank
+  wikidata_id: Q106170
+- id: wikidata_q4354496
+  title: Riihimäki glass
+  wikidata_id: Q4354496
+- id: wikidata_q15290999
+  title: Riker Electric Vehicle Company
+  wikidata_id: Q15290999
+- id: wikidata_q1189424
+  title: Ring Ka King
+  wikidata_id: Q1189424
+- id: wikidata_q1666532
+  title: Riunione Adriatica di Sicurtà
+  wikidata_id: Q1666532
+- id: wikidata_q2005933
+  title: Rivarossi
+  wikidata_id: Q2005933
+- id: wikidata_q7338225
+  title: Riverhillsoft
+  wikidata_id: Q7338225
+- id: wikidata_q3294930
+  title: RJR Nabisco
+  wikidata_id: Q3294930
+- id: wikidata_q267282
+  title: RKO Pictures
+  wikidata_id: Q267282
+- id: wikidata_q1140656
+  title: Rocar
+  wikidata_id: Q1140656
+- id: wikidata_q7337143
+  title: Rocketdyne
+  wikidata_id: Q7337143
+- id: wikidata_q461210
+  title: Rockwell Collins
+  wikidata_id: Q461210
+- id: wikidata_q4395993
+  title: Rodovid Bank
+  wikidata_id: Q4395993
+- id: wikidata_q870123
+  title: Rofin-Sinar
+  wikidata_id: Q870123
+- id: wikidata_q2734911
+  title: Rogers Locomotive and Machine Works
+  wikidata_id: Q2734911
+- id: wikidata_q1251550
+  title: Rogožarski
+  wikidata_id: Q1251550
+- id: wikidata_q462234
+  title: Rolladen-Schneider Flugzeugbau
+  wikidata_id: Q462234
+- id: wikidata_q1551857
+  title: Rolland-Pilain
+  wikidata_id: Q1551857
+- id: wikidata_q679888
+  title: Rolls-Royce Limited
+  wikidata_id: Q679888
+- id: wikidata_q2070859
+  title: Rolls-Royce Motors
+  wikidata_id: Q2070859
+- id: wikidata_q2533818
+  title: Rollston
+  wikidata_id: Q2533818
+- id: wikidata_q3441266
+  title: Romstar
+  wikidata_id: Q3441266
+- id: wikidata_q637322
+  title: RONPhos
+  wikidata_id: Q637322
+- id: wikidata_q4356678
+  title: Rosenlew
+  wikidata_id: Q4356678
+- id: wikidata_q1491920
+  title: Rotaprint
+  wikidata_id: Q1491920
+- id: wikidata_q444327
+  title: Rotary Rocket
+  wikidata_id: Q444327
+- id: wikidata_q597191
+  title: Rothmans International
+  wikidata_id: Q597191
+- id: wikidata_q64017682
+  title: Roulette Records
+  wikidata_id: Q64017682
+- id: wikidata_q3443446
+  title: Roussel Uclaf
+  wikidata_id: Q3443446
+- id: wikidata_q2625271
+  title: Rover Group
+  wikidata_id: Q2625271
+- id: wikidata_q769519
+  title: Royal African Company
+  wikidata_id: Q769519
+- id: wikidata_q834282
+  title: Royal Imtech N.V.
+  wikidata_id: Q834282
+- id: wikidata_q2171067
+  title: Royal Mail Steam Packet Company
+  wikidata_id: Q2171067
+- id: wikidata_q7374497
+  title: Royal Mint (Denmark)
+  wikidata_id: Q7374497
+- id: wikidata_q1614803
+  title: Ruby-Spears
+  wikidata_id: Q1614803
+- id: wikidata_q916889
+  title: Ruehl No.925
+  wikidata_id: Q916889
+- id: wikidata_q879890
+  title: Ruhrgas
+  wikidata_id: Q879890
+- id: wikidata_q7381313
+  title: Russell & Company
+  wikidata_id: Q7381313
+- id: wikidata_q1344438
+  title: Russian Trading System
+  wikidata_id: Q1344438
+- id: wikidata_q753193
+  title: Russian-American Company
+  wikidata_id: Q753193
+- id: wikidata_q2472186
+  title: Russo-Asiatic Bank
+  wikidata_id: Q2472186
+- id: wikidata_q2177339
+  title: Russo-Balt
+  wikidata_id: Q2177339
+- id: wikidata_q1571336
+  title: Ruston & Hornsby
+  wikidata_id: Q1571336
+- id: wikidata_q1412290
+  title: Ryan Aeronautical
+  wikidata_id: Q1412290
+- id: wikidata_q3356403
+  title: Saab-Scania
+  wikidata_id: Q3356403
+- id: wikidata_q188115
+  title: SABA (electronics manufacturer)
+  wikidata_id: Q188115
+- id: wikidata_q4995
+  title: SABMiller
+  wikidata_id: Q4995
+- id: wikidata_q2210896
+  title: Sacnoth
+  wikidata_id: Q2210896
+- id: wikidata_q2004357
+  title: Sadia
+  wikidata_id: Q2004357
+- id: wikidata_q16258294
+  title: Saehan Motors
+  wikidata_id: Q16258294
+- id: wikidata_q1189623
+  title: Saga Petroleum
+  wikidata_id: Q1189623
+- id: wikidata_q1421423
+  title: SAI Ambrosini
+  wikidata_id: Q1421423
+- id: wikidata_q2037004
+  title: Salmson
+  wikidata_id: Q2037004
+- id: wikidata_q2034767
+  title: Salomon Brothers
+  wikidata_id: Q2034767
+- id: wikidata_q282175
+  title: Salora Oy
+  wikidata_id: Q282175
+- id: wikidata_q7408955
+  title: Samba (bank)
+  wikidata_id: Q7408955
+- id: wikidata_q1990758
+  title: SAME (tractors)
+  wikidata_id: Q1990758
+- id: wikidata_q919983
+  title: Sammy Corporation
+  wikidata_id: Q919983
+- id: wikidata_q2568744
+  title: Samolot
+  wikidata_id: Q2568744
+- id: wikidata_q16258311
+  title: Samsung Commercial Vehicles
+  wikidata_id: Q16258311
+- id: wikidata_q7416135
+  title: Sanders Associates
+  wikidata_id: Q7416135
+- id: wikidata_q2068111
+  title: Sanlu Group
+  wikidata_id: Q2068111
+- id: wikidata_q499362
+  title: Sanpaolo IMI
+  wikidata_id: Q499362
+- id: wikidata_q1123543
+  title: Sansui Electric
+  wikidata_id: Q1123543
+- id: wikidata_q2704059
+  title: Santa Cruz Operation
+  wikidata_id: Q2704059
+- id: wikidata_q4670996
+  title: Sanwa Bank
+  wikidata_id: Q4670996
+- id: wikidata_q49203
+  title: Sanyo
+  wikidata_id: Q49203
+- id: wikidata_q660309
+  title: Sara Lee Corporation
+  wikidata_id: Q660309
+- id: wikidata_q17070377
+  title: Saradha Group financial scandal
+  wikidata_id: Q17070377
+- id: wikidata_q3950538
+  title: Saremar
+  wikidata_id: Q3950538
+- id: wikidata_q1757827
+  title: Satmex
+  wikidata_id: Q1757827
+- id: wikidata_q848754
+  title: Saudi Oger
+  wikidata_id: Q848754
+- id: wikidata_q365515
+  title: Saurer
+  wikidata_id: Q365515
+- id: wikidata_q7428836
+  title: Saxon Motor Car Company
+  wikidata_id: Q7428836
+- id: wikidata_q2143391
+  title: SBS Broadcasting Group
+  wikidata_id: Q2143391
+- id: wikidata_q1770367
+  title: SCADTA
+  wikidata_id: Q1770367
+- id: wikidata_q793780
+  title: Scarfilm
+  wikidata_id: Q793780
+- id: wikidata_q1129747
+  title: SCAT (automobile)
+  wikidata_id: Q1129747
+- id: wikidata_q2909773
+  title: Schenectady Locomotive Works
+  wikidata_id: Q2909773
+- id: wikidata_q249723
+  title: Schering-Plough
+  wikidata_id: Q249723
+- id: wikidata_q573094
+  title: Schichau-Werke
+  wikidata_id: Q573094
+- id: wikidata_q2247551
+  title: Schneider Rundfunkwerke
+  wikidata_id: Q2247551
+- id: wikidata_q7431877
+  title: Schneider-Creusot
+  wikidata_id: Q7431877
+- id: wikidata_q7432987
+  title: Schultz & Larsen
+  wikidata_id: Q7432987
+- id: wikidata_q1414290
+  title: Schweizer Aircraft
+  wikidata_id: Q1414290
+- id: wikidata_q356558
+  title: Schweizer Radio DRS
+  wikidata_id: Q356558
+- id: wikidata_q627681
+  title: Schweizerische Wagons- und Aufzügefabrik AG Schlieren-Zürich
+  wikidata_id: Q627681
+- id: wikidata_q28195060
+  title: SCi Games
+  wikidata_id: Q28195060
+- id: wikidata_q24298808
+  title: SCL Group
+  wikidata_id: Q24298808
+- id: wikidata_q8824673
+  title: SCO Group
+  wikidata_id: Q8824673
+- id: wikidata_q7436709
+  title: Scott Lithgow
+  wikidata_id: Q7436709
+- id: wikidata_q953319
+  title: Scott Paper Company
+  wikidata_id: Q953319
+- id: wikidata_q1777807
+  title: Scottish & Newcastle
+  wikidata_id: Q1777807
+- id: wikidata_q3472056
+  title: ScrewAttack
+  wikidata_id: Q3472056
+- id: wikidata_q131885
+  title: Scripps-Booth
+  wikidata_id: Q131885
+- id: wikidata_q3953521
+  title: Sea Containers
+  wikidata_id: Q3953521
+- id: wikidata_q688785
+  title: Sea Launch
+  wikidata_id: Q688785
+- id: wikidata_q693802
+  title: SeaFrance
+  wikidata_id: Q693802
+- id: wikidata_q1130246
+  title: Seagle Air
+  wikidata_id: Q1130246
+- id: wikidata_q2262325
+  title: Sears Canada
+  wikidata_id: Q2262325
+- id: wikidata_q7441955
+  title: Seaspeed
+  wikidata_id: Q7441955
+- id: wikidata_q2262426
+  title: Seatrain Lines
+  wikidata_id: Q2262426
+- id: wikidata_q1093670
+  title: Seattle Computer Products
+  wikidata_id: Q1093670
+- id: wikidata_q162414
+  title: SeaWind Line
+  wikidata_id: Q162414
+- id: wikidata_q1152369
+  title: Section Eight Productions
+  wikidata_id: Q1152369
+- id: wikidata_q2264100
+  title: Securicor
+  wikidata_id: Q2264100
+- id: wikidata_q1426765
+  title: Seddon Atkinson
+  wikidata_id: Q1426765
+- id: wikidata_q739720
+  title: Sedmoi Kontinent
+  wikidata_id: Q739720
+- id: wikidata_q499740
+  title: Seeburg Corporation
+  wikidata_id: Q499740
+- id: wikidata_q2288948
+  title: Seibu Kaihatsu
+  wikidata_id: Q2288948
+- id: wikidata_q7447830
+  title: Selena Etc.
+  wikidata_id: Q7447830
+- id: wikidata_q2205770
+  title: Selex ES
+  wikidata_id: Q2205770
+- id: wikidata_q2205784
+  title: SELEX Sistemi Integrati
+  wikidata_id: Q2205784
+- id: wikidata_q1773154
+  title: Semic Press
+  wikidata_id: Q1773154
+- id: wikidata_q390732
+  title: Sendo
+  wikidata_id: Q390732
+- id: wikidata_q302226
+  title: Sentinel Waggon Works
+  wikidata_id: Q302226
+- id: wikidata_q196405
+  title: Seoul Metropolitan Rapid Transit Corporation
+  wikidata_id: Q196405
+- id: wikidata_q3479085
+  title: Sequana Capital
+  wikidata_id: Q3479085
+- id: wikidata_q7452493
+  title: Sequent Computer Systems
+  wikidata_id: Q7452493
+- id: wikidata_q669903
+  title: Serono
+  wikidata_id: Q669903
+- id: wikidata_q7389874
+  title: SES Americom
+  wikidata_id: Q7389874
+- id: wikidata_q2205870
+  title: SES World Skies
+  wikidata_id: Q2205870
+- id: wikidata_q1145156
+  title: Sevel Argentina
+  wikidata_id: Q1145156
+- id: wikidata_q2406160
+  title: Shaba Games
+  wikidata_id: Q2406160
+- id: wikidata_q476988
+  title: Sharp, Stewart and Company
+  wikidata_id: Q476988
+- id: wikidata_q1516849
+  title: Shaw Communications
+  wikidata_id: Q1516849
+- id: wikidata_q3481600
+  title: Shaw Media
+  wikidata_id: Q3481600
+- id: wikidata_q2277513
+  title: Shawinigan Water & Power Company
+  wikidata_id: Q2277513
+- id: wikidata_q7494873
+  title: Sheridan (automobile)
+  wikidata_id: Q7494873
+- id: wikidata_q1856195
+  title: Shimmer Women Athletes
+  wikidata_id: Q1856195
+- id: wikidata_q841573
+  title: Shin-Keisei Electric Railway
+  wikidata_id: Q841573
+- id: wikidata_q7497366
+  title: Shine Group
+  wikidata_id: Q7497366
+- id: wikidata_q340209
+  title: Shiny Entertainment
+  wikidata_id: Q340209
+- id: wikidata_q905049
+  title: Shire (pharmaceutical company)
+  wikidata_id: Q905049
+- id: wikidata_q277115
+  title: Showa Shell Sekiyu
+  wikidata_id: Q277115
+- id: wikidata_q1129966
+  title: Shuanghuan Auto
+  wikidata_id: Q1129966
+- id: wikidata_q1344715
+  title: Shugart Associates
+  wikidata_id: Q1344715
+- id: wikidata_q786933
+  title: Sibirtelecom
+  wikidata_id: Q786933
+- id: wikidata_q2143512
+  title: Siebel Systems
+  wikidata_id: Q2143512
+- id: wikidata_q594443
+  title: Siel
+  wikidata_id: Q594443
+- id: wikidata_q2290583
+  title: Siemens & Halske
+  wikidata_id: Q2290583
+- id: wikidata_q639440
+  title: Siemens Mobile
+  wikidata_id: Q639440
+- id: wikidata_q875609
+  title: Siemens Nixdorf
+  wikidata_id: Q875609
+- id: wikidata_q680841
+  title: Sigma-Aldrich
+  wikidata_id: Q680841
+- id: wikidata_q24204571
+  title: Signature Bank
+  wikidata_id: Q24204571
+- id: wikidata_q10371490
+  title: Silicon Dreams Studio
+  wikidata_id: Q10371490
+- id: wikidata_q623459
+  title: Silicon Graphics
+  wikidata_id: Q623459
+- id: wikidata_q2003999
+  title: Silicon Image
+  wikidata_id: Q2003999
+- id: wikidata_q173357
+  title: Simca
+  wikidata_id: Q173357
+- id: wikidata_q7517463
+  title: Simca do Brasil
+  wikidata_id: Q7517463
+- id: wikidata_q4049509
+  title: Simmons Airlines
+  wikidata_id: Q4049509
+- id: wikidata_q935959
+  title: Simpsons (department store)
+  wikidata_id: Q935959
+- id: wikidata_q1581090
+  title: Simulations Publications, Inc.
+  wikidata_id: Q1581090
+- id: wikidata_q55375194
+  title: Simyo
+  wikidata_id: Q55375194
+- id: wikidata_q7522044
+  title: Sinclair Radionics
+  wikidata_id: Q7522044
+- id: wikidata_q7524808
+  title: Sino Satellite Communications
+  wikidata_id: Q7524808
+- id: wikidata_q1988046
+  title: Sinohydro
+  wikidata_id: Q1988046
+- id: wikidata_q3943654
+  title: SIP (company)
+  wikidata_id: Q3943654
+- id: wikidata_q9072352
+  title: SIP Animation
+  wikidata_id: Q9072352
+- id: wikidata_q1464560
+  title: SiRF
+  wikidata_id: Q1464560
+- id: wikidata_q996079
+  title: Sirius Satellite Radio
+  wikidata_id: Q996079
+- id: wikidata_q1395742
+  title: Sirius Software
+  wikidata_id: Q1395742
+- id: wikidata_q304208
+  title: Sirius Systems Technology
+  wikidata_id: Q304208
+- id: wikidata_q824278
+  title: Six Flags (1961–2024)
+  wikidata_id: Q824278
+- id: wikidata_q7533680
+  title: Skabo Jernbanevognfabrikk
+  wikidata_id: Q7533680
+- id: wikidata_q1930960
+  title: Skandinavisk Aero Industri
+  wikidata_id: Q1930960
+- id: wikidata_q3486445
+  title: Skydance Media
+  wikidata_id: Q3486445
+- id: wikidata_q564159
+  title: SkySails
+  wikidata_id: Q564159
+- id: wikidata_q7808625
+  title: Slack Technologies
+  wikidata_id: Q7808625
+- id: wikidata_q2412425
+  title: Slant Six Games
+  wikidata_id: Q2412425
+- id: wikidata_q2294054
+  title: Sleepycat Software
+  wikidata_id: Q2294054
+- id: wikidata_q1193145
+  title: Slightly Mad Studios
+  wikidata_id: Q1193145
+- id: wikidata_q1048250
+  title: Slovak Airlines
+  wikidata_id: Q1048250
+- id: wikidata_q153679
+  title: Small Planet Airlines
+  wikidata_id: Q153679
+- id: wikidata_q1684922
+  title: Smit International
+  wikidata_id: Q1684922
+- id: wikidata_q2295283
+  title: Smith, Elder & Co.
+  wikidata_id: Q2295283
+- id: wikidata_q501195
+  title: Smoky Mountain Wrestling
+  wikidata_id: Q501195
+- id: wikidata_q2631680
+  title: Snoras
+  wikidata_id: Q2631680
+- id: wikidata_q2560289
+  title: SNS Reaal
+  wikidata_id: Q2560289
+- id: wikidata_q3488487
+  title: Sociedad Minera y Metalúrgica de Peñarroya
+  wikidata_id: Q3488487
+- id: wikidata_q12741048
+  title: Societatea Pentru Exploatări Tehnice
+  wikidata_id: Q12741048
+- id: wikidata_q3963338
+  title: Società Generale Immobiliare
+  wikidata_id: Q3963338
+- id: wikidata_q3963337
+  title: Società Generale Semiconduttori
+  wikidata_id: Q3963337
+- id: wikidata_q904589
+  title: Società Italiana Ernesto Breda
+  wikidata_id: Q904589
+- id: wikidata_q13634023
+  title: Società per le Strade Ferrate del Mediterraneo
+  wikidata_id: Q13634023
+- id: wikidata_q3459850
+  title: Socimi
+  wikidata_id: Q3459850
+- id: wikidata_q2756040
+  title: Société Alsacienne de Constructions Mécaniques
+  wikidata_id: Q2756040
+- id: wikidata_q671488
+  title: Société Anonyme des Ateliers de Sécheron
+  wikidata_id: Q671488
+- id: wikidata_q7552905
+  title: Société Astra
+  wikidata_id: Q7552905
+- id: wikidata_q212095
+  title: Société Boisavia
+  wikidata_id: Q212095
+- id: wikidata_q16674603
+  title: Société d'étude et de réalisation d'engins balistiques
+  wikidata_id: Q16674603
+- id: wikidata_q3487924
+  title: Société de Construction des Batignolles
+  wikidata_id: Q3487924
+- id: wikidata_q3488046
+  title: Société des Avions Bernard
+  wikidata_id: Q3488046
+- id: wikidata_q1321361
+  title: Société Franco-Belge
+  wikidata_id: Q1321361
+- id: wikidata_q1512800
+  title: Société Générale de Belgique
+  wikidata_id: Q1512800
+- id: wikidata_q1358810
+  title: Société Industrielle pour l'Aéronautique
+  wikidata_id: Q1358810
+- id: wikidata_q3487579
+  title: Société J. F. Cail & Cie
+  wikidata_id: Q3487579
+- id: wikidata_q3218462
+  title: Société Latham
+  wikidata_id: Q3218462
+- id: wikidata_q7552931
+  title: Société Provençale de Constructions Aéronautiques
+  wikidata_id: Q7552931
+- id: wikidata_q694476
+  title: Sodomka
+  wikidata_id: Q694476
+- id: wikidata_q2297358
+  title: Soennecken
+  wikidata_id: Q2297358
+- id: wikidata_q1457205
+  title: Softdisk
+  wikidata_id: Q1457205
+- id: wikidata_q7553838
+  title: SoftLayer
+  wikidata_id: Q7553838
+- id: wikidata_q1389810
+  title: Software 2000
+  wikidata_id: Q1389810
+- id: wikidata_q7554189
+  title: Software Creations
+  wikidata_id: Q7554189
+- id: wikidata_q920568
+  title: SOKO
+  wikidata_id: Q920568
+- id: wikidata_q3044849
+  title: Solar Euromed
+  wikidata_id: Q3044849
+- id: wikidata_q7555824
+  title: SolarCity
+  wikidata_id: Q7555824
+- id: wikidata_q6272432
+  title: Solectron
+  wikidata_id: Q6272432
+- id: wikidata_q544229
+  title: Solon SE
+  wikidata_id: Q544229
+- id: wikidata_q3271267
+  title: Solyndra
+  wikidata_id: Q3271267
+- id: wikidata_q7561813
+  title: Sonic Foundry
+  wikidata_id: Q7561813
+- id: wikidata_q3001888
+  title: Sony BMG
+  wikidata_id: Q3001888
+- id: wikidata_q7562488
+  title: Sony Imagesoft
+  wikidata_id: Q7562488
+- id: wikidata_q376692
+  title: Sony Mobile
+  wikidata_id: Q376692
+- id: wikidata_q1635330
+  title: Sorefame
+  wikidata_id: Q1635330
+- id: wikidata_q1813510
+  title: Sourcefire
+  wikidata_id: Q1813510
+- id: wikidata_q2304362
+  title: South Australian Company
+  wikidata_id: Q2304362
+- id: wikidata_q17070587
+  title: South Sudan Supreme Airlines
+  wikidata_id: Q17070587
+- id: wikidata_q17141630
+  title: Southern Bell
+  wikidata_id: Q17141630
+- id: wikidata_q1473764
+  title: Southern Pacific Railroad
+  wikidata_id: Q1473764
+- id: wikidata_q663120
+  title: Southern Railway (U.S.)
+  wikidata_id: Q663120
+- id: wikidata_q741266
+  title: Southern Railway (UK)
+  wikidata_id: Q741266
+- id: wikidata_q3492217
+  title: SouthPeak Games
+  wikidata_id: Q3492217
+- id: wikidata_q908317
+  title: SpaceDev
+  wikidata_id: Q908317
+- id: wikidata_q1192654
+  title: Spansion
+  wikidata_id: Q1192654
+- id: wikidata_q7573885
+  title: Spartan Aircraft Company
+  wikidata_id: Q7573885
+- id: wikidata_q1784237
+  title: Spectravideo
+  wikidata_id: Q1784237
+- id: wikidata_q2546443
+  title: Speedwell Motor Car Company
+  wikidata_id: Q2546443
+- id: wikidata_q784567
+  title: Sperry Corporation
+  wikidata_id: Q784567
+- id: wikidata_q7392558
+  title: SPICA
+  wikidata_id: Q7392558
+- id: wikidata_q2311854
+  title: Splitska Banka
+  wikidata_id: Q2311854
+- id: wikidata_q301965
+  title: Sprint Corporation
+  wikidata_id: Q301965
+- id: wikidata_q1476367
+  title: Spyglass, Inc.
+  wikidata_id: Q1476367
+- id: wikidata_q7393338
+  title: SS Cars
+  wikidata_id: Q7393338
+- id: wikidata_q1675535
+  title: SSL International
+  wikidata_id: Q1675535
+- id: wikidata_q2700883
+  title: ST-Ericsson
+  wikidata_id: Q2700883
+- id: wikidata_q2319810
+  title: St. Jude Medical
+  wikidata_id: Q2319810
+- id: wikidata_q7589579
+  title: St. Louis Car Company
+  wikidata_id: Q7589579
+- id: wikidata_q2320362
+  title: St. Louis–San Francisco Railway
+  wikidata_id: Q2320362
+- id: wikidata_q10676872
+  title: Stabilimenti Farina
+  wikidata_id: Q10676872
+- id: wikidata_q502713
+  title: Stabilimento Tecnico Triestino
+  wikidata_id: Q502713
+- id: wikidata_q1189642
+  title: Stampede Wrestling
+  wikidata_id: Q1189642
+- id: wikidata_q3481475
+  title: Standa
+  wikidata_id: Q3481475
+- id: wikidata_q375791
+  title: Standard Oil
+  wikidata_id: Q375791
+- id: wikidata_q634417
+  title: Standard Oil Company (Ohio)
+  wikidata_id: Q634417
+- id: wikidata_q3496565
+  title: Standard Steel Car Company
+  wikidata_id: Q3496565
+- id: wikidata_q2330305
+  title: Standard Telephones and Cables
+  wikidata_id: Q2330305
+- id: wikidata_q924847
+  title: Stanford Financial Group
+  wikidata_id: Q924847
+- id: wikidata_q1787417
+  title: Star Bonifacio Echeverria
+  wikidata_id: Q1787417
+- id: wikidata_q316875
+  title: Star Division
+  wikidata_id: Q316875
+- id: wikidata_q12221
+  title: Starobrno Brewery
+  wikidata_id: Q12221
+- id: wikidata_q1326469
+  title: StartCom
+  wikidata_id: Q1326469
+- id: wikidata_q552363
+  title: Starwood Hotels and Resorts
+  wikidata_id: Q552363
+- id: wikidata_q3764985
+  title: State Bank of Hyderabad
+  wikidata_id: Q3764985
+- id: wikidata_q16531279
+  title: State Bank of Morocco
+  wikidata_id: Q16531279
+- id: wikidata_q2335379
+  title: Stearns (automobile)
+  wikidata_id: Q2335379
+- id: wikidata_q3972237
+  title: Steeltown Records
+  wikidata_id: Q3972237
+- id: wikidata_q7606727
+  title: Steib Metallbau
+  wikidata_id: Q7606727
+- id: wikidata_q459539
+  title: Stempel Type Foundry
+  wikidata_id: Q459539
+- id: wikidata_q7611354
+  title: Sterling (marque)
+  wikidata_id: Q7611354
+- id: wikidata_q3498776
+  title: Stern Electronics
+  wikidata_id: Q3498776
+- id: wikidata_q3973275
+  title: Stern's
+  wikidata_id: Q3973275
+- id: wikidata_q7615452
+  title: Stevens-Duryea
+  wikidata_id: Q7615452
+- id: wikidata_q694450
+  title: Steyr-Daimler-Puch
+  wikidata_id: Q694450
+- id: wikidata_q2350255
+  title: Stinson Aircraft Company
+  wikidata_id: Q2350255
+- id: wikidata_q2603159
+  title: Stirling Energy Systems
+  wikidata_id: Q2603159
+- id: wikidata_q1365713
+  title: Stockholms Banco
+  wikidata_id: Q1365713
+- id: wikidata_q10680526
+  title: Stockholms Enskilda Bank
+  wikidata_id: Q10680526
+- id: wikidata_q4978195
+  title: Stocznia Gdynia
+  wikidata_id: Q4978195
+- id: wikidata_q2350904
+  title: Stoddard-Dayton
+  wikidata_id: Q2350904
+- id: wikidata_q483971
+  title: Stone Music
+  wikidata_id: Q483971
+- id: wikidata_q3040362
+  title: Stoomvaart Maatschappij Zeeland
+  wikidata_id: Q3040362
+- id: wikidata_q7619882
+  title: Stor-Oslo Lokaltrafikk
+  wikidata_id: Q7619882
+- id: wikidata_q1778063
+  title: StorageTek
+  wikidata_id: Q1778063
+- id: wikidata_q1268871
+  title: Strategic Simulations
+  wikidata_id: Q1268871
+- id: wikidata_q1074205
+  title: Strikeforce (mixed martial arts)
+  wikidata_id: Q1074205
+- id: wikidata_q15788680
+  title: Stronach Group
+  wikidata_id: Q15788680
+- id: wikidata_q938876
+  title: Studebaker
+  wikidata_id: Q938876
+- id: wikidata_q1524298
+  title: STX Finland
+  wikidata_id: Q1524298
+- id: wikidata_q19309640
+  title: Styling Garage
+  wikidata_id: Q19309640
+- id: wikidata_q647689
+  title: SUAL Group
+  wikidata_id: Q647689
+- id: wikidata_q959814
+  title: Suez Company (1858–1997)
+  wikidata_id: Q959814
+- id: wikidata_q12003930
+  title: Sulitjelma Mines
+  wikidata_id: Q12003930
+- id: wikidata_q1972867
+  title: Sumitomo Metal Industries
+  wikidata_id: Q1972867
+- id: wikidata_q14647
+  title: Sun Microsystems
+  wikidata_id: Q14647
+- id: wikidata_q7638152
+  title: SunNet
+  wikidata_id: Q7638152
+- id: wikidata_q181507
+  title: SunTrust
+  wikidata_id: Q181507
+- id: wikidata_q4039262
+  title: Superior Coach Company
+  wikidata_id: Q4039262
+- id: wikidata_q3504746
+  title: Supermercados Gigante
+  wikidata_id: Q3504746
+- id: wikidata_q1646982
+  title: SuperSeaCat
+  wikidata_id: Q1646982
+- id: wikidata_q1975332
+  title: Surabaya Stock Exchange
+  wikidata_id: Q1975332
+- id: wikidata_q1503042
+  title: Svema
+  wikidata_id: Q1503042
+- id: wikidata_q1456679
+  title: Svenska Aero
+  wikidata_id: Q1456679
+- id: wikidata_q575146
+  title: Svyazinvest
+  wikidata_id: Q575146
+- id: wikidata_q3506478
+  title: Swedish American Line
+  wikidata_id: Q3506478
+- id: wikidata_q3487910
+  title: Swiss Bank Corporation
+  wikidata_id: Q3487910
+- id: wikidata_q669606
+  title: Swiss Locomotive and Machine Works
+  wikidata_id: Q669606
+- id: wikidata_q2883432
+  title: Swiss Volksbank
+  wikidata_id: Q2883432
+- id: wikidata_q259966
+  title: Sybase
+  wikidata_id: Q259966
+- id: wikidata_q7660261
+  title: Sydvaranger
+  wikidata_id: Q7660261
+- id: wikidata_q2034213
+  title: Symbolics
+  wikidata_id: Q2034213
+- id: wikidata_q2375620
+  title: Synanon
+  wikidata_id: Q2375620
+- id: wikidata_q2375623
+  title: Synapse Software
+  wikidata_id: Q2375623
+- id: wikidata_q2004088
+  title: Syndicate Bank
+  wikidata_id: Q2004088
+- id: wikidata_q1271966
+  title: Synertek
+  wikidata_id: Q1271966
+- id: wikidata_q469634
+  title: Synetic GmbH
+  wikidata_id: Q469634
+- id: wikidata_q7662493
+  title: Synnex
+  wikidata_id: Q7662493
+- id: wikidata_q7661928
+  title: SynOptics
+  wikidata_id: Q7661928
+- id: wikidata_q388927
+  title: SyQuest Technology
+  wikidata_id: Q388927
+- id: wikidata_q3979269
+  title: Sèleco
+  wikidata_id: Q3979269
+- id: wikidata_q2379642
+  title: Söderbloms Gjuteri & Mekaniska Verkstad
+  wikidata_id: Q2379642
+- id: wikidata_q764588
+  title: Tachikawa Aircraft Company
+  wikidata_id: Q764588
+- id: wikidata_q1988415
+  title: Tadiran
+  wikidata_id: Q1988415
+- id: wikidata_q7675027
+  title: Taft Broadcasting
+  wikidata_id: Q7675027
+- id: wikidata_q1550700
+  title: TagAZ
+  wikidata_id: Q1550700
+- id: wikidata_q4006966
+  title: Taiwan Star Telecom
+  wikidata_id: Q4006966
+- id: wikidata_q11444711
+  title: Taiyo Kobe Bank
+  wikidata_id: Q11444711
+- id: wikidata_q3028965
+  title: Takara
+  wikidata_id: Q3028965
+- id: wikidata_q833986
+  title: Takata Corporation
+  wikidata_id: Q833986
+- id: wikidata_q2390313
+  title: Taligent
+  wikidata_id: Q2390313
+- id: wikidata_q838716
+  title: Talisman Energy
+  wikidata_id: Q838716
+- id: wikidata_q7679725
+  title: Talkback Thames
+  wikidata_id: Q7679725
+- id: wikidata_q3514543
+  title: Talleres Loring
+  wikidata_id: Q3514543
+- id: wikidata_q2066773
+  title: Tampella
+  wikidata_id: Q2066773
+- id: wikidata_q7681997
+  title: Tan's Film
+  wikidata_id: Q7681997
+- id: wikidata_q1769702
+  title: Tandberg
+  wikidata_id: Q1769702
+- id: wikidata_q1783846
+  title: Tandem Computers
+  wikidata_id: Q1783846
+- id: wikidata_q3980779
+  title: Tandon Corporation
+  wikidata_id: Q3980779
+- id: wikidata_q371267
+  title: Tanjug
+  wikidata_id: Q371267
+- id: wikidata_q899438
+  title: Tashkent Mechanical Plant
+  wikidata_id: Q899438
+- id: wikidata_q2628495
+  title: Tata Hispano
+  wikidata_id: Q2628495
+- id: wikidata_q1781671
+  title: Tata Steel Netherlands
+  wikidata_id: Q1781671
+- id: wikidata_q2817198
+  title: Tauro Sport Auto
+  wikidata_id: Q2817198
+- id: wikidata_q22672072
+  title: Tawon Car
+  wikidata_id: Q22672072
+- id: wikidata_q7689500
+  title: Taxan
+  wikidata_id: Q7689500
+- id: wikidata_q1136242
+  title: TDK Mediactive
+  wikidata_id: Q1136242
+- id: wikidata_q7691711
+  title: Teany
+  wikidata_id: Q7691711
+- id: wikidata_q1715931
+  title: Tech Data
+  wikidata_id: Q1715931
+- id: wikidata_q1423789
+  title: Tecmo
+  wikidata_id: Q1423789
+- id: wikidata_q240146
+  title: Tecnomatix
+  wikidata_id: Q240146
+- id: wikidata_q7695107
+  title: Teisco
+  wikidata_id: Q7695107
+- id: wikidata_q930381
+  title: Tekla
+  wikidata_id: Q930381
+- id: wikidata_q7695463
+  title: Tekno (toy manufacturer)
+  wikidata_id: Q7695463
+- id: wikidata_q1865306
+  title: Tele Atlas
+  wikidata_id: Q1865306
+- id: wikidata_q6131902
+  title: Tele-Communications Inc.
+  wikidata_id: Q6131902
+- id: wikidata_q594468
+  title: Teledesic
+  wikidata_id: Q594468
+- id: wikidata_q325635
+  title: Telefunken
+  wikidata_id: Q325635
+- id: wikidata_q160229
+  title: Telefónica
+  wikidata_id: Q160229
+- id: wikidata_q3358931
+  title: Telenor India
+  wikidata_id: Q3358931
+- id: wikidata_q3517276
+  title: Telescreen (company)
+  wikidata_id: Q3517276
+- id: wikidata_q7696837
+  title: Telesistema Mexicano
+  wikidata_id: Q7696837
+- id: wikidata_q3063918
+  title: Telesp
+  wikidata_id: Q3063918
+- id: wikidata_q7696897
+  title: Teletype Corporation
+  wikidata_id: Q7696897
+- id: wikidata_q1636139
+  title: TeleVideo
+  wikidata_id: Q1636139
+- id: wikidata_q2659137
+  title: Telfort
+  wikidata_id: Q2659137
+- id: wikidata_q1383563
+  title: Telltale Games
+  wikidata_id: Q1383563
+- id: wikidata_q2402873
+  title: Temperino
+  wikidata_id: Q2402873
+- id: wikidata_q315341
+  title: Tempo (car brand)
+  wikidata_id: Q315341
+- id: wikidata_q7700660
+  title: Tensilica
+  wikidata_id: Q7700660
+- id: wikidata_q1551228
+  title: Teo LT
+  wikidata_id: Q1551228
+- id: wikidata_q912369
+  title: Terra Securities
+  wikidata_id: Q912369
+- id: wikidata_q19312204
+  title: Terrot
+  wikidata_id: Q19312204
+- id: wikidata_q880703
+  title: Tesch & Stabenow
+  wikidata_id: Q880703
+- id: wikidata_q4920135
+  title: Tesla Electric Light and Manufacturing
+  wikidata_id: Q4920135
+- id: wikidata_q2037080
+  title: Tesoro Corporation
+  wikidata_id: Q2037080
+- id: wikidata_q775060
+  title: Texaco
+  wikidata_id: Q775060
+- id: wikidata_q2407682
+  title: Texas and Pacific Railway
+  wikidata_id: Q2407682
+- id: wikidata_q884708
+  title: Thalion Software
+  wikidata_id: Q884708
+- id: wikidata_q7714844
+  title: The Attachmate Group
+  wikidata_id: Q7714844
+- id: wikidata_q1033465
+  title: The Cannon Group, Inc.
+  wikidata_id: Q1033465
+- id: wikidata_q5282955
+  title: The Distillers Company
+  wikidata_id: Q5282955
+- id: wikidata_q7736023
+  title: The Geffen Film Company
+  wikidata_id: Q7736023
+- id: wikidata_q1501630
+  title: The Interpublic Group of Companies
+  wikidata_id: Q1501630
+- id: wikidata_q7742648
+  title: The Islamic Bank of Asia
+  wikidata_id: Q7742648
+- id: wikidata_q7750720
+  title: The May Department Stores Company
+  wikidata_id: Q7750720
+- id: wikidata_q618236
+  title: The Onion
+  wikidata_id: Q618236
+- id: wikidata_q3212934
+  title: The Source (retailer)
+  wikidata_id: Q3212934
+- id: wikidata_q16956313
+  title: Thermo Electron
+  wikidata_id: Q16956313
+- id: wikidata_q850441
+  title: Thingvalla Line
+  wikidata_id: Q850441
+- id: wikidata_q2191265
+  title: ThinkGeek
+  wikidata_id: Q2191265
+- id: wikidata_q1060611
+  title: Thinking Machines Corporation
+  wikidata_id: Q1060611
+- id: wikidata_q2357348
+  title: Thiokol
+  wikidata_id: Q2357348
+- id: wikidata_q786891
+  title: Thomas Cook & Son
+  wikidata_id: Q786891
+- id: wikidata_q2141800
+  title: Thomas Cook Group
+  wikidata_id: Q2141800
+- id: wikidata_q1622656
+  title: Thomas Motor Company
+  wikidata_id: Q1622656
+- id: wikidata_q3990562
+  title: Thomas-Morse Aircraft
+  wikidata_id: Q3990562
+- id: wikidata_q1571752
+  title: Thomson Corporation
+  wikidata_id: Q1571752
+- id: wikidata_q2428709
+  title: Thomson Financial
+  wikidata_id: Q2428709
+- id: wikidata_q1244162
+  title: Thomson-Houston Electric Company
+  wikidata_id: Q1244162
+- id: wikidata_q19840922
+  title: Three UK
+  wikidata_id: Q19840922
+- id: wikidata_q1129980
+  title: Thulinverken
+  wikidata_id: Q1129980
+- id: wikidata_q7799189
+  title: Thune (company)
+  wikidata_id: Q7799189
+- id: wikidata_q7799836
+  title: Thyssen AG
+  wikidata_id: Q7799836
+- id: wikidata_q664105
+  title: Tidaholms Bruk
+  wikidata_id: Q664105
+- id: wikidata_q7801136
+  title: Tiertex Design Studios
+  wikidata_id: Q7801136
+- id: wikidata_q286401
+  title: Tiger Telematics
+  wikidata_id: Q286401
+- id: wikidata_q1646266
+  title: Tiki Data
+  wikidata_id: Q1646266
+- id: wikidata_q11897596
+  title: Tikka (brand)
+  wikidata_id: Q11897596
+- id: wikidata_q1411739
+  title: Time Inc.
+  wikidata_id: Q1411739
+- id: wikidata_q1885099
+  title: Time Warner Cable
+  wikidata_id: Q1885099
+- id: wikidata_q4358070
+  title: Timely Comics
+  wikidata_id: Q4358070
+- id: wikidata_q89101126
+  title: Timor Putra Nasional
+  wikidata_id: Q89101126
+- id: wikidata_q7808585
+  title: Tiny Computers
+  wikidata_id: Q7808585
+- id: wikidata_q2298901
+  title: TNK-BP
+  wikidata_id: Q2298901
+- id: wikidata_q1105744
+  title: TNT Express
+  wikidata_id: Q1105744
+- id: wikidata_q7812630
+  title: Todd Shipyards
+  wikidata_id: Q7812630
+- id: wikidata_q2258394
+  title: TOGO
+  wikidata_id: Q2258394
+- id: wikidata_q1282955
+  title: Tokina
+  wikidata_id: Q1282955
+- id: wikidata_q6446295
+  title: Tokyu Kogyo Kurogane
+  wikidata_id: Q6446295
+- id: wikidata_q651098
+  title: Topf and Sons
+  wikidata_id: Q651098
+- id: wikidata_q2986556
+  title: Topvar
+  wikidata_id: Q2986556
+- id: wikidata_q2514865
+  title: Tor Line
+  wikidata_id: Q2514865
+- id: wikidata_q3995933
+  title: TotalErg
+  wikidata_id: Q3995933
+- id: wikidata_q8962119
+  title: Touchstone Television
+  wikidata_id: Q8962119
+- id: wikidata_q3265728
+  title: Tower Records
+  wikidata_id: Q3265728
+- id: wikidata_q7671069
+  title: TOWER Software
+  wikidata_id: Q7671069
+- id: wikidata_q3535949
+  title: Towers Watson
+  wikidata_id: Q3535949
+- id: wikidata_q2446927
+  title: Town Life
+  wikidata_id: Q2446927
+- id: wikidata_q3296048
+  title: Toy Biz
+  wikidata_id: Q3296048
+- id: wikidata_q2447732
+  title: Tradewest
+  wikidata_id: Q2447732
+- id: wikidata_q4814131
+  title: Trafalgar House (company)
+  wikidata_id: Q4814131
+- id: wikidata_q3374766
+  title: Trams in Copenhagen
+  wikidata_id: Q3374766
+- id: wikidata_q836542
+  title: Transmeta
+  wikidata_id: Q836542
+- id: wikidata_q836804
+  title: Transocean Tours
+  wikidata_id: Q836804
+- id: wikidata_q872462
+  title: TrekStor
+  wikidata_id: Q872462
+- id: wikidata_q936025
+  title: Treno Alta Velocità
+  wikidata_id: Q936025
+- id: wikidata_q1193833
+  title: Trident Microsystems
+  wikidata_id: Q1193833
+- id: wikidata_q4853294
+  title: Trimark Pictures
+  wikidata_id: Q4853294
+- id: wikidata_q7839822
+  title: TriStar Television
+  wikidata_id: Q7839822
+- id: wikidata_q447580
+  title: Triumph (TWN)
+  wikidata_id: Q447580
+- id: wikidata_q7844510
+  title: Triumph Engineering
+  wikidata_id: Q7844510
+- id: wikidata_q7845477
+  title: Trondheim Sporvei
+  wikidata_id: Q7845477
+- id: wikidata_q845144
+  title: Trondhjems mekaniske Værksted
+  wikidata_id: Q845144
+- id: wikidata_q2456392
+  title: Trump Entertainment Resorts
+  wikidata_id: Q2456392
+- id: wikidata_q24036505
+  title: Trump Steaks
+  wikidata_id: Q24036505
+- id: wikidata_q7770555
+  title: Trump University
+  wikidata_id: Q7770555
+- id: wikidata_q1235300
+  title: Trumpet Records
+  wikidata_id: Q1235300
+- id: wikidata_q1117943
+  title: TRW Automotive
+  wikidata_id: Q1117943
+- id: wikidata_q967620
+  title: TRW Inc.
+  wikidata_id: Q967620
+- id: wikidata_q1800392
+  title: Tseng Labs
+  wikidata_id: Q1800392
+- id: wikidata_q1166195
+  title: TT Hellenic Postbank
+  wikidata_id: Q1166195
+- id: wikidata_q7671959
+  title: TTNET
+  wikidata_id: Q7671959
+- id: wikidata_q1476472
+  title: TUI Travel
+  wikidata_id: Q1476472
+- id: wikidata_q2608113
+  title: Tulip Computers
+  wikidata_id: Q2608113
+- id: wikidata_q2246646
+  title: Twin City Rapid Transit Company
+  wikidata_id: Q2246646
+- id: wikidata_q672885
+  title: Tyco International
+  wikidata_id: Q672885
+- id: wikidata_q3542657
+  title: Tyco Toys
+  wikidata_id: Q3542657
+- id: wikidata_q4001172
+  title: Tynesoft
+  wikidata_id: Q4001172
+- id: wikidata_q1994338
+  title: Télévision Par Satellite
+  wikidata_id: Q1994338
+- id: wikidata_q790324
+  title: Türk Telekom (mobile operator division)
+  wikidata_id: Q790324
+- id: wikidata_q1144924
+  title: U3 (software)
+  wikidata_id: Q1144924
+- id: wikidata_q1476162
+  title: UBI Banca
+  wikidata_id: Q1476162
+- id: wikidata_q3040938
+  title: Ubisoft Sao Paulo
+  wikidata_id: Q3040938
+- id: wikidata_q7863870
+  title: UBM plc
+  wikidata_id: Q7863870
+- id: wikidata_q2473072
+  title: Udet Flugzeugbau
+  wikidata_id: Q2473072
+- id: wikidata_q696884
+  title: Ulead Systems
+  wikidata_id: Q696884
+- id: wikidata_q1817824
+  title: Uljanik
+  wikidata_id: Q1817824
+- id: wikidata_q7880186
+  title: Ultimate Electronics
+  wikidata_id: Q7880186
+- id: wikidata_q633758
+  title: Ultimate Pro Wrestling
+  wikidata_id: Q633758
+- id: wikidata_q2492131
+  title: Ultra Games
+  wikidata_id: Q2492131
+- id: wikidata_q1474969
+  title: Unibanco
+  wikidata_id: Q1474969
+- id: wikidata_q1598157
+  title: Unimation
+  wikidata_id: Q1598157
+- id: wikidata_q1686930
+  title: Union Automobile Company
+  wikidata_id: Q1686930
+- id: wikidata_q2903265
+  title: Union Bank of Israel
+  wikidata_id: Q2903265
+- id: wikidata_q2311918
+  title: Union Banking Corporation
+  wikidata_id: Q2311918
+- id: wikidata_q2152089
+  title: Union Company
+  wikidata_id: Q2152089
+- id: wikidata_q3550294
+  title: Union Générale
+  wikidata_id: Q3550294
+- id: wikidata_q6137251
+  title: Union Switch & Signal
+  wikidata_id: Q6137251
+- id: wikidata_q7887331
+  title: United Aircraft
+  wikidata_id: Q7887331
+- id: wikidata_q2003237
+  title: United Bank of India
+  wikidata_id: Q2003237
+- id: wikidata_q7887615
+  title: United Coconut Planters Bank
+  wikidata_id: Q7887615
+- id: wikidata_q4172743
+  title: United Energy Systems of Ukraine
+  wikidata_id: Q4172743
+- id: wikidata_q1771942
+  title: United Fruit Company
+  wikidata_id: Q1771942
+- id: wikidata_q3550700
+  title: United Media
+  wikidata_id: Q3550700
+- id: wikidata_q2141705
+  title: United Nations Mission of Support to East Timor
+  wikidata_id: Q2141705
+- id: wikidata_q10874075
+  title: United Reserve Bank
+  wikidata_id: Q10874075
+- id: wikidata_q1541150
+  title: United Space Alliance
+  wikidata_id: Q1541150
+- id: wikidata_q477312
+  title: United States Lines
+  wikidata_id: Q477312
+- id: wikidata_q3550753
+  title: United States Radium Corporation
+  wikidata_id: Q3550753
+- id: wikidata_q1109904
+  title: United States Wrestling Association
+  wikidata_id: Q1109904
+- id: wikidata_q1045758
+  title: United Technologies
+  wikidata_id: Q1045758
+- id: wikidata_q310122
+  title: Universal Abit
+  wikidata_id: Q310122
+- id: wikidata_q604476
+  title: Universal Wrestling Association
+  wikidata_id: Q604476
+- id: wikidata_q4520528
+  title: Universal Wrestling Federation (Bill Watts)
+  wikidata_id: Q4520528
+- id: wikidata_q1670446
+  title: Universal Wrestling Federation (Herb Abrams)
+  wikidata_id: Q1670446
+- id: wikidata_q535150
+  title: Universal Wrestling Federation (Japan)
+  wikidata_id: Q535150
+- id: wikidata_q2095439
+  title: Unión Fenosa
+  wikidata_id: Q2095439
+- id: wikidata_q1393497
+  title: Unocal Corporation
+  wikidata_id: Q1393497
+- id: wikidata_q670242
+  title: UPC Romania
+  wikidata_id: Q670242
+- id: wikidata_q16266700
+  title: Upjohn
+  wikidata_id: Q16266700
+- id: wikidata_q2499714
+  title: Upper Clyde Shipbuilders
+  wikidata_id: Q2499714
+- id: wikidata_q643325
+  title: Uralsvyazinform
+  wikidata_id: Q643325
+- id: wikidata_q847232
+  title: URS Corporation
+  wikidata_id: Q847232
+- id: wikidata_q2143828
+  title: Ursus SA
+  wikidata_id: Q2143828
+- id: wikidata_q1432343
+  title: Usinor
+  wikidata_id: Q1432343
+- id: wikidata_q1657624
+  title: UTV Ignition Games
+  wikidata_id: Q1657624
+- id: wikidata_q2305872
+  title: UTZ Certified
+  wikidata_id: Q2305872
+- id: wikidata_q933565
+  title: UUNET
+  wikidata_id: Q933565
+- id: wikidata_q2079624
+  title: UWF International
+  wikidata_id: Q2079624
+- id: wikidata_q4469730
+  title: Uzdunrobita
+  wikidata_id: Q4469730
+- id: wikidata_q7908021
+  title: Vacon
+  wikidata_id: Q7908021
+- id: wikidata_q7908039
+  title: Vacuum Oil Company
+  wikidata_id: Q7908039
+- id: wikidata_q1512172
+  title: Valtion lentokonetehdas
+  wikidata_id: Q1512172
+- id: wikidata_q2341548
+  title: Van Diemen
+  wikidata_id: Q2341548
+- id: wikidata_q2678880
+  title: Vanajan Autotehdas
+  wikidata_id: Q2678880
+- id: wikidata_q1563878
+  title: Vanden Plas
+  wikidata_id: Q1563878
+- id: wikidata_q694537
+  title: VEB Robotron
+  wikidata_id: Q694537
+- id: wikidata_q315502
+  title: VEBA
+  wikidata_id: Q315502
+- id: wikidata_q1468039
+  title: Vedior
+  wikidata_id: Q1468039
+- id: wikidata_q1512969
+  title: VEF
+  wikidata_id: Q1512969
+- id: wikidata_q2511956
+  title: Vehículos Automotores Mexicanos
+  wikidata_id: Q2511956
+- id: wikidata_q20165130
+  title: Venere.com
+  wikidata_id: Q20165130
+- id: wikidata_q3127221
+  title: Veneto Banca
+  wikidata_id: Q3127221
+- id: wikidata_q875320
+  title: Vereinigte Glanzstoff-Fabriken
+  wikidata_id: Q875320
+- id: wikidata_q507842
+  title: Vereinigte Stahlwerke
+  wikidata_id: Q507842
+- id: wikidata_q2516664
+  title: Verlag Enzyklopädie
+  wikidata_id: Q2516664
+- id: wikidata_q2748923
+  title: Vestax
+  wikidata_id: Q2748923
+- id: wikidata_q3088127
+  title: Viacom (1948–2005)
+  wikidata_id: Q3088127
+- id: wikidata_q214346
+  title: Viacom (2005–2019)
+  wikidata_id: Q214346
+- id: wikidata_q4011196
+  title: Vickers Shipbuilding and Engineering
+  wikidata_id: Q4011196
+- id: wikidata_q1470329
+  title: Victor Talking Machine Company
+  wikidata_id: Q1470329
+- id: wikidata_q947317
+  title: Vieille Montagne
+  wikidata_id: Q947317
+- id: wikidata_q1289991
+  title: Viking Tyres
+  wikidata_id: Q1289991
+- id: wikidata_q4013949
+  title: Virgin Drinks
+  wikidata_id: Q4013949
+- id: wikidata_q1481820
+  title: Virgin Interactive Entertainment
+  wikidata_id: Q1481820
+- id: wikidata_q1055882
+  title: Virgin Megastores
+  wikidata_id: Q1055882
+- id: wikidata_q3560638
+  title: Virgin Mobile France
+  wikidata_id: Q3560638
+- id: wikidata_q1576335
+  title: Visceral Games
+  wikidata_id: Q1576335
+- id: wikidata_q200010
+  title: VIVA Media
+  wikidata_id: Q200010
+- id: wikidata_q2264873
+  title: Vivendi Games
+  wikidata_id: Q2264873
+- id: wikidata_q3561532
+  title: Vivendi Universal Entertainment
+  wikidata_id: Q3561532
+- id: wikidata_q493167
+  title: VK Mobile
+  wikidata_id: Q493167
+- id: wikidata_q7939183
+  title: VocalTec
+  wikidata_id: Q7939183
+- id: wikidata_q1560372
+  title: Vodafone Deutschland
+  wikidata_id: Q1560372
+- id: wikidata_q2719715
+  title: Vodafone India
+  wikidata_id: Q2719715
+- id: wikidata_q4015982
+  title: Vodafone Italy
+  wikidata_id: Q4015982
+- id: wikidata_q7939294
+  title: Vodafone UK
+  wikidata_id: Q7939294
+- id: wikidata_q696693
+  title: Voigtländer
+  wikidata_id: Q696693
+- id: wikidata_q3041271
+  title: Voisin (aircraft)
+  wikidata_id: Q3041271
+- id: wikidata_q12644909
+  title: Vojvođanska banka
+  wikidata_id: Q12644909
+- id: wikidata_q4016095
+  title: Volcanic Repeating Arms
+  wikidata_id: Q4016095
+- id: wikidata_q643353
+  title: VolgaTelecom
+  wikidata_id: Q643353
+- id: wikidata_q875884
+  title: Vollmer (company)
+  wikidata_id: Q875884
+- id: wikidata_q2033664
+  title: Volvo Aero
+  wikidata_id: Q2033664
+- id: wikidata_q3289965
+  title: Voom HD Networks
+  wikidata_id: Q3289965
+- id: wikidata_q7942030
+  title: Vosper & Company
+  wikidata_id: Q7942030
+- id: wikidata_q627577
+  title: Vostok Gas
+  wikidata_id: Q627577
+- id: wikidata_q1383763
+  title: Vox Records (Germany)
+  wikidata_id: Q1383763
+- id: wikidata_q4114952
+  title: Vozrozhdenie Bank
+  wikidata_id: Q4114952
+- id: wikidata_q3656462
+  title: VRZ Karlovo
+  wikidata_id: Q3656462
+- id: wikidata_q2506669
+  title: VT Group
+  wikidata_id: Q2506669
+- id: wikidata_q2011495
+  title: Vulcan Foundry
+  wikidata_id: Q2011495
+- id: wikidata_q7945549
+  title: W. G. Bagnall
+  wikidata_id: Q7945549
+- id: wikidata_q2536590
+  title: W.D. & H.O. Wills
+  wikidata_id: Q2536590
+- id: wikidata_q1415262
+  title: Wachovia
+  wikidata_id: Q1415262
+- id: wikidata_q3012303
+  title: Waco Aircraft Company
+  wikidata_id: Q3012303
+- id: wikidata_q479560
+  title: Waggonbau Görlitz
+  wikidata_id: Q479560
+- id: wikidata_q316984
+  title: Waggonfabrik Talbot
+  wikidata_id: Q316984
+- id: wikidata_q20205069
+  title: WakuWaku Japan
+  wikidata_id: Q20205069
+- id: wikidata_q2543094
+  title: Wallsend Slipway & Engineering Company
+  wikidata_id: Q2543094
+- id: wikidata_q3643747
+  title: Walnut Creek CDROM
+  wikidata_id: Q3643747
+- id: wikidata_q54958626
+  title: Walt Disney Direct-to-Consumer & International
+  wikidata_id: Q54958626
+- id: wikidata_q3053254
+  title: Walt Disney Studios Home Entertainment
+  wikidata_id: Q3053254
+- id: wikidata_q3565642
+  title: Walt Disney Television
+  wikidata_id: Q3565642
+- id: wikidata_q1273292
+  title: Walter (automobiles)
+  wikidata_id: Q1273292
+- id: wikidata_q59186
+  title: Walter Aircraft Engines
+  wikidata_id: Q59186
+- id: wikidata_q937735
+  title: Walter Alexander Coachbuilders
+  wikidata_id: Q937735
+- id: wikidata_q7102279
+  title: Waltham Manufacturing Company
+  wikidata_id: Q7102279
+- id: wikidata_q360802
+  title: Waltham Watch Company
+  wikidata_id: Q360802
+- id: wikidata_q1206799
+  title: Wang Laboratories
+  wikidata_id: Q1206799
+- id: wikidata_q16739679
+  title: Warid Pakistan
+  wikidata_id: Q16739679
+- id: wikidata_q384930
+  title: Warner Bros. Cartoons
+  wikidata_id: Q384930
+- id: wikidata_q778566
+  title: Warner-Amex Satellite Entertainment
+  wikidata_id: Q778566
+- id: wikidata_q191715
+  title: WarnerMedia
+  wikidata_id: Q191715
+- id: wikidata_q926203
+  title: Washington Mutual
+  wikidata_id: Q926203
+- id: wikidata_q60033
+  title: Waterlow and Sons
+  wikidata_id: Q60033
+- id: wikidata_q377972
+  title: Watson Wyatt Worldwide
+  wikidata_id: Q377972
+- id: wikidata_q1245711
+  title: Web Standards Project
+  wikidata_id: Q1245711
+- id: wikidata_q3566992
+  title: Webb and Knapp
+  wikidata_id: Q3566992
+- id: wikidata_q772430
+  title: Weber Carburetors
+  wikidata_id: Q772430
+- id: wikidata_q420389
+  title: WEGA
+  wikidata_id: Q420389
+- id: wikidata_q671333
+  title: Wegelin & Co.
+  wikidata_id: Q671333
+- id: wikidata_q1937841
+  title: Weitek
+  wikidata_id: Q1937841
+- id: wikidata_q454793
+  title: Wertheim (department store)
+  wikidata_id: Q454793
+- id: wikidata_q7983794
+  title: Wesco Financial
+  wikidata_id: Q7983794
+- id: wikidata_q316744
+  title: Weser Flugzeugbau
+  wikidata_id: Q316744
+- id: wikidata_q3567397
+  title: Wessex Trains
+  wikidata_id: Q3567397
+- id: wikidata_q2707736
+  title: West Anglia Great Northern
+  wikidata_id: Q2707736
+- id: wikidata_q7984762
+  title: West Coast Airlines
+  wikidata_id: Q7984762
+- id: wikidata_q2640137
+  title: West Coast Choppers
+  wikidata_id: Q2640137
+- id: wikidata_q2095106
+  title: West End Games
+  wikidata_id: Q2095106
+- id: wikidata_q2031258
+  title: Western Electric
+  wikidata_id: Q2031258
+- id: wikidata_q504423
+  title: Western Maryland Railway
+  wikidata_id: Q504423
+- id: wikidata_q1239275
+  title: Western Pacific Railroad
+  wikidata_id: Q1239275
+- id: wikidata_q2036076
+  title: Westfield Group (1960–2014)
+  wikidata_id: Q2036076
+- id: wikidata_q3257938
+  title: Westinghouse Air Brake Company
+  wikidata_id: Q3257938
+- id: wikidata_q632404
+  title: Westinghouse Electric Corporation
+  wikidata_id: Q632404
+- id: wikidata_q3567530
+  title: Westminster Bank
+  wikidata_id: Q3567530
+- id: wikidata_q7989197
+  title: Westminster Records
+  wikidata_id: Q7989197
+- id: wikidata_q7989503
+  title: Westone Bit Entertainment
+  wikidata_id: Q7989503
+- id: wikidata_q267949
+  title: Westwood Studios
+  wikidata_id: Q267949
+- id: wikidata_q2549877
+  title: WFM (motorcycle)
+  wikidata_id: Q2549877
+- id: wikidata_q7994188
+  title: Whitby and Pickering Railway
+  wikidata_id: Q7994188
+- id: wikidata_q7995560
+  title: White and Poppe
+  wikidata_id: Q7995560
+- id: wikidata_q1756227
+  title: White Motor Company
+  wikidata_id: Q1756227
+- id: wikidata_q320466
+  title: White Star Line
+  wikidata_id: Q320466
+- id: wikidata_q1433597
+  title: White Wolf Publishing
+  wikidata_id: Q1433597
+- id: wikidata_q4053114
+  title: Whitesmiths
+  wikidata_id: Q4053114
+- id: wikidata_q698535
+  title: Wiener Börse
+  wikidata_id: Q698535
+- id: wikidata_q462362
+  title: Wiener Neustädter Lokomotivfabrik
+  wikidata_id: Q462362
+- id: wikidata_q29568422
+  title: WikiTribune
+  wikidata_id: Q29568422
+- id: wikidata_q445021
+  title: Wild Heerbrugg
+  wikidata_id: Q445021
+- id: wikidata_q1076724
+  title: WildStorm
+  wikidata_id: Q1076724
+- id: wikidata_q623503
+  title: William Beardmore and Company
+  wikidata_id: Q623503
+- id: wikidata_q2578470
+  title: William Denny and Brothers
+  wikidata_id: Q2578470
+- id: wikidata_q2578500
+  title: William Doxford & Sons
+  wikidata_id: Q2578500
+- id: wikidata_q17091483
+  title: William Morris Agency
+  wikidata_id: Q17091483
+- id: wikidata_q8021200
+  title: Williamson-Balfour Company
+  wikidata_id: Q8021200
+- id: wikidata_q8022481
+  title: Wills Sainte Claire
+  wikidata_id: Q8022481
+- id: wikidata_q1537825
+  title: Willys
+  wikidata_id: Q1537825
+- id: wikidata_q15057747
+  title: Wilson Line
+  wikidata_id: Q15057747
+- id: wikidata_q1651553
+  title: Wimm-Bill-Dann Foods
+  wikidata_id: Q1651553
+- id: wikidata_q10711016
+  title: Wind Hellas
+  wikidata_id: Q10711016
+- id: wikidata_q650467
+  title: Wind Telecomunicazioni
+  wikidata_id: Q650467
+- id: wikidata_q567050
+  title: Wintershall
+  wikidata_id: Q567050
+- id: wikidata_q1517635
+  title: Winton Motor Carriage Company
+  wikidata_id: Q1517635
+- id: wikidata_q587325
+  title: Wirecard
+  wikidata_id: Q587325
+- id: wikidata_q510999
+  title: Wirsol
+  wikidata_id: Q510999
+- id: wikidata_q2910758
+  title: Wissotzky Tea
+  wikidata_id: Q2910758
+- id: wikidata_q6303963
+  title: WM-data
+  wikidata_id: Q6303963
+- id: wikidata_q1756665
+  title: WMC Resources
+  wikidata_id: Q1756665
+- id: wikidata_q871626
+  title: Woermann-Linie
+  wikidata_id: Q871626
+- id: wikidata_q552226
+  title: Wolffs Telegraphisches Bureau
+  wikidata_id: Q552226
+- id: wikidata_q609574
+  title: Wolfpack Studios
+  wikidata_id: Q609574
+- id: wikidata_q3558254
+  title: Woodward's
+  wikidata_id: Q3558254
+- id: wikidata_q642212
+  title: Woolworth
+  wikidata_id: Q642212
+- id: wikidata_q958479
+  title: Woolworths (United Kingdom)
+  wikidata_id: Q958479
+- id: wikidata_q484117
+  title: Woori Financial Group
+  wikidata_id: Q484117
+- id: wikidata_q3569933
+  title: Working Designs
+  wikidata_id: Q3569933
+- id: wikidata_q130171
+  title: World Championship Wrestling
+  wikidata_id: Q130171
+- id: wikidata_q1817448
+  title: World Class Championship Wrestling
+  wikidata_id: Q1817448
+- id: wikidata_q1156102
+  title: World Extreme Cagefighting
+  wikidata_id: Q1156102
+- id: wikidata_q865558
+  title: World Victory Road
+  wikidata_id: Q865558
+- id: wikidata_q2255530
+  title: World Wrestling All-Stars
+  wikidata_id: Q2255530
+- id: wikidata_q2900982
+  title: Worldpay Group
+  wikidata_id: Q2900982
+- id: wikidata_q771272
+  title: Worldvision Enterprises
+  wikidata_id: Q771272
+- id: wikidata_q4020990
+  title: Worth1000
+  wikidata_id: Q4020990
+- id: wikidata_q1971987
+  title: Wright Aeronautical
+  wikidata_id: Q1971987
+- id: wikidata_q1778150
+  title: Wright Company
+  wikidata_id: Q1778150
+- id: wikidata_q19903650
+  title: WS Audiology
+  wikidata_id: Q19903650
+- id: wikidata_q7957205
+  title: WWE Niagara Falls
+  wikidata_id: Q7957205
+- id: wikidata_q901932
+  title: Wyeth
+  wikidata_id: Q901932
+- id: wikidata_q2595760
+  title: Wyse
+  wikidata_id: Q2595760
+- id: wikidata_q7224811
+  title: Wärtsilä Marine
+  wikidata_id: Q7224811
+- id: wikidata_q3570347
+  title: XCOR Aerospace
+  wikidata_id: Q3570347
+- id: wikidata_q1046482
+  title: Xilinx
+  wikidata_id: Q1046482
+- id: wikidata_q492058
+  title: XM Satellite Radio
+  wikidata_id: Q492058
+- id: wikidata_q2598438
+  title: Xonox
+  wikidata_id: Q2598438
+- id: wikidata_q8047831
+  title: Yamaichi Securities
+  wikidata_id: Q8047831
+- id: wikidata_q8049066
+  title: Yaohan
+  wikidata_id: Q8049066
+- id: wikidata_q932897
+  title: Yarrow Shipbuilders
+  wikidata_id: Q932897
+- id: wikidata_q787183
+  title: Yashica
+  wikidata_id: Q787183
+- id: wikidata_q8051687
+  title: Yellow Cab Company
+  wikidata_id: Q8051687
+- id: wikidata_q8046013
+  title: Yellow Corporation
+  wikidata_id: Q8046013
+- id: wikidata_q265164
+  title: YellowTAB
+  wikidata_id: Q265164
+- id: wikidata_q6111519
+  title: Yhtyneet Paperitehtaat
+  wikidata_id: Q6111519
+- id: wikidata_q835692
+  title: Yukos
+  wikidata_id: Q835692
+- id: wikidata_q46719
+  title: Zbrojovka Brno
+  wikidata_id: Q46719
+- id: wikidata_q8069048
+  title: Zeneca
+  wikidata_id: Q8069048
+- id: wikidata_q4024210
+  title: Zeppelin-Staaken
+  wikidata_id: Q4024210
+- id: wikidata_q7692363
+  title: ZF Sachs
+  wikidata_id: Q7692363
+- id: wikidata_q638156
+  title: ZiL
+  wikidata_id: Q638156
+- id: wikidata_q204557
+  title: Zinifex
+  wikidata_id: Q204557
+- id: wikidata_q4192928
+  title: Znanie (publishing company)
+  wikidata_id: Q4192928
+- id: wikidata_q3575678
+  title: Zodiak Media
+  wikidata_id: Q3575678
+- id: wikidata_q220485
+  title: Zoran Corporation
+  wikidata_id: Q220485
+- id: wikidata_q11705500
+  title: Zotye Auto
+  wikidata_id: Q11705500
+- id: wikidata_q228207
+  title: Zuffa
+  wikidata_id: Q228207
+- id: wikidata_q8075428
+  title: Zushi Games
+  wikidata_id: Q8075428
+- id: wikidata_q1324860
+  title: Élan
+  wikidata_id: Q1324860
+- id: wikidata_q3591602
+  title: Établissements Billard
+  wikidata_id: Q3591602
+- id: wikidata_q12744153
+  title: Întreprinderea de Construcții Aeronautice Românești
+  wikidata_id: Q12744153
+- id: wikidata_q306335
+  title: Österreichischer Lloyd
+  wikidata_id: Q306335
+- id: wikidata_q306810
+  title: Östgöta Enskilda Bank
+  wikidata_id: Q306810
+- id: wikidata_q336811
+  title: ČKD
+  wikidata_id: Q336811
+- id: wikidata_q336814
+  title: ČKD Tatra
+  wikidata_id: Q336814
+- id: wikidata_q391795
+  title: Škoda Works
+  wikidata_id: Q391795
+- id: wikidata_q392920
+  title: Ūkio bankas
+  wikidata_id: Q392920
+- id: wikidata_q394185
+  title: Živnostenská banka
+  wikidata_id: Q394185
+persona: A careful business history storyteller who distinguishes closure, merger, acquisition, and bankruptcy,
+  uses supplied evidence, and never assumes a company failed without evidence.

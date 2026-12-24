@@ -2940,6 +2940,7 @@ topics:
 - id: wikidata_q465076
   title: Razia Sultan
   wikidata_id: Q465076
+  eligible: false
   region: Indian subcontinent
   categories:
   - indian_subcontinent
@@ -3042,6 +3043,7 @@ topics:
 - id: wikidata_q83680
   title: Sher Shah Suri
   wikidata_id: Q83680
+  eligible: false
   region: Indian subcontinent
   categories:
   - indian_subcontinent

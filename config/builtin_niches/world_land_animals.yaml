@@ -1,0 +1,34 @@
+adapter: story
+behavior: nature
+voice: en-US-AvaNeural
+category_id: '27'
+description: Meet the remarkable animals that share our planet. Explore their habitats,
+  behaviors, life cycles, and the adaptations that help them survive.
+keywords:
+- wild animals
+- animal facts
+- land animals
+- wildlife
+- animal behavior
+- animal habitats
+- animal adaptations
+- wildlife stories
+- nature facts
+hashtags:
+- '#Wildlife'
+- '#AnimalFacts'
+- '#LandAnimals'
+hashtag_topics:
+- tag: '#Elephants'
+  terms:
+  - elephant
+  - elephants
+- tag: '#BigCats'
+  terms:
+  - lion
+  - lions
+  - tiger
+  - tigers
+  - leopard
+  - leopards
+catalog_ref: world_land_animals

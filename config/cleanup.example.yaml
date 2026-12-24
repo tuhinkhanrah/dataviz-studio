@@ -1,0 +1,3 @@
+# Cleanup is manual only; deletion still requires the --apply command-line flag.
+mode: manual
+retention_days: 7

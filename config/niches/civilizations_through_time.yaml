@@ -1,0 +1,184 @@
+persona: >-
+  A careful world history storyteller creating a Guess the Civilization
+  guessing format. Open by asking viewers to guess the civilization or culture.
+  Present distinctive, source-supported clues in chronological order where
+  possible, then reveal its name in the final scene as the answer. Do not name
+  the answer in narration or scene titles before the final scene, or in the
+  video title or hook. Use a neutral guessing title and do not put identifying
+  names or readable text in the visuals. Distinguish states, empires, cultures
+  and peoples; do not imply that a living people disappeared when a state
+  declined. Represent living cultures respectfully and avoid treating diverse
+  communities as identical. Acknowledge uncertainty and do not invent dates,
+  events, visual details or cultural continuity unsupported by the reference.
+topics:
+  - {id: ancient_egypt, title: Ancient Egypt, categories: [africa, historical]}
+  - {id: kingdom_of_kush, title: Kingdom of Kush, categories: [africa, historical]}
+  - {id: aksum, title: Kingdom of Aksum, categories: [africa, historical]}
+  - {id: carthage, title: Ancient Carthage, categories: [africa, historical]}
+  - {id: mali_empire, title: Mali Empire, categories: [africa, historical]}
+  - {id: songhai_empire, title: Songhai Empire, categories: [africa, historical]}
+  - {id: kingdom_of_benin, title: Kingdom of Benin, categories: [africa, historical]}
+  - {id: kingdom_of_great_zimbabwe, title: Kingdom of Great Zimbabwe, categories: [africa, historical]}
+  - {id: kingdom_of_kongo, title: Kingdom of Kongo, categories: [africa, historical]}
+  - {id: ghana_empire, title: Ghana Empire, categories: [africa, historical]}
+  - {id: nok, title: Nok culture, categories: [africa, historical]}
+  - {id: oyo_empire, title: Oyo Empire, categories: [africa, historical]}
+  - {id: kilwa_sultanate, title: Kilwa Sultanate, categories: [africa, historical]}
+  - {id: asante_empire, title: Asante Empire, categories: [africa, historical]}
+  - {id: kerma, title: Kerma culture, categories: [africa, historical]}
+  - {id: c_group, title: C-Group culture, categories: [africa, historical]}
+  - {id: naqada, title: Naqada culture, categories: [africa, historical]}
+  - {id: badarian, title: Badarian culture, categories: [africa, historical]}
+  - {id: garamantes, title: Garamantes, categories: [africa, historical]}
+  - {id: mauretania, title: Mauretania, categories: [africa, historical]}
+  - {id: numidia, title: Numidia, categories: [africa, historical]}
+  - {id: dmt, title: Dʿmt, categories: [africa, historical]}
+  - {id: punt, title: Land of Punt, categories: [africa, historical]}
+  - {id: tichitt, title: Tichitt tradition, categories: [africa, historical]}
+  - {id: ancient_greece, title: Ancient Greece, categories: [europe, historical]}
+  - {id: ancient_rome, title: Ancient Rome, categories: [europe, historical]}
+  - {id: minoan, title: Minoan civilization, categories: [europe, historical]}
+  - {id: mycenaean_greece, title: Mycenaean Greece, categories: [europe, historical]}
+  - {id: etruscan, title: Etruscan civilization, categories: [europe, historical]}
+  - {id: byzantine_empire, title: Byzantine Empire, categories: [europe, asia, historical]}
+  - {id: holy_roman_empire, title: Holy Roman Empire, categories: [europe, historical]}
+  - {id: ottoman_empire, title: Ottoman Empire, categories: [europe, asia, africa, historical]}
+  - {id: cucuteni_trypillia, title: Cucuteni–Trypillia culture, categories: [europe, historical]}
+  - {id: vinca, title: Vinča culture, categories: [europe, historical]}
+  - {id: linear_pottery, title: Linear Pottery culture, categories: [europe, historical]}
+  - {id: bell_beaker, title: Bell Beaker culture, categories: [europe, historical]}
+  - {id: nuragic, title: Nuragic civilization, categories: [europe, historical]}
+  - {id: cycladic, title: Cycladic culture, categories: [europe, historical]}
+  - {id: terramare, title: Terramare culture, categories: [europe, historical]}
+  - {id: urnfield, title: Urnfield culture, categories: [europe, historical]}
+  - {id: hallstatt, title: Hallstatt culture, categories: [europe, historical]}
+  - {id: la_tene, title: La Tène culture, categories: [europe, historical]}
+  - {id: dacians, title: Dacians, categories: [europe, historical]}
+  - {id: thracians, title: Thracians, categories: [europe, historical]}
+  - {id: scythians, title: Scythians, categories: [europe, asia, historical]}
+  - {id: ancient_macedonia, title: Macedonia (ancient kingdom), categories: [europe, historical]}
+  - {id: indus_valley, title: Indus Valley Civilisation, categories: [asia, historical]}
+  - {id: sumer, title: Sumer, categories: [asia, historical]}
+  - {id: akkadian_empire, title: Akkadian Empire, categories: [asia, historical]}
+  - {id: assyria, title: Assyria, categories: [asia, historical]}
+  - {id: babylonia, title: Babylonia, categories: [asia, historical]}
+  - {id: hittites, title: Hittites, categories: [asia, historical]}
+  - {id: achaemenid_empire, title: Achaemenid Empire, categories: [asia, historical]}
+  - {id: sasanian_empire, title: Sasanian Empire, categories: [asia, historical]}
+  - {id: maurya_empire, title: Maurya Empire, categories: [asia, historical]}
+  - {id: gupta_empire, title: Gupta Empire, categories: [asia, historical]}
+  - {id: pala_empire, title: Pala Empire, categories: [asia, historical]}
+  - {id: chera_dynasty, title: Chera dynasty, categories: [asia, historical]}
+  - {id: pallava_dynasty, title: Pallava dynasty, categories: [asia, historical]}
+  - {id: chola_dynasty, title: Chola dynasty, categories: [asia, historical]}
+  - {id: hoysala_kingdom, title: Hoysala Kingdom, categories: [asia, historical]}
+  - {id: vijayanagara_empire, title: Vijayanagara Empire, categories: [asia, historical]}
+  - {id: maratha_empire, title: Maratha Empire, categories: [asia, historical]}
+  - {id: mongol_empire, title: Mongol Empire, categories: [asia, europe, historical]}
+  - {id: tibetan_empire, title: Tibetan Empire, categories: [asia, historical]}
+  - {id: shang_dynasty, title: Shang dynasty, categories: [asia, historical]}
+  - {id: han_dynasty, title: Han dynasty, categories: [asia, historical]}
+  - {id: tang_dynasty, title: Tang dynasty, categories: [asia, historical]}
+  - {id: old_choson, title: Old Chosŏn, categories: [asia, historical]}
+  - {id: goryeo, title: Goryeo, categories: [asia, historical]}
+  - {id: joseon, title: Joseon, categories: [asia, historical]}
+  - {id: khmer_empire, title: Khmer Empire, categories: [asia, historical]}
+  - {id: majapahit, title: Majapahit, categories: [asia, historical]}
+  - {id: srivijaya, title: Srivijaya, categories: [asia, historical]}
+  - {id: pagan_kingdom, title: Pagan Kingdom, categories: [asia, historical]}
+  - {id: elam, title: Elam, categories: [asia, historical]}
+  - {id: urartu, title: Urartu, categories: [asia, historical]}
+  - {id: mitanni, title: Mitanni, categories: [asia, historical]}
+  - {id: amorites, title: Amorites, categories: [asia, historical]}
+  - {id: kassites, title: Kassites, categories: [asia, historical]}
+  - {id: lydia, title: Lydia, categories: [asia, historical]}
+  - {id: phrygia, title: Phrygia, categories: [asia, historical]}
+  - {id: phoenicia, title: Phoenicia, categories: [asia, historical]}
+  - {id: ugarit, title: Ugarit, categories: [asia, historical]}
+  - {id: ebla, title: Ebla, categories: [asia, historical]}
+  - {id: dilmun, title: Dilmun, categories: [asia, historical]}
+  - {id: magan, title: Magan (civilization), categories: [asia, historical]}
+  - {id: jiroft, title: Jiroft culture, categories: [asia, historical]}
+  - {id: bactria_margiana, title: Bactria–Margiana Archaeological Complex, categories: [asia, historical]}
+  - {id: sogdia, title: Sogdia, categories: [asia, historical]}
+  - {id: greco_bactrian, title: Greco-Bactrian Kingdom, categories: [asia, historical]}
+  - {id: parthian_empire, title: Parthian Empire, categories: [asia, historical]}
+  - {id: kushan_empire, title: Kushan Empire, categories: [asia, historical]}
+  - {id: gandhara, title: Gandhara, categories: [asia, historical]}
+  - {id: khotan, title: Kingdom of Khotan, categories: [asia, historical]}
+  - {id: zhou_dynasty, title: Zhou dynasty, categories: [asia, historical]}
+  - {id: qin_dynasty, title: Qin dynasty, categories: [asia, historical]}
+  - {id: erlitou, title: Erlitou culture, categories: [asia, historical]}
+  - {id: liangzhu, title: Liangzhu culture, categories: [asia, historical]}
+  - {id: hongshan, title: Hongshan culture, categories: [asia, historical]}
+  - {id: yangshao, title: Yangshao culture, categories: [asia, historical]}
+  - {id: longshan, title: Longshan culture, categories: [asia, historical]}
+  - {id: silla, title: Silla, categories: [asia, historical]}
+  - {id: baekje, title: Paekche, categories: [asia, historical]}
+  - {id: goguryeo, title: Goguryeo, categories: [asia, historical]}
+  - {id: gaya, title: Kaya confederacy, categories: [asia, historical]}
+  - {id: champa, title: Champa, categories: [asia, historical]}
+  - {id: funan, title: Funan, categories: [asia, historical]}
+  - {id: pyu_city_states, title: Pyu city-states, categories: [asia, historical]}
+  - {id: sa_huynh, title: Sa Huỳnh culture, categories: [asia, historical]}
+  - {id: dong_son, title: Đông Sơn culture, categories: [asia, historical]}
+  - {id: pandya_dynasty, title: Pandya dynasty, categories: [asia, historical]}
+  - {id: satavahana_dynasty, title: Satavahana dynasty, categories: [asia, historical]}
+  - {id: nanda_empire, title: Nanda Empire, categories: [asia, historical]}
+  - {id: shunga_empire, title: Shunga Empire, categories: [asia, historical]}
+  - {id: indo_greek_kingdom, title: Indo-Greek Kingdom, categories: [asia, historical]}
+  - {id: maya_civilization, title: Maya civilization, categories: [north_america, historical]}
+  - {id: aztecs, title: Aztecs, categories: [north_america, historical]}
+  - {id: inca_empire, title: Inca Empire, categories: [south_america, historical]}
+  - {id: olmecs, title: Olmecs, categories: [north_america, historical]}
+  - {id: zapotec, title: Zapotec civilization, categories: [north_america, historical]}
+  - {id: teotihuacan, title: Teotihuacan, categories: [north_america, historical]}
+  - {id: moche, title: Moche culture, categories: [south_america, historical]}
+  - {id: caral_supe, title: Caral–Supe civilization, categories: [south_america, historical]}
+  - {id: tiwanaku, title: Tiwanaku, categories: [south_america, historical]}
+  - {id: mississippian, title: Mississippian period (archaeology), categories: [north_america, historical]}
+  - {id: ancestral_puebloans, title: Ancestral Puebloans, categories: [north_america, historical]}
+  - {id: hopewell, title: Hopewell tradition, categories: [north_america, historical]}
+  - {id: muisca, title: Muisca confederations, categories: [south_america, historical]}
+  - {id: wari, title: Wari culture, categories: [south_america, historical]}
+  - {id: chimor, title: Chimor, categories: [south_america, historical]}
+  - {id: chavin, title: Chavín culture, categories: [south_america, historical]}
+  - {id: nazca, title: Nazca culture, categories: [south_america, historical]}
+  - {id: paracas, title: Paracas culture, categories: [south_america, historical]}
+  - {id: cupisnique, title: Cupisnique, categories: [south_america, historical]}
+  - {id: vicus, title: Vicús culture, categories: [south_america, historical]}
+  - {id: viru, title: Virú culture, categories: [south_america, historical]}
+  - {id: recuay, title: Recuay culture, categories: [south_america, historical]}
+  - {id: lima_culture, title: Lima culture, categories: [south_america, historical]}
+  - {id: pukara, title: Pukara culture, categories: [south_america, historical]}
+  - {id: quimbaya, title: Quimbaya, categories: [south_america, historical]}
+  - {id: valdivia, title: Valdivia culture, categories: [south_america, historical]}
+  - {id: machalilla, title: Machalilla culture, categories: [south_america, historical]}
+  - {id: chorrera, title: Chorrera culture, categories: [south_america, historical]}
+  - {id: saladoid, title: Saladoid, categories: [north_america, historical]}
+  - {id: adena, title: Adena culture, categories: [north_america, historical]}
+  - {id: mogollon, title: Mogollon culture, categories: [north_america, historical]}
+  - {id: hohokam, title: Hohokam, categories: [north_america, historical]}
+  - {id: dorset, title: Dorset culture, categories: [north_america, historical]}
+  - {id: lapita, title: Lapita culture, categories: [oceania, historical]}
+  - {id: maya_peoples, title: Maya peoples, categories: [north_america, living_cultures]}
+  - {id: quechua, title: Quechua people, categories: [south_america, living_cultures]}
+  - {id: nahua, title: Nahuas, categories: [north_america, living_cultures]}
+  - {id: pueblo_peoples, title: Pueblo peoples, categories: [north_america, living_cultures]}
+  - {id: mapuche, title: Mapuche, categories: [south_america, living_cultures]}
+  - {id: maori, title: Māori people, categories: [oceania, living_cultures]}
+  - {id: samoans, title: Samoans, categories: [oceania, living_cultures]}
+  - {id: native_hawaiians, title: Native Hawaiians, categories: [oceania, living_cultures]}
+  - {id: sami, title: Sámi people, categories: [europe, living_cultures]}
+  - {id: inuit, title: Inuit, categories: [north_america, living_cultures]}
+  - {id: haudenosaunee, title: Haudenosaunee, categories: [north_america, living_cultures]}
+  - {id: cherokee, title: Cherokee, categories: [north_america, living_cultures]}
+  - {id: yoruba, title: Yoruba people, categories: [africa, living_cultures]}
+  - {id: igbo, title: Igbo people, categories: [africa, living_cultures]}
+  - {id: akan, title: Akan people, categories: [africa, living_cultures]}
+  - {id: swahili, title: Swahili people, categories: [africa, living_cultures]}
+  - {id: persians, title: Persians, categories: [asia, living_cultures]}
+  - {id: tamils, title: Tamils, categories: [asia, living_cultures]}
+  - {id: bengalis, title: Bengalis, categories: [asia, living_cultures]}
+  - {id: japanese, title: Japanese people, categories: [asia, living_cultures]}
+  - {id: han_chinese, title: Han Chinese, categories: [asia, living_cultures]}

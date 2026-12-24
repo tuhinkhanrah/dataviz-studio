@@ -3,10 +3,9 @@ import logging
 from pathlib import Path
 
 from config.settings import Settings
-from core.interfaces import VideoGenerator
+from core.interfaces import AdvancedVideoAssembler, VideoGenerator
 from core.models import ScriptBlueprint, ScriptScene, VideoFormat
 from services.prompt_factory import PromptFactory
-from services.video_assembler import FFmpegVideoAssembler
 from services.video_generator import GeneratedVisuals
 
 logger = logging.getLogger(__name__)
@@ -14,7 +13,7 @@ logger = logging.getLogger(__name__)
 
 class NativeVideo:
     def __init__(
-        self, settings: Settings, assembler: FFmpegVideoAssembler,
+        self, settings: Settings, assembler: AdvancedVideoAssembler,
         generator: VideoGenerator | None,
     ) -> None:
         self.settings = settings

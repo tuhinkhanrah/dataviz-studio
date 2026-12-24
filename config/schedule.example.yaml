@@ -1,18 +1,109 @@
 # Copy this file to a separate schedule file and enable only the jobs you want.
-# Enabling a job schedules its videos for public release without manual review.
+# Key descriptions: README.md#schedule-key-reference
+# Jobs without review_required schedule videos for public release without manual review.
+# Time-lapse jobs require review_required: true and explicit approval.
 # AI video requires explicit paid opt-in and incurs charges.
 # Optional budget and runner webhook settings belong in the private environment file.
-# For data jobs using AI video, set ai_video: true and allow_paid_video: true.
-# For economics or tech_sec, optionally set chart_mode: chart-only, split,
-# ai-generated, or timed-overlay. The last three require ai_video: true.
+# Video jobs require allow_paid_video: true.
+# All niches can use visual_mode: images or hybrid with allow_paid_images: true
+# and a reviewed max_images limit. Hybrid also requires allow_paid_video: true.
+# Story image mode can generate multiple stills per scene. New hybrid plans open
+# with a full-length video starting within three seconds and target roughly 20% moving video.
+# The requested video duration may be reduced to fit the opening scene.
+# Set motion: true for a gentle zoom in image and hybrid modes.
+# Set burn_captions: true to show captions; scheduled jobs default to false.
+# Image billing is separate and is not included in the video budget ledger.
+# Optional storytelling duration_seconds: 60 for a Short or at least 120 for
+# a long job. Omitting it retains legacy timing.
+# Economics and tech_sec examples use billable timed overlays with paid opt-in.
+# For data niches, optionally set chart_mode: ai-generated or timed-overlay.
 # Review chart accuracy and timing manually before scheduling.
 # For optional science stories, set space_stories: true, motion: false,
-# and allow_paid_video: true; leave ai_video: false.
-# For storytelling jobs, set allow_paid_video: true.
+# and allow_paid_video: true.
+# For storytelling video jobs, set allow_paid_video: true.
+# Optional continuous_video: true links shots using paid Gemini extensions.
+# Set continuous_video_max_slowdown per job: 1.0 disables slowdown; 1.5 permits
+# up to 50% longer footage and may reduce paid requests at the cost of slower motion.
+# It may require more requests; increase max_video_clips after reviewing costs.
+# Long story examples allow up to 30 paid clips; source-based stories can need
+# more or fewer. Review the limit and budget before enabling any paid job.
+# Optional automated storyboards need separately authorized character-image
+# requests and an image limit; see the README. Image charges are not in the video budget.
 # Times are illustrative US-EU overlap slots in Eastern local time.
 # Closely spaced jobs can miss their windows because the runner is sequential.
 poll_seconds: 900
+# Reference a credit below with its YAML anchor; use the credit for the chosen track.
+music_credits:
+  morning: &morning_credit |-
+    "Morning" Kevin MacLeod (incompetech.com)
+    https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300003
+    Licensed under Creative Commons: By Attribution 4.0
+    https://creativecommons.org/licenses/by/4.0/
+    Music was trimmed, faded, mixed and looped if needed.
 jobs:
+  - id: port_time_machine_short
+    enabled: false
+    niche: port_time_machine
+    format: short
+    duration_seconds: 60
+    days: [mon]
+    time: "12:00"
+    timezone: Asia/Kolkata
+    visual_mode: video
+    allow_paid_video: false
+    max_video_clips: 12
+    continuous_video: true
+    time_lapse: true
+    audio_mode: music
+    music_file: assets/music/morning-kevin-macleod.mp3
+    music_credit: *morning_credit
+    review_required: true
+    motion: false
+    thumbnail: true
+    tags: [port history, maritime history, river ports, ocean ports]
+
+  - id: civilizations_through_time_short
+    enabled: false
+    niche: civilizations_through_time
+    format: short
+    duration_seconds: 60
+    days: [mon]
+    time: "12:00"
+    timezone: Asia/Kolkata
+    visual_mode: video
+    allow_paid_video: false
+    max_video_clips: 12
+    continuous_video: true
+    time_lapse: true
+    audio_mode: music
+    music_file: assets/music/morning-kevin-macleod.mp3
+    music_credit: *morning_credit
+    review_required: true
+    motion: false
+    thumbnail: true
+    tags: [civilizations, world history, ancient history, living cultures]
+
+  - id: city_time_machine_short
+    enabled: false
+    niche: city_time_machine
+    format: short
+    duration_seconds: 60
+    days: [mon]
+    time: "12:00"
+    timezone: Asia/Kolkata
+    visual_mode: video
+    allow_paid_video: false
+    max_video_clips: 12
+    continuous_video: true
+    time_lapse: true
+    audio_mode: music
+    music_file: assets/music/morning-kevin-macleod.mp3
+    music_credit: *morning_credit
+    review_required: true
+    motion: false
+    thumbnail: true
+    tags: [city history, cities, architecture, history]
+
   - id: economics_short
     enabled: false
     niche: economics
@@ -26,9 +117,8 @@ jobs:
     burn_captions: false
     captions: none
     thumbnail: true
-    ai_video: false
-    chart_mode: chart-only
-    allow_paid_video: false
+    chart_mode: timed-overlay
+    allow_paid_video: true
     max_video_clips: 6
     processing_timeout_seconds: 1800
     made_for_kids: false
@@ -47,9 +137,8 @@ jobs:
     burn_captions: false
     captions: none
     thumbnail: true
-    ai_video: false
-    chart_mode: chart-only
-    allow_paid_video: false
+    chart_mode: timed-overlay
+    allow_paid_video: true
     max_video_clips: 6
     processing_timeout_seconds: 1800
     made_for_kids: false
@@ -68,7 +157,6 @@ jobs:
     burn_captions: false
     captions: none
     thumbnail: true
-    ai_video: false
     space_stories: false
     allow_paid_video: false
     max_video_clips: 6
@@ -118,6 +206,10 @@ jobs:
     enabled: false
     niche: world_history
     format: short
+    # duration_seconds: 60
+    # visual_mode: hybrid
+    # allow_paid_images: true
+    # max_images: 12
     days: [tue, thu, sat]
     time: "11:00"
     timezone: America/New_York
@@ -128,6 +220,8 @@ jobs:
     captions: none
     thumbnail: true
     allow_paid_video: false
+    continuous_video: false
+    continuous_video_max_slowdown: 1.0
     max_video_clips: 6
     processing_timeout_seconds: 1800
     made_for_kids: false
@@ -246,3 +340,348 @@ jobs:
     processing_timeout_seconds: 1800
     made_for_kids: false
     tags: [flowers, wildflowers, flower facts, plant life, nature documentary]
+
+  - id: world_insects_short
+    enabled: false
+    niche: world_insects
+    format: short
+    days: [wed, fri, sun]
+    time: "10:45"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    burn_captions: false
+    captions: none
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    processing_timeout_seconds: 1800
+    made_for_kids: false
+    tags: [insects, insect facts, unusual insects, wildlife, nature documentary]
+
+  # Long videos are separate jobs and may select different topics from Shorts.
+  # Enable only jobs that have sufficient time to generate and publish.
+  - id: economics_long
+    enabled: false
+    niche: economics
+    format: long
+    days: [sat]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: true
+    thumbnail: true
+    chart_mode: timed-overlay
+    allow_paid_video: true
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [economics, US economy, economic data, housing market, interest rates]
+
+  - id: tech_sec_long
+    enabled: false
+    niche: tech_sec
+    format: long
+    days: [sat]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: true
+    thumbnail: true
+    chart_mode: timed-overlay
+    allow_paid_video: true
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [technology, big tech, SEC filings, company financials, tech analysis]
+
+  - id: science_space_long
+    enabled: false
+    niche: science_space
+    format: long
+    days: [sun]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: true
+    thumbnail: true
+    made_for_kids: false
+    tags: [space, astronomy, science, exoplanets, solar activity]
+
+  - id: science_space_story_long
+    enabled: false
+    niche: science_space
+    format: long
+    days: [sun]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    space_stories: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [space, astronomy, science, space stories, NASA]
+
+  - id: nostalgia_long
+    enabled: false
+    niche: nostalgia
+    format: long
+    days: [mon]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [nostalgia, everyday history, small town life, life before the internet, analog life]
+
+  - id: mythology_long
+    enabled: false
+    niche: mythology
+    format: long
+    days: [mon]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [mythology, world mythology, myths and legends, folklore, ancient stories]
+
+  - id: world_history_long
+    enabled: false
+    niche: world_history
+    format: long
+    # duration_seconds: 180
+    days: [tue]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    continuous_video: false
+    continuous_video_max_slowdown: 1.0
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [history, world history, historical stories, history documentary, past civilizations]
+
+  - id: city_history_long
+    enabled: false
+    niche: city_history
+    format: long
+    days: [tue]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [city history, urban history, historic cities, city origins, history documentary]
+
+  - id: world_land_animals_long
+    enabled: false
+    niche: world_land_animals
+    format: long
+    days: [wed]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [land animals, wildlife, animal facts, nature documentary, animal behavior]
+
+  - id: world_aquatic_animals_long
+    enabled: false
+    niche: world_aquatic_animals
+    format: long
+    days: [wed]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [aquatic animals, marine life, wildlife, ocean animals, nature documentary]
+
+  - id: world_trees_long
+    enabled: false
+    niche: world_trees
+    format: long
+    days: [thu]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [trees, forests, tree facts, nature documentary, plant life]
+
+  - id: world_birds_long
+    enabled: false
+    niche: world_birds
+    format: long
+    days: [thu]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [birds, birdlife, bird facts, wildlife, nature documentary]
+
+  - id: world_flowers_long
+    enabled: false
+    niche: world_flowers
+    format: long
+    days: [fri]
+    time: "12:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [flowers, wildflowers, flower facts, plant life, nature documentary]
+
+  - id: world_insects_long
+    enabled: false
+    niche: world_insects
+    format: long
+    days: [fri]
+    time: "14:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [insects, insect facts, unusual insects, wildlife, nature documentary]
+
+  - id: engineering_short
+    enabled: false
+    niche: engineering
+    format: short
+    days: [mon, thu]
+    time: "15:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    made_for_kids: false
+    tags: [engineering, megaprojects, infrastructure, bridges, construction]
+
+  - id: business_history_short
+    enabled: false
+    niche: business_history
+    format: short
+    days: [tue, fri]
+    time: "15:30"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    made_for_kids: false
+    tags: [business history, corporate history, company stories, business documentaries]
+
+  - id: food_history_short
+    enabled: false
+    niche: food_history
+    format: short
+    days: [wed, sat]
+    time: "15:00"
+    timezone: America/New_York
+    lead_minutes: 180
+    min_lead_minutes: 30
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 6
+    made_for_kids: false
+    tags: [food history, culinary history, food origins, world food, food culture]
+
+  - id: engineering_long
+    enabled: false
+    niche: engineering
+    format: long
+    days: [mon]
+    time: "16:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [engineering, megaprojects, infrastructure, bridges, construction]
+
+  - id: business_history_long
+    enabled: false
+    niche: business_history
+    format: long
+    days: [fri]
+    time: "16:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [business history, corporate history, company stories, business documentaries]
+
+  - id: food_history_long
+    enabled: false
+    niche: food_history
+    format: long
+    days: [sat]
+    time: "16:00"
+    timezone: America/New_York
+    lead_minutes: 720
+    min_lead_minutes: 60
+    motion: false
+    thumbnail: true
+    allow_paid_video: false
+    max_video_clips: 30
+    made_for_kids: false
+    tags: [food history, culinary history, food origins, world food, food culture]

@@ -1,0 +1,20 @@
+adapter: story
+behavior: standard
+time_lapse: true
+timeline_question: Guess the civilization
+voice: en-US-BrianNeural
+category_id: "27"
+description: Guess the civilization from its history, places and cultural clues.
+  Explore ancient societies and living cultures across the world.
+keywords:
+  - civilization time machine
+  - guess the civilization
+  - civilizations through time
+  - ancient civilizations
+  - world history
+  - living cultures
+hashtags:
+  - "#Civilizations"
+  - "#WorldHistory"
+  - "#History"
+catalog_ref: civilizations_through_time

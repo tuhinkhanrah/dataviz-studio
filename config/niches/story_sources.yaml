@@ -1,3 +1,20 @@
+engineering:
+  queries:
+    - |
+      SELECT DISTINCT ?item ?article WHERE {
+        VALUES ?type { wd:Q12280 wd:Q12323 wd:Q44377 wd:Q12284 wd:Q11303 wd:Q159719 }
+        ?item wdt:P31 ?type; wikibase:sitelinks ?count.
+        FILTER(?count >= 8)
+        ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
+      }
+business_history:
+  queries:
+    - |
+      SELECT DISTINCT ?item ?article WHERE {
+        ?item wdt:P31 wd:Q4830453; wdt:P576 ?end; wikibase:sitelinks ?count.
+        FILTER(?count >= 5)
+        ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
+      }
 mythology:
   queries:
     - |

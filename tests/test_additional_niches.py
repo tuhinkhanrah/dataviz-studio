@@ -160,6 +160,13 @@ def test_space_niche_runs_through_pipeline(tmp_path: Path) -> None:
                 path.write_bytes(b"fixture video")
             return outputs
 
+    class Generator:
+        def generate(self, prompt, destination, *, vertical):
+            assert vertical
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(b"fixture video")
+            return destination
+
     settings = Settings(
         _env_file=None,
         output_base_dir=tmp_path, state_dir=tmp_path / "state",
@@ -167,7 +174,8 @@ def test_space_niche_runs_through_pipeline(tmp_path: Path) -> None:
     niche = ScienceSpaceNiche(settings, session=SpaceSession())
     outputs = VideoPipeline(
         niche, settings, script_writer=Writer(), chart_renderer=FixtureChartRenderer(),
-        audio_engine=FixtureAudioEngine(), video_assembler=Assembler(),
+        audio_engine=FixtureAudioEngine(), video_assembler=Assembler(), video_generator=Generator(),
     ).run("short")
     assert outputs["short"].is_file()
+    assert (outputs["short"].parent / "visuals" / "scene_01.mp4").is_file()
     assert (tmp_path / "state" / "science_space_history.json").is_file()

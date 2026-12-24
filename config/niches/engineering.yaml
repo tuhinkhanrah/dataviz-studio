@@ -1,0 +1,5544 @@
+topics:
+- id: howrah_bridge
+  title: Howrah Bridge
+  wikidata_id: Q739641
+- id: wikidata_q2687492
+  title: 1 New York Plaza
+  wikidata_id: Q2687492
+- id: wikidata_q209017
+  title: 1 Wall Street
+  wikidata_id: Q209017
+- id: wikidata_q15264124
+  title: 10 Hudson Yards
+  wikidata_id: Q15264124
+- id: wikidata_q165506
+  title: 101 Collins Street
+  wikidata_id: Q165506
+- id: wikidata_q2631268
+  title: 111 West 57th Street
+  wikidata_id: Q2631268
+- id: wikidata_q172402
+  title: 120 Collins Street
+  wikidata_id: Q172402
+- id: wikidata_q2301069
+  title: 1201 Third Avenue
+  wikidata_id: Q2301069
+- id: wikidata_q2742547
+  title: 122 Leadenhall Street
+  wikidata_id: Q2742547
+- id: wikidata_q173498
+  title: 1251 Avenue of the Americas
+  wikidata_id: Q173498
+- id: wikidata_q3750408
+  title: 1345 Avenue of the Americas
+  wikidata_id: Q3750408
+- id: wikidata_q827638
+  title: 1540 Broadway
+  wikidata_id: Q827638
+- id: wikidata_q1608810
+  title: 1585 Broadway
+  wikidata_id: Q1608810
+- id: wikidata_q1127212
+  title: 2 World Trade Center
+  wikidata_id: Q1127212
+- id: wikidata_q212831
+  title: 20 Exchange Place
+  wikidata_id: Q212831
+- id: wikidata_q212834
+  title: 20 Fenchurch Street
+  wikidata_id: Q212834
+- id: wikidata_q2536635
+  title: 200 Liberty Street
+  wikidata_id: Q2536635
+- id: wikidata_q2074091
+  title: 200 Vesey Street
+  wikidata_id: Q2074091
+- id: wikidata_q116002
+  title: 200 West Street
+  wikidata_id: Q116002
+- id: wikidata_q18602
+  title: 22 Bishopsgate
+  wikidata_id: Q18602
+- id: wikidata_q264439
+  title: 225 Liberty Street
+  wikidata_id: Q264439
+- id: wikidata_q216264
+  title: 23 Marina
+  wikidata_id: Q216264
+- id: wikidata_q1192749
+  title: 250 Vesey Street
+  wikidata_id: Q1192749
+- id: wikidata_q1676687
+  title: 270 Park Avenue (1960–2021)
+  wikidata_id: Q1676687
+- id: wikidata_q219984
+  title: 277 Park Avenue
+  wikidata_id: Q219984
+- id: wikidata_q1050074
+  title: 28 Liberty Street
+  wikidata_id: Q1050074
+- id: wikidata_q941908
+  title: 3 World Trade Center
+  wikidata_id: Q941908
+- id: wikidata_q2275601
+  title: 30 Hudson Street
+  wikidata_id: Q2275601
+- id: wikidata_q15264266
+  title: 30 Hudson Yards
+  wikidata_id: Q15264266
+- id: wikidata_q680614
+  title: 30 Rockefeller Plaza
+  wikidata_id: Q680614
+- id: wikidata_q224563
+  title: 311 South Wacker Drive
+  wikidata_id: Q224563
+- id: wikidata_q4635219
+  title: 33 Thomas Street
+  wikidata_id: Q4635219
+- id: wikidata_q15264622
+  title: 35 Hudson Yards
+  wikidata_id: Q15264622
+- id: wikidata_q228242
+  title: 383 Madison Avenue
+  wikidata_id: Q228242
+- id: wikidata_q687413
+  title: 4 Times Square
+  wikidata_id: Q687413
+- id: wikidata_q1351208
+  title: 4 World Trade Center
+  wikidata_id: Q1351208
+- id: wikidata_q138755
+  title: 40 Bank Street
+  wikidata_id: Q138755
+- id: wikidata_q218305
+  title: 40 Wall Street
+  wikidata_id: Q218305
+- id: wikidata_q233940
+  title: 432 Park Avenue
+  wikidata_id: Q233940
+- id: wikidata_q133599
+  title: 500 Fifth Avenue
+  wikidata_id: Q133599
+- id: wikidata_q2446907
+  title: 53W53
+  wikidata_id: Q2446907
+- id: wikidata_q244114
+  title: 55 Water Street
+  wikidata_id: Q244114
+- id: wikidata_q1477826
+  title: 550 Madison Avenue
+  wikidata_id: Q1477826
+- id: wikidata_q243921
+  title: 555 California Street
+  wikidata_id: Q243921
+- id: wikidata_q244358
+  title: 56 Leonard Street
+  wikidata_id: Q244358
+- id: wikidata_q245308
+  title: 599 Lexington Avenue
+  wikidata_id: Q245308
+- id: wikidata_q247887
+  title: 60 Wall Street
+  wikidata_id: Q247887
+- id: wikidata_q22968
+  title: 63 Building
+  wikidata_id: Q22968
+- id: wikidata_q270066
+  title: 7 World Trade Center
+  wikidata_id: Q270066
+- id: wikidata_q262041
+  title: 70 Pine Street
+  wikidata_id: Q262041
+- id: wikidata_q875078
+  title: 731 Lexington Avenue
+  wikidata_id: Q875078
+- id: wikidata_q1937376
+  title: 777 Tower
+  wikidata_id: Q1937376
+- id: wikidata_q572887
+  title: 8 Canada Square
+  wikidata_id: Q572887
+- id: wikidata_q274916
+  title: 8 Spruce
+  wikidata_id: Q274916
+- id: wikidata_q337631
+  title: 85 Sky Tower
+  wikidata_id: Q337631
+- id: wikidata_q16318627
+  title: Abeno Harukas
+  wikidata_id: Q16318627
+- id: wikidata_q332518
+  title: Absolute World
+  wikidata_id: Q332518
+- id: wikidata_q1096141
+  title: Act City Hamamatsu
+  wikidata_id: Q1096141
+- id: wikidata_q727186
+  title: Afgedamde Maas
+  wikidata_id: Q727186
+- id: wikidata_q240960
+  title: Afsluitdijk
+  wikidata_id: Q240960
+- id: wikidata_q1808295
+  title: AHS Tower
+  wikidata_id: Q1808295
+- id: wikidata_q2303314
+  title: Al Faisaliah Tower
+  wikidata_id: Q2303314
+- id: wikidata_q557933
+  title: Al Hamra Tower
+  wikidata_id: Q557933
+- id: wikidata_q1353494
+  title: Alamillo Bridge
+  wikidata_id: Q1353494
+- id: wikidata_q835090
+  title: Albert Canal
+  wikidata_id: Q835090
+- id: wikidata_q3995200
+  title: Allianz Tower
+  wikidata_id: Q3995200
+- id: wikidata_q838780
+  title: Almas Tower
+  wikidata_id: Q838780
+- id: wikidata_q169420
+  title: Altino Arantes Building
+  wikidata_id: Q169420
+- id: wikidata_q466979
+  title: American Radiator Building
+  wikidata_id: Q466979
+- id: wikidata_q478348
+  title: Amsterdam–Rhine Canal
+  wikidata_id: Q478348
+- id: wikidata_q4067525
+  title: Antonivka Road Bridge
+  wikidata_id: Q4067525
+- id: wikidata_q271695
+  title: Aon Center (Chicago)
+  wikidata_id: Q271695
+- id: wikidata_q607743
+  title: Aon Center (Los Angeles)
+  wikidata_id: Q607743
+- id: wikidata_q622895
+  title: Aqua (Chicago)
+  wikidata_id: Q622895
+- id: wikidata_q654279
+  title: Aria Resort and Casino
+  wikidata_id: Q654279
+- id: wikidata_q254087
+  title: Arkadiko Bridge
+  wikidata_id: Q254087
+- id: wikidata_q699317
+  title: Arraya Tower
+  wikidata_id: Q699317
+- id: wikidata_q737602
+  title: Aspire Tower
+  wikidata_id: Q737602
+- id: wikidata_q753776
+  title: Atatürk Dam
+  wikidata_id: Q753776
+- id: wikidata_q770907
+  title: Augustów Canal
+  wikidata_id: Q770907
+- id: wikidata_q790278
+  title: Avaz Twist Tower
+  wikidata_id: Q790278
+- id: wikidata_q300254
+  title: Axa Equitable Center
+  wikidata_id: Q300254
+- id: wikidata_q3495648
+  title: AZ Tower
+  wikidata_id: Q3495648
+- id: wikidata_q24885196
+  title: Azrieli Sarona Tower
+  wikidata_id: Q24885196
+- id: wikidata_q643536
+  title: Bahntower
+  wikidata_id: Q643536
+- id: wikidata_q803626
+  title: Bahr Yussef
+  wikidata_id: Q803626
+- id: wikidata_q511612
+  title: Bahrain World Trade Center
+  wikidata_id: Q511612
+- id: wikidata_q803757
+  title: Baihetan Dam
+  wikidata_id: Q803757
+- id: wikidata_q499486
+  title: Bank of America Plaza (Atlanta)
+  wikidata_id: Q499486
+- id: wikidata_q806675
+  title: Bank of America Plaza (Dallas)
+  wikidata_id: Q806675
+- id: wikidata_q806671
+  title: Bank of America Plaza (Los Angeles)
+  wikidata_id: Q806671
+- id: wikidata_q328505
+  title: Bank of America Tower (Manhattan)
+  wikidata_id: Q328505
+- id: wikidata_q214855
+  title: Bank of China Tower (Hong Kong)
+  wikidata_id: Q214855
+- id: wikidata_q595288
+  title: Banqiao Dam
+  wikidata_id: Q595288
+- id: wikidata_q2319878
+  title: Barbican Estate
+  wikidata_id: Q2319878
+- id: wikidata_q807955
+  title: Barclay Tower
+  wikidata_id: Q807955
+- id: wikidata_q814128
+  title: Beetham Tower, Manchester
+  wikidata_id: Q814128
+- id: wikidata_q25007
+  title: Bellagio (resort)
+  wikidata_id: Q25007
+- id: wikidata_q816119
+  title: Belo Monte Dam
+  wikidata_id: Q816119
+- id: wikidata_q818589
+  title: Beograđanka
+  wikidata_id: Q818589
+- id: wikidata_q820174
+  title: Bergse Maas
+  wikidata_id: Q820174
+- id: wikidata_q820738
+  title: Berjaya Times Square
+  wikidata_id: Q820738
+- id: wikidata_q821135
+  title: Berlin–Spandau Ship Canal
+  wikidata_id: Q821135
+- id: wikidata_q858785
+  title: Big Dig
+  wikidata_id: Q858785
+- id: wikidata_q638512
+  title: Bitexco Financial Tower
+  wikidata_id: Q638512
+- id: wikidata_q2618925
+  title: Blue Bridge (Saint Petersburg)
+  wikidata_id: Q2618925
+- id: wikidata_q526963
+  title: BMW Headquarters
+  wikidata_id: Q526963
+- id: wikidata_q1965517
+  title: Bratsk Hydroelectric Power Station
+  wikidata_id: Q1965517
+- id: wikidata_q913932
+  title: Bridgewater Canal
+  wikidata_id: Q913932
+- id: wikidata_q922589
+  title: Broadgate Tower
+  wikidata_id: Q922589
+- id: wikidata_q22329554
+  title: Brooklyn Tower
+  wikidata_id: Q22329554
+- id: wikidata_q1723575
+  title: Brussels–Charleroi Canal
+  wikidata_id: Q1723575
+- id: wikidata_q2117579
+  title: Brussels–Scheldt Maritime Canal
+  wikidata_id: Q2117579
+- id: wikidata_q738685
+  title: Burj Al Alam
+  wikidata_id: Q738685
+- id: wikidata_q12495
+  title: Burj Khalifa
+  wikidata_id: Q12495
+- id: wikidata_q496218
+  title: Busan Lotte Town Tower
+  wikidata_id: Q496218
+- id: wikidata_q740222
+  title: Bydgoszcz Canal
+  wikidata_id: Q740222
+- id: wikidata_q1287097
+  title: Cable ferry
+  wikidata_id: Q1287097
+- id: wikidata_q909073
+  title: Caledonian Canal
+  wikidata_id: Q909073
+- id: wikidata_q1032650
+  title: Canal des Pangalanes
+  wikidata_id: Q1032650
+- id: wikidata_q1032687
+  title: Canal du Centre (Belgium)
+  wikidata_id: Q1032687
+- id: wikidata_q1032663
+  title: Canal du Centre (France)
+  wikidata_id: Q1032663
+- id: wikidata_q959073
+  title: Canal of the Pharaohs
+  wikidata_id: Q959073
+- id: wikidata_q736458
+  title: Canal Saint-Denis
+  wikidata_id: Q736458
+- id: wikidata_q860172
+  title: Canal Saint-Martin
+  wikidata_id: Q860172
+- id: wikidata_q2885177
+  title: Capanda Dam
+  wikidata_id: Q2885177
+- id: wikidata_q2936092
+  title: Cape Cod Canal
+  wikidata_id: Q2936092
+- id: wikidata_q1034660
+  title: Capital Gate
+  wikidata_id: Q1034660
+- id: wikidata_q2614510
+  title: Capital Tower (Singapore)
+  wikidata_id: Q2614510
+- id: wikidata_q976172
+  title: Carlton Centre
+  wikidata_id: Q976172
+- id: wikidata_q1043966
+  title: Carnegie Hall Tower
+  wikidata_id: Q1043966
+- id: wikidata_q797017
+  title: Cathedral of Learning
+  wikidata_id: Q797017
+- id: wikidata_q391648
+  title: Cayan Tower
+  wikidata_id: Q391648
+- id: wikidata_q754321
+  title: CCTV Headquarters
+  wikidata_id: Q754321
+- id: wikidata_q531752
+  title: CenterPoint Energy Plaza
+  wikidata_id: Q531752
+- id: wikidata_q112640
+  title: Central Plaza (Hong Kong)
+  wikidata_id: Q112640
+- id: wikidata_q2339039
+  title: Centre Point
+  wikidata_id: Q2339039
+- id: wikidata_q1054303
+  title: Centro Financiero Confinanzas
+  wikidata_id: Q1054303
+- id: wikidata_q5410187
+  title: Changsha IFS Tower
+  wikidata_id: Q5410187
+- id: wikidata_q1069161
+  title: Chelsea Tower
+  wikidata_id: Q1069161
+- id: wikidata_q700058
+  title: Cheung Kong Center
+  wikidata_id: Q700058
+- id: wikidata_q2006129
+  title: China World Trade Center Tower III
+  wikidata_id: Q2006129
+- id: wikidata_q197833
+  title: China Zun
+  wikidata_id: Q197833
+- id: wikidata_q1076144
+  title: Chongqing World Financial Center
+  wikidata_id: Q1076144
+- id: wikidata_q1076164
+  title: Chongqing World Trade Center
+  wikidata_id: Q1076164
+- id: wikidata_q11274
+  title: Chrysler Building
+  wikidata_id: Q11274
+- id: wikidata_q245246
+  title: CITIC Plaza
+  wikidata_id: Q245246
+- id: wikidata_q391243
+  title: Citigroup Center
+  wikidata_id: Q391243
+- id: wikidata_q910101
+  title: CitySpire
+  wikidata_id: Q910101
+- id: wikidata_q908703
+  title: Columbia Center
+  wikidata_id: Q908703
+- id: wikidata_q1113808
+  title: Comcast Center
+  wikidata_id: Q1113808
+- id: wikidata_q16958963
+  title: Comcast Technology Center
+  wikidata_id: Q16958963
+- id: wikidata_q151765
+  title: Commerzbank Tower
+  wikidata_id: Q151765
+- id: wikidata_q134137
+  title: DAMAC Residenze
+  wikidata_id: Q134137
+- id: wikidata_q592260
+  title: Danube–Black Sea Canal
+  wikidata_id: Q592260
+- id: wikidata_q911549
+  title: Danube–Tisa–Danube Canal
+  wikidata_id: Q911549
+- id: wikidata_q3396957
+  title: Davtashen Bridge
+  wikidata_id: Q3396957
+- id: wikidata_q675964
+  title: DC Towers
+  wikidata_id: Q675964
+- id: wikidata_q440082
+  title: Deutsche Bank Building
+  wikidata_id: Q440082
+- id: wikidata_q5615
+  title: Deyma
+  wikidata_id: Q5615
+- id: wikidata_q1207298
+  title: Dez Dam
+  wikidata_id: Q1207298
+- id: wikidata_q1207449
+  title: Deûle
+  wikidata_id: Q1207449
+- id: wikidata_q1166032
+  title: Dike Kokaral
+  wikidata_id: Q1166032
+- id: wikidata_q1232916
+  title: Dnieper–Bug Canal
+  wikidata_id: Q1232916
+- id: wikidata_q10413351
+  title: Doha Tower
+  wikidata_id: Q10413351
+- id: wikidata_q5305270
+  title: Dragon Bridge (Da Nang)
+  wikidata_id: Q5305270
+- id: wikidata_q369338
+  title: Dubai World Trade Centre
+  wikidata_id: Q369338
+- id: wikidata_q824157
+  title: Dujiangyan
+  wikidata_id: Q824157
+- id: wikidata_q2458142
+  title: Dyavolski most
+  wikidata_id: Q2458142
+- id: wikidata_q900353
+  title: E-Tower
+  wikidata_id: Q900353
+- id: wikidata_q649426
+  title: Edificio España
+  wikidata_id: Q649426
+- id: wikidata_q632566
+  title: Edifício Copan
+  wikidata_id: Q632566
+- id: wikidata_q170610
+  title: Edifício Itália
+  wikidata_id: Q170610
+- id: wikidata_q895858
+  title: Eider Canal
+  wikidata_id: Q895858
+- id: wikidata_q162981
+  title: Elbe–Havel Canal
+  wikidata_id: Q162981
+- id: wikidata_q5637
+  title: Elbląg Canal
+  wikidata_id: Q5637
+- id: wikidata_q751824
+  title: Eldorado Business Tower
+  wikidata_id: Q751824
+- id: wikidata_q1330847
+  title: Elite Residence
+  wikidata_id: Q1330847
+- id: wikidata_q575128
+  title: Emirates Crown
+  wikidata_id: Q575128
+- id: wikidata_q845182
+  title: Emirates Office Tower
+  wikidata_id: Q845182
+- id: wikidata_q9188
+  title: Empire State Building
+  wikidata_id: Q9188
+- id: wikidata_q1344723
+  title: Enterprise Plaza
+  wikidata_id: Q1344723
+- id: wikidata_q1347892
+  title: Equitable Building (Manhattan)
+  wikidata_id: Q1347892
+- id: wikidata_q459578
+  title: Erie Canal
+  wikidata_id: Q459578
+- id: wikidata_q11550847
+  title: Eshima Ohashi Bridge
+  wikidata_id: Q11550847
+- id: wikidata_q1139123
+  title: Eton Place Dalian
+  wikidata_id: Q1139123
+- id: wikidata_q28220942
+  title: Euphrates Tunnel
+  wikidata_id: Q28220942
+- id: wikidata_q1374287
+  title: Eurasia (skyscraper)
+  wikidata_id: Q1374287
+- id: wikidata_q1345944
+  title: Europa Tower
+  wikidata_id: Q1345944
+- id: wikidata_q198046
+  title: Eurotower (Frankfurt am Main)
+  wikidata_id: Q198046
+- id: wikidata_q2389056
+  title: Euston Tower
+  wikidata_id: Q2389056
+- id: wikidata_q1985903
+  title: Evolution Tower
+  wikidata_id: Q1985903
+- id: wikidata_q2638941
+  title: Farakka Barrage
+  wikidata_id: Q2638941
+- id: wikidata_q1052475
+  title: First Canadian Place
+  wikidata_id: Q1052475
+- id: wikidata_q1281206
+  title: First Hawaiian Center
+  wikidata_id: Q1281206
+- id: wikidata_q80499
+  title: Flame Towers
+  wikidata_id: Q80499
+- id: wikidata_q1426968
+  title: Flamingo Las Vegas
+  wikidata_id: Q1426968
+- id: wikidata_q1652863
+  title: Forth and Clyde Canal
+  wikidata_id: Q1652863
+- id: wikidata_q1440000
+  title: Four Seasons Hotel Miami
+  wikidata_id: Q1440000
+- id: wikidata_q224126
+  title: Four Seasons Hotel New York Downtown
+  wikidata_id: Q224126
+- id: wikidata_q3603782
+  title: Gamla bron
+  wikidata_id: Q3603782
+- id: wikidata_q2671536
+  title: Ganges Canal
+  wikidata_id: Q2671536
+- id: wikidata_q1494266
+  title: Gariep Dam
+  wikidata_id: Q1494266
+- id: wikidata_q1032707
+  title: Garonne Canal
+  wikidata_id: Q1032707
+- id: wikidata_q1141262
+  title: Gate of Europe
+  wikidata_id: Q1141262
+- id: wikidata_q1495771
+  title: Gate to the East
+  wikidata_id: Q1495771
+- id: wikidata_q244391
+  title: General Electric Building
+  wikidata_id: Q244391
+- id: wikidata_q1501652
+  title: General Motors Building (Manhattan)
+  wikidata_id: Q1501652
+- id: wikidata_q1521211
+  title: Gezhouba Dam
+  wikidata_id: Q1521211
+- id: wikidata_q1009271
+  title: Ghent–Terneuzen Canal
+  wikidata_id: Q1009271
+- id: wikidata_q2936058
+  title: Giudecca Canal
+  wikidata_id: Q2936058
+- id: wikidata_q450876
+  title: Gliwice Canal
+  wikidata_id: Q450876
+- id: wikidata_q966225
+  title: Goldin Finance 117
+  wikidata_id: Q966225
+- id: wikidata_q1542408
+  title: Gran Torre Costanera
+  wikidata_id: Q1542408
+- id: wikidata_q1542537
+  title: Grand Canal (Ireland)
+  wikidata_id: Q1542537
+- id: wikidata_q309243
+  title: Grand Canal (Venice)
+  wikidata_id: Q309243
+- id: wikidata_q382574
+  title: Grand Canal of Alsace
+  wikidata_id: Q382574
+- id: wikidata_q2884957
+  title: Grand Inga Dam
+  wikidata_id: Q2884957
+- id: wikidata_q1033099
+  title: Grand Lisboa
+  wikidata_id: Q1033099
+- id: wikidata_q19914
+  title: Grand Union Canal
+  wikidata_id: Q19914
+- id: wikidata_q216357
+  title: Grande Arche
+  wikidata_id: Q216357
+- id: wikidata_q3114751
+  title: Great Bridge of Hrazdan
+  wikidata_id: Q3114751
+- id: wikidata_q2749807
+  title: Great Fergana Canal
+  wikidata_id: Q2749807
+- id: wikidata_q1137992
+  title: Griboyedov Canal
+  wikidata_id: Q1137992
+- id: wikidata_q168575
+  title: Guangzhou CTF Finance Centre
+  wikidata_id: Q168575
+- id: wikidata_q1043438
+  title: Guangzhou International Finance Center
+  wikidata_id: Q1043438
+- id: wikidata_q143529
+  title: Guri Dam
+  wikidata_id: Q143529
+- id: wikidata_q777039
+  title: Guy's Hospital
+  wikidata_id: Q777039
+- id: wikidata_q431863
+  title: Göta Canal
+  wikidata_id: Q431863
+- id: wikidata_q859452
+  title: Hearst Tower (Manhattan)
+  wikidata_id: Q859452
+- id: wikidata_q2681107
+  title: Helix Bridge
+  wikidata_id: Q2681107
+- id: wikidata_q1510199
+  title: Heritage Plaza
+  wikidata_id: Q1510199
+- id: wikidata_q1613853
+  title: Heron Tower
+  wikidata_id: Q1613853
+- id: wikidata_q1470076
+  title: HHHR Tower
+  wikidata_id: Q1470076
+- id: wikidata_q2669877
+  title: Highcliff
+  wikidata_id: Q2669877
+- id: wikidata_q1940209
+  title: Hirakud Dam
+  wikidata_id: Q1940209
+- id: wikidata_q1425790
+  title: Hotel Arts
+  wikidata_id: Q1425790
+- id: wikidata_q930702
+  title: Hotel Vancouver
+  wikidata_id: Q930702
+- id: wikidata_q1372014
+  title: HSBC Building (Hong Kong)
+  wikidata_id: Q1372014
+- id: wikidata_q3142395
+  title: Hyatt Regency Paris Étoile
+  wikidata_id: Q3142395
+- id: wikidata_q3121267
+  title: Iberdrola Tower
+  wikidata_id: Q3121267
+- id: wikidata_q2745898
+  title: IDS Center
+  wikidata_id: Q2745898
+- id: wikidata_q2493262
+  title: Imperia Tower
+  wikidata_id: Q2493262
+- id: wikidata_q649218
+  title: India Tower
+  wikidata_id: Q649218
+- id: wikidata_q3631332
+  title: Indira Gandhi Canal
+  wikidata_id: Q3631332
+- id: wikidata_q14530911
+  title: Intempo
+  wikidata_id: Q14530911
+- id: wikidata_q1665800
+  title: InterContinental Warsaw
+  wikidata_id: Q1665800
+- id: wikidata_q317034
+  title: International Commerce Centre
+  wikidata_id: Q317034
+- id: wikidata_q756421
+  title: Intracoastal Waterway
+  wikidata_id: Q756421
+- id: wikidata_q1289417
+  title: Iron Gate I Hydroelectric Power Station
+  wikidata_id: Q1289417
+- id: wikidata_q588769
+  title: Irtysh–Karaganda Canal
+  wikidata_id: Q588769
+- id: wikidata_q166882
+  title: Istanbul Sapphire
+  wikidata_id: Q166882
+- id: wikidata_q10729282
+  title: Jamuna Bridge
+  wikidata_id: Q10729282
+- id: wikidata_q6130456
+  title: Jardine House
+  wikidata_id: Q6130456
+- id: wikidata_q737945
+  title: Jeddah Tower
+  wikidata_id: Q737945
+- id: wikidata_q80813
+  title: Jin Mao Tower
+  wikidata_id: Q80813
+- id: wikidata_q217727
+  title: John Hancock Center
+  wikidata_id: Q217727
+- id: wikidata_q798416
+  title: John Hancock Tower
+  wikidata_id: Q798416
+- id: wikidata_q1702484
+  title: Johnson Wax Headquarters
+  wikidata_id: Q1702484
+- id: wikidata_q935919
+  title: JPMorgan Chase Tower (Houston)
+  wikidata_id: Q935919
+- id: wikidata_q1049027
+  title: Jumeirah Emirates Towers Hotel
+  wikidata_id: Q1049027
+- id: wikidata_q15043618
+  title: Kainji Dam
+  wikidata_id: Q15043618
+- id: wikidata_q2027431
+  title: Kaniv Hydroelectric Power Plant
+  wikidata_id: Q2027431
+- id: wikidata_q152556
+  title: Karakaya Dam
+  wikidata_id: Q152556
+- id: wikidata_q224919
+  title: Karakum Canal
+  wikidata_id: Q224919
+- id: wikidata_q17154027
+  title: Karlatornet
+  wikidata_id: Q17154027
+- id: wikidata_q1433794
+  title: Katse Dam
+  wikidata_id: Q1433794
+- id: wikidata_q375910
+  title: Kavanagh Building
+  wikidata_id: Q375910
+- id: wikidata_q1737672
+  title: Keban Dam
+  wikidata_id: Q1737672
+- id: wikidata_q3272625
+  title: Kenyatta International Convention Centre
+  wikidata_id: Q3272625
+- id: wikidata_q684027
+  title: Key Tower
+  wikidata_id: Q684027
+- id: wikidata_q144825
+  title: Kiel Canal
+  wikidata_id: Q144825
+- id: wikidata_q656743
+  title: Kingdom Centre
+  wikidata_id: Q656743
+- id: wikidata_q1470046
+  title: KK100
+  wikidata_id: Q1470046
+- id: wikidata_q3305737
+  title: Komtar
+  wikidata_id: Q3305737
+- id: wikidata_q702322
+  title: Koryo Hotel
+  wikidata_id: Q702322
+- id: wikidata_q1785742
+  title: Koyna Dam
+  wikidata_id: Q1785742
+- id: wikidata_q1120899
+  title: Krasnoyarsk Dam
+  wikidata_id: Q1120899
+- id: wikidata_q745016
+  title: Kuala Lumpur Tower
+  wikidata_id: Q745016
+- id: wikidata_q2450944
+  title: Kuma–Manych Canal
+  wikidata_id: Q2450944
+- id: wikidata_q3443779
+  title: Kyiv Hydroelectric Power Plant
+  wikidata_id: Q3443779
+- id: wikidata_q2475012
+  title: Kyiv Metro Bridge
+  wikidata_id: Q2475012
+- id: wikidata_q3603778
+  title: Kyrkbron, Umeå
+  wikidata_id: Q3603778
+- id: wikidata_q378432
+  title: Kölnbrein Dam
+  wikidata_id: Q378432
+- id: wikidata_q104327182
+  title: L'archipel
+  wikidata_id: Q104327182
+- id: wikidata_q58208336
+  title: La Marseillaise (skyscraper)
+  wikidata_id: Q58208336
+- id: wikidata_q1551825
+  title: Ladoga Canal
+  wikidata_id: Q1551825
+- id: wikidata_q1801054
+  title: Lake Point Tower
+  wikidata_id: Q1801054
+- id: wikidata_q4255374
+  title: Lakhta Center
+  wikidata_id: Q4255374
+- id: wikidata_q609140
+  title: Landmark 72
+  wikidata_id: Q609140
+- id: wikidata_q18640924
+  title: Landmark 81
+  wikidata_id: Q18640924
+- id: wikidata_q671428
+  title: Landwehr Canal
+  wikidata_id: Q671428
+- id: wikidata_q2424148
+  title: Leeds and Liverpool Canal
+  wikidata_id: Q2424148
+- id: wikidata_q3535524
+  title: Les Mercuriales
+  wikidata_id: Q3535524
+- id: wikidata_q1821821
+  title: Lever House
+  wikidata_id: Q1821821
+- id: wikidata_q966140
+  title: Lingqu
+  wikidata_id: Q966140
+- id: wikidata_q1785026
+  title: Living Shangri-La
+  wikidata_id: Q1785026
+- id: wikidata_q914264
+  title: London Array
+  wikidata_id: Q914264
+- id: wikidata_q604289
+  title: Longxi International Hotel
+  wikidata_id: Q604289
+- id: wikidata_q368489
+  title: Los Angeles City Hall
+  wikidata_id: Q368489
+- id: wikidata_q494895
+  title: Lotte World Tower
+  wikidata_id: Q494895
+- id: wikidata_q1783159
+  title: Louisiana State Capitol
+  wikidata_id: Q1783159
+- id: wikidata_q445400
+  title: Ludwig Canal
+  wikidata_id: Q445400
+- id: wikidata_q637389
+  title: Luxor Las Vegas
+  wikidata_id: Q637389
+- id: wikidata_q2143957
+  title: Maastoren
+  wikidata_id: Q2143957
+- id: wikidata_q2724307
+  title: Mahatma Gandhi Setu
+  wikidata_id: Q2724307
+- id: wikidata_q321291
+  title: Main Tower
+  wikidata_id: Q321291
+- id: wikidata_q583804
+  title: Manantali Dam
+  wikidata_id: Q583804
+- id: wikidata_q935570
+  title: Manchester Ship Canal
+  wikidata_id: Q935570
+- id: wikidata_q1368043
+  title: Mandalay Bay
+  wikidata_id: Q1368043
+- id: wikidata_q1286541
+  title: Mangla Dam
+  wikidata_id: Q1286541
+- id: wikidata_q1422777
+  title: Manhattan Life Insurance Building
+  wikidata_id: Q1422777
+- id: wikidata_q1156778
+  title: Manhattan Municipal Building
+  wikidata_id: Q1156778
+- id: wikidata_q2885439
+  title: Mansoura Dam
+  wikidata_id: Q2885439
+- id: wikidata_q1165269
+  title: Marina 101
+  wikidata_id: Q1165269
+- id: wikidata_q59483
+  title: Mercury City Tower
+  wikidata_id: Q59483
+- id: wikidata_q7969454
+  title: Merdeka Maybank
+  wikidata_id: Q7969454
+- id: wikidata_q1921988
+  title: Merowe Dam
+  wikidata_id: Q1921988
+- id: wikidata_q856285
+  title: Mesi Bridge
+  wikidata_id: Q856285
+- id: wikidata_q156198
+  title: Messeturm
+  wikidata_id: Q156198
+- id: wikidata_q464482
+  title: MetLife Building
+  wikidata_id: Q464482
+- id: wikidata_q5440278
+  title: Metrobank Center
+  wikidata_id: Q5440278
+- id: wikidata_q652452
+  title: Metropolitan Life Insurance Company Tower
+  wikidata_id: Q652452
+- id: wikidata_q1925883
+  title: Metropolitan Tower (Manhattan)
+  wikidata_id: Q1925883
+- id: wikidata_q713960
+  title: MGM Grand Las Vegas
+  wikidata_id: Q713960
+- id: wikidata_q806676
+  title: Miami Tower
+  wikidata_id: Q806676
+- id: wikidata_q1155401
+  title: Midland Square
+  wikidata_id: Q1155401
+- id: wikidata_q1150357
+  title: Midtown Tower
+  wikidata_id: Q1150357
+- id: wikidata_q623517
+  title: Millennium Tower (Dubai)
+  wikidata_id: Q623517
+- id: wikidata_q80495
+  title: Millennium Tower (Vienna)
+  wikidata_id: Q80495
+- id: wikidata_q1357656
+  title: Minsheng Bank Building
+  wikidata_id: Q1357656
+- id: wikidata_q42258
+  title: Mirante do Vale
+  wikidata_id: Q42258
+- id: wikidata_q1030463
+  title: Mode Gakuen Cocoon Tower
+  wikidata_id: Q1030463
+- id: wikidata_q2878337
+  title: Mode Gakuen Spiral Towers
+  wikidata_id: Q2878337
+- id: wikidata_q250115
+  title: Monnow Bridge
+  wikidata_id: Q250115
+- id: wikidata_q741351
+  title: Moscow Canal
+  wikidata_id: Q741351
+- id: wikidata_q1093913
+  title: Moshe Aviv Tower
+  wikidata_id: Q1093913
+- id: wikidata_q606561
+  title: Mosul Dam
+  wikidata_id: Q606561
+- id: wikidata_q1546929
+  title: Mratinje Dam
+  wikidata_id: Q1546929
+- id: wikidata_q302517
+  title: Nabemba Tower
+  wikidata_id: Q302517
+- id: wikidata_q1112896
+  title: Nagarjuna Sagar Dam
+  wikidata_id: Q1112896
+- id: wikidata_q1963721
+  title: Nahrawan Canal
+  wikidata_id: Q1963721
+- id: wikidata_q1810949
+  title: NBC Tower
+  wikidata_id: Q1810949
+- id: wikidata_q21026850
+  title: Neva Towers
+  wikidata_id: Q21026850
+- id: wikidata_q12241422
+  title: New Suez Canal
+  wikidata_id: Q12241422
+- id: wikidata_q1499859
+  title: New York Life Building
+  wikidata_id: Q1499859
+- id: wikidata_q956198
+  title: New York World Building
+  wikidata_id: Q956198
+- id: wikidata_q1429071
+  title: New York-New York Hotel and Casino
+  wikidata_id: Q1429071
+- id: wikidata_q1989481
+  title: Nieuwe Waterweg
+  wikidata_id: Q1989481
+- id: wikidata_q520839
+  title: Nina Tower
+  wikidata_id: Q520839
+- id: wikidata_q119314
+  title: North Sea Canal
+  wikidata_id: Q119314
+- id: wikidata_q943946
+  title: Nyhavn
+  wikidata_id: Q943946
+- id: wikidata_q134124
+  title: Ocean Heights (Dubai)
+  wikidata_id: Q134124
+- id: wikidata_q695548
+  title: Oder–Havel Canal
+  wikidata_id: Q695548
+- id: wikidata_q445555
+  title: Oder–Spree Canal
+  wikidata_id: Q445555
+- id: wikidata_q1250696
+  title: Oginski Canal
+  wikidata_id: Q1250696
+- id: wikidata_q1787863
+  title: Olympia Centre
+  wikidata_id: Q1787863
+- id: wikidata_q659652
+  title: One Astor Plaza
+  wikidata_id: Q659652
+- id: wikidata_q503477
+  title: One Canada Square
+  wikidata_id: Q503477
+- id: wikidata_q138768
+  title: One Churchill Place
+  wikidata_id: Q138768
+- id: wikidata_q781961
+  title: One Court Square
+  wikidata_id: Q781961
+- id: wikidata_q1517863
+  title: One Grand Central Place
+  wikidata_id: Q1517863
+- id: wikidata_q1417597
+  title: One Island East
+  wikidata_id: Q1417597
+- id: wikidata_q1144187
+  title: One Liberty Plaza
+  wikidata_id: Q1144187
+- id: wikidata_q1138648
+  title: One Penn Plaza
+  wikidata_id: Q1138648
+- id: wikidata_q333305
+  title: One Raffles Place
+  wikidata_id: Q333305
+- id: wikidata_q1139633
+  title: One Times Square
+  wikidata_id: Q1139633
+- id: wikidata_q18398409
+  title: One Vanderbilt
+  wikidata_id: Q18398409
+- id: wikidata_q11245
+  title: One World Trade Center
+  wikidata_id: Q11245
+- id: wikidata_q1342690
+  title: One Worldwide Plaza
+  wikidata_id: Q1342690
+- id: wikidata_q2023928
+  title: One57
+  wikidata_id: Q2023928
+- id: wikidata_q427974
+  title: Operation Gold
+  wikidata_id: Q427974
+- id: wikidata_q686644
+  title: Opernturm
+  wikidata_id: Q686644
+- id: wikidata_q223207
+  title: Oriental Pearl Tower
+  wikidata_id: Q223207
+- id: wikidata_q1201344
+  title: Osaka Prefectural Government Sakishima Building
+  wikidata_id: Q1201344
+- id: wikidata_q1032646
+  title: Ourcq Canal
+  wikidata_id: Q1032646
+- id: wikidata_q167566
+  title: Palace of Culture and Science
+  wikidata_id: Q167566
+- id: wikidata_q571763
+  title: Palacio Barolo
+  wikidata_id: Q571763
+- id: wikidata_q1519373
+  title: Palacio Salvo
+  wikidata_id: Q1519373
+- id: wikidata_q620809
+  title: Palais Royale, Mumbai
+  wikidata_id: Q620809
+- id: wikidata_q616863
+  title: Palazzo Lombardia
+  wikidata_id: Q616863
+- id: wikidata_q2048307
+  title: Palms Casino Resort
+  wikidata_id: Q2048307
+- id: wikidata_q2051730
+  title: Paramount Plaza
+  wikidata_id: Q2051730
+- id: wikidata_q701571
+  title: Park Inn by Radisson Berlin Alexanderplatz
+  wikidata_id: Q701571
+- id: wikidata_q1854509
+  title: Park MGM
+  wikidata_id: Q1854509
+- id: wikidata_q1066662
+  title: Park Row Building
+  wikidata_id: Q1066662
+- id: wikidata_q1810424
+  title: Park Tower (Chicago)
+  wikidata_id: Q1810424
+- id: wikidata_q374662
+  title: Pentominium
+  wikidata_id: Q374662
+- id: wikidata_q83063
+  title: Petronas Towers
+  wikidata_id: Q83063
+- id: wikidata_q1138183
+  title: Philadelphia City Hall
+  wikidata_id: Q1138183
+- id: wikidata_q1077308
+  title: Ping An Finance Centre
+  wikidata_id: Q1077308
+- id: wikidata_q920809
+  title: Pirelli Tower
+  wikidata_id: Q920809
+- id: wikidata_q2467654
+  title: Pivnichnyi Bridge
+  wikidata_id: Q2467654
+- id: wikidata_q5711011
+  title: Plasco Building
+  wikidata_id: Q5711011
+- id: wikidata_q543353
+  title: Plaza 66
+  wikidata_id: Q543353
+- id: wikidata_q1066676
+  title: Plaza Hotel
+  wikidata_id: Q1066676
+- id: wikidata_q2340139
+  title: Poniatowski Bridge
+  wikidata_id: Q2340139
+- id: wikidata_q2073282
+  title: Pont aval
+  wikidata_id: Q2073282
+- id: wikidata_q2073308
+  title: Pont de l'Archevêché
+  wikidata_id: Q2073308
+- id: wikidata_q504710
+  title: Pont de Normandie
+  wikidata_id: Q504710
+- id: wikidata_q2307670
+  title: Pont de Tolbiac
+  wikidata_id: Q2307670
+- id: wikidata_q250523
+  title: Pont del Diable
+  wikidata_id: Q250523
+- id: wikidata_q1812844
+  title: Ponte City
+  wikidata_id: Q1812844
+- id: wikidata_q167195
+  title: Post Tower
+  wikidata_id: Q167195
+- id: wikidata_q19492
+  title: Princess Tower
+  wikidata_id: Q19492
+- id: wikidata_q606823
+  title: Prudential Tower
+  wikidata_id: Q606823
+- id: wikidata_q3133093
+  title: Písek Stone Bridge
+  wikidata_id: Q3133093
+- id: wikidata_q125846
+  title: Q1 (building)
+  wikidata_id: Q125846
+- id: wikidata_q117314469
+  title: Qosh Tepa Canal
+  wikidata_id: Q117314469
+- id: wikidata_q15790479
+  title: Rafal Tower
+  wikidata_id: Q15790479
+- id: wikidata_q3107472
+  title: Red Bridge, Yerevan
+  wikidata_id: Q3107472
+- id: wikidata_q2004584
+  title: Regent's Canal
+  wikidata_id: Q2004584
+- id: wikidata_q1541365
+  title: Renaissance Center
+  wikidata_id: Q1541365
+- id: wikidata_q1515605
+  title: Renaissance Tower (Dallas)
+  wikidata_id: Q1515605
+- id: wikidata_q1147408
+  title: Republic Plaza (Denver)
+  wikidata_id: Q1147408
+- id: wikidata_q587586
+  title: Republic Plaza (Singapore)
+  wikidata_id: Q587586
+- id: wikidata_q153085
+  title: Rhine–Main–Danube Canal
+  wikidata_id: Q153085
+- id: wikidata_q1138772
+  title: Rialto Towers
+  wikidata_id: Q1138772
+- id: wikidata_q487356
+  title: Richmond Bridge, London
+  wikidata_id: Q487356
+- id: wikidata_q651323
+  title: Rideau Canal
+  wikidata_id: Q651323
+- id: wikidata_q2673535
+  title: Rinku Gate Tower Building
+  wikidata_id: Q2673535
+- id: wikidata_q1535845
+  title: Riviera (hotel and casino)
+  wikidata_id: Q1535845
+- id: wikidata_q1223230
+  title: Roman bridge
+  wikidata_id: Q1223230
+- id: wikidata_q97625652
+  title: Roman bridge of Córdoba
+  wikidata_id: Q97625652
+- id: wikidata_q1771772
+  title: Roppongi Hills Mori Tower
+  wikidata_id: Q1771772
+- id: wikidata_q648338
+  title: Rose Rayhaan by Rotana
+  wikidata_id: Q648338
+- id: wikidata_q1265064
+  title: Roseires Dam
+  wikidata_id: Q1265064
+- id: wikidata_q1542268
+  title: Royal Canal
+  wikidata_id: Q1542268
+- id: wikidata_q29272
+  title: Ryugyong Hotel
+  wikidata_id: Q29272
+- id: wikidata_q1147483
+  title: Sahara Las Vegas
+  wikidata_id: Q1147483
+- id: wikidata_q1129324
+  title: Saimaa Canal
+  wikidata_id: Q1129324
+- id: wikidata_q27632
+  title: Saint Petersburg Dam
+  wikidata_id: Q27632
+- id: wikidata_q14684154
+  title: Salesforce Tower
+  wikidata_id: Q14684154
+- id: wikidata_q2116393
+  title: Salto Grande Dam
+  wikidata_id: Q2116393
+- id: wikidata_q3087620
+  title: Sanjō Ōhashi
+  wikidata_id: Q3087620
+- id: wikidata_q1555047
+  title: Sanmenxia Dam
+  wikidata_id: Q1555047
+- id: wikidata_q1327514
+  title: Scotia Plaza
+  wikidata_id: Q1327514
+- id: wikidata_q737484
+  title: Seagram Building
+  wikidata_id: Q737484
+- id: wikidata_q1368798
+  title: SEG Plaza
+  wikidata_id: Q1368798
+- id: wikidata_q1313871
+  title: Sennar Dam
+  wikidata_id: Q1313871
+- id: wikidata_q521935
+  title: Seven Sisters (Moscow)
+  wikidata_id: Q521935
+- id: wikidata_q1850537
+  title: Severn Bridge
+  wikidata_id: Q1850537
+- id: wikidata_q2915137
+  title: Shalom Meir Tower
+  wikidata_id: Q2915137
+- id: wikidata_q1161278
+  title: Shanghai Shimao Festival City
+  wikidata_id: Q1161278
+- id: wikidata_q18547
+  title: Shanghai Tower
+  wikidata_id: Q18547
+- id: wikidata_q80852
+  title: Shanghai World Financial Center
+  wikidata_id: Q80852
+- id: wikidata_q1972924
+  title: Shasta Dam
+  wikidata_id: Q1972924
+- id: wikidata_q704778
+  title: Shin Kong Life Tower
+  wikidata_id: Q704778
+- id: wikidata_q1348023
+  title: Shinjuku Park Tower
+  wikidata_id: Q1348023
+- id: wikidata_q236201
+  title: Shun Hing Square
+  wikidata_id: Q236201
+- id: wikidata_q247531
+  title: Silberturm
+  wikidata_id: Q247531
+- id: wikidata_q651362
+  title: Singer Building
+  wikidata_id: Q651362
+- id: wikidata_q1076530
+  title: Sió
+  wikidata_id: Q1076530
+- id: wikidata_q862032
+  title: Skopje Aqueduct
+  wikidata_id: Q862032
+- id: wikidata_q1435741
+  title: Sky Tower (Abu Dhabi)
+  wikidata_id: Q1435741
+- id: wikidata_q2740354
+  title: Sky Tower (Wrocław)
+  wikidata_id: Q2740354
+- id: wikidata_q28221132
+  title: Skyland İstanbul
+  wikidata_id: Q28221132
+- id: wikidata_q1196348
+  title: Smith Tower
+  wikidata_id: Q1196348
+- id: wikidata_q632019
+  title: Solow Building
+  wikidata_id: Q632019
+- id: wikidata_q1816400
+  title: South Tower (Brussels)
+  wikidata_id: Q1816400
+- id: wikidata_q1552235
+  title: Srisailam Dam
+  wikidata_id: Q1552235
+- id: wikidata_q19817578
+  title: St. Regis Chicago
+  wikidata_id: Q19817578
+- id: wikidata_q188528
+  title: Stari Most
+  wikidata_id: Q188528
+- id: wikidata_q1780883
+  title: Stone Bridge (Skopje)
+  wikidata_id: Q1780883
+- id: wikidata_q1641386
+  title: Sulafa Tower
+  wikidata_id: Q1641386
+- id: wikidata_q602942
+  title: Sunshine 60
+  wikidata_id: Q602942
+- id: wikidata_q708579
+  title: Sup'ung Dam
+  wikidata_id: Q708579
+- id: wikidata_q83101
+  title: Taipei 101
+  wikidata_id: Q83101
+- id: wikidata_q806669
+  title: TC Energy Center
+  wikidata_id: Q806669
+- id: wikidata_q1126184
+  title: Tekezé Dam
+  wikidata_id: Q1126184
+- id: wikidata_q118214
+  title: Telekom Tower
+  wikidata_id: Q118214
+- id: wikidata_q2250
+  title: Telemark Canal
+  wikidata_id: Q2250
+- id: wikidata_q598604
+  title: Terminal Tower
+  wikidata_id: Q598604
+- id: wikidata_q3297809
+  title: The Austonian
+  wikidata_id: Q3297809
+- id: wikidata_q130478
+  title: The Center
+  wikidata_id: Q130478
+- id: wikidata_q189476
+  title: The Clock Towers
+  wikidata_id: Q189476
+- id: wikidata_q27670200
+  title: The Exchange 106
+  wikidata_id: Q27670200
+- id: wikidata_q191161
+  title: The Gherkin
+  wikidata_id: Q191161
+- id: wikidata_q1264855
+  title: The Index (Dubai)
+  wikidata_id: Q1264855
+- id: wikidata_q1735111
+  title: The Landmark (Abu Dhabi)
+  wikidata_id: Q1735111
+- id: wikidata_q30303011
+  title: The Link (building)
+  wikidata_id: Q30303011
+- id: wikidata_q1808317
+  title: The Marina Torch
+  wikidata_id: Q1808317
+- id: wikidata_q192680
+  title: The New York Times Building
+  wikidata_id: Q192680
+- id: wikidata_q2285176
+  title: The Orion (skyscraper)
+  wikidata_id: Q2285176
+- id: wikidata_q1514587
+  title: The Palazzo
+  wikidata_id: Q1514587
+- id: wikidata_q139815
+  title: The Pinnacle (Guangzhou)
+  wikidata_id: Q139815
+- id: wikidata_q18536
+  title: The Shard
+  wikidata_id: Q18536
+- id: wikidata_q1567534
+  title: The St. Regis Toronto
+  wikidata_id: Q1567534
+- id: wikidata_q845846
+  title: The Strat
+  wikidata_id: Q845846
+- id: wikidata_q1049209
+  title: The Venetian Las Vegas
+  wikidata_id: Q1049209
+- id: wikidata_q1156708
+  title: The Venetian Macao
+  wikidata_id: Q1156708
+- id: wikidata_q10939987
+  title: Tianjin CTF Finance Centre
+  wikidata_id: Q10939987
+- id: wikidata_q186406
+  title: Tianjin World Financial Center
+  wikidata_id: Q186406
+- id: wikidata_q1580807
+  title: Times Square Tower
+  wikidata_id: Q1580807
+- id: wikidata_q594024
+  title: Tishrin Dam
+  wikidata_id: Q594024
+- id: wikidata_q850547
+  title: TKP Garden City Osaka Umeda
+  wikidata_id: Q850547
+- id: wikidata_q1201889
+  title: Tokyo Opera City Tower
+  wikidata_id: Q1201889
+- id: wikidata_q926767
+  title: Tomorrow Square
+  wikidata_id: Q926767
+- id: wikidata_q1278419
+  title: Toronto Eaton Centre
+  wikidata_id: Q1278419
+- id: wikidata_q953610
+  title: Torre de Cristal
+  wikidata_id: Q953610
+- id: wikidata_q1063195
+  title: Torre de Madrid
+  wikidata_id: Q1063195
+- id: wikidata_q948178
+  title: Torre Ejecutiva Pemex
+  wikidata_id: Q948178
+- id: wikidata_q1364354
+  title: Torre Emperador
+  wikidata_id: Q1364354
+- id: wikidata_q2421828
+  title: Torre Europa (Madrid)
+  wikidata_id: Q2421828
+- id: wikidata_q336246
+  title: Torre Glòries
+  wikidata_id: Q336246
+- id: wikidata_q947870
+  title: Torre Latinoamericana
+  wikidata_id: Q947870
+- id: wikidata_q844813
+  title: Torre Mayor
+  wikidata_id: Q844813
+- id: wikidata_q519568
+  title: Torre Moeve
+  wikidata_id: Q519568
+- id: wikidata_q1364394
+  title: Torre Picasso
+  wikidata_id: Q1364394
+- id: wikidata_q651643
+  title: Torre PwC
+  wikidata_id: Q651643
+- id: wikidata_q1156274
+  title: Torre Velasca
+  wikidata_id: Q1156274
+- id: wikidata_q16680551
+  title: Tour Alto
+  wikidata_id: Q16680551
+- id: wikidata_q735913
+  title: Tour Areva
+  wikidata_id: Q735913
+- id: wikidata_q3090076
+  title: Tour Ariane
+  wikidata_id: Q3090076
+- id: wikidata_q2041005
+  title: Tour Carpe Diem
+  wikidata_id: Q2041005
+- id: wikidata_q995371
+  title: Tour CB21
+  wikidata_id: Q995371
+- id: wikidata_q2040985
+  title: Tour D2
+  wikidata_id: Q2040985
+- id: wikidata_q3142331
+  title: Tour Défense 2000
+  wikidata_id: Q3142331
+- id: wikidata_q3533077
+  title: Tour Eqho
+  wikidata_id: Q3533077
+- id: wikidata_q1509747
+  title: Tour First
+  wikidata_id: Q1509747
+- id: wikidata_q3090121
+  title: Tour France
+  wikidata_id: Q3090121
+- id: wikidata_q3533093
+  title: Tour Franklin
+  wikidata_id: Q3533093
+- id: wikidata_q17640070
+  title: Tour Hekla
+  wikidata_id: Q17640070
+- id: wikidata_q8647
+  title: Tour Incity
+  wikidata_id: Q8647
+- id: wikidata_q3090555
+  title: Tour Légende
+  wikidata_id: Q3090555
+- id: wikidata_q3533127
+  title: Tour Majunga
+  wikidata_id: Q3533127
+- id: wikidata_q323767
+  title: Tour Montparnasse
+  wikidata_id: Q323767
+- id: wikidata_q8530
+  title: Tour Oxygène
+  wikidata_id: Q8530
+- id: wikidata_q5270
+  title: Tour Part-Dieu
+  wikidata_id: Q5270
+- id: wikidata_q18380158
+  title: Tour Saint-Gobain
+  wikidata_id: Q18380158
+- id: wikidata_q278518
+  title: Tour Shape
+  wikidata_id: Q278518
+- id: wikidata_q743683
+  title: Tour Total
+  wikidata_id: Q743683
+- id: wikidata_q3533204
+  title: Tour Triangle
+  wikidata_id: Q3533204
+- id: wikidata_q17640073
+  title: Tour Trinity
+  wikidata_id: Q17640073
+- id: wikidata_q3090088
+  title: Tour Égée
+  wikidata_id: Q3090088
+- id: wikidata_q3533060
+  title: Tours Duo
+  wikidata_id: Q3533060
+- id: wikidata_q3052184
+  title: Tours Société Générale
+  wikidata_id: Q3052184
+- id: wikidata_q708060
+  title: Tower 185
+  wikidata_id: Q708060
+- id: wikidata_q1331574
+  title: Tower 42
+  wikidata_id: Q1331574
+- id: wikidata_q216865
+  title: Transamerica Pyramid
+  wikidata_id: Q216865
+- id: wikidata_q1360313
+  title: Treasure Island Hotel and Casino
+  wikidata_id: Q1360313
+- id: wikidata_q195166
+  title: Trianon (Frankfurt am Main)
+  wikidata_id: Q195166
+- id: wikidata_q2143136
+  title: Tribune Tower
+  wikidata_id: Q2143136
+- id: wikidata_q80367
+  title: Triumph Palace
+  wikidata_id: Q80367
+- id: wikidata_q1757387
+  title: Trollhätte Canal
+  wikidata_id: Q1757387
+- id: wikidata_q280339
+  title: Tropicana Las Vegas
+  wikidata_id: Q280339
+- id: wikidata_q1706824
+  title: Truist Plaza
+  wikidata_id: Q1706824
+- id: wikidata_q546221
+  title: Trump International Hotel and Tower (Chicago)
+  wikidata_id: Q546221
+- id: wikidata_q1783427
+  title: Trump International Hotel and Tower (New York City)
+  wikidata_id: Q1783427
+- id: wikidata_q868772
+  title: Trump Tower
+  wikidata_id: Q868772
+- id: wikidata_q844324
+  title: Trump World Tower
+  wikidata_id: Q844324
+- id: wikidata_q2745033
+  title: Tun Perak Tower
+  wikidata_id: Q2745033
+- id: wikidata_q1407337
+  title: Turkmenistan Tower
+  wikidata_id: Q1407337
+- id: wikidata_q206435
+  title: Turning Torso
+  wikidata_id: Q206435
+- id: wikidata_q1121971
+  title: Two Prudential Plaza
+  wikidata_id: Q1121971
+- id: wikidata_q57900
+  title: U.S. Bank Tower (Los Angeles)
+  wikidata_id: Q57900
+- id: wikidata_q1151808
+  title: Umeda Sky Building
+  wikidata_id: Q1151808
+- id: wikidata_q963111
+  title: UniCredit Tower
+  wikidata_id: Q963111
+- id: wikidata_q7888512
+  title: United Nations Secretariat Building
+  wikidata_id: Q7888512
+- id: wikidata_q663546
+  title: Upper Rhine
+  wikidata_id: Q663546
+- id: wikidata_q3377037
+  title: Usoi Dam
+  wikidata_id: Q3377037
+- id: wikidata_q1262622
+  title: Ušće Towers
+  wikidata_id: Q1262622
+- id: wikidata_q978936
+  title: Vaal Dam
+  wikidata_id: Q978936
+- id: wikidata_q3445636
+  title: Vanderkloof Dam
+  wikidata_id: Q3445636
+- id: wikidata_q1756313
+  title: Vasco da Gama Tower
+  wikidata_id: Q1756313
+- id: wikidata_q280910
+  title: Vdara
+  wikidata_id: Q280910
+- id: wikidata_q901058
+  title: Vehicle Assembly Building
+  wikidata_id: Q901058
+- id: wikidata_q2471370
+  title: Victory Bridge, Yerevan
+  wikidata_id: Q2471370
+- id: wikidata_q1743883
+  title: Volga Hydroelectric Station
+  wikidata_id: Q1743883
+- id: wikidata_q31263
+  title: Volga–Baltic Waterway
+  wikidata_id: Q31263
+- id: wikidata_q1357866
+  title: Warsaw Spire
+  wikidata_id: Q1357866
+- id: wikidata_q1049868
+  title: Warsaw Trade Tower
+  wikidata_id: Q1049868
+- id: wikidata_q1582716
+  title: Water Tower Place
+  wikidata_id: Q1582716
+- id: wikidata_q14348
+  title: Welland Canal
+  wikidata_id: Q14348
+- id: wikidata_q57767
+  title: Wells Fargo Plaza (Houston)
+  wikidata_id: Q57767
+- id: wikidata_q713832
+  title: Wenzhou World Trade Center
+  wikidata_id: Q713832
+- id: wikidata_q657979
+  title: Westendstrasse 1
+  wikidata_id: Q657979
+- id: wikidata_q1340365
+  title: Westgate Las Vegas
+  wikidata_id: Q1340365
+- id: wikidata_q598603
+  title: White Magnolia Plaza
+  wikidata_id: Q598603
+- id: wikidata_q461457
+  title: White Sea–Baltic Canal
+  wikidata_id: Q461457
+- id: wikidata_q1357650
+  title: Williams Tower
+  wikidata_id: Q1357650
+- id: wikidata_q29294
+  title: Willis Tower
+  wikidata_id: Q29294
+- id: wikidata_q2582539
+  title: Wilshire Grand Center
+  wikidata_id: Q2582539
+- id: wikidata_q217652
+  title: Woolworth Building
+  wikidata_id: Q217652
+- id: wikidata_q507939
+  title: World One
+  wikidata_id: Q507939
+- id: wikidata_q615950
+  title: World Trade Center Abu Dhabi
+  wikidata_id: Q615950
+- id: wikidata_q908346
+  title: Wudongde Dam
+  wikidata_id: Q908346
+- id: wikidata_q2484373
+  title: Wuhan Center
+  wikidata_id: Q2484373
+- id: wikidata_q143235
+  title: Wuhan Greenland Center
+  wikidata_id: Q143235
+- id: wikidata_q1309059
+  title: Wynn Las Vegas
+  wikidata_id: Q1309059
+- id: wikidata_q119942
+  title: X-Seed 4000
+  wikidata_id: Q119942
+- id: wikidata_q974205
+  title: Xerxes Canal
+  wikidata_id: Q974205
+- id: wikidata_q700636
+  title: Yanggakdo International Hotel
+  wikidata_id: Q700636
+- id: wikidata_q498235
+  title: Yi Sun-sin Bridge
+  wikidata_id: Q498235
+- id: wikidata_q587108
+  title: Yokohama Landmark Tower
+  wikidata_id: Q587108
+- id: wikidata_q15120372
+  title: Yyldyz Hotel
+  wikidata_id: Q15120372
+- id: wikidata_q382121
+  title: Zifeng Tower
+  wikidata_id: Q382121
+- id: wikidata_q6541959
+  title: Zunda Towers
+  wikidata_id: Q6541959
+- id: wikidata_q249053
+  title: Złota 44
+  wikidata_id: Q249053
+- id: wikidata_q249065
+  title: Złote Tarasy
+  wikidata_id: Q249065
+- id: wikidata_q2436941
+  title: 1 Cal Plaza
+  wikidata_id: Q2436941
+- id: wikidata_q7981655
+  title: 1 Independent Square (Jacksonville)
+  wikidata_id: Q7981655
+- id: wikidata_q20445370
+  title: 1 World Trade Center (1970–2001)
+  wikidata_id: Q20445370
+- id: wikidata_q3756931
+  title: 10 East 40th Street
+  wikidata_id: Q3756931
+- id: wikidata_q138778
+  title: 10 Holloway Circus
+  wikidata_id: Q138778
+- id: wikidata_q138760
+  title: 10 Upper Bank Street
+  wikidata_id: Q138760
+- id: wikidata_q4272575
+  title: 100 Bishopsgate
+  wikidata_id: Q4272575
+- id: wikidata_q1383405
+  title: 100 Light Street
+  wikidata_id: Q1383405
+- id: wikidata_q164877
+  title: 1000 de La Gauchetière
+  wikidata_id: Q164877
+- id: wikidata_q662846
+  title: 1000 Main
+  wikidata_id: Q662846
+- id: wikidata_q2536727
+  title: 101 California Street
+  wikidata_id: Q2536727
+- id: wikidata_q2782432
+  title: 101 Park Avenue
+  wikidata_id: Q2782432
+- id: wikidata_q3286566
+  title: 1095 Avenue of the Americas
+  wikidata_id: Q3286566
+- id: wikidata_q4547239
+  title: 1100 Wilshire
+  wikidata_id: Q4547239
+- id: wikidata_q170442
+  title: 111 South Wacker Drive
+  wikidata_id: Q170442
+- id: wikidata_q2119193
+  title: 1166 Avenue of the Americas
+  wikidata_id: Q2119193
+- id: wikidata_q172408
+  title: 120 Wall Street
+  wikidata_id: Q172408
+- id: wikidata_q2943880
+  title: 1211 Avenue of the Americas
+  wikidata_id: Q2943880
+- id: wikidata_q172811
+  title: 1221 Avenue of the Americas
+  wikidata_id: Q172811
+- id: wikidata_q173454
+  title: 1250 René-Lévesque
+  wikidata_id: Q173454
+- id: wikidata_q3528913
+  title: 1271 Avenue of the Americas
+  wikidata_id: Q3528913
+- id: wikidata_q2603784
+  title: 1301 Avenue of the Americas
+  wikidata_id: Q2603784
+- id: wikidata_q28003830
+  title: 138 East 50th Street
+  wikidata_id: Q28003830
+- id: wikidata_q806742
+  title: 14 Wall Street
+  wikidata_id: Q806742
+- id: wikidata_q1816401
+  title: 140 Broadway
+  wikidata_id: Q1816401
+- id: wikidata_q3490136
+  title: 1400 Smith Street
+  wikidata_id: Q3490136
+- id: wikidata_q15264301
+  title: 15 Hudson Yards
+  wikidata_id: Q15264301
+- id: wikidata_q21011003
+  title: 150 North Riverside
+  wikidata_id: Q21011003
+- id: wikidata_q2807962
+  title: 1500 Louisiana Street
+  wikidata_id: Q2807962
+- id: wikidata_q3363532
+  title: 1501 Broadway
+  wikidata_id: Q3363532
+- id: wikidata_q4550543
+  title: 155 North Wacker
+  wikidata_id: Q4550543
+- id: wikidata_q1128788
+  title: 1600 Smith Street
+  wikidata_id: Q1128788
+- id: wikidata_q3499774
+  title: 17 State Street
+  wikidata_id: Q3499774
+- id: wikidata_q198238
+  title: 1717 Broadway
+  wikidata_id: Q198238
+- id: wikidata_q2743574
+  title: 1717 Main
+  wikidata_id: Q2743574
+- id: wikidata_q4554120
+  title: 181 Fremont
+  wikidata_id: Q4554120
+- id: wikidata_q200780
+  title: 181 West Madison Street
+  wikidata_id: Q200780
+- id: wikidata_q30642135
+  title: 19 Dutch
+  wikidata_id: Q30642135
+- id: wikidata_q20445008
+  title: 2 World Trade Center (1971–2001)
+  wikidata_id: Q20445008
+- id: wikidata_q2814434
+  title: 200 Public Square
+  wikidata_id: Q2814434
+- id: wikidata_q1920322
+  title: 2121 Avenue of the Stars
+  wikidata_id: Q1920322
+- id: wikidata_q15781036
+  title: 220 Central Park South
+  wikidata_id: Q15781036
+- id: wikidata_q2289692
+  title: 245 Park Avenue
+  wikidata_id: Q2289692
+- id: wikidata_q138752
+  title: 25 Bank Street
+  wikidata_id: Q138752
+- id: wikidata_q599363
+  title: 25 Martin Place
+  wikidata_id: Q599363
+- id: wikidata_q217827
+  title: 252 East 57th Street
+  wikidata_id: Q217827
+- id: wikidata_q762816
+  title: 26 Broadway
+  wikidata_id: Q762816
+- id: wikidata_q109648853
+  title: 270 Park Avenue (2025–present)
+  wikidata_id: Q109648853
+- id: wikidata_q2319313
+  title: 2Cal
+  wikidata_id: Q2319313
+- id: wikidata_q2816516
+  title: 3 Park Avenue
+  wikidata_id: Q2816516
+- id: wikidata_q223788
+  title: 300 North LaSalle
+  wikidata_id: Q223788
+- id: wikidata_q4635012
+  title: 32 Avenue of the Americas
+  wikidata_id: Q4635012
+- id: wikidata_q3493397
+  title: 33 South Sixth
+  wikidata_id: Q3493397
+- id: wikidata_q3303658
+  title: 330 West 42nd Street
+  wikidata_id: Q3303658
+- id: wikidata_q2816211
+  title: 333 Bush Street
+  wikidata_id: Q2816211
+- id: wikidata_q961346
+  title: 333 South Wabash
+  wikidata_id: Q961346
+- id: wikidata_q680905
+  title: 345 California Center
+  wikidata_id: Q680905
+- id: wikidata_q3489200
+  title: 345 Park Avenue
+  wikidata_id: Q3489200
+- id: wikidata_q2781067
+  title: 425 Fifth Avenue
+  wikidata_id: Q2781067
+- id: wikidata_q2613795
+  title: 44 Montgomery
+  wikidata_id: Q2613795
+- id: wikidata_q2166184
+  title: 474 North Lake Shore Drive
+  wikidata_id: Q2166184
+- id: wikidata_q1710345
+  title: 50 West Street
+  wikidata_id: Q1710345
+- id: wikidata_q2593778
+  title: 55 Hudson Yards
+  wikidata_id: Q2593778
+- id: wikidata_q1642787
+  title: 590 Madison Avenue
+  wikidata_id: Q1642787
+- id: wikidata_q3499247
+  title: 611 Place
+  wikidata_id: Q3499247
+- id: wikidata_q4642078
+  title: 650 Fifth Avenue
+  wikidata_id: Q4642078
+- id: wikidata_q1639792
+  title: 71 South Wacker
+  wikidata_id: Q1639792
+- id: wikidata_q2606176
+  title: 712 Fifth Avenue
+  wikidata_id: Q2606176
+- id: wikidata_q2451328
+  title: 750 Seventh Avenue
+  wikidata_id: Q2451328
+- id: wikidata_q268559
+  title: 77 West Wacker Drive
+  wikidata_id: Q268559
+- id: wikidata_q2818460
+  title: 801 Grand
+  wikidata_id: Q2818460
+- id: wikidata_q942504
+  title: 888 Seventh Avenue
+  wikidata_id: Q942504
+- id: wikidata_q2564383
+  title: 90 West Street
+  wikidata_id: Q2564383
+- id: wikidata_q2818693
+  title: 919 Third Avenue
+  wikidata_id: Q2818693
+- id: wikidata_q3433454
+  title: Acaray Dam
+  wikidata_id: Q3433454
+- id: wikidata_q1090380
+  title: Adıgüzel Dam
+  wikidata_id: Q1090380
+- id: wikidata_q30595644
+  title: Afrin Dam
+  wikidata_id: Q30595644
+- id: wikidata_q3634686
+  title: Agra Canal
+  wikidata_id: Q3634686
+- id: wikidata_q9648934
+  title: Aguieira Dam
+  wikidata_id: Q9648934
+- id: wikidata_q841968
+  title: AIA Central
+  wikidata_id: Q841968
+- id: wikidata_q1770078
+  title: Aire and Calder Navigation
+  wikidata_id: Q1770078
+- id: wikidata_q1032668
+  title: Aire Canal
+  wikidata_id: Q1032668
+- id: wikidata_q1032692
+  title: Aisne Lateral Canal
+  wikidata_id: Q1032692
+- id: wikidata_q5364168
+  title: Akasaka Biz Tower
+  wikidata_id: Q5364168
+- id: wikidata_q16250343
+  title: Akhmat Tower
+  wikidata_id: Q16250343
+- id: wikidata_q4704024
+  title: Al Hekma Tower
+  wikidata_id: Q4704024
+- id: wikidata_q5270933
+  title: Al-Masa Tower
+  wikidata_id: Q5270933
+- id: wikidata_q310579
+  title: Al-Sarafiya Bridge
+  wikidata_id: Q310579
+- id: wikidata_q2635974
+  title: Al-Wehda Dam
+  wikidata_id: Q2635974
+- id: wikidata_q1700726
+  title: Ala Wai Canal
+  wikidata_id: Q1700726
+- id: wikidata_q116232331
+  title: Alau Dam
+  wikidata_id: Q116232331
+- id: wikidata_q4709429
+  title: Albasini Dam
+  wikidata_id: Q4709429
+- id: wikidata_q2082039
+  title: Albert Falls Dam
+  wikidata_id: Q2082039
+- id: wikidata_q967119
+  title: Alconétar Bridge
+  wikidata_id: Q967119
+- id: wikidata_q2885019
+  title: Aldeadávila Dam
+  wikidata_id: Q2885019
+- id: wikidata_q1786179
+  title: Alicurá Dam
+  wikidata_id: Q1786179
+- id: wikidata_q3611909
+  title: All-American Canal
+  wikidata_id: Q3611909
+- id: wikidata_q2099404
+  title: Allemanskraal Dam
+  wikidata_id: Q2099404
+- id: wikidata_q3444765
+  title: Almatti Dam
+  wikidata_id: Q3444765
+- id: wikidata_q1457717
+  title: Almendra Dam
+  wikidata_id: Q1457717
+- id: wikidata_q1584276
+  title: Alor Setar Tower
+  wikidata_id: Q1584276
+- id: wikidata_q9649084
+  title: Alto Lindoso Dam
+  wikidata_id: Q9649084
+- id: wikidata_q1089383
+  title: Altınapa Dam
+  wikidata_id: Q1089383
+- id: wikidata_q10862504
+  title: Alvear Tower
+  wikidata_id: Q10862504
+- id: wikidata_q467043
+  title: American Surety Building
+  wikidata_id: Q467043
+- id: wikidata_q467467
+  title: Americas Tower
+  wikidata_id: Q467467
+- id: wikidata_q4751221
+  title: Ananaigawa Dam
+  wikidata_id: Q4751221
+- id: wikidata_q4065326
+  title: Andijan Dam
+  wikidata_id: Q4065326
+- id: wikidata_q3366223
+  title: Anshun Bridge
+  wikidata_id: Q3366223
+- id: wikidata_q308279
+  title: Apm (Hong Kong)
+  wikidata_id: Q308279
+- id: wikidata_q296392
+  title: Arag-Tower
+  wikidata_id: Q296392
+- id: wikidata_q7419266
+  title: Arco de Santa Catalina
+  wikidata_id: Q7419266
+- id: wikidata_q328903
+  title: Ardennes Canal
+  wikidata_id: Q328903
+- id: wikidata_q4793121
+  title: Armenia Dam
+  wikidata_id: Q4793121
+- id: wikidata_q1806518
+  title: Arroyito Dam
+  wikidata_id: Q1806518
+- id: wikidata_q12044655
+  title: Arslanagić Bridge
+  wikidata_id: Q12044655
+- id: wikidata_q1090378
+  title: Aslantaş Dam
+  wikidata_id: Q1090378
+- id: wikidata_q4809094
+  title: Assiut Barrage
+  wikidata_id: Q4809094
+- id: wikidata_q1965818
+  title: Astro Tower
+  wikidata_id: Q1965818
+- id: wikidata_q1089637
+  title: Atikhisar Dam
+  wikidata_id: Q1089637
+- id: wikidata_q7784787
+  title: Atlantic Bridge, Panama
+  wikidata_id: Q7784787
+- id: wikidata_q587331
+  title: Atlas Tower
+  wikidata_id: Q587331
+- id: wikidata_q774178
+  title: Aura (Toronto)
+  wikidata_id: Q774178
+- id: wikidata_q19460317
+  title: Aurora Melbourne Central
+  wikidata_id: Q19460317
+- id: wikidata_q2109257
+  title: Aurora Plaza
+  wikidata_id: Q2109257
+- id: wikidata_q4827383
+  title: Ava Bridge
+  wikidata_id: Q4827383
+- id: wikidata_q264484
+  title: Avis Dam
+  wikidata_id: Q264484
+- id: wikidata_q887869
+  title: AXA Tower
+  wikidata_id: Q887869
+- id: wikidata_q16836601
+  title: Azure Tower
+  wikidata_id: Q16836601
+- id: wikidata_q2617194
+  title: Babka Tower
+  wikidata_id: Q2617194
+- id: wikidata_q3396457
+  title: Bac de Roda Bridge
+  wikidata_id: Q3396457
+- id: wikidata_q4841184
+  title: Badush Dam
+  wikidata_id: Q4841184
+- id: wikidata_q460350
+  title: Baglihar Dam
+  wikidata_id: Q460350
+- id: wikidata_q20089011
+  title: Bagre Dam
+  wikidata_id: Q20089011
+- id: wikidata_q4842551
+  title: Bahia Center
+  wikidata_id: Q4842551
+- id: wikidata_q28819020
+  title: Baikovsky Bridge
+  wikidata_id: Q28819020
+- id: wikidata_q4075660
+  title: Baipaza Dam
+  wikidata_id: Q4075660
+- id: wikidata_q804681
+  title: Balbina Dam
+  wikidata_id: Q804681
+- id: wikidata_q15071570
+  title: Bali Mandara Toll Road
+  wikidata_id: Q15071570
+- id: wikidata_q2566752
+  title: Baliqiao
+  wikidata_id: Q2566752
+- id: wikidata_q4856045
+  title: Bank of America Plaza (Tampa)
+  wikidata_id: Q4856045
+- id: wikidata_q806670
+  title: Bank of America Tower (Jacksonville)
+  wikidata_id: Q806670
+- id: wikidata_q2405705
+  title: Bank of China Tower, Shanghai
+  wikidata_id: Q2405705
+- id: wikidata_q782435
+  title: Bank of Shanghai Headquarters
+  wikidata_id: Q782435
+- id: wikidata_q3445871
+  title: Bansagar Dam
+  wikidata_id: Q3445871
+- id: wikidata_q17332292
+  title: Baoneng Shenyang Global Financial Center
+  wikidata_id: Q17332292
+- id: wikidata_q4858484
+  title: Baratashvili Bridge
+  wikidata_id: Q4858484
+- id: wikidata_q1983213
+  title: Barclay–Vesey Building
+  wikidata_id: Q1983213
+- id: wikidata_q19811601
+  title: Barekese Dam
+  wikidata_id: Q19811601
+- id: wikidata_q2271770
+  title: Bargi Dam
+  wikidata_id: Q2271770
+- id: wikidata_q808770
+  title: Barra Grande Hydroelectric Power Plant
+  wikidata_id: Q808770
+- id: wikidata_q2885135
+  title: Barrage de Grandval
+  wikidata_id: Q2885135
+- id: wikidata_q810526
+  title: Bassin de la Villette
+  wikidata_id: Q810526
+- id: wikidata_q810848
+  title: Batman Dam
+  wikidata_id: Q810848
+- id: wikidata_q512254
+  title: Baudouin Canal
+  wikidata_id: Q512254
+- id: wikidata_q1090561
+  title: Bayramiç Dam
+  wikidata_id: Q1090561
+- id: wikidata_q4880096
+  title: Beervlei Dam
+  wikidata_id: Q4880096
+- id: wikidata_q838822
+  title: Bega Canal
+  wikidata_id: Q838822
+- id: wikidata_q1820001
+  title: Beijing Television Cultural Center
+  wikidata_id: Q1820001
+- id: wikidata_q815019
+  title: Bekhme Dam
+  wikidata_id: Q815019
+- id: wikidata_q28224747
+  title: Belgrade Tower
+  wikidata_id: Q28224747
+- id: wikidata_q4883419
+  title: Bellagio (Hong Kong)
+  wikidata_id: Q4883419
+- id: wikidata_q16496928
+  title: Belver Dam
+  wikidata_id: Q16496928
+- id: wikidata_q3375350
+  title: Bemposta Dam
+  wikidata_id: Q3375350
+- id: wikidata_q817292
+  title: Benicia–Martinez Bridge
+  wikidata_id: Q817292
+- id: wikidata_q3445613
+  title: Berg River Dam
+  wikidata_id: Q3445613
+- id: wikidata_q1881362
+  title: Bergues Canal
+  wikidata_id: Q1881362
+- id: wikidata_q820828
+  title: Berke Dam
+  wikidata_id: Q820828
+- id: wikidata_q905682
+  title: Berry Canal
+  wikidata_id: Q905682
+- id: wikidata_q1090310
+  title: Beyler Dam
+  wikidata_id: Q1090310
+- id: wikidata_q2902096
+  title: Big-i
+  wikidata_id: Q2902096
+- id: wikidata_q568819
+  title: Bijlands Kanaal
+  wikidata_id: Q568819
+- id: wikidata_q3070845
+  title: Billings Reservoir
+  wikidata_id: Q3070845
+- id: wikidata_q2005221
+  title: Binfield Park Dam
+  wikidata_id: Q2005221
+- id: wikidata_q1374176
+  title: Birecik Dam
+  wikidata_id: Q1374176
+- id: wikidata_q4919219
+  title: Bivane Dam
+  wikidata_id: Q4919219
+- id: wikidata_q1767203
+  title: Bloemhof Dam
+  wikidata_id: Q1767203
+- id: wikidata_q2657155
+  title: Blyderivierpoort Dam
+  wikidata_id: Q2657155
+- id: wikidata_q2740919
+  title: BNY Mellon Center (Pittsburgh)
+  wikidata_id: Q2740919
+- id: wikidata_q1547292
+  title: Bocholt–Herentals Canal
+  wikidata_id: Q1547292
+- id: wikidata_q368017
+  title: Bocom Financial Towers
+  wikidata_id: Q368017
+- id: wikidata_q14812635
+  title: Bogibeel Bridge
+  wikidata_id: Q14812635
+- id: wikidata_q890717
+  title: Boguchany Dam
+  wikidata_id: Q890717
+- id: wikidata_q1115869
+  title: Bolaq
+  wikidata_id: Q1115869
+- id: wikidata_q4942959
+  title: Book Tower
+  wikidata_id: Q4942959
+- id: wikidata_q4945015
+  title: Borgarfjarðarbrú
+  wikidata_id: Q4945015
+- id: wikidata_q256099
+  title: Borçka Dam
+  wikidata_id: Q256099
+- id: wikidata_q603702
+  title: Bossuit–Kortrijk Canal
+  wikidata_id: Q603702
+- id: wikidata_q2546570
+  title: Boterdiep
+  wikidata_id: Q2546570
+- id: wikidata_q3435288
+  title: Boundary Dam
+  wikidata_id: Q3435288
+- id: wikidata_q674871
+  title: Bourbourg Canal
+  wikidata_id: Q674871
+- id: wikidata_q3995141
+  title: Breda Tower
+  wikidata_id: Q3995141
+- id: wikidata_q64067623
+  title: Bridge over Saint Volodymyr Descent
+  wikidata_id: Q64067623
+- id: wikidata_q2935989
+  title: Brienne Canal
+  wikidata_id: Q2935989
+- id: wikidata_q4631224
+  title: Brisbane Skytower
+  wikidata_id: Q4631224
+- id: wikidata_q28223286
+  title: Britam Tower
+  wikidata_id: Q28223286
+- id: wikidata_q2057981
+  title: Broom Bridge
+  wikidata_id: Q2057981
+- id: wikidata_q990992
+  title: Brouwersdam
+  wikidata_id: Q990992
+- id: wikidata_q2481117
+  title: Bruges–Ostend Canal
+  wikidata_id: Q2481117
+- id: wikidata_q2927205
+  title: Bryggebroen
+  wikidata_id: Q2927205
+- id: wikidata_q739474
+  title: Bucharest Tower Center
+  wikidata_id: Q739474
+- id: wikidata_q1001929
+  title: Buffalo Bill Dam
+  wikidata_id: Q1001929
+- id: wikidata_q1001988
+  title: Buffalo City Hall
+  wikidata_id: Q1001988
+- id: wikidata_q1046946
+  title: Bukhtarma Hydroelectric Power Plant
+  wikidata_id: Q1046946
+- id: wikidata_q2260172
+  title: Buldan Dam
+  wikidata_id: Q2260172
+- id: wikidata_q2928236
+  title: Bunkyo Civic Center
+  wikidata_id: Q2928236
+- id: wikidata_q1010573
+  title: Bureya Dam
+  wikidata_id: Q1010573
+- id: wikidata_q17627890
+  title: Burj Azizi
+  wikidata_id: Q17627890
+- id: wikidata_q15464762
+  title: Busan International Finance Center
+  wikidata_id: Q15464762
+- id: wikidata_q3647546
+  title: Bush Tower
+  wikidata_id: Q3647546
+- id: wikidata_q2655548
+  title: Bãi Cháy Bridge
+  wikidata_id: Q2655548
+- id: wikidata_q885917
+  title: Błękitny Wieżowiec
+  wikidata_id: Q885917
+- id: wikidata_q9649113
+  title: Cabril Dam
+  wikidata_id: Q9649113
+- id: wikidata_q525790
+  title: Cadillac Place
+  wikidata_id: Q525790
+- id: wikidata_q1032553
+  title: Caen Canal
+  wikidata_id: Q1032553
+- id: wikidata_q2935983
+  title: Calais Canal
+  wikidata_id: Q2935983
+- id: wikidata_q3307376
+  title: California Aqueduct
+  wikidata_id: Q3307376
+- id: wikidata_q493780
+  title: Calueque Dam
+  wikidata_id: Q493780
+- id: wikidata_q1032604
+  title: Canal de l'Aqueduc
+  wikidata_id: Q1032604
+- id: wikidata_q2936078
+  title: Canal del Dique
+  wikidata_id: Q2936078
+- id: wikidata_q838591
+  title: Canal du Nord
+  wikidata_id: Q838591
+- id: wikidata_q1723437
+  title: Canal through Walcheren
+  wikidata_id: Q1723437
+- id: wikidata_q427742
+  title: Canal through Zuid-Beveland
+  wikidata_id: Q427742
+- id: wikidata_q1091621
+  title: Canale Villoresi
+  wikidata_id: Q1091621
+- id: wikidata_q2450564
+  title: Cannaregio Canal
+  wikidata_id: Q2450564
+- id: wikidata_q47693
+  title: Capella Tower
+  wikidata_id: Q47693
+- id: wikidata_q28053434
+  title: Capital Towers (Moscow)
+  wikidata_id: Q28053434
+- id: wikidata_q3435263
+  title: Capivara Dam
+  wikidata_id: Q3435263
+- id: wikidata_q152129
+  title: Carew Tower
+  wikidata_id: Q152129
+- id: wikidata_q3375975
+  title: Carrapatelo Dam
+  wikidata_id: Q3375975
+- id: wikidata_q668922
+  title: Caruachi Dam
+  wikidata_id: Q668922
+- id: wikidata_q2916305
+  title: Castellana 81
+  wikidata_id: Q2916305
+- id: wikidata_q5049759
+  title: Castelo do Bode Dam
+  wikidata_id: Q5049759
+- id: wikidata_q21449366
+  title: Cathay Landmark
+  wikidata_id: Q21449366
+- id: wikidata_q2640560
+  title: CBS Building
+  wikidata_id: Q2640560
+- id: wikidata_q2944433
+  title: Central Park Place
+  wikidata_id: Q2944433
+- id: wikidata_q3433688
+  title: Cerrón Grande Dam
+  wikidata_id: Q3433688
+- id: wikidata_q5068873
+  title: Challawa Gorge Dam
+  wikidata_id: Q5068873
+- id: wikidata_q2935991
+  title: Chambly Canal
+  wikidata_id: Q2935991
+- id: wikidata_q624363
+  title: Champagne-Burgundy Canal
+  wikidata_id: Q624363
+- id: wikidata_q697076
+  title: Chang-Gu World Trade Center
+  wikidata_id: Q697076
+- id: wikidata_q2956104
+  title: Chanin Building
+  wikidata_id: Q2956104
+- id: wikidata_q579403
+  title: Chase Tower (Dallas)
+  wikidata_id: Q579403
+- id: wikidata_q2943678
+  title: Chase Tower (Phoenix)
+  wikidata_id: Q2943678
+- id: wikidata_q247799
+  title: Chałubińskiego 8
+  wikidata_id: Q247799
+- id: wikidata_q2270738
+  title: Cheboksary Dam
+  wikidata_id: Q2270738
+- id: wikidata_q18589922
+  title: Chengdu Greenland Tower
+  wikidata_id: Q18589922
+- id: wikidata_q1070564
+  title: Chesapeake and Ohio Canal
+  wikidata_id: Q1070564
+- id: wikidata_q2353035
+  title: Chicago Sanitary and Ship Canal
+  wikidata_id: Q2353035
+- id: wikidata_q1071998
+  title: Chicago Temple Building
+  wikidata_id: Q1071998
+- id: wikidata_q1073288
+  title: China International Center
+  wikidata_id: Q1073288
+- id: wikidata_q3756298
+  title: China Online Centre
+  wikidata_id: Q3756298
+- id: wikidata_q18111159
+  title: China Resources Headquarters
+  wikidata_id: Q18111159
+- id: wikidata_q2885449
+  title: Chixoy Hydroelectric Dam
+  wikidata_id: Q2885449
+- id: wikidata_q905079
+  title: Chongnyon Hotel
+  wikidata_id: Q905079
+- id: wikidata_q18413966
+  title: Chongqing IFS T1
+  wikidata_id: Q18413966
+- id: wikidata_q1666430
+  title: Chongqing International Trade and Commerce Center
+  wikidata_id: Q1666430
+- id: wikidata_q1076137
+  title: Chongqing Poly Tower
+  wikidata_id: Q1076137
+- id: wikidata_q1076139
+  title: Chongqing Tall Tower
+  wikidata_id: Q1076139
+- id: wikidata_q30889174
+  title: Chonhar Bridge
+  wikidata_id: Q30889174
+- id: wikidata_q30754048
+  title: Ciel Dubai Marina
+  wikidata_id: Q30754048
+- id: wikidata_q11963844
+  title: Circle Bridge
+  wikidata_id: Q11963844
+- id: wikidata_q2456156
+  title: Citadel Center
+  wikidata_id: Q2456156
+- id: wikidata_q6816457
+  title: Citibank Tower
+  wikidata_id: Q6816457
+- id: wikidata_q1093955
+  title: City Investing Building
+  wikidata_id: Q1093955
+- id: wikidata_q5123364
+  title: City Place I
+  wikidata_id: Q5123364
+- id: wikidata_q3489939
+  title: City Tower (Prague)
+  wikidata_id: Q3489939
+- id: wikidata_q195138
+  title: City-Haus
+  wikidata_id: Q195138
+- id: wikidata_q471329
+  title: City-Hochhaus Leipzig
+  wikidata_id: Q471329
+- id: wikidata_q2920650
+  title: Citypoint
+  wikidata_id: Q2920650
+- id: wikidata_q4825079
+  title: Clanwilliam Dam
+  wikidata_id: Q4825079
+- id: wikidata_q1103620
+  title: Clyde Dam
+  wikidata_id: Q1103620
+- id: wikidata_q3533034
+  title: CMA CGM Tower
+  wikidata_id: Q3533034
+- id: wikidata_q5138810
+  title: Cobblers' Bridge
+  wikidata_id: Q5138810
+- id: wikidata_q2483389
+  title: Cochiti Dam
+  wikidata_id: Q2483389
+- id: wikidata_q2737682
+  title: Colme Canal
+  wikidata_id: Q2737682
+- id: wikidata_q555142
+  title: Cologne Tower
+  wikidata_id: Q555142
+- id: wikidata_q328512
+  title: Colonia-Haus
+  wikidata_id: Q328512
+- id: wikidata_q5151021
+  title: Comcentre
+  wikidata_id: Q5151021
+- id: wikidata_q21942116
+  title: Cordeaux Dam
+  wikidata_id: Q21942116
+- id: wikidata_q432494
+  title: COSCO Tower
+  wikidata_id: Q432494
+- id: wikidata_q1136181
+  title: Cosmopolitan Twarda 2/4
+  wikidata_id: Q1136181
+- id: wikidata_q752064
+  title: Crinan Canal
+  wikidata_id: Q752064
+- id: wikidata_q1145115
+  title: Crown Melbourne
+  wikidata_id: Q1145115
+- id: wikidata_q5191303
+  title: Crystal Palace (Ljubljana)
+  wikidata_id: Q5191303
+- id: wikidata_q15811586
+  title: Dabaihui Plaza
+  wikidata_id: Q15811586
+- id: wikidata_q5208083
+  title: Dadin Kowa Dam
+  wikidata_id: Q5208083
+- id: wikidata_q5208149
+  title: Daecheong Dam
+  wikidata_id: Q5208149
+- id: wikidata_q5208867
+  title: Dahla Dam
+  wikidata_id: Q5208867
+- id: wikidata_q2070225
+  title: Daily News Building
+  wikidata_id: Q2070225
+- id: wikidata_q5210921
+  title: Dalian Greenland Center
+  wikidata_id: Q5210921
+- id: wikidata_q2673004
+  title: Dalian International Trade Center
+  wikidata_id: Q2673004
+- id: wikidata_q1158084
+  title: Dalsland Canal
+  wikidata_id: Q1158084
+- id: wikidata_q2916379
+  title: Damiyah Bridge
+  wikidata_id: Q2916379
+- id: wikidata_q2111729
+  title: Damme Canal
+  wikidata_id: Q2111729
+- id: wikidata_q27975180
+  title: Daniel-Johnson dam
+  wikidata_id: Q27975180
+- id: wikidata_q11152348
+  title: Danjiang Bridge
+  wikidata_id: Q11152348
+- id: wikidata_q910573
+  title: Danjiangkou Dam
+  wikidata_id: Q910573
+- id: wikidata_q2512832
+  title: Danube–Bucharest Canal
+  wikidata_id: Q2512832
+- id: wikidata_q1166375
+  title: Darlington Dam
+  wikidata_id: Q1166375
+- id: wikidata_q5225803
+  title: Darunta Dam
+  wikidata_id: Q5225803
+- id: wikidata_q2916595
+  title: Daughters of Jacob Bridge
+  wikidata_id: Q2916595
+- id: wikidata_q5243009
+  title: Dayabumi Complex
+  wikidata_id: Q5243009
+- id: wikidata_q17248663
+  title: De Hoop Dam (Limpopo)
+  wikidata_id: Q17248663
+- id: wikidata_q2741526
+  title: De Rotterdam
+  wikidata_id: Q2741526
+- id: wikidata_q12256124
+  title: Deji Plaza
+  wikidata_id: Q12256124
+- id: wikidata_q2571655
+  title: Delal Bridge
+  wikidata_id: Q2571655
+- id: wikidata_q1184156
+  title: Delftse Poort
+  wikidata_id: Q1184156
+- id: wikidata_q5254573
+  title: Delta Barrage
+  wikidata_id: Q5254573
+- id: wikidata_q1089508
+  title: Demirköprü Dam
+  wikidata_id: Q1089508
+- id: wikidata_q5259646
+  title: Dentsu Building
+  wikidata_id: Q5259646
+- id: wikidata_q738309
+  title: Derbent Dam
+  wikidata_id: Q738309
+- id: wikidata_q54492
+  title: Deutsche Bank Place
+  wikidata_id: Q54492
+- id: wikidata_q24906291
+  title: Dhola–Sadiya Bridge
+  wikidata_id: Q24906291
+- id: wikidata_q1140572
+  title: Diamer-Bhasha Dam
+  wikidata_id: Q1140572
+- id: wikidata_q5805111
+  title: Diamond Tower
+  wikidata_id: Q5805111
+- id: wikidata_q1231655
+  title: Diwang International Commerce Center
+  wikidata_id: Q1231655
+- id: wikidata_q2676828
+  title: Diwang International Fortune Center
+  wikidata_id: Q2676828
+- id: wikidata_q5285370
+  title: Djorf Torba Dam
+  wikidata_id: Q5285370
+- id: wikidata_q821436
+  title: Djurgårdsbrunnskanalen
+  wikidata_id: Q821436
+- id: wikidata_q1232911
+  title: Dnipro – Donbas Canal
+  wikidata_id: Q1232911
+- id: wikidata_q650749
+  title: Dominion Building
+  wikidata_id: Q650749
+- id: wikidata_q5303357
+  title: Downtown Athletic Club
+  wikidata_id: Q5303357
+- id: wikidata_q1262915
+  title: Dubai Pearl
+  wikidata_id: Q1262915
+- id: wikidata_q1207442
+  title: Dubai Towers Doha
+  wikidata_id: Q1207442
+- id: wikidata_q1347033
+  title: Dunes (hotel and casino)
+  wikidata_id: Q1347033
+- id: wikidata_q1549554
+  title: Dunkirk-Scheldt Canal
+  wikidata_id: Q1549554
+- id: wikidata_q1268560
+  title: Dworshak Dam
+  wikidata_id: Q1268560
+- id: wikidata_q937694
+  title: East Side Access
+  wikidata_id: Q937694
+- id: wikidata_q3239281
+  title: Edersee Dam
+  wikidata_id: Q3239281
+- id: wikidata_q3753845
+  title: Edificio Kronos
+  wikidata_id: Q3753845
+- id: wikidata_q1339731
+  title: Eems Canal
+  wikidata_id: Q1339731
+- id: wikidata_q4057816
+  title: Eighth Sister
+  wikidata_id: Q4057816
+- id: wikidata_q1242251
+  title: El Cajón Dam (Honduras)
+  wikidata_id: Q1242251
+- id: wikidata_q1287364
+  title: El Chocón Dam
+  wikidata_id: Q1287364
+- id: wikidata_q15216318
+  title: El Kansera Dam
+  wikidata_id: Q15216318
+- id: wikidata_q314162
+  title: Elbe Lateral Canal
+  wikidata_id: Q314162
+- id: wikidata_q3051740
+  title: Elsa Tower 55
+  wikidata_id: Q3051740
+- id: wikidata_q3493067
+  title: Embarcadero Center
+  wikidata_id: Q3493067
+- id: wikidata_q1339295
+  title: Empire Building (Manhattan)
+  wikidata_id: Q1339295
+- id: wikidata_q1340132
+  title: Encore Las Vegas
+  wikidata_id: Q1340132
+- id: wikidata_q3054119
+  title: Energy Plaza
+  wikidata_id: Q3054119
+- id: wikidata_q5385757
+  title: Erfenis Dam
+  wikidata_id: Q5385757
+- id: wikidata_q102317008
+  title: Eurovea Tower
+  wikidata_id: Q102317008
+- id: wikidata_q5416740
+  title: Eventi
+  wikidata_id: Q5416740
+- id: wikidata_q3756775
+  title: Executive Towers
+  wikidata_id: Q3756775
+- id: wikidata_q3488682
+  title: ExxonMobil Building
+  wikidata_id: Q3488682
+- id: wikidata_q5853834
+  title: F&F Tower
+  wikidata_id: Q5853834
+- id: wikidata_q2188401
+  title: Falcon Dam
+  wikidata_id: Q2188401
+- id: wikidata_q5432565
+  title: Fallujah Barrage
+  wikidata_id: Q5432565
+- id: wikidata_q1394925
+  title: Falsterbo Canal
+  wikidata_id: Q1394925
+- id: wikidata_q2855719
+  title: Farkhad Dam
+  wikidata_id: Q2855719
+- id: wikidata_q1400070
+  title: Federal Reserve Bank Building (Boston)
+  wikidata_id: Q1400070
+- id: wikidata_q1404702
+  title: Fengman Dam
+  wikidata_id: Q1404702
+- id: wikidata_q696290
+  title: Fierza Hydroelectric Power Station
+  wikidata_id: Q696290
+- id: wikidata_q2438968
+  title: Figueroa at Wilshire
+  wikidata_id: Q2438968
+- id: wikidata_q3533638
+  title: Finance Tower
+  wikidata_id: Q3533638
+- id: wikidata_q561211
+  title: Finow Canal
+  wikidata_id: Q561211
+- id: wikidata_q603350
+  title: First City Tower
+  wikidata_id: Q603350
+- id: wikidata_q3401787
+  title: First Engineer Bridge
+  wikidata_id: Q3401787
+- id: wikidata_q933431
+  title: Fisher Building
+  wikidata_id: Q933431
+- id: wikidata_q3214885
+  title: Florentino Ameghino Dam
+  wikidata_id: Q3214885
+- id: wikidata_q278380
+  title: Fontainebleau Las Vegas
+  wikidata_id: Q278380
+- id: wikidata_q2885120
+  title: Fontana Dam
+  wikidata_id: Q2885120
+- id: wikidata_q3396967
+  title: Foresthill Bridge
+  wikidata_id: Q3396967
+- id: wikidata_q1552767
+  title: Fortune Center
+  wikidata_id: Q1552767
+- id: wikidata_q5472880
+  title: Fortune Plaza
+  wikidata_id: Q5472880
+- id: wikidata_q1135738
+  title: Forum 66
+  wikidata_id: Q1135738
+- id: wikidata_q1412149
+  title: Foss Dyke
+  wikidata_id: Q1412149
+- id: wikidata_q566411
+  title: Fossa Carolina
+  wikidata_id: Q566411
+- id: wikidata_q769555
+  title: Fossa Corbulonis
+  wikidata_id: Q769555
+- id: wikidata_q2462521
+  title: Fountain Place
+  wikidata_id: Q2462521
+- id: wikidata_q3056626
+  title: Four Embarcadero Center
+  wikidata_id: Q3056626
+- id: wikidata_q5475508
+  title: Four Seasons Hotel Denver
+  wikidata_id: Q5475508
+- id: wikidata_q2365550
+  title: Four Seasons Hotel Hong Kong
+  wikidata_id: Q2365550
+- id: wikidata_q992616
+  title: Four Seasons Hotel New York
+  wikidata_id: Q992616
+- id: wikidata_q3498921
+  title: FourFortyFour South Flower
+  wikidata_id: Q3498921
+- id: wikidata_q555113
+  title: Frankfurter Büro Center
+  wikidata_id: Q555113
+- id: wikidata_q3432326
+  title: Frederiksholms Kanal
+  wikidata_id: Q3432326
+- id: wikidata_q1453542
+  title: Freedom Tower (Miami)
+  wikidata_id: Q1453542
+- id: wikidata_q1136841
+  title: Fremont Hotel and Casino
+  wikidata_id: Q1136841
+- id: wikidata_q3089263
+  title: Frost Bank Tower
+  wikidata_id: Q3089263
+- id: wikidata_q1473236
+  title: Fujinuma Dam
+  wikidata_id: Q1473236
+- id: wikidata_q2729442
+  title: Fulbright Tower
+  wikidata_id: Q2729442
+- id: wikidata_q125445666
+  title: Funan Techo Canal
+  wikidata_id: Q125445666
+- id: wikidata_q1475039
+  title: Furnas Dam
+  wikidata_id: Q1475039
+- id: wikidata_q16855011
+  title: Gabčíkovo Dam
+  wikidata_id: Q16855011
+- id: wikidata_q449607
+  title: Gallileo (skyscraper)
+  wikidata_id: Q449607
+- id: wikidata_q19817535
+  title: Gama Tower
+  wikidata_id: Q19817535
+- id: wikidata_q1493374
+  title: Gandhi Sagar Dam
+  wikidata_id: Q1493374
+- id: wikidata_q471336
+  title: Garden Tower
+  wikidata_id: Q471336
+- id: wikidata_q398981
+  title: Gardiner Dam
+  wikidata_id: Q398981
+- id: wikidata_q2424258
+  title: Gas Company Tower
+  wikidata_id: Q2424258
+- id: wikidata_q102394246
+  title: Gaza Power Plant
+  wikidata_id: Q102394246
+- id: wikidata_q1057657
+  title: Geheyan Dam
+  wikidata_id: Q1057657
+- id: wikidata_q1090594
+  title: Gelingüllü Dam
+  wikidata_id: Q1090594
+- id: wikidata_q3396551
+  title: General Belgrano Bridge
+  wikidata_id: Q3396551
+- id: wikidata_q11785882
+  title: General Stefan Grot-Rowecki Bridge
+  wikidata_id: Q11785882
+- id: wikidata_q3995195
+  title: Generali Tower
+  wikidata_id: Q3995195
+- id: wikidata_q1369505
+  title: Gileppe Dam
+  wikidata_id: Q1369505
+- id: wikidata_q902477
+  title: Gilgel Gibe I Dam
+  wikidata_id: Q902477
+- id: wikidata_q1136922
+  title: Gilgel Gibe III Dam
+  wikidata_id: Q1136922
+- id: wikidata_q5565306
+  title: Giurgeni–Vadu Oii Bridge
+  wikidata_id: Q5565306
+- id: wikidata_q1807508
+  title: Glasgow Science Centre
+  wikidata_id: Q1807508
+- id: wikidata_q1422147
+  title: Gleno Dam
+  wikidata_id: Q1422147
+- id: wikidata_q16259176
+  title: Global Harbor (Shanghai)
+  wikidata_id: Q16259176
+- id: wikidata_q19458573
+  title: Golden Eagle Tiandi Tower A
+  wikidata_id: Q19458573
+- id: wikidata_q1535018
+  title: Golden Nugget Las Vegas
+  wikidata_id: Q1535018
+- id: wikidata_q369840
+  title: Goreangab Dam
+  wikidata_id: Q369840
+- id: wikidata_q1319245
+  title: Gorica Bridge
+  wikidata_id: Q1319245
+- id: wikidata_q5586827
+  title: Goronyo Dam
+  wikidata_id: Q5586827
+- id: wikidata_q17018454
+  title: Gove Dam
+  wikidata_id: Q17018454
+- id: wikidata_q1540491
+  title: Gowanus Canal
+  wikidata_id: Q1540491
+- id: wikidata_q2300049
+  title: Grand Plaza I
+  wikidata_id: Q2300049
+- id: wikidata_q555225
+  title: Grand Prince Hotel Akasaka
+  wikidata_id: Q555225
+- id: wikidata_q839983
+  title: Grand Promenade
+  wikidata_id: Q839983
+- id: wikidata_q32361114
+  title: Grand Tower (Moscow)
+  wikidata_id: Q32361114
+- id: wikidata_q2913602
+  title: GranTokyo
+  wikidata_id: Q2913602
+- id: wikidata_q971317
+  title: Great American Tower at Queen City Square
+  wikidata_id: Q971317
+- id: wikidata_q1548612
+  title: Great Bačka Canal
+  wikidata_id: Q1548612
+- id: wikidata_q4092942
+  title: Great Chüy Canal
+  wikidata_id: Q4092942
+- id: wikidata_q4092863
+  title: Great Stavropol Canal
+  wikidata_id: Q4092863
+- id: wikidata_q3437287
+  title: Greece–Bosnia and Herzegovina Friendship Building
+  wikidata_id: Q3437287
+- id: wikidata_q24514224
+  title: Green's Bridge
+  wikidata_id: Q24514224
+- id: wikidata_q18165634
+  title: Greenland Centre, Sydney
+  wikidata_id: Q18165634
+- id: wikidata_q18346126
+  title: Greenland Group Suzhou Center
+  wikidata_id: Q18346126
+- id: wikidata_q85881219
+  title: Greenland Hangzhou Center
+  wikidata_id: Q85881219
+- id: wikidata_q1264377
+  title: Grevelingendam
+  wikidata_id: Q1264377
+- id: wikidata_q881430
+  title: Griebnitz Canal
+  wikidata_id: Q881430
+- id: wikidata_q745733
+  title: Grunwald Bridge
+  wikidata_id: Q745733
+- id: wikidata_q18347369
+  title: Guangxi China Resources Tower
+  wikidata_id: Q18347369
+- id: wikidata_q1552759
+  title: Guangzhao Dam
+  wikidata_id: Q1552759
+- id: wikidata_q1552796
+  title: Guanyinyan Dam
+  wikidata_id: Q1552796
+- id: wikidata_q3079894
+  title: Guardian Building
+  wikidata_id: Q3079894
+- id: wikidata_q2333736
+  title: Gulliver (building)
+  wikidata_id: Q2333736
+- id: wikidata_q28873239
+  title: Guoco Tower
+  wikidata_id: Q28873239
+- id: wikidata_q681294
+  title: Génissiat Dam
+  wikidata_id: Q681294
+- id: wikidata_q677072
+  title: Gökçekaya Dam
+  wikidata_id: Q677072
+- id: wikidata_q1090408
+  title: Gönen Dam
+  wikidata_id: Q1090408
+- id: wikidata_q5638300
+  title: Haeundae I'Park
+  wikidata_id: Q5638300
+- id: wikidata_q5961370
+  title: Haeundae LCT The Sharp
+  wikidata_id: Q5961370
+- id: wikidata_q5642498
+  title: Haliç Bridge
+  wikidata_id: Q5642498
+- id: wikidata_q22754209
+  title: Hamilton Canal
+  wikidata_id: Q22754209
+- id: wikidata_q28868
+  title: Hancock Whitney Center
+  wikidata_id: Q28868
+- id: wikidata_q18348250
+  title: Hanking Center
+  wikidata_id: Q18348250
+- id: wikidata_q16841056
+  title: Hanza Tower
+  wikidata_id: Q16841056
+- id: wikidata_q2415903
+  title: Harbor Point (Chicago)
+  wikidata_id: Q2415903
+- id: wikidata_q867340
+  title: Harbour Centre
+  wikidata_id: Q867340
+- id: wikidata_q1585008
+  title: Hard Rock Hotel and Casino (Las Vegas)
+  wikidata_id: Q1585008
+- id: wikidata_q281035
+  title: Hardap Dam
+  wikidata_id: Q281035
+- id: wikidata_q1585379
+  title: Haringvlietdam
+  wikidata_id: Q1585379
+- id: wikidata_q3127967
+  title: Harsprånget hydroelectric power station
+  wikidata_id: Q3127967
+- id: wikidata_q908661
+  title: Hartbeespoort Dam
+  wikidata_id: Q908661
+- id: wikidata_q5675411
+  title: Hartwell Dam
+  wikidata_id: Q5675411
+- id: wikidata_q1588084
+  title: Hasan Uğurlu Dam
+  wikidata_id: Q1588084
+- id: wikidata_q521579
+  title: Havel Canal
+  wikidata_id: Q521579
+- id: wikidata_q1603308
+  title: Helmsley Building
+  wikidata_id: Q1603308
+- id: wikidata_q1500721
+  title: Hercílio Luz Bridge
+  wikidata_id: Q1500721
+- id: wikidata_q3562552
+  title: Hermitage Bridge
+  wikidata_id: Q3562552
+- id: wikidata_q2976302
+  title: Hermitage Plaza
+  wikidata_id: Q2976302
+- id: wikidata_q2198522
+  title: Het Strijkijzer
+  wikidata_id: Q2198522
+- id: wikidata_q2129916
+  title: Heusden Canal
+  wikidata_id: Q2129916
+- id: wikidata_q3062297
+  title: Hilton Valencia
+  wikidata_id: Q3062297
+- id: wikidata_q5765603
+  title: Hinachi Dam
+  wikidata_id: Q5765603
+- id: wikidata_q1619329
+  title: Hindiya Barrage
+  wikidata_id: Q1619329
+- id: wikidata_q2260764
+  title: Hirfanlı Dam
+  wikidata_id: Q2260764
+- id: wikidata_q2115606
+  title: Hjälmare kanal
+  wikidata_id: Q2115606
+- id: wikidata_q328507
+  title: Hochhaus Uptown München
+  wikidata_id: Q328507
+- id: wikidata_q1623326
+  title: Hoftoren
+  wikidata_id: Q1623326
+- id: wikidata_q3756922
+  title: Home Insurance Plaza
+  wikidata_id: Q3756922
+- id: wikidata_q1626452
+  title: Hon Kwok City Center
+  wikidata_id: Q1626452
+- id: wikidata_q3756202
+  title: Hong Kong Police Headquarters
+  wikidata_id: Q3756202
+- id: wikidata_q5896561
+  title: Honna Dam
+  wikidata_id: Q5896561
+- id: wikidata_q3234973
+  title: Hopewell Centre (Hong Kong)
+  wikidata_id: Q3234973
+- id: wikidata_q1080130
+  title: Hori River
+  wikidata_id: Q1080130
+- id: wikidata_q707379
+  title: Hotel Kazakhstan
+  wikidata_id: Q707379
+- id: wikidata_q3749929
+  title: Hotel Melia Barcelona Sky
+  wikidata_id: Q3749929
+- id: wikidata_q1189944
+  title: Hotel Porta Fira
+  wikidata_id: Q1189944
+- id: wikidata_q1640210
+  title: Houston Ship Channel
+  wikidata_id: Q1640210
+- id: wikidata_q13054533
+  title: Hrazdan Gorge Aqueduct
+  wikidata_id: Q13054533
+- id: wikidata_q6650802
+  title: Huangdeng Dam
+  wikidata_id: Q6650802
+- id: wikidata_q14498348
+  title: Huzhou Taihu Lake Moon Hot Spring Resort
+  wikidata_id: Q14498348
+- id: wikidata_q3044181
+  title: Hyatt Regency Barcelona Tower
+  wikidata_id: Q3044181
+- id: wikidata_q5952911
+  title: Hyatt Regency San Francisco
+  wikidata_id: Q5952911
+- id: wikidata_q896364
+  title: Hypo-Haus
+  wikidata_id: Q896364
+- id: wikidata_q5962277
+  title: Hysan Place
+  wikidata_id: Q5962277
+- id: wikidata_q10752400
+  title: Hàn River Bridge
+  wikidata_id: Q10752400
+- id: wikidata_q1504264
+  title: Hòa Bình Dam
+  wikidata_id: Q1504264
+- id: wikidata_q11976478
+  title: Höljes Hydroelectric Power Station
+  wikidata_id: Q11976478
+- id: wikidata_q5984838
+  title: Ibrahimiya Canal
+  wikidata_id: Q5984838
+- id: wikidata_q5989737
+  title: Idriss I Dam
+  wikidata_id: Q5989737
+- id: wikidata_q1628633
+  title: IEC Tower
+  wikidata_id: Q1628633
+- id: wikidata_q2365329
+  title: Ieperlee
+  wikidata_id: Q2365329
+- id: wikidata_q574608
+  title: Ilha Solteira Dam
+  wikidata_id: Q574608
+- id: wikidata_q17051376
+  title: Ilham Tower
+  wikidata_id: Q17051376
+- id: wikidata_q952760
+  title: Illinois and Michigan Canal
+  wikidata_id: Q952760
+- id: wikidata_q2885029
+  title: Imboulou Dam
+  wikidata_id: Q2885029
+- id: wikidata_q6005626
+  title: Imnam Dam
+  wikidata_id: Q6005626
+- id: wikidata_q3796817
+  title: Imperial Dam
+  wikidata_id: Q3796817
+- id: wikidata_q6007370
+  title: Impofu Dam
+  wikidata_id: Q6007370
+- id: wikidata_q1017614
+  title: Indi Home
+  wikidata_id: Q1017614
+- id: wikidata_q12984583
+  title: Indian rivers interlinking project
+  wikidata_id: Q12984583
+- id: wikidata_q1815211
+  title: Indirasagar Dam
+  wikidata_id: Q1815211
+- id: wikidata_q790054
+  title: Industrial National Bank Building
+  wikidata_id: Q790054
+- id: wikidata_q18465383
+  title: Infinity Coast
+  wikidata_id: Q18465383
+- id: wikidata_q6030049
+  title: Infinity Tower (Brisbane)
+  wikidata_id: Q6030049
+- id: wikidata_q12364556
+  title: Inglisild
+  wikidata_id: Q12364556
+- id: wikidata_q739446
+  title: Intraco
+  wikidata_id: Q739446
+- id: wikidata_q4462136
+  title: IQ-quarter
+  wikidata_id: Q4462136
+- id: wikidata_q5961314
+  title: Iranrud
+  wikidata_id: Q5961314
+- id: wikidata_q6026873
+  title: Irgandı Bridge
+  wikidata_id: Q6026873
+- id: wikidata_q1965660
+  title: Irkutsk Hydroelectric Power Station
+  wikidata_id: Q1965660
+- id: wikidata_q139554287
+  title: Iron Gate (Antioch)
+  wikidata_id: Q139554287
+- id: wikidata_q1136390
+  title: Iron Gate II Hydroelectric Power Station
+  wikidata_id: Q1136390
+- id: wikidata_q12130269
+  title: Irpin Bridge, Hostomel
+  wikidata_id: Q12130269
+- id: wikidata_q4080245
+  title: Iset Tower
+  wikidata_id: Q4080245
+- id: wikidata_q2498125
+  title: Island Bridge, Riga
+  wikidata_id: Q2498125
+- id: wikidata_q3756182
+  title: Island Resort (Hong Kong)
+  wikidata_id: Q3756182
+- id: wikidata_q841959
+  title: Island Shangri-La
+  wikidata_id: Q841959
+- id: wikidata_q2897264
+  title: Isrotel Tower
+  wikidata_id: Q2897264
+- id: wikidata_q15228912
+  title: Italia Viaduct
+  wikidata_id: Q15228912
+- id: wikidata_q1461688
+  title: Itezhi-Tezhi Dam
+  wikidata_id: Q1461688
+- id: wikidata_q1142762
+  title: Itá Hydroelectric Power Plant
+  wikidata_id: Q1142762
+- id: wikidata_q3275660
+  title: Izumi Garden Tower
+  wikidata_id: Q3275660
+- id: wikidata_q2103623
+  title: Jacques-Gabriel Bridge
+  wikidata_id: Q2103623
+- id: wikidata_q266965
+  title: Japan Center (Frankfurt)
+  wikidata_id: Q266965
+- id: wikidata_q25165545
+  title: Jatiluhur Dam
+  wikidata_id: Q25165545
+- id: wikidata_q1115086
+  title: Jebba Hydroelectric Power Station
+  wikidata_id: Q1115086
+- id: wikidata_q2885151
+  title: Jebel Aulia Dam
+  wikidata_id: Q2885151
+- id: wikidata_q2251949
+  title: Jiali Plaza
+  wikidata_id: Q2251949
+- id: wikidata_q1281435
+  title: Jinanqiao Dam
+  wikidata_id: Q1281435
+- id: wikidata_q21659128
+  title: Jing An Kerry Centre
+  wikidata_id: Q21659128
+- id: wikidata_q1355376
+  title: Jinghong Dam
+  wikidata_id: Q1355376
+- id: wikidata_q15229594
+  title: Jinnah Barrage
+  wikidata_id: Q15229594
+- id: wikidata_q2390839
+  title: Jinping-II Dam
+  wikidata_id: Q2390839
+- id: wikidata_q1327802
+  title: Jirau Dam
+  wikidata_id: Q1327802
+- id: wikidata_q689531
+  title: John Day Dam
+  wikidata_id: Q689531
+- id: wikidata_q2692477
+  title: John Frost Bridge
+  wikidata_id: Q2692477
+- id: wikidata_q7784900
+  title: John Paul II Bridge (Gdańsk)
+  wikidata_id: Q7784900
+- id: wikidata_q2671245
+  title: Jordan River Crossing
+  wikidata_id: Q2671245
+- id: wikidata_q11226072
+  title: JP Tower
+  wikidata_id: Q11226072
+- id: wikidata_q6108856
+  title: JR Central Towers
+  wikidata_id: Q6108856
+- id: wikidata_q1712089
+  title: Juliana Canal
+  wikidata_id: Q1712089
+- id: wikidata_q1466585
+  title: Jumeirah Beach Residence
+  wikidata_id: Q1466585
+- id: wikidata_q6109252
+  title: JW Marriott Essex House
+  wikidata_id: Q6109252
+- id: wikidata_q3541144
+  title: JW Marriott Panama
+  wikidata_id: Q3541144
+- id: wikidata_q1626937
+  title: K11 (Shanghai)
+  wikidata_id: Q1626937
+- id: wikidata_q1462385
+  title: Kafue Gorge Upper Power Station
+  wikidata_id: Q1462385
+- id: wikidata_q119210467
+  title: Kakhovka Dam
+  wikidata_id: Q119210467
+- id: wikidata_q6349998
+  title: Kalabagh Dam
+  wikidata_id: Q6349998
+- id: wikidata_q3534498
+  title: Kallanai Dam
+  wikidata_id: Q3534498
+- id: wikidata_q6356428
+  title: Kamburu Dam
+  wikidata_id: Q6356428
+- id: wikidata_q6361166
+  title: Kandadji Dam
+  wikidata_id: Q6361166
+- id: wikidata_q4352432
+  title: Kansas City Power and Light Building
+  wikidata_id: Q4352432
+- id: wikidata_q16851611
+  title: Kanuni Bridge
+  wikidata_id: Q16851611
+- id: wikidata_q1046969
+  title: Kapshagay Hydroelectric Power Plant
+  wikidata_id: Q1046969
+- id: wikidata_q1091457
+  title: Karacaören-1 Dam
+  wikidata_id: Q1091457
+- id: wikidata_q1090372
+  title: Karacaören-2 Dam
+  wikidata_id: Q1090372
+- id: wikidata_q1418783
+  title: Karamagara Bridge
+  wikidata_id: Q1418783
+- id: wikidata_q1927376
+  title: Karkamış Dam
+  wikidata_id: Q1927376
+- id: wikidata_q1729789
+  title: Karl Heine Canal
+  wikidata_id: Q1729789
+- id: wikidata_q1089626
+  title: Kartalkaya Dam
+  wikidata_id: Q1089626
+- id: wikidata_q6373945
+  title: Kasabori Dam
+  wikidata_id: Q6373945
+- id: wikidata_q12270259
+  title: Kassuende Bridge
+  wikidata_id: Q12270259
+- id: wikidata_q844780
+  title: Kasumigaseki Building
+  wikidata_id: Q844780
+- id: wikidata_q30754661
+  title: Katara Towers
+  wikidata_id: Q30754661
+- id: wikidata_q4217603
+  title: Kaunas Hydroelectric Power Plant
+  wikidata_id: Q4217603
+- id: wikidata_q18126675
+  title: Kaushalya Dam
+  wikidata_id: Q18126675
+- id: wikidata_q4208702
+  title: Kayrakkum Dam
+  wikidata_id: Q4208702
+- id: wikidata_q6382379
+  title: Kebar Dam
+  wikidata_id: Q6382379
+- id: wikidata_q6383787
+  title: Keio Plaza Hotel
+  wikidata_id: Q6383787
+- id: wikidata_q7712376
+  title: Kempinski The Boulevard Dubai
+  wikidata_id: Q7712376
+- id: wikidata_q1412795
+  title: Kennet and Avon Canal
+  wikidata_id: Q1412795
+- id: wikidata_q42738021
+  title: Kerch–Yenikale Canal
+  wikidata_id: Q42738021
+- id: wikidata_q1089366
+  title: Kesikköprü Dam
+  wikidata_id: Q1089366
+- id: wikidata_q974488
+  title: Kestel Dam
+  wikidata_id: Q974488
+- id: wikidata_q2049815
+  title: Khadakwasla Dam
+  wikidata_id: Q2049815
+- id: wikidata_q1436004
+  title: Khalid Al Attar Tower 2
+  wikidata_id: Q1436004
+- id: wikidata_q4496328
+  title: Kharkiv Metro Bridge
+  wikidata_id: Q4496328
+- id: wikidata_q2885183
+  title: Khashm el-Girba Dam
+  wikidata_id: Q2885183
+- id: wikidata_q3437276
+  title: Kidatu Dam
+  wikidata_id: Q3437276
+- id: wikidata_q3430460
+  title: Kihansi Hydroelectric Power Station
+  wikidata_id: Q3430460
+- id: wikidata_q6406611
+  title: Kilburn Dam
+  wikidata_id: Q6406611
+- id: wikidata_q6411206
+  title: King Abdullah Canal
+  wikidata_id: Q6411206
+- id: wikidata_q2898401
+  title: King Talal Dam
+  wikidata_id: Q2898401
+- id: wikidata_q6412112
+  title: King Tower
+  wikidata_id: Q6412112
+- id: wikidata_q1091833
+  title: Kirazdere Dam
+  wikidata_id: Q1091833
+- id: wikidata_q6415073
+  title: Kiri Dam
+  wikidata_id: Q6415073
+- id: wikidata_q124304
+  title: Kista Science Tower
+  wikidata_id: Q124304
+- id: wikidata_q3396600
+  title: Kizuna Bridge
+  wikidata_id: Q3396600
+- id: wikidata_q12104593
+  title: Klovskyi Descent 7
+  wikidata_id: Q12104593
+- id: wikidata_q2058889
+  title: Kluczynski Federal Building
+  wikidata_id: Q2058889
+- id: wikidata_q2390563
+  title: Kokushkin Bridge
+  wikidata_id: Q2390563
+- id: wikidata_q1127602
+  title: Koman Hydroelectric Power Station
+  wikidata_id: Q1127602
+- id: wikidata_q6433023
+  title: Kosciuszko Bridge
+  wikidata_id: Q6433023
+- id: wikidata_q4355536
+  title: Kosinj Bridge
+  wikidata_id: Q4355536
+- id: wikidata_q62511184
+  title: Kouris Dam
+  wikidata_id: Q62511184
+- id: wikidata_q24032655
+  title: Koysha Dam
+  wikidata_id: Q24032655
+- id: wikidata_q1090281
+  title: Kozan Dam
+  wikidata_id: Q1090281
+- id: wikidata_q15440116
+  title: Kozjak Hydro Power Plant
+  wikidata_id: Q15440116
+- id: wikidata_q6435738
+  title: Kpong Dam
+  wikidata_id: Q6435738
+- id: wikidata_q3379438
+  title: Kremenchuk Hydroelectric Power Plant
+  wikidata_id: Q3379438
+- id: wikidata_q4243144
+  title: Kryukov Canal
+  wikidata_id: Q4243144
+- id: wikidata_q11982275
+  title: Krångede Hydroelectric Power Station
+  wikidata_id: Q11982275
+- id: wikidata_q13179342
+  title: Kulekhani Reservoir
+  wikidata_id: Q13179342
+- id: wikidata_q830322
+  title: Kupfergraben (Spree)
+  wikidata_id: Q830322
+- id: wikidata_q12367783
+  title: Kuradisild
+  wikidata_id: Q12367783
+- id: wikidata_q1091644
+  title: Kut Barrage
+  wikidata_id: Q1091644
+- id: wikidata_q2064569
+  title: Kürpsay Hydroelectric Power Station
+  wikidata_id: Q2064569
+- id: wikidata_q60766863
+  title: Küçükçekmece Bridge
+  wikidata_id: Q60766863
+- id: wikidata_q2885200
+  title: Kılavuzlu Dam
+  wikidata_id: Q2885200
+- id: wikidata_q674535
+  title: Kılıçkaya Dam
+  wikidata_id: Q674535
+- id: wikidata_q780392
+  title: L Tower
+  wikidata_id: Q780392
+- id: wikidata_q6455644
+  title: L'Avenue
+  wikidata_id: Q6455644
+- id: wikidata_q6464357
+  title: La Constitución de 1812 Bridge
+  wikidata_id: Q6464357
+- id: wikidata_q1339454
+  title: La Grande-3 generating station
+  wikidata_id: Q1339454
+- id: wikidata_q6465160
+  title: La Salve
+  wikidata_id: Q6465160
+- id: wikidata_q8560244
+  title: La Viña Dam
+  wikidata_id: Q8560244
+- id: wikidata_q1718234
+  title: Lachine Canal
+  wikidata_id: Q1718234
+- id: wikidata_q2753954
+  title: Lake Biwa Canal
+  wikidata_id: Q2753954
+- id: wikidata_q3500752
+  title: Lake Washington Ship Canal
+  wikidata_id: Q3500752
+- id: wikidata_q60830553
+  title: Lalazar Bridge
+  wikidata_id: Q60830553
+- id: wikidata_q6480695
+  title: Lam Takhong Dam
+  wikidata_id: Q6480695
+- id: wikidata_q16258428
+  title: Landmark Pinnacle
+  wikidata_id: Q16258428
+- id: wikidata_q1432653
+  title: Laxiwa Dam
+  wikidata_id: Q1432653
+- id: wikidata_q2944883
+  title: Le Centre Sheraton Hotel
+  wikidata_id: Q2944883
+- id: wikidata_q1134247
+  title: Le Parc Tower
+  wikidata_id: Q1134247
+- id: wikidata_q2166585
+  title: Lee Garden One
+  wikidata_id: Q2166585
+- id: wikidata_q1812350
+  title: Legacy at Millennium Park
+  wikidata_id: Q1812350
+- id: wikidata_q2475559
+  title: Leidse Rijn
+  wikidata_id: Q2475559
+- id: wikidata_q1512783
+  title: Leidsevaart
+  wikidata_id: Q1512783
+- id: wikidata_q623448
+  title: Les Ferreres Aqueduct
+  wikidata_id: Q623448
+- id: wikidata_q6541625
+  title: Liberty Bridge, Zagreb
+  wikidata_id: Q6541625
+- id: wikidata_q1823025
+  title: Liberty Hall
+  wikidata_id: Q1823025
+- id: wikidata_q538076
+  title: Liberty Tower (Manhattan)
+  wikidata_id: Q538076
+- id: wikidata_q3995204
+  title: Libeskind Tower
+  wikidata_id: Q3995204
+- id: wikidata_q782413
+  title: Lijiaxia Dam
+  wikidata_id: Q782413
+- id: wikidata_q769503
+  title: LIM Center
+  wikidata_id: Q769503
+- id: wikidata_q1827608
+  title: Lipstick Building
+  wikidata_id: Q1827608
+- id: wikidata_q947988
+  title: Liujiaxia Dam
+  wikidata_id: Q947988
+- id: wikidata_q1545923
+  title: Llangollen Canal
+  wikidata_id: Q1545923
+- id: wikidata_q18127492
+  title: Logan Century Center 1
+  wikidata_id: Q18127492
+- id: wikidata_q1032662
+  title: Loing Canal
+  wikidata_id: Q1032662
+- id: wikidata_q1032697
+  title: Loire Lateral Canal
+  wikidata_id: Q1032697
+- id: wikidata_q6668660
+  title: Lokhandwala Minerva
+  wikidata_id: Q6668660
+- id: wikidata_q638545
+  title: Longyangxia Dam
+  wikidata_id: Q638545
+- id: wikidata_q2884122
+  title: Los Molinos Dam
+  wikidata_id: Q2884122
+- id: wikidata_q6684904
+  title: Lotte Center Hanoi
+  wikidata_id: Q6684904
+- id: wikidata_q1873887
+  title: Ludila Dam
+  wikidata_id: Q1873887
+- id: wikidata_q324404
+  title: Luisenstadt Canal
+  wikidata_id: Q324404
+- id: wikidata_q624950
+  title: Luiz Gonzaga Dam
+  wikidata_id: Q624950
+- id: wikidata_q6707743
+  title: Lyduvėnai Bridge
+  wikidata_id: Q6707743
+- id: wikidata_q1476744
+  title: Maas–Waal Canal
+  wikidata_id: Q1476744
+- id: wikidata_q1328571
+  title: Macagua Dam
+  wikidata_id: Q1328571
+- id: wikidata_q2636175
+  title: Madou Plaza Tower
+  wikidata_id: Q2636175
+- id: wikidata_q1637455
+  title: Magat Dam
+  wikidata_id: Q1637455
+- id: wikidata_q4120442
+  title: Mahmudiyya Canal
+  wikidata_id: Q4120442
+- id: wikidata_q3445863
+  title: Maithon Dam
+  wikidata_id: Q3445863
+- id: wikidata_q2627718
+  title: Malo-Kalinkin Bridge
+  wikidata_id: Q2627718
+- id: wikidata_q2260223
+  title: Mamasın Dam
+  wikidata_id: Q2260223
+- id: wikidata_q5794125
+  title: Mameyand
+  wikidata_id: Q5794125
+- id: wikidata_q1569719
+  title: Manavgat Dam
+  wikidata_id: Q1569719
+- id: wikidata_q584245
+  title: Manwan Dam
+  wikidata_id: Q584245
+- id: wikidata_q2489225
+  title: Marathon Oil Tower
+  wikidata_id: Q2489225
+- id: wikidata_q6763788
+  title: Marina Barrage
+  wikidata_id: Q6763788
+- id: wikidata_q1326540
+  title: Marine Building
+  wikidata_id: Q1326540
+- id: wikidata_q821765
+  title: Markiezaatskade
+  wikidata_id: Q821765
+- id: wikidata_q122408
+  title: Marne Lateral Canal
+  wikidata_id: Q122408
+- id: wikidata_q1854423
+  title: Marquis Miami
+  wikidata_id: Q1854423
+- id: wikidata_q6772971
+  title: Marriott's Grand Chateau
+  wikidata_id: Q6772971
+- id: wikidata_q1032573
+  title: Marseille Canal
+  wikidata_id: Q1032573
+- id: wikidata_q2936013
+  title: Marseille-Rhône Canal
+  wikidata_id: Q2936013
+- id: wikidata_q6777115
+  title: Martinelli Building
+  wikidata_id: Q6777115
+- id: wikidata_q1905971
+  title: Marun Dam
+  wikidata_id: Q1905971
+- id: wikidata_q6778051
+  title: Maruyama Dam
+  wikidata_id: Q6778051
+- id: wikidata_q1583460
+  title: Marèges Dam
+  wikidata_id: Q1583460
+- id: wikidata_q1907745
+  title: Massingir Dam
+  wikidata_id: Q1907745
+- id: wikidata_q5635
+  title: Masurian Canal
+  wikidata_id: Q5635
+- id: wikidata_q3117510
+  title: Mather Tower
+  wikidata_id: Q3117510
+- id: wikidata_q2219285
+  title: Matitone
+  wikidata_id: Q2219285
+- id: wikidata_q595245
+  title: Mauvoisin Dam
+  wikidata_id: Q595245
+- id: wikidata_q3306015
+  title: Maxdo Centre
+  wikidata_id: Q3306015
+- id: wikidata_q5260261
+  title: Maxis Tower
+  wikidata_id: Q5260261
+- id: wikidata_q6798647
+  title: Mazowe Dam
+  wikidata_id: Q6798647
+- id: wikidata_q6799078
+  title: Mazvikadei Dam
+  wikidata_id: Q6799078
+- id: wikidata_q252160
+  title: McKesson Plaza
+  wikidata_id: Q252160
+- id: wikidata_q2081671
+  title: Meghri Dam
+  wikidata_id: Q2081671
+- id: wikidata_q2217177
+  title: Menua Canal
+  wikidata_id: Q2217177
+- id: wikidata_q1548059
+  title: Menzelet Dam
+  wikidata_id: Q1548059
+- id: wikidata_q20127487
+  title: Meraldene Dam
+  wikidata_id: Q20127487
+- id: wikidata_q1921426
+  title: Merchandise Mart
+  wikidata_id: Q1921426
+- id: wikidata_q6015752
+  title: Meriç Bridge
+  wikidata_id: Q6015752
+- id: wikidata_q471340
+  title: Messe Torhaus
+  wikidata_id: Q471340
+- id: wikidata_q3756290
+  title: Metro Town
+  wikidata_id: Q3756290
+- id: wikidata_q135388
+  title: Meuse Canal
+  wikidata_id: Q135388
+- id: wikidata_q935319
+  title: Miami and Erie Canal
+  wikidata_id: Q935319
+- id: wikidata_q6836671
+  title: Michelangelo Towers
+  wikidata_id: Q6836671
+- id: wikidata_q3379468
+  title: Middle Dnieper Hydroelectric Station
+  wikidata_id: Q3379468
+- id: wikidata_q3643764
+  title: Midmar Dam
+  wikidata_id: Q3643764
+- id: wikidata_q6085387
+  title: Miguel Alemán Dam
+  wikidata_id: Q6085387
+- id: wikidata_q2915930
+  title: Millbank Tower
+  wikidata_id: Q2915930
+- id: wikidata_q888058
+  title: Millenia Tower
+  wikidata_id: Q888058
+- id: wikidata_q2342206
+  title: Millennium Centre (Chicago)
+  wikidata_id: Q2342206
+- id: wikidata_q2180366
+  title: Millennium Tower (Rotterdam)
+  wikidata_id: Q2180366
+- id: wikidata_q234368
+  title: MiMA (building)
+  wikidata_id: Q234368
+- id: wikidata_q3954120
+  title: Ministry of Foreign Affairs of Russia headquarters
+  wikidata_id: Q3954120
+- id: wikidata_q1384874
+  title: Minneapolis City Hall
+  wikidata_id: Q1384874
+- id: wikidata_q19458189
+  title: Minying International Trade Center T2
+  wikidata_id: Q19458189
+- id: wikidata_q25389789
+  title: Mirae Unha Tower
+  wikidata_id: Q25389789
+- id: wikidata_q3375894
+  title: Miranda Dam
+  wikidata_id: Q3375894
+- id: wikidata_q1744937
+  title: Miyagase Dam
+  wikidata_id: Q1744937
+- id: wikidata_q665301
+  title: Mohale Dam
+  wikidata_id: Q665301
+- id: wikidata_q2884977
+  title: Mohamed V Dam
+  wikidata_id: Q2884977
+- id: wikidata_q26764441
+  title: Mohammed VI Bridge
+  wikidata_id: Q26764441
+- id: wikidata_q25452628
+  title: Mohammed VI Tower
+  wikidata_id: Q25452628
+- id: wikidata_q2426523
+  title: Monivong Bridge
+  wikidata_id: Q2426523
+- id: wikidata_q909406
+  title: Montech Canal
+  wikidata_id: Q909406
+- id: wikidata_q176278
+  title: Montevideo (Rotterdam)
+  wikidata_id: Q176278
+- id: wikidata_q2885233
+  title: Moukoukoulou Dam
+  wikidata_id: Q2885233
+- id: wikidata_q1950287
+  title: Mount Coffee Hydropower Project
+  wikidata_id: Q1950287
+- id: wikidata_q1131056
+  title: Mtera Dam
+  wikidata_id: Q1131056
+- id: wikidata_q1951988
+  title: Mujib Dam
+  wikidata_id: Q1951988
+- id: wikidata_q117289908
+  title: Mukaab
+  wikidata_id: Q117289908
+- id: wikidata_q2723192
+  title: Mumbai Trans Harbour Link
+  wikidata_id: Q2723192
+- id: wikidata_q683180
+  title: Muntplein, Amsterdam
+  wikidata_id: Q683180
+- id: wikidata_q2885244
+  title: Muratlı Dam
+  wikidata_id: Q2885244
+- id: wikidata_q6939817
+  title: Murum Dam
+  wikidata_id: Q6939817
+- id: wikidata_q17651437
+  title: Musmeci Bridge
+  wikidata_id: Q17651437
+- id: wikidata_q292944
+  title: Múlagöng
+  wikidata_id: Q292944
+- id: wikidata_q3032279
+  title: Mỹ Thuận Bridge
+  wikidata_id: Q3032279
+- id: wikidata_q1360224
+  title: Nagawado Dam
+  wikidata_id: Q1360224
+- id: wikidata_q2913609
+  title: Nagoya Lucent Tower
+  wikidata_id: Q2913609
+- id: wikidata_q488982
+  title: Nalubaale Hydroelectric Power Station
+  wikidata_id: Q488982
+- id: wikidata_q6132621
+  title: Nam Ngum Dam
+  wikidata_id: Q6132621
+- id: wikidata_q224717
+  title: Nampo Dam
+  wikidata_id: Q224717
+- id: wikidata_q1964773
+  title: Nantong Zhongnan International Plaza
+  wikidata_id: Q1964773
+- id: wikidata_q6965338
+  title: Naranarayan Setu
+  wikidata_id: Q6965338
+- id: wikidata_q1965182
+  title: Narva Hydroelectric Station
+  wikidata_id: Q1965182
+- id: wikidata_q960951
+  title: Nauru House
+  wikidata_id: Q960951
+- id: wikidata_q1416580
+  title: Naviglio Grande
+  wikidata_id: Q1416580
+- id: wikidata_q1416575
+  title: Naviglio Martesana
+  wikidata_id: Q1416575
+- id: wikidata_q2936113
+  title: Navile
+  wikidata_id: Q2936113
+- id: wikidata_q18402151
+  title: Neak Loeung Bridge
+  wikidata_id: Q18402151
+- id: wikidata_q1621350
+  title: NEC Supertower
+  wikidata_id: Q1621350
+- id: wikidata_q1973744
+  title: Neckartal Dam
+  wikidata_id: Q1973744
+- id: wikidata_q16733944
+  title: NECOM House
+  wikidata_id: Q16733944
+- id: wikidata_q3757252
+  title: Neguri Gane
+  wikidata_id: Q3757252
+- id: wikidata_q4080267
+  title: Nelson Tower
+  wikidata_id: Q4080267
+- id: wikidata_q1032574
+  title: Neufossé Canal
+  wikidata_id: Q1032574
+- id: wikidata_q1666137
+  title: Nevinnomyssk Canal
+  wikidata_id: Q1666137
+- id: wikidata_q3656540
+  title: New Bridge, Mitrovica
+  wikidata_id: Q3656540
+- id: wikidata_q4155098
+  title: New Darnytskyi Bridge
+  wikidata_id: Q4155098
+- id: wikidata_q2632341
+  title: New York Hilton Midtown
+  wikidata_id: Q2632341
+- id: wikidata_q7013741
+  title: New York Marriott Marquis
+  wikidata_id: Q7013741
+- id: wikidata_q7014774
+  title: New York Tribune Building
+  wikidata_id: Q7014774
+- id: wikidata_q15917518
+  title: Newfoundland, London
+  wikidata_id: Q15917518
+- id: wikidata_q3023944
+  title: Nhật Tân Bridge
+  wikidata_id: Q3023944
+- id: wikidata_q650985
+  title: Nidau-Büren Canal
+  wikidata_id: Q650985
+- id: wikidata_q2123210
+  title: Nieuwpoort–Dunkirk Canal
+  wikidata_id: Q2123210
+- id: wikidata_q3125027
+  title: Nihonbashi Mitsui Tower
+  wikidata_id: Q3125027
+- id: wikidata_q20722599
+  title: Nine Arch Bridge
+  wikidata_id: Q20722599
+- id: wikidata_q1605680
+  title: Ningbo Center
+  wikidata_id: Q1605680
+- id: wikidata_q5191476
+  title: Nipponbashi
+  wikidata_id: Q5191476
+- id: wikidata_q7041769
+  title: Nivedita Setu
+  wikidata_id: Q7041769
+- id: wikidata_q135479
+  title: Nivernais Canal
+  wikidata_id: Q135479
+- id: wikidata_q12133686
+  title: Nizhnekamsk Hydroelectric Station
+  wikidata_id: Q12133686
+- id: wikidata_q1964615
+  title: Nizhny Novgorod Hydroelectric Station
+  wikidata_id: Q1964615
+- id: wikidata_q753408
+  title: Noordhollandsch Kanaal
+  wikidata_id: Q753408
+- id: wikidata_q22905940
+  title: Norfolk Southern–Gregson Street Overpass
+  wikidata_id: Q22905940
+- id: wikidata_q1632797
+  title: Norris Dam
+  wikidata_id: Q1632797
+- id: wikidata_q3696010
+  title: North Dakota State Capitol
+  wikidata_id: Q3696010
+- id: wikidata_q2788570
+  title: North Galaxy Towers
+  wikidata_id: Q2788570
+- id: wikidata_q1796690
+  title: Northern Dvina Canal
+  wikidata_id: Q1796690
+- id: wikidata_q7067524
+  title: Nqweba Dam
+  wikidata_id: Q7067524
+- id: wikidata_q34911745
+  title: Nyumba ya Mungu Dam
+  wikidata_id: Q34911745
+- id: wikidata_q3564879
+  title: Obukhovsky Bridge
+  wikidata_id: Q3564879
+- id: wikidata_q1515754
+  title: Obvodny Canal
+  wikidata_id: Q1515754
+- id: wikidata_q124896
+  title: Ob–Yenisei Canal
+  wikidata_id: Q124896
+- id: wikidata_q821492
+  title: Oesterdam
+  wikidata_id: Q821492
+- id: wikidata_q1331360
+  title: Okutadami Dam
+  wikidata_id: Q1331360
+- id: wikidata_q3555796
+  title: Old Bridge, Svilengrad
+  wikidata_id: Q3555796
+- id: wikidata_q4441190
+  title: Old Railway Bridge
+  wikidata_id: Q4441190
+- id: wikidata_q510272
+  title: Olympic Tower
+  wikidata_id: Q510272
+- id: wikidata_q2023172
+  title: Omatako Dam
+  wikidata_id: Q2023172
+- id: wikidata_q1922608
+  title: One America Plaza
+  wikidata_id: Q1922608
+- id: wikidata_q17080822
+  title: One Avighna Park
+  wikidata_id: Q17080822
+- id: wikidata_q19817574
+  title: One Bennett Park
+  wikidata_id: Q19817574
+- id: wikidata_q2893700
+  title: One Blackfriars
+  wikidata_id: Q2893700
+- id: wikidata_q1636790
+  title: One Boston Place
+  wikidata_id: Q1636790
+- id: wikidata_q429236
+  title: One Dag Hammarskjöld Plaza
+  wikidata_id: Q429236
+- id: wikidata_q2024017
+  title: One Lujiazui
+  wikidata_id: Q2024017
+- id: wikidata_q7092848
+  title: One Madison
+  wikidata_id: Q7092848
+- id: wikidata_q19833930
+  title: One Manhattan Square
+  wikidata_id: Q19833930
+- id: wikidata_q3498806
+  title: One Montgomery Tower
+  wikidata_id: Q3498806
+- id: wikidata_q643334
+  title: One Prudential Plaza
+  wikidata_id: Q643334
+- id: wikidata_q3352644
+  title: One Rincon Hill
+  wikidata_id: Q3352644
+- id: wikidata_q1537698
+  title: One Shell Plaza
+  wikidata_id: Q1537698
+- id: wikidata_q19817557
+  title: One Thousand Museum
+  wikidata_id: Q19817557
+- id: wikidata_q683915
+  title: One Wall Centre
+  wikidata_id: Q683915
+- id: wikidata_q1807230
+  title: Onega Canal
+  wikidata_id: Q1807230
+- id: wikidata_q639370
+  title: Orléans Canal
+  wikidata_id: Q639370
+- id: wikidata_q2883948
+  title: Osaka Bay Tower
+  wikidata_id: Q2883948
+- id: wikidata_q11524377
+  title: Otemachi Tower
+  wikidata_id: Q11524377
+- id: wikidata_q30082176
+  title: Oued Fes
+  wikidata_id: Q30082176
+- id: wikidata_q105089685
+  title: Oued Tensift Bridge
+  wikidata_id: Q105089685
+- id: wikidata_q22117706
+  title: Owl Tower
+  wikidata_id: Q22117706
+- id: wikidata_q238725
+  title: Oxford Canal
+  wikidata_id: Q238725
+- id: wikidata_q7116227
+  title: Oyan River Dam
+  wikidata_id: Q7116227
+- id: wikidata_q4130795
+  title: Pak Mun Dam
+  wikidata_id: Q4130795
+- id: wikidata_q4343898
+  title: Pangani Falls Dam
+  wikidata_id: Q4343898
+- id: wikidata_q1827435
+  title: Panglin Plaza
+  wikidata_id: Q1827435
+- id: wikidata_q2035350
+  title: Pannerdens Kanaal
+  wikidata_id: Q2035350
+- id: wikidata_q4547246
+  title: Panorama Tower
+  wikidata_id: Q4547246
+- id: wikidata_q2155353
+  title: Paradox Hotel Vancouver
+  wikidata_id: Q2155353
+- id: wikidata_q1774820
+  title: Parc1
+  wikidata_id: Q1774820
+- id: wikidata_q2016335
+  title: Parker Dam
+  wikidata_id: Q2016335
+- id: wikidata_q2083408
+  title: Parus Business Centre
+  wikidata_id: Q2083408
+- id: wikidata_q453432
+  title: Paute Dam
+  wikidata_id: Q453432
+- id: wikidata_q7155871
+  title: Pavilion Kuala Lumpur
+  wikidata_id: Q7155871
+- id: wikidata_q1833575
+  title: Pavlovka Hydroelectric Station
+  wikidata_id: Q1833575
+- id: wikidata_q623988
+  title: Peace Dam
+  wikidata_id: Q623988
+- id: wikidata_q6816462
+  title: Petronas Tower 3
+  wikidata_id: Q6816462
+- id: wikidata_q3435471
+  title: Peñitas Dam
+  wikidata_id: Q3435471
+- id: wikidata_q1509402
+  title: Philipsdam
+  wikidata_id: Q1509402
+- id: wikidata_q1813551
+  title: Phra Pin-klao Bridge
+  wikidata_id: Q1813551
+- id: wikidata_q4216999
+  title: Phú Mỹ Bridge
+  wikidata_id: Q4216999
+- id: wikidata_q2571475
+  title: Piacentini Tower
+  wikidata_id: Q2571475
+- id: wikidata_q175134
+  title: Piast Canal
+  wikidata_id: Q175134
+- id: wikidata_q3375706
+  title: Picote Dam
+  wikidata_id: Q3375706
+- id: wikidata_q3775875
+  title: Piedmont Region Headquarters
+  wikidata_id: Q3775875
+- id: wikidata_q1477845
+  title: Piedra del Águila Dam
+  wikidata_id: Q1477845
+- id: wikidata_q3905052
+  title: Pilsotas
+  wikidata_id: Q3905052
+- id: wikidata_q119804497
+  title: Pinglu Canal
+  wikidata_id: Q119804497
+- id: wikidata_q61370117
+  title: Pingtang Bridge
+  wikidata_id: Q61370117
+- id: wikidata_q3545442
+  title: Pitkäsilta
+  wikidata_id: Q3545442
+- id: wikidata_q1344856
+  title: Place Ville Marie
+  wikidata_id: Q1344856
+- id: wikidata_q18926506
+  title: Plaka Bridge
+  wikidata_id: Q18926506
+- id: wikidata_q3394830
+  title: Podilskyi Bridge
+  wikidata_id: Q3394830
+- id: wikidata_q2103566
+  title: Pongolapoort Dam
+  wikidata_id: Q2103566
+- id: wikidata_q3397237
+  title: Pont de l'Iroise
+  wikidata_id: Q3397237
+- id: wikidata_q2426843
+  title: Pont du Garigliano
+  wikidata_id: Q2426843
+- id: wikidata_q3397476
+  title: Pont du Mont-Blanc
+  wikidata_id: Q3397476
+- id: wikidata_q1460090
+  title: Pont Neuf, Toulouse
+  wikidata_id: Q1460090
+- id: wikidata_q2517000
+  title: Ponte alle Grazie
+  wikidata_id: Q2517000
+- id: wikidata_q3397701
+  title: Ponte Amerigo Vespucci
+  wikidata_id: Q3397701
+- id: wikidata_q2792530
+  title: Ponte Cavour
+  wikidata_id: Q2792530
+- id: wikidata_q1053846
+  title: Ponte Coperto
+  wikidata_id: Q1053846
+- id: wikidata_q3908089
+  title: Ponte dell'Industria
+  wikidata_id: Q3908089
+- id: wikidata_q2100416
+  title: Ponte Garibaldi
+  wikidata_id: Q2100416
+- id: wikidata_q3192658
+  title: Ponte Giacomo Matteotti
+  wikidata_id: Q3192658
+- id: wikidata_q3907978
+  title: Ponte Giuseppe Mazzini
+  wikidata_id: Q3907978
+- id: wikidata_q104635170
+  title: Ponte Nuovo, Ivrea
+  wikidata_id: Q104635170
+- id: wikidata_q3908034
+  title: Ponte Testaccio
+  wikidata_id: Q3908034
+- id: wikidata_q2785646
+  title: Ponte Umberto I
+  wikidata_id: Q2785646
+- id: wikidata_q1089647
+  title: Porsuk Dam
+  wikidata_id: Q1089647
+- id: wikidata_q4047261
+  title: Port Baku Towers
+  wikidata_id: Q4047261
+- id: wikidata_q1012819
+  title: Post & Telecommunication Hub
+  wikidata_id: Q1012819
+- id: wikidata_q7236419
+  title: Power Station of Art
+  wikidata_id: Q7236419
+- id: wikidata_q3396686
+  title: Prek Tamak Bridge
+  wikidata_id: Q3396686
+- id: wikidata_q373143
+  title: Price Building
+  wikidata_id: Q373143
+- id: wikidata_q16576862
+  title: Prima Pearl
+  wikidata_id: Q16576862
+- id: wikidata_q683345
+  title: Prime Tower
+  wikidata_id: Q683345
+- id: wikidata_q2363386
+  title: Proximus Towers
+  wikidata_id: Q2363386
+- id: wikidata_q1548457
+  title: PSFS Building
+  wikidata_id: Q1548457
+- id: wikidata_q13892708
+  title: Public Investment Fund Tower
+  wikidata_id: Q13892708
+- id: wikidata_q4563005
+  title: Puclaro Dam
+  wikidata_id: Q4563005
+- id: wikidata_q3396894
+  title: Puente de Boyacá
+  wikidata_id: Q3396894
+- id: wikidata_q1862973
+  title: Puente de Isabel II
+  wikidata_id: Q1862973
+- id: wikidata_q7258516
+  title: Puente de la Unidad
+  wikidata_id: Q7258516
+- id: wikidata_q606796
+  title: Pulaski Bridge
+  wikidata_id: Q606796
+- id: wikidata_q3397334
+  title: Pupin Bridge
+  wikidata_id: Q3397334
+- id: wikidata_q7262398
+  title: Putra Bridge
+  wikidata_id: Q7262398
+- id: wikidata_q3851485
+  title: Pyongyang Maternity Hospital
+  wikidata_id: Q3851485
+- id: wikidata_q15661493
+  title: Q22 (building)
+  wikidata_id: Q15661493
+- id: wikidata_q28402868
+  title: Qaraötkel Bridge
+  wikidata_id: Q28402868
+- id: wikidata_q3091391
+  title: Quebrada de Ullúm Dam
+  wikidata_id: Q3091391
+- id: wikidata_q1352978
+  title: Radisson Blu Hotel Tallinn
+  wikidata_id: Q1352978
+- id: wikidata_q3499753
+  title: Radisson Blu Plaza Hotel, Oslo
+  wikidata_id: Q3499753
+- id: wikidata_q55908607
+  title: Raffles City Chongqing
+  wikidata_id: Q55908607
+- id: wikidata_q2195212
+  title: Raffles City Shanghai
+  wikidata_id: Q2195212
+- id: wikidata_q1071624
+  title: Rajjaprabha Dam
+  wikidata_id: Q1071624
+- id: wikidata_q3438079
+  title: Rama Hydroelectric Power Station
+  wikidata_id: Q3438079
+- id: wikidata_q4797664
+  title: Rama VII Bridge
+  wikidata_id: Q4797664
+- id: wikidata_q1091976
+  title: Ramadi Barrage
+  wikidata_id: Q1091976
+- id: wikidata_q2130764
+  title: Random House Tower
+  wikidata_id: Q2130764
+- id: wikidata_q314596
+  title: Rappbode Dam
+  wikidata_id: Q314596
+- id: wikidata_q2994703
+  title: Red Bridge (Saint Petersburg)
+  wikidata_id: Q2994703
+- id: wikidata_q1992056
+  title: Red Gate Building
+  wikidata_id: Q1992056
+- id: wikidata_q786387
+  title: Reliance Building
+  wikidata_id: Q786387
+- id: wikidata_q2361620
+  title: Rembrandt Tower
+  wikidata_id: Q2361620
+- id: wikidata_q7313195
+  title: Rengali Dam
+  wikidata_id: Q7313195
+- id: wikidata_q1433635
+  title: Revelstoke Dam
+  wikidata_id: Q1433635
+- id: wikidata_q481624
+  title: Rhine–Herne Canal
+  wikidata_id: Q481624
+- id: wikidata_q1032673
+  title: Rhône-Sète Canal
+  wikidata_id: Q1032673
+- id: wikidata_q1755012
+  title: Rhône–Rhine Canal
+  wikidata_id: Q1755012
+- id: wikidata_q1766475
+  title: Richard J. Daley Center
+  wikidata_id: Q1766475
+- id: wikidata_q11700365
+  title: Ricobayo Dam
+  wikidata_id: Q11700365
+- id: wikidata_q2782091
+  title: Rietvlei Dam
+  wikidata_id: Q2782091
+- id: wikidata_q7335335
+  title: Rio Sul Center
+  wikidata_id: Q7335335
+- id: wikidata_q597184
+  title: Riparian Plaza
+  wikidata_id: Q597184
+- id: wikidata_q1143174
+  title: Ritz-Carlton Toronto
+  wikidata_id: Q1143174
+- id: wikidata_q2050970
+  title: River East Center
+  wikidata_id: Q2050970
+- id: wikidata_q7338767
+  title: Riverview Plaza
+  wikidata_id: Q7338767
+- id: wikidata_q751681
+  title: Roanne–Digoin Canal
+  wikidata_id: Q751681
+- id: wikidata_q7353786
+  title: Rochdale Canal
+  wikidata_id: Q7353786
+- id: wikidata_q763076
+  title: Rogers Tower
+  wikidata_id: Q763076
+- id: wikidata_q2377122
+  title: Rogier Tower
+  wikidata_id: Q2377122
+- id: wikidata_q2385650
+  title: Rosario-Victoria Bridge
+  wikidata_id: Q2385650
+- id: wikidata_q7368795
+  title: Rosh HaNikra Crossing
+  wikidata_id: Q7368795
+- id: wikidata_q338483
+  title: Roubaix Canal
+  wikidata_id: Q338483
+- id: wikidata_q1246704
+  title: Roxburgh Dam
+  wikidata_id: Q1246704
+- id: wikidata_q3049341
+  title: RSA Battle House Tower
+  wikidata_id: Q3049341
+- id: wikidata_q75515644
+  title: Rur Dam
+  wikidata_id: Q75515644
+- id: wikidata_q105755244
+  title: Ruyi Bridge
+  wikidata_id: Q105755244
+- id: wikidata_q1964590
+  title: Rybinsk Hydroelectric Station
+  wikidata_id: Q1964590
+- id: wikidata_q3080489
+  title: Ryōgoku Bridge
+  wikidata_id: Q3080489
+- id: wikidata_q2684873
+  title: Rạch Miễu Bridge
+  wikidata_id: Q2684873
+- id: wikidata_q1720687
+  title: Sadd el-Kafara
+  wikidata_id: Q1720687
+- id: wikidata_q5684537
+  title: Sadd-e Ekbatan
+  wikidata_id: Q5684537
+- id: wikidata_q7798644
+  title: Saigon River Tunnel
+  wikidata_id: Q7798644
+- id: wikidata_q2877453
+  title: Sail Tower
+  wikidata_id: Q2877453
+- id: wikidata_q2736562
+  title: Saint Luke's Tower
+  wikidata_id: Q2736562
+- id: wikidata_q1032591
+  title: Saint-Quentin Canal
+  wikidata_id: Q1032591
+- id: wikidata_q2047295
+  title: Salesforce West
+  wikidata_id: Q2047295
+- id: wikidata_q7405357
+  title: Salma Dam
+  wikidata_id: Q7405357
+- id: wikidata_q1639567
+  title: Samarra Barrage
+  wikidata_id: Q1639567
+- id: wikidata_q677388
+  title: Sambre–Oise Canal
+  wikidata_id: Q677388
+- id: wikidata_q484441
+  title: Samsung Tower Palace
+  wikidata_id: Q484441
+- id: wikidata_q1320312
+  title: Samsung Tower Palace 3 – Tower G
+  wikidata_id: Q1320312
+- id: wikidata_q4407109
+  title: Samur–Absheron channel
+  wikidata_id: Q4407109
+- id: wikidata_q2853692
+  title: San Felipe Plaza
+  wikidata_id: Q2853692
+- id: wikidata_q7414007
+  title: San Francisco Federal Building
+  wikidata_id: Q7414007
+- id: wikidata_q636691
+  title: San Michele Bridge
+  wikidata_id: Q636691
+- id: wikidata_q1101096
+  title: Sanno Park Tower
+  wikidata_id: Q1101096
+- id: wikidata_q1510066
+  title: Santo Antônio Dam
+  wikidata_id: Q1510066
+- id: wikidata_q3041894
+  title: Sapporo JR Tower
+  wikidata_id: Q3041894
+- id: wikidata_q7422957
+  title: Saraighat Bridge
+  wikidata_id: Q7422957
+- id: wikidata_q1542516
+  title: Saratov Hydroelectric Station
+  wikidata_id: Q1542516
+- id: wikidata_q20011078
+  title: Sathorn Unique Tower
+  wikidata_id: Q20011078
+- id: wikidata_q7427399
+  title: Sault Ste. Marie Canal
+  wikidata_id: Q7427399
+- id: wikidata_q1300529
+  title: Scandic Victoria Tower
+  wikidata_id: Q1300529
+- id: wikidata_q1717773
+  title: Scheldt–Rhine Canal
+  wikidata_id: Q1717773
+- id: wikidata_q1532522
+  title: Schie
+  wikidata_id: Q1532522
+- id: wikidata_q2355533
+  title: Schipdonk Canal
+  wikidata_id: Q2355533
+- id: wikidata_q594451
+  title: Sea Towers
+  wikidata_id: Q594451
+- id: wikidata_q127172
+  title: Sede do BankBoston
+  wikidata_id: Q127172
+- id: wikidata_q1091806
+  title: Seferihisar Dam
+  wikidata_id: Q1091806
+- id: wikidata_q1032523
+  title: Seine–Nord Europe Canal
+  wikidata_id: Q1032523
+- id: wikidata_q1710367
+  title: Selene (building)
+  wikidata_id: Q1710367
+- id: wikidata_q202477
+  title: Seoul Lite
+  wikidata_id: Q202477
+- id: wikidata_q1134371
+  title: Sethusamudram Shipping Canal Project
+  wikidata_id: Q1134371
+- id: wikidata_q1518263
+  title: Seyhan Dam
+  wikidata_id: Q1518263
+- id: wikidata_q3397149
+  title: Shaharah Bridge
+  wikidata_id: Q3397149
+- id: wikidata_q6034718
+  title: Shamaldy-Say Hydroelectric Power Station
+  wikidata_id: Q6034718
+- id: wikidata_q430218
+  title: Shanghai Wheelock Square
+  wikidata_id: Q430218
+- id: wikidata_q6146488
+  title: Shangri-La Hotel, Singapore
+  wikidata_id: Q6146488
+- id: wikidata_q2276983
+  title: Shangri-La Toronto
+  wikidata_id: Q2276983
+- id: wikidata_q844577
+  title: Shannon–Erne Waterway
+  wikidata_id: Q844577
+- id: wikidata_q7490545
+  title: Shashe Dam
+  wikidata_id: Q7490545
+- id: wikidata_q28221159
+  title: Sheikh Jaber Al-Ahmad Al-Sabah Causeway
+  wikidata_id: Q28221159
+- id: wikidata_q939044
+  title: Shell Centre
+  wikidata_id: Q939044
+- id: wikidata_q2278111
+  title: Shenzhen CFC Changfu Centre
+  wikidata_id: Q2278111
+- id: wikidata_q572970
+  title: Shenzhen Special Zone Press Tower
+  wikidata_id: Q572970
+- id: wikidata_q64026922
+  title: Shibuya Scramble Square
+  wikidata_id: Q64026922
+- id: wikidata_q1134387
+  title: Shin-Marunouchi Building
+  wikidata_id: Q1134387
+- id: wikidata_q1134395
+  title: Shinjuku Center Building
+  wikidata_id: Q1134395
+- id: wikidata_q2413330
+  title: Shinjuku Mitsui Building
+  wikidata_id: Q2413330
+- id: wikidata_q1048673
+  title: Shinjuku Nomura Building
+  wikidata_id: Q1048673
+- id: wikidata_q863588
+  title: Shinjuku Sumitomo Building
+  wikidata_id: Q863588
+- id: wikidata_q1134566
+  title: Shiodome City Center
+  wikidata_id: Q1134566
+- id: wikidata_q4527522
+  title: Shulbinsk Hydroelectric Power Plant
+  wikidata_id: Q4527522
+- id: wikidata_q18415349
+  title: Shum Yip Upperhills Tower 1
+  wikidata_id: Q18415349
+- id: wikidata_q17055899
+  title: Signature Tower Jakarta
+  wikidata_id: Q17055899
+- id: wikidata_q4817892
+  title: Silahtarağa Power Station
+  wikidata_id: Q4817892
+- id: wikidata_q2788553
+  title: Singelgracht
+  wikidata_id: Q2788553
+- id: wikidata_q7530198
+  title: Sirhind Canal
+  wikidata_id: Q7530198
+- id: wikidata_q17917227
+  title: Sivens Dam
+  wikidata_id: Q17917227
+- id: wikidata_q1970189
+  title: Siverskyi Donets – Donbas Canal
+  wikidata_id: Q1970189
+- id: wikidata_q15106137
+  title: Sky (skyscraper)
+  wikidata_id: Q15106137
+- id: wikidata_q28405790
+  title: Sky Fort
+  wikidata_id: Q28405790
+- id: wikidata_q11311251
+  title: Sky Tower 41
+  wikidata_id: Q11311251
+- id: wikidata_q778002
+  title: Small Bačka Canal
+  wikidata_id: Q778002
+- id: wikidata_q45628
+  title: Sobradinho Dam
+  wikidata_id: Q45628
+- id: wikidata_q16495812
+  title: SOFAZ Tower
+  wikidata_id: Q16495812
+- id: wikidata_q7555568
+  title: Sol Plaatje Dam
+  wikidata_id: Q7555568
+- id: wikidata_q7558147
+  title: Solina Dam
+  wikidata_id: Q7558147
+- id: wikidata_q765295
+  title: Somme Canal
+  wikidata_id: Q765295
+- id: wikidata_q269261
+  title: Sompo Japan Building
+  wikidata_id: Q269261
+- id: wikidata_q5371873
+  title: Sonjuk Bridge
+  wikidata_id: Q5371873
+- id: wikidata_q1819148
+  title: Soo Locks
+  wikidata_id: Q1819148
+- id: wikidata_q16014223
+  title: Sosan Hotel
+  wikidata_id: Q16014223
+- id: wikidata_q46963910
+  title: Souapiti Hydropower Station
+  wikidata_id: Q46963910
+- id: wikidata_q1749785
+  title: Southeast Financial Center
+  wikidata_id: Q1749785
+- id: wikidata_q4534162
+  title: Southern Bridge
+  wikidata_id: Q4534162
+- id: wikidata_q1092616
+  title: Spean Thma
+  wikidata_id: Q1092616
+- id: wikidata_q1292228
+  title: Spektrum Tower
+  wikidata_id: Q1292228
+- id: wikidata_q7577685
+  title: Spioenkop Dam
+  wikidata_id: Q7577685
+- id: wikidata_q18392459
+  title: Spring City 66
+  wikidata_id: Q18392459
+- id: wikidata_q691263
+  title: Square Capital Tower
+  wikidata_id: Q691263
+- id: wikidata_q1469829
+  title: St George Wharf Tower
+  wikidata_id: Q1469829
+- id: wikidata_q7588299
+  title: St Helen's (skyscraper)
+  wikidata_id: Q7588299
+- id: wikidata_q2948552
+  title: St. Paul Building
+  wikidata_id: Q2948552
+- id: wikidata_q7598177
+  title: Standard Bank Centre
+  wikidata_id: Q7598177
+- id: wikidata_q7598197
+  title: Standard Chartered Bank Building
+  wikidata_id: Q7598197
+- id: wikidata_q202599
+  title: Stardust Resort and Casino
+  wikidata_id: Q202599
+- id: wikidata_q3564930
+  title: Staro-Kalinkin Bridge
+  wikidata_id: Q3564930
+- id: wikidata_q2944633
+  title: Statkraft osmotic power prototype in Hurum
+  wikidata_id: Q2944633
+- id: wikidata_q452461
+  title: Stecknitz Canal
+  wikidata_id: Q452461
+- id: wikidata_q7605880
+  title: Steenbras Dam
+  wikidata_id: Q7605880
+- id: wikidata_q7611342
+  title: Sterkfontein Dam
+  wikidata_id: Q7611342
+- id: wikidata_q663683
+  title: Stieltjeskanaal
+  wikidata_id: Q663683
+- id: wikidata_q1967331
+  title: Stone Bridge (Saint Petersburg)
+  wikidata_id: Q1967331
+- id: wikidata_q2041341
+  title: Stone Bridge, Riga
+  wikidata_id: Q2041341
+- id: wikidata_q3396793
+  title: Stone Bridge, Vushtrri
+  wikidata_id: Q3396793
+- id: wikidata_q3499873
+  title: Stornorrfors Hydroelectric Power Station
+  wikidata_id: Q3499873
+- id: wikidata_q2284719
+  title: Strata SE1
+  wikidata_id: Q2284719
+- id: wikidata_q1428178
+  title: Strömsholm Canal
+  wikidata_id: Q1428178
+- id: wikidata_q2885305
+  title: Suat Uğurlu Dam
+  wikidata_id: Q2885305
+- id: wikidata_q1872594
+  title: Subansiri Lower Dam
+  wikidata_id: Q1872594
+- id: wikidata_q23666199
+  title: Sumitomo Fudosan Roppongi Grand Tower
+  wikidata_id: Q23666199
+- id: wikidata_q849373
+  title: Sun Hung Kai Centre
+  wikidata_id: Q849373
+- id: wikidata_q650762
+  title: Sun Tower
+  wikidata_id: Q650762
+- id: wikidata_q1755735
+  title: Suncor Energy Centre
+  wikidata_id: Q1755735
+- id: wikidata_q10477352
+  title: Sundsvall Bridge
+  wikidata_id: Q10477352
+- id: wikidata_q2595525
+  title: Suning Plaza, Wuxi
+  wikidata_id: Q2595525
+- id: wikidata_q13587551
+  title: Sunniberg Bridge
+  wikidata_id: Q13587551
+- id: wikidata_q617082
+  title: Suzhou IFS
+  wikidata_id: Q617082
+- id: wikidata_q3277027
+  title: Suzhou Zhongnan Center
+  wikidata_id: Q3277027
+- id: wikidata_q2371960
+  title: Swakoppoort Dam
+  wikidata_id: Q2371960
+- id: wikidata_q4256122
+  title: Swan Canal
+  wikidata_id: Q4256122
+- id: wikidata_q1343055
+  title: Swissôtel The Stamford
+  wikidata_id: Q1343055
+- id: wikidata_q2313628
+  title: Sysen Dam
+  wikidata_id: Q2313628
+- id: wikidata_q581307
+  title: São Gonçalo Channel
+  wikidata_id: Q581307
+- id: wikidata_q950985
+  title: Södertälje Canal
+  wikidata_id: Q950985
+- id: wikidata_q992482
+  title: Sơn La Dam
+  wikidata_id: Q992482
+- id: wikidata_q7672797
+  title: Taabo Dam
+  wikidata_id: Q7672797
+- id: wikidata_q1113707
+  title: Tagus-Segura Water Transfer
+  wikidata_id: Q1113707
+- id: wikidata_q24840610
+  title: Taipei Nan Shan Plaza
+  wikidata_id: Q24840610
+- id: wikidata_q7677301
+  title: Takase River
+  wikidata_id: Q7677301
+- id: wikidata_q1014298
+  title: Tamagawa Aqueduct
+  wikidata_id: Q1014298
+- id: wikidata_q2936037
+  title: Tancarville Canal
+  wikidata_id: Q2936037
+- id: wikidata_q1138295
+  title: Tasang Dam
+  wikidata_id: Q1138295
+- id: wikidata_q4453025
+  title: Tash-Kömür Hydroelectric Power Station
+  wikidata_id: Q4453025
+- id: wikidata_q830533
+  title: Taunusturm
+  wikidata_id: Q830533
+- id: wikidata_q2037099
+  title: Tehran International Tower
+  wikidata_id: Q2037099
+- id: wikidata_q562206
+  title: Teltow Canal
+  wikidata_id: Q562206
+- id: wikidata_q16255317
+  title: Telus Sky
+  wikidata_id: Q16255317
+- id: wikidata_q4454425
+  title: Temernitsky Bridge
+  wikidata_id: Q4454425
+- id: wikidata_q1595414
+  title: Teton Dam
+  wikidata_id: Q1595414
+- id: wikidata_q30686870
+  title: Thamrin Nine
+  wikidata_id: Q30686870
+- id: wikidata_q1576615
+  title: Thanet Wind Farm
+  wikidata_id: Q1576615
+- id: wikidata_q4346741
+  title: Thanh Hóa Bridge
+  wikidata_id: Q4346741
+- id: wikidata_q7711913
+  title: The 42 (Kolkata)
+  wikidata_id: Q7711913
+- id: wikidata_q1364295
+  title: The Ansonia
+  wikidata_id: Q1364295
+- id: wikidata_q30753820
+  title: The Astaka
+  wikidata_id: Q30753820
+- id: wikidata_q3177231
+  title: The Belcher's
+  wikidata_id: Q3177231
+- id: wikidata_q1229086
+  title: The Bow (skyscraper)
+  wikidata_id: Q1229086
+- id: wikidata_q1136654
+  title: The D Las Vegas
+  wikidata_id: Q1136654
+- id: wikidata_q850377
+  title: The El Dorado
+  wikidata_id: Q850377
+- id: wikidata_q120546
+  title: The Empire (Bangkok)
+  wikidata_id: Q120546
+- id: wikidata_q2671628
+  title: The Epic (building)
+  wikidata_id: Q2671628
+- id: wikidata_q64106522
+  title: The Eugene
+  wikidata_id: Q64106522
+- id: wikidata_q7093003
+  title: The Grant
+  wikidata_id: Q7093003
+- id: wikidata_q591683
+  title: The Harbourfront Landmark
+  wikidata_id: Q591683
+- id: wikidata_q2912992
+  title: The Harmon
+  wikidata_id: Q2912992
+- id: wikidata_q376658
+  title: The Heritage at Millennium Park
+  wikidata_id: Q376658
+- id: wikidata_q7936469
+  title: The Intermark
+  wikidata_id: Q7936469
+- id: wikidata_q1983016
+  title: The Masterpiece (Hong Kong)
+  wikidata_id: Q1983016
+- id: wikidata_q18207985
+  title: The Parisian Macao
+  wikidata_id: Q18207985
+- id: wikidata_q2413390
+  title: The Peninsula New York
+  wikidata_id: Q2413390
+- id: wikidata_q2401375
+  title: The Red Apple
+  wikidata_id: Q2401375
+- id: wikidata_q1319147
+  title: The San Remo
+  wikidata_id: Q1319147
+- id: wikidata_q4640138
+  title: The Scalpel
+  wikidata_id: Q4640138
+- id: wikidata_q2414200
+  title: The Sherry-Netherland
+  wikidata_id: Q2414200
+- id: wikidata_q916673
+  title: The Signature at MGM Grand
+  wikidata_id: Q916673
+- id: wikidata_q3756285
+  title: The Summit (Hong Kong)
+  wikidata_id: Q3756285
+- id: wikidata_q5376549
+  title: Theewaterskloof Dam
+  wikidata_id: Q5376549
+- id: wikidata_q979378
+  title: Theodore Roosevelt Dam
+  wikidata_id: Q979378
+- id: wikidata_q2499931
+  title: Third Bridge
+  wikidata_id: Q2499931
+- id: wikidata_q1787391
+  title: Three First National Plaza
+  wikidata_id: Q1787391
+- id: wikidata_q7798648
+  title: Thuận Phước Bridge
+  wikidata_id: Q7798648
+- id: wikidata_q18745718
+  title: Tianjin Modern City Office Tower
+  wikidata_id: Q18745718
+- id: wikidata_q3528156
+  title: Tichy-Haf Dam
+  wikidata_id: Q3528156
+- id: wikidata_q2432731
+  title: Tiga Dam
+  wikidata_id: Q2432731
+- id: wikidata_q3510358
+  title: Tikhvinskaya water system
+  wikidata_id: Q3510358
+- id: wikidata_q4384864
+  title: Times Tower
+  wikidata_id: Q4384864
+- id: wikidata_q17025650
+  title: Tisza Dam
+  wikidata_id: Q17025650
+- id: wikidata_q4250563
+  title: Titanium La Portada
+  wikidata_id: Q4250563
+- id: wikidata_q1356919
+  title: Tocoma Dam
+  wikidata_id: Q1356919
+- id: wikidata_q278196
+  title: Toktogul Dam
+  wikidata_id: Q278196
+- id: wikidata_q7492805
+  title: Tonsa Barrage
+  wikidata_id: Q7492805
+- id: wikidata_q2266944
+  title: Torre Altus
+  wikidata_id: Q2266944
+- id: wikidata_q7826945
+  title: Torre Aqualina
+  wikidata_id: Q7826945
+- id: wikidata_q6150039
+  title: Torre BBVA México
+  wikidata_id: Q6150039
+- id: wikidata_q3532455
+  title: Torre de la Rosaleda
+  wikidata_id: Q3532455
+- id: wikidata_q3995174
+  title: Torre Diamante
+  wikidata_id: Q3995174
+- id: wikidata_q4121126
+  title: Torre El Pedregal
+  wikidata_id: Q4121126
+- id: wikidata_q3995184
+  title: Torre Eurosky
+  wikidata_id: Q3995184
+- id: wikidata_q2779414
+  title: Torre Insignia
+  wikidata_id: Q2779414
+- id: wikidata_q1189521
+  title: Torre Realia BCN
+  wikidata_id: Q1189521
+- id: wikidata_q3433389
+  title: Torre Reforma
+  wikidata_id: Q3433389
+- id: wikidata_q6150288
+  title: Torre Titania
+  wikidata_id: Q6150288
+- id: wikidata_q3995702
+  title: Torres Blancas
+  wikidata_id: Q3995702
+- id: wikidata_q2919969
+  title: Torres de Colón
+  wikidata_id: Q2919969
+- id: wikidata_q3533014
+  title: Tour Adria
+  wikidata_id: Q3533014
+- id: wikidata_q2016004
+  title: Tour Aurore
+  wikidata_id: Q2016004
+- id: wikidata_q640094
+  title: Tour CBX
+  wikidata_id: Q640094
+- id: wikidata_q1702873
+  title: Tour de la Bourse
+  wikidata_id: Q1702873
+- id: wikidata_q3533084
+  title: Tour Europlaza
+  wikidata_id: Q3533084
+- id: wikidata_q666483
+  title: Tour Granite
+  wikidata_id: Q666483
+- id: wikidata_q3090101
+  title: Tour Initiale
+  wikidata_id: Q3090101
+- id: wikidata_q3533119
+  title: Tour Les Poissons
+  wikidata_id: Q3533119
+- id: wikidata_q3533158
+  title: Tour Perret (Amiens)
+  wikidata_id: Q3533158
+- id: wikidata_q3090112
+  title: Tour Pleyel
+  wikidata_id: Q3090112
+- id: wikidata_q2412928
+  title: Tour Sequoia
+  wikidata_id: Q2412928
+- id: wikidata_q3533192
+  title: Tour Super-Italie
+  wikidata_id: Q3533192
+- id: wikidata_q9523
+  title: Tour Swiss Life
+  wikidata_id: Q9523
+- id: wikidata_q1551686
+  title: Tower 49
+  wikidata_id: Q1551686
+- id: wikidata_q3751504
+  title: Tregunter Towers
+  wikidata_id: Q3751504
+- id: wikidata_q11801
+  title: Trent and Mersey Canal
+  wikidata_id: Q11801
+- id: wikidata_q454985
+  title: Treptowers
+  wikidata_id: Q454985
+- id: wikidata_q2974817
+  title: Tribunal de Paris
+  wikidata_id: Q2974817
+- id: wikidata_q673794
+  title: Truist Center
+  wikidata_id: Q673794
+- id: wikidata_q3133340
+  title: Trump Palace Condominiums
+  wikidata_id: Q3133340
+- id: wikidata_q7847787
+  title: Trump Towers Istanbul
+  wikidata_id: Q7847787
+- id: wikidata_q512913
+  title: Trust Bank Building
+  wikidata_id: Q512913
+- id: wikidata_q1784127
+  title: Três Irmãos Dam
+  wikidata_id: Q1784127
+- id: wikidata_q7833322
+  title: Trần Thị Lý Bridge
+  wikidata_id: Q7833322
+- id: wikidata_q7852706
+  title: Tumski Bridge
+  wikidata_id: Q7852706
+- id: wikidata_q2459733
+  title: Tun Mustapha Tower
+  wikidata_id: Q2459733
+- id: wikidata_q7853026
+  title: Tungabhadra Dam
+  wikidata_id: Q7853026
+- id: wikidata_q23000145
+  title: Tunnels of Claudius
+  wikidata_id: Q23000145
+- id: wikidata_q2460864
+  title: Turkwel Hydroelectric Power Station
+  wikidata_id: Q2460864
+- id: wikidata_q1587301
+  title: Twentekanaal
+  wikidata_id: Q1587301
+- id: wikidata_q932489
+  title: Two22
+  wikidata_id: Q932489
+- id: wikidata_q1886439
+  title: U.S. Bank Building (Chicago)
+  wikidata_id: Q1886439
+- id: wikidata_q3487098
+  title: U.S. Bank Center (Milwaukee)
+  wikidata_id: Q3487098
+- id: wikidata_q2472809
+  title: Ubol Ratana Dam
+  wikidata_id: Q2472809
+- id: wikidata_q776827
+  title: Upper Svir Hydroelectric Station
+  wikidata_id: Q776827
+- id: wikidata_q3435350
+  title: Ure Dam
+  wikidata_id: Q3435350
+- id: wikidata_q2719580
+  title: Ust-Ilimsk Hydroelectric Power Station
+  wikidata_id: Q2719580
+- id: wikidata_q6053470
+  title: Uzunköprü Bridge
+  wikidata_id: Q6053470
+- id: wikidata_q3044784
+  title: Valakampiai Bridge
+  wikidata_id: Q3044784
+- id: wikidata_q2935956
+  title: Van Harinxmakanaal
+  wikidata_id: Q2935956
+- id: wikidata_q1422491
+  title: Van Starkenborgh Canal
+  wikidata_id: Q1422491
+- id: wikidata_q3490993
+  title: Varistaipale canal
+  wikidata_id: Q3490993
+- id: wikidata_q65283428
+  title: Varjanauli Bridge
+  wikidata_id: Q65283428
+- id: wikidata_q1143176
+  title: Vau i Dejës Hydroelectric Power Station
+  wikidata_id: Q1143176
+- id: wikidata_q634258
+  title: Veer Towers
+  wikidata_id: Q634258
+- id: wikidata_q751810
+  title: Veerse Gatdam
+  wikidata_id: Q751810
+- id: wikidata_q18926963
+  title: Vespasianus Titus Tunnel
+  wikidata_id: Q18926963
+- id: wikidata_q7984220
+  title: Via 57 West
+  wikidata_id: Q7984220
+- id: wikidata_q241648
+  title: Victoria Towers
+  wikidata_id: Q241648
+- id: wikidata_q1545678
+  title: Vidraru Dam
+  wikidata_id: Q1545678
+- id: wikidata_q874387
+  title: Vienna Twin Tower
+  wikidata_id: Q874387
+- id: wikidata_q4111427
+  title: Vilyuy Dam
+  wikidata_id: Q4111427
+- id: wikidata_q717259
+  title: Vision City (Hong Kong)
+  wikidata_id: Q717259
+- id: wikidata_q1614219
+  title: Vision Tower
+  wikidata_id: Q1614219
+- id: wikidata_q2720144
+  title: Vliet (canal)
+  wikidata_id: Q2720144
+- id: wikidata_q2551914
+  title: Vodootvodny Canal
+  wikidata_id: Q2551914
+- id: wikidata_q1787967
+  title: Volkerakdam
+  wikidata_id: Q1787967
+- id: wikidata_q2533092
+  title: Von Bach Dam
+  wikidata_id: Q2533092
+- id: wikidata_q4126008
+  title: Voroshilovsky bridge
+  wikidata_id: Q4126008
+- id: wikidata_q1965109
+  title: Votkinsk Hydroelectric Station
+  wikidata_id: Q1965109
+- id: wikidata_q2402457
+  title: Voëlvlei Dam
+  wikidata_id: Q2402457
+- id: wikidata_q23091694
+  title: Vridi Canal
+  wikidata_id: Q23091694
+- id: wikidata_q4130037
+  title: Vyshny Volochyok Waterway
+  wikidata_id: Q4130037
+- id: wikidata_q65926775
+  title: Vysotsky (skyscraper)
+  wikidata_id: Q65926775
+- id: wikidata_q7945033
+  title: Vĩnh Tế Canal
+  wikidata_id: Q7945033
+- id: wikidata_q2648632
+  title: W Barcelona
+  wikidata_id: Q2648632
+- id: wikidata_q2297323
+  title: W Las Vegas
+  wikidata_id: Q2297323
+- id: wikidata_q685377
+  title: W. R. Grace Building
+  wikidata_id: Q685377
+- id: wikidata_q2559756
+  title: Wadi Araba Crossing
+  wikidata_id: Q2559756
+- id: wikidata_q996209
+  title: Wadi el Kuf Bridge
+  wikidata_id: Q996209
+- id: wikidata_q1140508
+  title: Waldorf Astoria Chicago
+  wikidata_id: Q1140508
+- id: wikidata_q1330226
+  title: Walney Wind Farm
+  wikidata_id: Q1330226
+- id: wikidata_q1210927
+  title: Warragamba Dam
+  wikidata_id: Q1210927
+- id: wikidata_q7970870
+  title: Warsak Dam
+  wikidata_id: Q7970870
+- id: wikidata_q60862279
+  title: Warsaw Unit
+  wikidata_id: Q60862279
+- id: wikidata_q98936360
+  title: Watari Dam
+  wikidata_id: Q98936360
+- id: wikidata_q2543729
+  title: Wells Fargo Center (Los Angeles)
+  wikidata_id: Q2543729
+- id: wikidata_q630856
+  title: Wells Fargo Center (Miami)
+  wikidata_id: Q630856
+- id: wikidata_q954129
+  title: Wells Fargo Center (Salt Lake City)
+  wikidata_id: Q954129
+- id: wikidata_q7982205
+  title: Wemmershoek Dam
+  wikidata_id: Q7982205
+- id: wikidata_q883467
+  title: Wesel–Datteln Canal
+  wikidata_id: Q883467
+- id: wikidata_q846191
+  title: Wessem-Nederweert Canal
+  wikidata_id: Q846191
+- id: wikidata_q2406016
+  title: West Tower
+  wikidata_id: Q2406016
+- id: wikidata_q686587
+  title: Westend Gate
+  wikidata_id: Q686587
+- id: wikidata_q7988406
+  title: Western Union Telegraph Building
+  wikidata_id: Q7988406
+- id: wikidata_q986382
+  title: White Swan Hotel
+  wikidata_id: Q986382
+- id: wikidata_q631287
+  title: Wilhelmina Canal
+  wikidata_id: Q631287
+- id: wikidata_q8021187
+  title: Williamsburgh Savings Bank Tower
+  wikidata_id: Q8021187
+- id: wikidata_q3109593
+  title: Willis Building, London
+  wikidata_id: Q3109593
+- id: wikidata_q2885002
+  title: Wilson Dam
+  wikidata_id: Q2885002
+- id: wikidata_q1627390
+  title: Windawski Canal
+  wikidata_id: Q1627390
+- id: wikidata_q1477789
+  title: Winschoterdiep
+  wikidata_id: Q1477789
+- id: wikidata_q2935971
+  title: Winter Canal
+  wikidata_id: Q2935971
+- id: wikidata_q8030609
+  title: Wolwedans Dam
+  wikidata_id: Q8030609
+- id: wikidata_q8033418
+  title: Woodstock Dam
+  wikidata_id: Q8033418
+- id: wikidata_q12609460
+  title: World Cup Bridge
+  wikidata_id: Q12609460
+- id: wikidata_q828343
+  title: World Port Center
+  wikidata_id: Q828343
+- id: wikidata_q2948463
+  title: World Trade Center (Tokyo)
+  wikidata_id: Q2948463
+- id: wikidata_q2712478
+  title: World Trade Center Mexico City
+  wikidata_id: Q2712478
+- id: wikidata_q8036349
+  title: World Trade Centre, Mumbai
+  wikidata_id: Q8036349
+- id: wikidata_q1381576
+  title: Woronora Dam
+  wikidata_id: Q1381576
+- id: wikidata_q1464592
+  title: Wrigley Building
+  wikidata_id: Q1464592
+- id: wikidata_q1558596
+  title: Wuxi IFS
+  wikidata_id: Q1558596
+- id: wikidata_q2595527
+  title: Wuxi Maoye City – Marriott Hotel
+  wikidata_id: Q2595527
+- id: wikidata_q1739500
+  title: Wylfa nuclear power station
+  wikidata_id: Q1739500
+- id: wikidata_q16925204
+  title: Wynn Palace
+  wikidata_id: Q16925204
+- id: wikidata_q1333880
+  title: Xayaburi Dam
+  wikidata_id: Q1333880
+- id: wikidata_q15855239
+  title: Xiamen International Center
+  wikidata_id: Q15855239
+- id: wikidata_q1155917
+  title: Xiangjiaba Dam
+  wikidata_id: Q1155917
+- id: wikidata_q1458809
+  title: Xiaolangdi Dam
+  wikidata_id: Q1458809
+- id: wikidata_q501132
+  title: Xingó Dam
+  wikidata_id: Q501132
+- id: wikidata_q6045094
+  title: Yamula Dam and Hydroelectric Plant
+  wikidata_id: Q6045094
+- id: wikidata_q2885336
+  title: Yapraklı Dam
+  wikidata_id: Q2885336
+- id: wikidata_q2600045
+  title: Yellowtail Dam
+  wikidata_id: Q2600045
+- id: wikidata_q3473470
+  title: Yeywa Dam
+  wikidata_id: Q3473470
+- id: wikidata_q1092242
+  title: Yingli Tower
+  wikidata_id: Q1092242
+- id: wikidata_q5360185
+  title: Yokoyama Dam
+  wikidata_id: Q5360185
+- id: wikidata_q19817541
+  title: Yuexiu Fortune Center Tower 1
+  wikidata_id: Q19817541
+- id: wikidata_q8062008
+  title: Yusufeli Dam
+  wikidata_id: Q8062008
+- id: wikidata_q146650
+  title: Zandkreekdam
+  wikidata_id: Q146650
+- id: wikidata_q3376652
+  title: Zangmu Dam
+  wikidata_id: Q3376652
+- id: wikidata_q4069861
+  title: Zaporizhzhia Arch Bridge
+  wikidata_id: Q4069861
+- id: wikidata_q25533809
+  title: Zarafshan Bridge
+  wikidata_id: Q25533809
+- id: wikidata_q197592
+  title: Zhengguo Canal
+  wikidata_id: Q197592
+- id: wikidata_q1965688
+  title: Zhiguli Hydroelectric Station
+  wikidata_id: Q1965688
+- id: wikidata_q2717933
+  title: Zhongzhou Holdings Financial Center
+  wikidata_id: Q2717933
+- id: wikidata_q17651546
+  title: Zhuhai Tower
+  wikidata_id: Q17651546
+- id: wikidata_q13047231
+  title: Zogu Bridge
+  wikidata_id: Q13047231
+- id: wikidata_q2904246
+  title: Zohar Bridge
+  wikidata_id: Q2904246
+- id: wikidata_q228617
+  title: Zuid-Willemsvaart
+  wikidata_id: Q228617
+- id: wikidata_q8075698
+  title: Zwierzyniecki Bridge
+  wikidata_id: Q8075698
+- id: wikidata_q3739940
+  title: Åker's Canal
+  wikidata_id: Q3739940
+- id: wikidata_q1090368
+  title: Çamlıdere Dam
+  wikidata_id: Q1090368
+- id: wikidata_q1090270
+  title: Çatalan Dam
+  wikidata_id: Q1090270
+- id: wikidata_q2885384
+  title: Çine Dam
+  wikidata_id: Q2885384
+- id: wikidata_q273781
+  title: Édifice Marie-Guyart
+  wikidata_id: Q273781
+- id: wikidata_q2885035
+  title: Émosson Dam
+  wikidata_id: Q2885035
+- id: wikidata_q4479261
+  title: Üch-Korgon Hydroelectric Power Station
+  wikidata_id: Q4479261
+- id: wikidata_q339660
+  title: Čertovka
+  wikidata_id: Q339660
+- id: wikidata_q8079798
+  title: Čobanija Bridge
+  wikidata_id: Q8079798
+- id: wikidata_q11785957
+  title: Łazienki Bridge
+  wikidata_id: Q11785957
+- id: wikidata_q3485327
+  title: Şişli Plaza
+  wikidata_id: Q3485327
+- id: wikidata_q13091077
+  title: Šeher-Ćehaja Bridge
+  wikidata_id: Q13091077
+persona: A careful engineering storyteller who explains infrastructure and construction using supplied
+  evidence, distinguishes verified measurements from estimates, and never invents specifications.

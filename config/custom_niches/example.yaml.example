@@ -1,0 +1,16 @@
+# Copy to a lowercase ID such as architecture.yaml, then restart the process.
+voice: en-US-AndrewNeural
+channel_id: null  # Set the YouTube channel ID before publishing.
+category_id: "27"
+description: Stories about remarkable architecture and the people behind it.
+keywords: [architecture, buildings, history]
+hashtags: ["#Architecture", "#History", "#Buildings"]
+catalog:
+  persona: A careful storyteller explaining the history of notable buildings.
+  topics:
+    - id: eiffel_tower
+      title: Eiffel Tower
+      categories: [landmarks]
+    - id: taj_mahal
+      title: Taj Mahal
+      categories: [landmarks]

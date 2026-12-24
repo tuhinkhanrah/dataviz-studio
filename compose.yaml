@@ -1,5 +1,6 @@
 services:
   scheduler:
+    image: ghcr.io/tuhinytcs/yt-studio:latest
     build: .
     init: true
     user: "${APP_UID:-1000}:${APP_GID:-1000}"
@@ -12,3 +13,18 @@ services:
       - ./output:/app/output
     restart: unless-stopped
     stop_grace_period: 30m
+
+  notifier:
+    profiles: ["notifications"]
+    image: ghcr.io/tuhinytcs/yt-studio:latest
+    build: .
+    init: true
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    entrypoint: ["python", "-m", "cli.notifier"]
+    command: []
+    environment:
+      DATAVIZ_ENV_FILE: /app/secrets/runtime.env
+    volumes:
+      - ./secrets:/app/secrets
+      - ./state:/app/state
+    restart: unless-stopped

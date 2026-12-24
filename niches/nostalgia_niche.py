@@ -6,6 +6,7 @@ from urllib.parse import quote
 import requests
 
 from config.settings import Settings
+from config.catalogs import StoryCatalog
 from core.models import StoryContext, Topic
 from niches.story_niche import ResearchSourceUnavailable, StoryNiche
 from niches.story_rotation import StoryRotation
@@ -35,8 +36,11 @@ MAX_FULL_ARTICLES = 3
 class NostalgiaNiche(StoryNiche):
     name = "nostalgia"
 
-    def __init__(self, settings: Settings, session: requests.Session | None = None) -> None:
-        super().__init__(settings, session)
+    def __init__(
+        self, settings: Settings, session: requests.Session | None = None, *,
+        name: str | None = None, catalog: StoryCatalog | None = None, catalog_ref: str | None = None,
+    ) -> None:
+        super().__init__(settings, session, name=name, catalog=catalog, catalog_ref=catalog_ref)
         originals = self._topics
         self._topics = {}
         self._combinations: dict[str, tuple[str, int, str]] = {}

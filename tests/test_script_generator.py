@@ -2,6 +2,7 @@ from datetime import date
 import json
 import logging
 from types import SimpleNamespace
+from unittest.mock import MagicMock
 
 import pytest
 from google import genai
@@ -22,7 +23,7 @@ from core.models import (
     ScriptScene,
     StoryContext,
 )
-from services.script_generator import GeminiScriptGenerator
+from services.script_generator import GeminiScriptGenerator, normalize_monthly_extremes, validate_data_wording
 from services.prompt_factory import PromptFactory
 from services.video_generator import GeminiVideoGenerator
 
@@ -99,14 +100,14 @@ class FixtureModels:
                 "scenes": [
                     {
                         "title": f"Home prices {index + 1}",
-                        "narration": (
+                        "narration": ("What changed? " if index in (0, 24) else "") + (
                             "Prices moved over time and the available data shows "
                             "a measured change across the observed period. "
                         ) * 3 + "This is important context for the current market.",
                         "metric_key": "home_price",
                         "visual_notes": "Show the trend.",
                         "impact_score": 8,
-                        "is_short_highlight": index == 0,
+                        "is_short_highlight": index == 24,
                     }
                     for index in range(25)
                 ],
@@ -216,7 +217,7 @@ def test_gemini_generator_requests_and_validates_structured_output(
 def test_gemini_request_uses_simple_schema_and_validates_response() -> None:
     scene = {
         "title": "Discovery history",
-        "narration": "word " * 22,
+        "narration": "What changed? " + "word " * 20 + "Answer.",
         "metric_key": "discoveries",
         "visual_start": "2023-01-01",
         "visual_end": "2025-12-31",
@@ -313,14 +314,14 @@ def test_simplified_remote_schema_still_validates_response_locally() -> None:
     ("video_format", "scene_count", "word_count", "highlights", "error"),
     [
         ("short", 5, 110, 0, None),
-        ("short", 6, 127, 0, None),
+        ("short", 6, 125, 0, None),
         ("short", 4, 120, 0, "scenes"),
         ("short", 5, 90, 0, None),
-        ("short", 5, 86, 0, "spoken words"),
-        ("short", 6, 128, 0, "spoken words"),
+        ("short", 5, 84, 0, "spoken words"),
+        ("short", 6, 126, 0, "spoken words"),
         ("long", 25, 1350, 0, None),
-        ("all", 30, 1494, 1, None),
-        ("all", 30, 1495, 1, "spoken words"),
+        ("all", 30, 1495, 1, None),
+        ("all", 30, 1496, 1, "spoken words"),
         ("all", 25, 1400, 0, "exactly one"),
         ("all", 25, 1400, 2, "exactly one"),
     ],
@@ -332,8 +333,14 @@ def test_format_specific_script_constraints(
     scenes = [
         {
             "title": f"Scene {index}",
-            "narration": "word " * (quotient + (index < remainder)),
-            "is_short_highlight": index < highlights,
+            "narration": " ".join(
+                ["What?" if position == 0 and (
+                    index == 0 or (video_format == "all" and index == scene_count - 1)
+                ) else "answer." if position == quotient + (index < remainder) - 1
+                 else "word"
+                 for position in range(quotient + (index < remainder))]
+            ),
+            "is_short_highlight": index >= scene_count - highlights,
         }
         for index in range(scene_count)
     ]
@@ -420,7 +427,7 @@ def test_short_rewrite_uses_markdown_template(tmp_path, monkeypatch):
 def test_character_story_accepts_source_based_length_without_changing_standard_policy() -> None:
     models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(
         parsed={"title": "Title", "hook": "Hook", "scenes": [
-            {"title": "Scene", "narration": "A brief supported account."},
+            {"title": "Scene", "narration": "What happened? A brief supported account."},
         ]},
     ))
     generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace(models=models))
@@ -459,12 +466,13 @@ def test_story_prompts_include_format_specific_narrative_guidance(story_kind, le
     all_prompt = PromptFactory.build_story_prompt(story, "Narrator", "all")
 
     assert "Open the first scene's narration" in short_prompt
-    assert "end with a meaningful takeaway" in short_prompt
-    assert "Establish the subject and a compelling, reference-supported" in long_prompt
-    assert "End with a supported takeaway" in long_prompt
-    assert "enough context to stand alone" not in long_prompt
-    assert "enough context to stand alone" in all_prompt
-    assert "do not invent facts or withhold the answer for suspense" in all_prompt
+    assert "statement answering the opening question" in short_prompt
+    assert "Begin the first scene's narration with a question" in long_prompt
+    assert "statement answering the opening question" in long_prompt
+    assert "same question as the long video's first spoken sentence" not in long_prompt
+    assert "same question as the long video's first spoken sentence" in all_prompt
+    assert "Do not invent facts." in all_prompt
+    assert "Do not withhold the answer for suspense" in all_prompt
 
 
 def test_prompt_includes_recent_titles_and_selected_topic() -> None:
@@ -490,9 +498,9 @@ def test_data_short_prompt_includes_evidence_based_opening_and_ending() -> None:
 
     assert "Open the first scene's narration" in short_prompt
     assert "present the key finding early" in short_prompt
-    assert "End with a concise takeaway or a relevant question grounded in the data" in short_prompt
+    assert "statement answering the opening question" in short_prompt
     assert "Do not withhold the answer for suspense" in short_prompt
-    assert "Open the first scene's narration" not in long_prompt
+    assert "Begin the first scene's narration with a question" in long_prompt
 
 
 @pytest.mark.parametrize("video_format", ["short", "long", "all"])
@@ -502,8 +510,10 @@ def test_data_scripts_end_with_niche_subscription_invitation(niche, video_format
     scene_count = 5 if video_format == "short" else 25
     words = 22 if video_format == "short" else 55
     scenes = [
-        {"title": f"Scene {index}", "narration": "word " * words,
-         "is_short_highlight": video_format == "all" and index == 0}
+        {"title": f"Scene {index}", "narration": (
+            ("What changed? " if index == 0 or (video_format == "all" and index == scene_count - 1) else "")
+            + "word " * words + "Answer."
+        ), "is_short_highlight": video_format == "all" and index == scene_count - 1}
         for index in range(scene_count)
     ]
     models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(
@@ -514,15 +524,15 @@ def test_data_scripts_end_with_niche_subscription_invitation(niche, video_format
     script = generator.generate(dataset, "Analyst", video_format)
 
     expected = {
-        "economics": "Subscribe for more economic insights.",
-        "tech_sec": "Subscribe for more company insights.",
-        "science_space": "Subscribe for more space discoveries.",
+        "economics": "Like and subscribe for more economic insights.",
+        "tech_sec": "Like and subscribe for more company insights.",
+        "science_space": "Like and subscribe for more space discoveries.",
     }[niche]
     assert script.scenes[-1].narration.endswith(expected)
+    assert all("subscribe for more" not in scene.narration for scene in script.scenes[:-1])
     if video_format == "all":
-        assert script.scenes[0].narration.split("Subscribe for more")[-1] == (
-            script.scenes[-1].narration.split("Subscribe for more")[-1]
-        )
+        assert script.short_scene_index == len(script.scenes) - 1
+        assert script.scenes[-1].narration.startswith("What changed?")
 
 
 @pytest.mark.parametrize("video_format", ["short", "long", "all"])
@@ -534,11 +544,15 @@ def test_data_scripts_end_with_niche_subscription_invitation(niche, video_format
         ("mythology", "general"),
         ("world_history", "general"),
         ("city_history", "general"),
+        ("engineering", "general"),
+        ("business_history", "general"),
+        ("food_history", "general"),
         ("world_land_animals", "nature"),
         ("world_aquatic_animals", "nature"),
         ("world_trees", "nature"),
         ("world_birds", "nature"),
         ("world_flowers", "nature"),
+        ("world_insects", "nature"),
     ],
 )
 def test_story_scripts_end_with_niche_subscription_invitation(niche, story_kind, video_format) -> None:
@@ -550,8 +564,10 @@ def test_story_scripts_end_with_niche_subscription_invitation(niche, story_kind,
 
     scene_count = 5 if video_format == "short" else 2
     scenes = [
-        {"title": f"Scene {index}", "narration": "word " * 22,
-         "is_short_highlight": video_format == "all" and index == 0}
+        {"title": f"Scene {index}", "narration": (
+            ("What happened? " if index == 0 or (video_format == "all" and index == scene_count - 1) else "")
+            + "word " * 22 + "Answer."
+        ), "is_short_highlight": video_format == "all" and index == scene_count - 1}
         for index in range(scene_count)
     ]
     models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(
@@ -561,12 +577,12 @@ def test_story_scripts_end_with_niche_subscription_invitation(niche, story_kind,
 
     script = generator.generate_story(story, "Narrator", video_format)
 
-    assert "Subscribe for more" in script.scenes[-1].narration
+    assert "Like and subscribe for more" in script.scenes[-1].narration
     assert script.scenes[-1].narration.endswith(".")
+    assert all("subscribe for more" not in scene.narration for scene in script.scenes[:-1])
     if video_format == "all":
-        assert script.scenes[0].narration.split("Subscribe for more")[-1] == (
-            script.scenes[-1].narration.split("Subscribe for more")[-1]
-        )
+        assert script.short_scene_index == len(script.scenes) - 1
+        assert script.scenes[-1].narration.startswith("What happened?")
 
 
 def test_data_short_rewrite_preserves_application_subscription_invitation() -> None:
@@ -595,6 +611,74 @@ def test_data_short_rewrite_preserves_application_subscription_invitation() -> N
     assert blueprint.scenes[-1].narration == "A supported conclusion. Subscribe for more economic insights."
 
 
+@pytest.mark.parametrize(
+    ("narrations", "highlight", "error"),
+    [
+        (["The data rose.", "What changed? It rose."], 1, "first spoken sentence"),
+        (["The data rose. What changed?", "What changed? It rose."], 1, "first spoken sentence"),
+        (["What changed? It rose.", "What changed?"], 1, "answer statement"),
+        (["What changed? It rose.", "What changed? ..."], 1, "answer statement"),
+        (["What changed? It rose.", "What changed? It rose."], 0, "final scene must be"),
+        (["What changed? It rose.", "Why? It rose."], 1, "same question"),
+        (["What changed? It rose.", "What changed? It rose. Subscribe for more."], 1, "own like-and-subscribe"),
+        (["What changed in the U.S.? It rose.", "What changed in the U.S.? It rose."], 1, None),
+    ],
+)
+def test_all_format_requires_one_final_question_answer_highlight(narrations, highlight, error):
+    models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(parsed={
+        "title": "Title", "hook": "Hook", "scenes": [
+            {"title": f"Scene {index}", "narration": narration, "is_short_highlight": index == highlight}
+            for index, narration in enumerate(narrations)
+        ],
+    }))
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace(models=models))
+    if error:
+        with pytest.raises(ValueError, match=error):
+            generator._generate_prompt("fixture", "all", source_based=True, niche="world_history")
+    else:
+        result = generator._generate_prompt("fixture", "all", source_based=True, niche="world_history")
+        assert result.scenes[-1].narration.endswith("Like and subscribe for more stories from history.")
+        assert "subscribe" not in result.scenes[0].narration
+
+
+@pytest.mark.parametrize(
+    ("rewritten", "error"),
+    [
+        ("What changed? Sales rose.", None),
+        ("Sales rose.", "first spoken sentence"),
+        ("What changed? Why?", "answer statement"),
+        ("Why did sales rise? Sales rose.", "preserve the opening question"),
+        ("What changed? Sales rose. Like and subscribe for more.", "own like-and-subscribe"),
+    ],
+)
+def test_new_short_rewrite_preserves_question_answer_and_invitation(rewritten, error):
+    invitation = "Like and subscribe for more economic insights."
+    blueprint = ScriptBlueprint.model_validate({
+        "title": "Sales", "hook": "What changed?", "scenes": [{
+            "title": "Sales", "narration": f"What changed? Sales rose over time. {invitation}",
+        }],
+    })
+    requests = []
+
+    def generate_content(**kwargs):
+        requests.append(kwargs)
+        return SimpleNamespace(parsed={"narrations": [rewritten]})
+
+    generator = GeminiScriptGenerator(
+        Settings(_env_file=None), client=SimpleNamespace(
+            models=SimpleNamespace(generate_content=generate_content),
+        ),
+    )
+    if error:
+        with pytest.raises(ValueError, match=error):
+            generator.shorten_short(blueprint, 65)
+    else:
+        result = generator.shorten_short(blueprint, 65)
+        assert invitation not in requests[0]["contents"]
+        assert result.scenes[0].narration == f"{rewritten} {invitation}"
+        assert blueprint.scenes[0].narration.endswith(f"Sales rose over time. {invitation}")
+
+
 def test_single_scene_highlight_receives_only_one_subscription_invitation() -> None:
     story = StoryContext(
         niche="world_history", topic_id="topic", title="Topic",
@@ -602,7 +686,7 @@ def test_single_scene_highlight_receives_only_one_subscription_invitation() -> N
     )
     models = SimpleNamespace(generate_content=lambda **kwargs: SimpleNamespace(
         parsed={"title": "Title", "hook": "Hook", "scenes": [{
-            "title": "Scene", "narration": "A supported conclusion.",
+            "title": "Scene", "narration": "What happened? A supported conclusion.",
             "is_short_highlight": True,
         }]},
     ))
@@ -610,7 +694,7 @@ def test_single_scene_highlight_receives_only_one_subscription_invitation() -> N
 
     script = generator.generate_story(story, "Narrator", "all")
 
-    assert script.scenes[0].narration.count("Subscribe") == 1
+    assert script.scenes[0].narration.count("Like and subscribe") == 1
 
 
 @pytest.mark.parametrize("niche", ["economics", "tech_sec", "science_space"])
@@ -621,7 +705,7 @@ def test_data_prompt_encourages_relevant_stories_without_unsupported_claims(
     dataset = DatasetSummary(niche=niche, title="Data", source="fixture", series=[], metrics=[])
     prompt = PromptFactory.build_script_prompt(dataset, "Analyst", video_format)
     assert f'"niche": "{niche}"' in prompt
-    assert "a relevant question or finding" in prompt
+    assert "an opening question" in prompt
     assert "Write a specific, engaging title of at most 100 characters" in prompt
     assert "Do not invent costs, personal outcomes, causes, predictions" in prompt
     assert "do not promise a publishing frequency" in prompt
@@ -640,6 +724,234 @@ def test_prompt_includes_timeframe_and_anomaly_evidence() -> None:
     prompt = PromptFactory.build_script_prompt(dataset, "Analyst")
     assert '"timeframe_years": 5' in prompt
     assert '"series_key": "rate"' in prompt
-    assert '"percentile": 0.9' in prompt
+    assert '"change_magnitude_percentile": 90.0' in prompt
+    assert '"percentile": 0.9' not in prompt
     assert '"is_52_week_high": true' in prompt
     assert "not a prediction or evidence of causation" in prompt
+
+
+def test_data_wording_rejects_fraction_and_ambiguous_percentile() -> None:
+    signal = AnomalySignal(
+        series_key="rate", latest_date=date(2026, 12, 14), previous_date=date(2026, 12, 7),
+        latest_value=5.015, previous_value=5.286, change=-5.13, change_unit="percent",
+        percentile=0.9, baseline_count=60,
+    )
+    dataset = DatasetSummary(niche="economics", title="Diesel", source="fixture",
+                             series=[], metrics=[], anomaly=signal)
+    def script(text):
+        return ScriptBlueprint(title="Diesel", hook="Diesel prices", scenes=[
+            ScriptScene(title="Changes", narration=text),
+        ])
+
+    with pytest.raises(ValueError, match="does not match"):
+        validate_data_wording(dataset, script("The absolute change ranks at the 0.9 percentile."))
+    with pytest.raises(ValueError, match="absolute change magnitude"):
+        validate_data_wording(dataset, script("The drop ranks at the 90th percentile."))
+    with pytest.raises(ValueError, match="absolute change magnitude"):
+        validate_data_wording(dataset, script("The drop is in the 90th percentile. The absolute price fell."))
+    validate_data_wording(dataset, script("The magnitude of the change ranks at the 90th percentile."))
+
+
+@pytest.mark.parametrize("second_valid", [True, False])
+def test_data_generation_retries_invalid_wording_once(monkeypatch, caplog, second_valid) -> None:
+    signal = AnomalySignal(
+        series_key="rate", latest_date=date(2026, 12, 14), previous_date=date(2026, 12, 7),
+        latest_value=5, previous_value=4, change=1, change_unit="percent",
+        percentile=0.9, baseline_count=60,
+    )
+    dataset = DatasetSummary(niche="economics", title="Rates", source="fixture",
+                             series=[], metrics=[], anomaly=signal)
+    invalid = ScriptBlueprint(title="Rates", hook="What changed?", scenes=[
+        ScriptScene(title="Changes", narration="The change ranks at the 90th percentile."),
+    ])
+    valid = invalid.model_copy(update={"scenes": [
+        invalid.scenes[0].model_copy(update={
+            "narration": "The rates changed over the observed period.",
+        }),
+    ]})
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace())
+    generate = MagicMock(side_effect=[invalid, valid if second_valid else invalid])
+    monkeypatch.setattr(generator, "_generate_prompt", generate)
+
+    if second_valid:
+        assert generator.generate(dataset, "Analyst", "short") == valid
+    else:
+        with pytest.raises(ValueError, match="remains invalid after one retry.*absolute change magnitude"):
+            generator.generate(dataset, "Analyst", "short")
+    assert generate.call_count == 2
+    assert "absolute change magnitude" in generate.call_args_list[1].args[0]
+    assert '"change_magnitude_percentile":' not in generate.call_args_list[1].args[0]
+    assert "Do not mention percentiles" in generate.call_args_list[1].args[0]
+    assert "additional text generation charges may apply" in caplog.text
+
+
+def test_data_generation_does_not_retry_other_errors(monkeypatch) -> None:
+    dataset = DatasetSummary(niche="economics", title="Rates", source="fixture", series=[], metrics=[])
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace())
+    generate = MagicMock(side_effect=RuntimeError("provider unavailable"))
+    monkeypatch.setattr(generator, "_generate_prompt", generate)
+    with pytest.raises(RuntimeError, match="provider unavailable"):
+        generator.generate(dataset, "Analyst", "short")
+    generate.assert_called_once()
+
+
+def test_data_wording_retry_uses_the_same_dataset_with_gemini_response() -> None:
+    signal = AnomalySignal(
+        series_key="rate", latest_date=date(2026, 12, 14), previous_date=date(2026, 12, 7),
+        latest_value=5, previous_value=4, change=1, change_unit="percent",
+        percentile=0.9, baseline_count=60,
+    )
+    dataset = DatasetSummary(niche="economics", title="Rates", source="fixture",
+                             series=[], metrics=[], anomaly=signal)
+    scenes = [{
+        "title": f"Scene {index}",
+        "narration": ("What changed? " if index == 0 else "") + (
+            "The observed data shows a change across the recorded period, "
+            "and the supplied evidence provides useful context for this trend. "
+        ),
+    } for index in range(5)]
+    scenes[1]["narration"] += "The change ranks at the 90th percentile."
+    corrected = [dict(scene) for scene in scenes]
+    corrected[1]["narration"] = corrected[1]["narration"].replace(
+        "The change ranks at the 90th percentile.", "The reported change provides context.",
+    )
+    models = SimpleNamespace(generate_content=MagicMock(side_effect=[
+        SimpleNamespace(parsed={"title": "Rates", "hook": "Rates", "scenes": scenes}),
+        SimpleNamespace(parsed={"title": "Rates", "hook": "Rates", "scenes": corrected}),
+    ]))
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace(models=models))
+
+    blueprint = generator.generate(dataset, "Analyst", "short")
+
+    assert "percentile" not in blueprint.scenes[1].narration
+    assert models.generate_content.call_count == 2
+    retry_prompt = models.generate_content.call_args_list[1].kwargs["contents"]
+    assert '"change_magnitude_percentile":' not in retry_prompt
+    assert '"latest_value": 5.0' in retry_prompt
+    assert "Do not mention percentiles" in retry_prompt
+    assert "absolute change magnitude" in retry_prompt
+
+
+@pytest.mark.parametrize(("field", "expected"), [
+    ("title", "title"), ("hook", "hook"),
+    ("scene_title", "scenes[0].title"), ("narration", "scenes[0].narration"),
+    ("visual_notes", "scenes[0].visual_notes"),
+])
+def test_invalid_percentile_error_identifies_script_field(field, expected) -> None:
+    signal = AnomalySignal(
+        series_key="rate", latest_date=date(2026, 12, 14), previous_date=date(2026, 12, 7),
+        latest_value=5, previous_value=4, change=1, change_unit="percent",
+        percentile=0.9, baseline_count=60,
+    )
+    dataset = DatasetSummary(niche="economics", title="Rates", source="fixture",
+                             series=[], metrics=[], anomaly=signal)
+    claim = "The change ranks at the 90th percentile."
+    scene = {"title": "Rates", "narration": "Rates changed.", "visual_notes": ""}
+    if field in ("scene_title", "narration", "visual_notes"):
+        scene["title" if field == "scene_title" else field] = claim
+    blueprint = ScriptBlueprint(
+        title=claim if field == "title" else "Rates",
+        hook=claim if field == "hook" else "Rates changed.",
+        scenes=[ScriptScene(**scene)],
+    )
+    with pytest.raises(ValueError) as error:
+        validate_data_wording(dataset, blueprint)
+    assert str(error.value).startswith(f"{expected}:")
+
+
+def test_quarterly_fred_script_rejects_months_without_changing_other_series() -> None:
+    series = MetricSeries(key="imports", label="Imports", unit="USD", frequency="quarterly",
+                          source="https://fred.stlouisfed.org/series/IMPGS",
+                          observations=[Observation(observed_at=date(2026, 7, 1), value=5)])
+    dataset = DatasetSummary(niche="economics", title="Imports", source="fixture",
+                             series=[series], metrics=[])
+    blueprint = ScriptBlueprint(title="Imports", hook="Imports rose.", scenes=[
+        ScriptScene(title="Imports", narration="Imports rose in July 2026.", metric_key="imports"),
+    ])
+    with pytest.raises(ValueError, match="quarters, not months"):
+        validate_data_wording(dataset, blueprint)
+    fixed = blueprint.model_copy(update={"scenes": [
+        blueprint.scenes[0].model_copy(update={"narration": "Imports rose in the third quarter of 2026."}),
+    ]})
+    validate_data_wording(dataset, fixed)
+    weekly = series.model_copy(update={"frequency": "weekly"})
+    validate_data_wording(dataset.model_copy(update={"series": [weekly]}), blueprint)
+
+
+def test_quarterly_wording_retry_keeps_anomaly_percentile(monkeypatch) -> None:
+    signal = AnomalySignal(
+        series_key="imports", latest_date=date(2026, 7, 1), previous_date=date(2026, 4, 1),
+        latest_value=5, previous_value=4, change=1, change_unit="percent",
+        percentile=0.9, baseline_count=20,
+    )
+    series = MetricSeries(key="imports", label="Imports", unit="USD", frequency="quarterly",
+                          source="https://fred.stlouisfed.org/series/IMPGS",
+                          observations=[Observation(observed_at=date(2026, 7, 1), value=5)])
+    dataset = DatasetSummary(niche="economics", title="Imports", source="fixture",
+                             series=[series], metrics=[], anomaly=signal)
+    invalid = ScriptBlueprint(title="Imports", hook="Imports rose.", scenes=[
+        ScriptScene(title="Imports", narration="Imports rose in July.", metric_key="imports"),
+    ])
+    valid = invalid.model_copy(update={"scenes": [
+        invalid.scenes[0].model_copy(update={"narration": "Imports rose in the third quarter."}),
+    ]})
+    generator = GeminiScriptGenerator(Settings(_env_file=None), client=SimpleNamespace())
+    generate = MagicMock(side_effect=[invalid, valid])
+    monkeypatch.setattr(generator, "_generate_prompt", generate)
+
+    assert generator.generate(dataset, "Analyst", "short") == valid
+    retry_prompt = generate.call_args_list[1].args[0]
+    assert '"change_magnitude_percentile": 90.0' in retry_prompt
+    assert "Do not mention percentiles" not in retry_prompt
+
+
+def test_monthly_anomaly_uses_month_wording_without_changing_weekly_series() -> None:
+    signal = AnomalySignal(
+        series_key="cpi", latest_date=date(2026, 11, 1), previous_date=date(2025, 11, 1),
+        latest_value=110, previous_value=100, change=10, change_unit="percent",
+        percentile=0.9, baseline_count=20, is_52_week_high=True,
+    )
+    monthly = MetricSeries(
+        key="cpi", label="CPI", unit="index", frequency="monthly", source="fixture",
+        observations=[Observation(observed_at=date(2026, 11, 1), value=110)],
+    )
+    dataset = DatasetSummary(
+        niche="economics", title="CPI", source="fixture", series=[monthly], metrics=[], anomaly=signal,
+    )
+    blueprint = ScriptBlueprint(
+        title="52-week high", hook="A 52-week high.", scenes=[
+            ScriptScene(title="52-week high", narration="A 52-week high.", metric_key="cpi"),
+            ScriptScene(title="Conclusion", narration="The 52\u2011week high is notable."),
+        ],
+    )
+    normalized = normalize_monthly_extremes(dataset, blueprint)
+    assert normalized.title == "12-month high"
+    assert normalized.scenes[1].narration == "The 12-month high is notable."
+    assert blueprint.title == "52-week high"
+    prompt = PromptFactory.build_script_prompt(dataset, "Analyst")
+    assert '"is_12_month_high": true' in prompt
+    assert '"is_52_week_high"' not in prompt
+    weekly = monthly.model_copy(update={"frequency": "weekly"})
+    assert normalize_monthly_extremes(dataset.model_copy(update={"series": [weekly]}), blueprint) == blueprint
+
+
+def test_mixed_frequency_wording_only_changes_the_monthly_scene() -> None:
+    series = [
+        MetricSeries(key=key, label=key, unit="index", frequency=frequency, source="fixture",
+                     observations=[Observation(observed_at=date(2026, 1, 1), value=1)])
+        for key, frequency in (("monthly", "monthly"), ("weekly", "weekly"))
+    ]
+    dataset = DatasetSummary(niche="economics", title="Mixed", source="fixture", series=series, metrics=[])
+    blueprint = ScriptBlueprint(title="Data", hook="Data", scenes=[
+        ScriptScene(title="Monthly", narration="A 52-week high.", metric_key="monthly"),
+        ScriptScene(title="Weekly", narration="A 52-week high.", metric_key="weekly"),
+    ])
+    result = normalize_monthly_extremes(dataset, blueprint)
+    assert result.scenes[0].narration == "A 12-month high."
+    assert result.scenes[1].narration == "A 52-week high."
+    trailing = blueprint.model_copy(update={"scenes": [
+        blueprint.scenes[0].model_copy(update={"narration": "The highest reading in the past 52 weeks."}),
+    ]})
+    assert normalize_monthly_extremes(dataset, trailing).scenes[0].narration == (
+        "The highest reading in the past 12 months."
+    )

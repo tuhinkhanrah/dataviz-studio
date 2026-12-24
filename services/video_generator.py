@@ -9,8 +9,9 @@ from google import genai
 from config.settings import Settings
 from core.interfaces import VideoGenerator
 from core.models import VideoFormat
+from services.paid_request import PaidRequestGuard
 from services.prompt_factory import PromptFactory
-from services.video_budget import reserve_video_cost
+from services.video_budget import VideoBudgetExceeded, reserve_video_cost
 
 logger = logging.getLogger(__name__)
 
@@ -29,26 +30,64 @@ class GeminiVideoGenerator(VideoGenerator):
         self.generate_continuation(prompt, destination, vertical=vertical)
         return destination
 
+    def generate_from_image(self, prompt: str, image: Path, destination: Path, *, vertical: bool) -> Path:
+        self.generate_continuation(
+            prompt, destination, vertical=vertical, reference_image=image, _reference_prompt=prompt,
+        )
+        return destination
+
     def generate_continuation(
         self, prompt: str, destination: Path, *, vertical: bool,
         previous_interaction_id: str | None = None,
         reference_image: Path | None = None,
+        character_references: list[tuple[str, Path]] | None = None,
         max_output_seconds: int | None = None,
+        _reference_prompt: str | None = None,
     ) -> str:
         if not prompt.strip():
             raise ValueError("A visual prompt is required.")
-        if previous_interaction_id is not None and reference_image is not None:
+        if previous_interaction_id is not None and (reference_image is not None or character_references):
             raise ValueError("A continuation cannot also start with a reference image.")
+        if reference_image is not None and character_references:
+            raise ValueError("A frame reference cannot also use character references.")
+        if _reference_prompt is not None and reference_image is None:
+            raise ValueError("A prepared reference prompt requires an image.")
+        if character_references and (len(character_references) > 6 or self.model != "gemini-omni-1.2-flash"):
+            raise ValueError("Character references require Gemini Omni 1.2 Flash and at most six images.")
         request_input: Any = prompt
         if reference_image is not None:
             image = reference_image.read_bytes()
             if not image:
                 raise ValueError(f"Reference image is empty: {reference_image}.")
+            mime_type = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg"}.get(
+                reference_image.suffix.lower()
+            )
+            if mime_type is None:
+                raise ValueError("Reference images must be PNG or JPEG files.")
             request_input = [
                 {"type": "image", "data": base64.b64encode(image).decode("ascii"),
-                 "mime_type": "image/jpeg"},
-                {"type": "text", "text": PromptFactory.build_video_reference_prompt(prompt)},
+                 "mime_type": mime_type},
+                {"type": "text", "text": (
+                    _reference_prompt if _reference_prompt is not None
+                    else PromptFactory.build_video_reference_prompt(prompt)
+                )},
             ]
+        elif character_references:
+            request_input = []
+            for character_id, path in character_references:
+                image = path.read_bytes()
+                if not image:
+                    raise ValueError(f"Character reference image is empty: {path}.")
+                request_input.extend([
+                    {"type": "text", "text": f"Appearance reference for character {character_id}:"},
+                    {"type": "image", "data": base64.b64encode(image).decode("ascii"),
+                     "mime_type": "image/jpeg"},
+                ])
+            request_input.append({
+                "type": "text",
+                "text": "Use the reference images to maintain each named character's appearance. "
+                        "Generate the following new scene as moving video: " + prompt,
+            })
         kwargs: dict[str, Any] = {}
         if previous_interaction_id is not None:
             kwargs["previous_interaction_id"] = previous_interaction_id
@@ -163,6 +202,7 @@ class GeneratedVisuals:
         validate_clip: Callable[[Path], None] | None = None,
     ) -> None:
         for path, _, _ in jobs:
+            PaidRequestGuard(path.with_suffix(".pending")).ensure_clear()
             if path.is_file() and path.stat().st_size == 0:
                 raise ValueError(f"Saved video clip is empty: {path}. Inspect it before retrying.")
             if path.is_file() and validate_clip is not None:
@@ -176,8 +216,15 @@ class GeneratedVisuals:
                     generator = self.generator or VideoGeneratorFactory.create(self.settings)
                 index += 1
                 logger.info("Generating video clip %d/%d: %s", index, len(missing), path.name)
-                generator.generate(prompt, path, vertical=vertical)
+                guard = PaidRequestGuard(path.with_suffix(".pending"))
+                guard.begin()
+                try:
+                    generator.generate(prompt, path, vertical=vertical)
+                except VideoBudgetExceeded:
+                    guard.complete()
+                    raise
                 if not path.is_file() or path.stat().st_size == 0:
                     raise RuntimeError(f"Video provider did not save a valid clip at {path}.")
                 if validate_clip is not None:
                     validate_clip(path)
+                guard.complete()

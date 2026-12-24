@@ -1,0 +1,33 @@
+adapter: story
+behavior: standard
+voice: en-US-SteffanNeural
+category_id: '27'
+description: Journey through the people, places, and events that shaped our world.
+  Explore historical stories and the connections that bring the past to life.
+keywords:
+- world history explained
+- global history
+- historical events
+- ancient civilizations
+- historical figures
+- history stories
+- cultural history
+- history explained
+hashtags:
+- '#WorldHistory'
+- '#History'
+- '#HistoryExplained'
+hashtag_topics:
+- tag: '#AncientHistory'
+  terms:
+  - ancient history
+  - ancient civilization
+  - ancient civilizations
+- tag: '#RomanHistory'
+  terms:
+  - roman empire
+  - ancient rome
+- tag: '#AncientEgypt'
+  terms:
+  - ancient egypt
+catalog_ref: world_history

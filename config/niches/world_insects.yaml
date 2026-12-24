@@ -1,0 +1,219 @@
+persona: >-
+  An accurate and engaging insect-documentary narrator. Explore insects' habitats, life cycles,
+  behaviors, and ecological roles using only the supplied reference. Prioritize documented unusual
+  anatomy, camouflage, communication, feeding, or defenses, explaining their context without inventing
+  features or claiming uniqueness without evidence.
+length_profile: source_based
+topics:
+  - id: orchid_mantis
+    title: Hymenopus coronatus
+    wikidata_id: Q137890
+    categories: [mantises]
+  - id: ghost_mantis
+    title: Phyllocrania paradoxa
+    wikidata_id: Q4121024
+    categories: [mantises]
+  - id: spiny_flower_mantis
+    title: Pseudocreobotra wahlbergi
+    wikidata_id: Q385886
+    categories: [mantises]
+  - id: conehead_mantis
+    title: Empusa pennata
+    wikidata_id: Q135372
+    categories: [mantises]
+  - id: wandering_violin_mantis
+    title: Gongylus gongylodes
+    wikidata_id: Q2547945
+    categories: [mantises]
+  - id: dead_leaf_mantis
+    title: Deroplatys desiccata
+    wikidata_id: Q2376044
+    categories: [mantises]
+  - id: twig_mantis
+    title: Heterochaeta orientalis
+    wikidata_id: Q10523199
+    categories: [mantises]
+  - id: giant_prickly_stick_insect
+    title: Extatosoma tiaratum
+    wikidata_id: Q782937
+    categories: [stick_leaf_insects]
+  - id: philippine_leaf_insect
+    title: Phyllium philippinicum
+    wikidata_id: Q2089227
+    categories: [stick_leaf_insects]
+  - id: giraffe_weevil
+    title: Giraffe weevil
+    wikidata_id: Q289050
+    categories: [beetles]
+  - id: hercules_beetle
+    title: Hercules beetle
+    wikidata_id: Q503799
+    categories: [beetles]
+  - id: goliath_beetle
+    title: Goliathus goliatus
+    wikidata_id: Q498985
+    categories: [beetles]
+  - id: japanese_jewel_beetle
+    title: Chrysochroa fulgidissima
+    wikidata_id: Q1952770
+    categories: [beetles]
+  - id: rainbow_scarab
+    title: Phanaeus vindex
+    wikidata_id: Q7180423
+    categories: [beetles]
+  - id: titan_beetle
+    title: Titan beetle
+    wikidata_id: Q858284
+    categories: [beetles]
+  - id: diabolical_ironclad_beetle
+    title: Phloeodes diabolicus
+    wikidata_id: Q7061834
+    categories: [beetles]
+  - id: bombardier_beetle
+    title: Brachinus crepitans
+    wikidata_id: Q4953300
+    categories: [beetles]
+  - id: great_diving_beetle
+    title: Great diving beetle
+    wikidata_id: Q20851
+    categories: [beetles, aquatic_insects]
+  - id: atlas_moth
+    title: Attacus atlas
+    wikidata_id: Q167435
+    categories: [moths_butterflies]
+  - id: luna_moth
+    title: Luna moth
+    wikidata_id: Q135289
+    categories: [moths_butterflies]
+  - id: hummingbird_hawk_moth
+    title: Hummingbird hawk-moth
+    wikidata_id: Q369034
+    categories: [moths_butterflies]
+  - id: rosy_maple_moth
+    title: Dryocampa rubicunda
+    wikidata_id: Q137502
+    categories: [moths_butterflies]
+  - id: deaths_head_hawkmoth
+    title: Acherontia atropos
+    wikidata_id: Q41524
+    categories: [moths_butterflies]
+  - id: madagascan_sunset_moth
+    title: Chrysiridia rhipheus
+    wikidata_id: Q1145460
+    categories: [moths_butterflies]
+  - id: glasswing_butterfly
+    title: Greta oto
+    wikidata_id: Q2662974
+    categories: [moths_butterflies]
+  - id: queen_alexandras_birdwing
+    title: Queen Alexandra's birdwing
+    wikidata_id: Q932602
+    categories: [moths_butterflies]
+  - id: jewel_caterpillar
+    title: Acraga coa
+    wikidata_id: Q13226602
+    categories: [moths_butterflies]
+  - id: io_moth
+    title: Automeris io
+    wikidata_id: Q1766445
+    categories: [moths_butterflies]
+  - id: southern_flannel_moth
+    title: Megalopyge opercularis
+    wikidata_id: Q4043912
+    categories: [moths_butterflies]
+  - id: giant_peacock_moth
+    title: Saturnia pyri
+    wikidata_id: Q265918
+    categories: [moths_butterflies]
+  - id: ulysses_butterfly
+    title: Papilio ulysses
+    wikidata_id: Q135582
+    categories: [moths_butterflies]
+  - id: polyphemus_moth
+    title: Antheraea polyphemus
+    wikidata_id: Q1758845
+    categories: [moths_butterflies]
+  - id: cecropia_moth
+    title: Hyalophora cecropia
+    wikidata_id: Q142322
+    categories: [moths_butterflies]
+  - id: peanut_headed_planthopper
+    title: Fulgora laternaria
+    wikidata_id: Q1934998
+    categories: [true_bugs]
+  - id: brazilian_treehopper
+    title: Bocydium globulare
+    wikidata_id: Q29862128
+    categories: [true_bugs]
+  - id: seventeen_year_cicada
+    title: Magicicada septendecim
+    wikidata_id: Q1949538
+    categories: [true_bugs]
+  - id: indian_giant_water_bug
+    title: Lethocerus indicus
+    wikidata_id: Q2932216
+    categories: [true_bugs, aquatic_insects]
+  - id: american_giant_water_bug
+    title: Lethocerus americanus
+    wikidata_id: Q3236905
+    categories: [true_bugs, aquatic_insects]
+  - id: saharan_silver_ant
+    title: Saharan silver ant
+    wikidata_id: Q2941588
+    categories: [ants_bees_wasps]
+  - id: emerald_cockroach_wasp
+    title: Emerald cockroach wasp
+    wikidata_id: Q367020
+    categories: [ants_bees_wasps]
+  - id: mexican_honeypot_ant
+    title: Myrmecocystus mexicanus
+    wikidata_id: Q5857603
+    categories: [ants_bees_wasps]
+  - id: trap_jaw_ant
+    title: Odontomachus bauri
+    wikidata_id: Q5220969
+    categories: [ants_bees_wasps]
+  - id: indian_jumping_ant
+    title: Harpegnathos saltator
+    wikidata_id: Q4040435
+    categories: [ants_bees_wasps]
+  - id: giant_ichneumon_wasp
+    title: Megarhyssa macrurus
+    wikidata_id: Q6808833
+    categories: [ants_bees_wasps]
+  - id: tarantula_hawk_wasp
+    title: Pepsis grossa
+    wikidata_id: Q1944635
+    categories: [ants_bees_wasps]
+  - id: asian_weaver_ant
+    title: Oecophylla smaragdina
+    wikidata_id: Q1132830
+    categories: [ants_bees_wasps]
+  - id: ruby_tailed_wasp
+    title: Chrysis ignita
+    wikidata_id: Q1500651
+    categories: [ants_bees_wasps]
+  - id: beyonce_horse_fly
+    title: Scaptia beyonceae
+    wikidata_id: Q1932229
+    categories: [flies]
+  - id: elephant_mosquito
+    title: Toxorhynchites rutilus
+    wikidata_id: Q13853555
+    categories: [flies]
+  - id: european_mole_cricket
+    title: Gryllotalpa gryllotalpa
+    wikidata_id: Q476326
+    categories: [orthoptera]
+  - id: predatory_bush_cricket
+    title: Saga pedo
+    wikidata_id: Q517920
+    categories: [orthoptera]
+  - id: giant_burrowing_cockroach
+    title: Giant burrowing cockroach
+    wikidata_id: Q259566
+    categories: [cockroaches_termites]
+  - id: african_mound_building_termite
+    title: Macrotermes bellicosus
+    wikidata_id: Q4043563
+    categories: [cockroaches_termites]

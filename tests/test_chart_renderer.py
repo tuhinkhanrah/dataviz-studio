@@ -47,6 +47,220 @@ def test_chart_renderer_creates_a_png(tmp_path: Path) -> None:
     assert destination.read_bytes().startswith(b"\x89PNG\r\n\x1a\n")
 
 
+def test_vertical_chart_fits_text_and_uses_separated_date_labels(tmp_path, monkeypatch):
+    from matplotlib.figure import Figure
+    from matplotlib.text import Text
+
+    observations = [
+        Observation(observed_at=date(2025 + index // 12, index % 12 + 1, 1), value=900 + index)
+        for index in range(13)
+    ]
+    series = MetricSeries(
+        key="prices", label="Tuition, other school fees, and childcare consumer price index, seasonally adjusted",
+        unit="index 1982-1984=100", frequency="monthly",
+        source="https://fred.stlouisfed.org/series/CUSR0000SEEB", observations=observations,
+    )
+    dataset = DatasetSummary(niche="economics", title="Prices", source=series.source, series=[series], metrics=[])
+    scene = ScriptScene(
+        title="What This Index Means for Households", narration="Prices increased.", metric_key=series.key,
+    )
+    original = Figure.savefig
+
+    def check_layout(figure, *args, **kwargs):
+        figure.canvas.draw()
+        renderer = figure.canvas.get_renderer()
+        width, height = figure.bbox.width, figure.bbox.height
+        texts = [item for item in figure.findobj(Text) if item.get_visible() and item.get_text().strip()]
+        for text in texts:
+            bbox = text.get_window_extent(renderer)
+            assert bbox.x0 >= 0.05 * width and bbox.x1 <= 0.95 * width, text.get_text()
+            assert bbox.y0 >= 0.05 * height and bbox.y1 <= 0.95 * height, text.get_text()
+        labels = figure.axes[0].get_xticklabels()
+        boxes = [label.get_window_extent(renderer) for label in labels if label.get_visible()]
+        assert len(boxes) == 3
+        assert all(left.x1 < right.x0 for left, right in zip(boxes, boxes[1:]))
+        assert any(series.source in text.get_text().replace("\n", "") for text in figure.texts)
+        return original(figure, *args, **kwargs)
+
+    monkeypatch.setattr(Figure, "savefig", check_layout)
+    destination = tmp_path / "vertical.png"
+    MatplotlibChartRenderer().render(dataset, scene, destination, vertical=True)
+    height, width = mpl_image.imread(destination).shape[:2]
+    assert width / height == pytest.approx(9 / 16, abs=0.001)
+
+
+def test_non_metric_scene_renders_narration_card_not_fallback_chart(tmp_path, monkeypatch):
+    from matplotlib.axes import Axes
+    from matplotlib.figure import Figure
+
+    series = MetricSeries(
+        key="prices", label="Prices", unit="index", frequency="monthly", source="fixture",
+        observations=[Observation(observed_at=date(2026, 1, 1), value=100)],
+    )
+    dataset = DatasetSummary(niche="economics", title="Prices", source="fixture", series=[series], metrics=[])
+    scene = ScriptScene(
+        title="What this means", narration="The index tracks broad changes, not individual dollar costs.",
+    )
+    monkeypatch.setattr(Axes, "plot", lambda *args, **kwargs: pytest.fail("Unexpected fallback chart"))
+    original = Figure.savefig
+
+    def capture(figure, *args, **kwargs):
+        displayed = " ".join(text.get_text().replace("\n", " ") for text in figure.texts)
+        assert scene.title in displayed and scene.narration in displayed
+        return original(figure, *args, **kwargs)
+
+    monkeypatch.setattr(Figure, "savefig", capture)
+    MatplotlibChartRenderer().render(dataset, scene, tmp_path / "card.png", vertical=True)
+
+
+@pytest.mark.parametrize("frequency", ["monthly", "weekly"])
+def test_vertical_comparison_fits_titles_sources_and_date_labels(tmp_path, monkeypatch, frequency):
+    from matplotlib.figure import Figure
+
+    observations = [
+        Observation(observed_at=date(2025 + index // 12, index % 12 + 1, 1), value=900 + index)
+        for index in range(13)
+    ]
+    series = [
+        MetricSeries(key=f"measure_{index}", label=f"Measure {index}: tuition and childcare price index",
+                     unit="index 1982-1984=100", frequency=frequency,
+                     source=f"https://example.org/data/series-{index}", observations=observations)
+        for index in range(4)
+    ]
+    dataset = DatasetSummary(niche="economics", title="Prices", source="fixture", series=series, metrics=[])
+    scene = ScriptScene(
+        title="Comparison of Consumer Prices and Household Economic Measures", narration="Details.",
+        chart_view="comparison", comparison_metrics=[item.key for item in series],
+    )
+    original = Figure.savefig
+
+    def check_layout(figure, *args, **kwargs):
+        figure.canvas.draw()
+        renderer = figure.canvas.get_renderer()
+        width, height = figure.bbox.width, figure.bbox.height
+        texts = [text for text in figure.texts if text.get_text().strip()]
+        for text in texts:
+            bbox = text.get_window_extent(renderer)
+            assert 0.05 * width <= bbox.x0 < bbox.x1 <= 0.95 * width
+            assert 0.05 * height <= bbox.y0 < bbox.y1 <= 0.95 * height
+        for axis in figure.axes:
+            labels = [label.get_window_extent(renderer) for label in axis.get_xticklabels() if label.get_visible()]
+            assert len(labels) == 3
+            assert all(left.x1 < right.x0 for left, right in zip(labels, labels[1:]))
+            assert all(not label.overlaps(text.get_window_extent(renderer)) for label in labels for text in texts)
+        return original(figure, *args, **kwargs)
+
+    monkeypatch.setattr(Figure, "savefig", check_layout)
+    MatplotlibChartRenderer().render(dataset, scene, tmp_path / "comparison.png", vertical=True)
+
+
+def test_vertical_stat_card_keeps_long_values_within_frame(tmp_path, monkeypatch):
+    from matplotlib.figure import Figure
+
+    series = MetricSeries(
+        key="prices", label="Prices", unit="index 1982-1984=100", frequency="monthly",
+        source="https://example.org/data", observations=[Observation(observed_at=date(2026, 1, 1), value=935.58)],
+    )
+    dataset = DatasetSummary(niche="economics", title="Prices", source=series.source, series=[series],
+                             metrics=[], chart_style="stat_card")
+    original = Figure.savefig
+
+    def check_layout(figure, *args, **kwargs):
+        figure.canvas.draw()
+        renderer = figure.canvas.get_renderer()
+        for text in figure.texts:
+            bbox = text.get_window_extent(renderer)
+            assert 0.05 * figure.bbox.width <= bbox.x0 < bbox.x1 <= 0.95 * figure.bbox.width
+            assert 0.05 * figure.bbox.height <= bbox.y0 < bbox.y1 <= 0.95 * figure.bbox.height
+        assert any("935.58" in text.get_text() for text in figure.texts)
+        return original(figure, *args, **kwargs)
+
+    monkeypatch.setattr(Figure, "savefig", check_layout)
+    MatplotlibChartRenderer().render(
+        dataset, ScriptScene(title="Prices", narration="Prices increased.", metric_key="prices"),
+        tmp_path / "stat.png", vertical=True,
+    )
+
+
+def test_stat_card_with_multiple_observations_renders_trend_and_exact_diesel_value(tmp_path, monkeypatch):
+    from matplotlib.axes import Axes
+    from matplotlib.figure import Figure
+
+    series = MetricSeries(
+        key="diesel", label="Diesel", unit="USD per gallon", frequency="weekly",
+        source="https://fred.stlouisfed.org/series/GASDESW",
+        observations=[Observation(observed_at=date(2026, 12, 7), value=5.286),
+                      Observation(observed_at=date(2026, 12, 14), value=5.015)],
+    )
+    dataset = DatasetSummary(niche="economics", title="Diesel", source=series.source,
+                             series=[series], metrics=[], chart_style="stat_card")
+    plotted = []
+    original_plot = Axes.plot
+    def capture_plot(axis, x, y, *args, **kwargs):
+        plotted.append(list(y))
+        return original_plot(axis, x, y, *args, **kwargs)
+    monkeypatch.setattr(Axes, "plot", capture_plot)
+    renderer = MatplotlibChartRenderer()
+    renderer.render(dataset, ScriptScene(title="Trend", narration="Diesel fell.", metric_key="diesel"),
+                    tmp_path / "trend.png", vertical=True)
+    assert plotted == [[5.286, 5.015]]
+    captured = []
+    original_save = Figure.savefig
+    def capture_text(figure, *args, **kwargs):
+        captured.extend(item.get_text() for item in figure.texts)
+        return original_save(figure, *args, **kwargs)
+    monkeypatch.setattr(Figure, "savefig", capture_text)
+    single = dataset.model_copy(update={"series": [series.model_copy(update={
+        "observations": series.observations[-1:],
+    })]})
+    renderer.render(single, ScriptScene(title="Price", narration="The price.", metric_key="diesel"),
+                    tmp_path / "card.png", vertical=True)
+    assert any("5.015 USD per gallon" in " ".join(text.split()) for text in captured)
+
+
+def test_quarterly_fred_dates_use_quarter_labels():
+    renderer = MatplotlibChartRenderer()
+    series = MetricSeries(key="imports", label="Imports", unit="USD", frequency="quarterly",
+                          source="https://fred.stlouisfed.org/series/IMPGS",
+                          observations=[Observation(observed_at=date(2026, 7, 1), value=5)])
+    assert renderer._date_labels([date(2026, 7, 1)], renderer._date_frequency(series)) == ["Q3 2026"]
+    sec = series.model_copy(update={"source": "https://sec.gov", "observations": [
+        Observation(observed_at=date(2026, 7, 31), value=5),
+    ]})
+    assert renderer._date_frequency(sec) == "irregular"
+
+
+def test_full_chart_places_narrated_average_and_changes_outside_plot(tmp_path, monkeypatch):
+    from matplotlib.figure import Figure
+
+    observations = [Observation(observed_at=date(2026, 12, 7), value=5.286),
+                    Observation(observed_at=date(2026, 12, 14), value=5.015)]
+    series = MetricSeries(key="diesel", label="Diesel", unit="USD per gallon", frequency="weekly",
+                          source="https://fred.stlouisfed.org/series/GASDESW", observations=observations)
+    summary = MetricSummary(
+        series_key=series.key, label=series.label, unit=series.unit, latest_value=5.015,
+        latest_date=date(2026, 12, 14), minimum=5.015, maximum=5.286, average=5.1505,
+        observation_count=2, quarter_over_quarter_pct=-20.21,
+    )
+    dataset = DatasetSummary(niche="economics", title="Diesel", source=series.source,
+                             series=[series], metrics=[summary], chart_style="stat_card")
+    scene = ScriptScene(title="Changes", metric_key="diesel",
+                        narration="The average was 5.1505 and prices fell 20.21 percent quarter over quarter.")
+    original = Figure.savefig
+
+    def check_layout(figure, *args, **kwargs):
+        figure.canvas.draw()
+        renderer = figure.canvas.get_renderer()
+        details = next(text for text in figure.texts if "Quarterly change" in text.get_text())
+        assert "Average" in details.get_text()
+        assert "-20.21%" in details.get_text()
+        assert not details.get_window_extent(renderer).overlaps(figure.axes[0].get_window_extent(renderer))
+        return original(figure, *args, **kwargs)
+
+    monkeypatch.setattr(Figure, "savefig", check_layout)
+    MatplotlibChartRenderer().render(dataset, scene, tmp_path / "chart.png", vertical=True)
+
+
 @pytest.mark.parametrize("style", ["line", "bar_comparison", "dual_axis", "stat_card"])
 def test_chart_styles_render_for_multi_series_topics(tmp_path: Path, style: str) -> None:
     series = [

@@ -9,25 +9,28 @@ from typing import Any, Literal
 
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
-
 from config.settings import Settings
-from core.models import DatasetSummary, ScriptBlueprint, StoryContext
+from core.niche_policy import get_plugin
 from niches.factory import NicheFactory
-from niches.story_niche import NATURE_NICHE_NAMES
+from services.run_metadata import run_metadata as _run_metadata
 from services.thumbnail import create_thumbnail
+from services.video_hashtags import append_video_hashtags
+from services.video_validation import VideoValidator
+from services.youtube_categories import YouTubeCategories
 from services.youtube_publisher import (
     EASTERN,
     INDIA,
     VideoMetadata,
     YouTubePublisher,
+    merge_channel_keywords,
     next_eastern_morning,
     parse_publish_time,
     validate_banner_file,
     validate_caption_file,
+    validate_channel_description,
     validate_thumbnail_file,
     validate_video_file,
 )
-
 
 def _schedule_arguments(parser: argparse.ArgumentParser) -> None:
     schedule = parser.add_mutually_exclusive_group()
@@ -122,6 +125,22 @@ def build_parser() -> argparse.ArgumentParser:
 
     banner = actions.add_parser("banner", help="Add or replace the configured channel's banner.")
     banner.add_argument("--file", type=Path, required=True, help="16:9 PNG or JPEG image.")
+
+    channel = actions.add_parser("channel", help="Update the configured channel's description or keywords.")
+    descriptions = channel.add_mutually_exclusive_group()
+    descriptions.add_argument("--description", help="New channel description (up to 1,000 characters).")
+    descriptions.add_argument(
+        "--use-description", action="store_true",
+        help="Use this niche's configured plugin description.",
+    )
+    channel.add_argument(
+        "--apply-keywords", action="store_true",
+        help="Add this niche's configured channel keywords without removing existing keywords.",
+    )
+
+    hashtags = actions.add_parser("hashtags", help="Add relevant hashtags to an uploaded video's description.")
+    hashtags.add_argument("video_id")
+    hashtags.add_argument("--audio-language", help="Audio language if YouTube did not return one, e.g. en-US.")
 
     captions = actions.add_parser("captions", help="Upload a timed SRT caption track.")
     captions.add_argument("video_id")
@@ -289,34 +308,6 @@ def _scheduled_time(args: argparse.Namespace) -> datetime | None:
     return result
 
 
-def _run_metadata(directory: Path, niche: str) -> tuple[str, str]:
-    blueprint = ScriptBlueprint.model_validate_json(
-        (directory / "script_blueprint.json").read_text(encoding="utf-8")
-    )
-    if (directory / "story_context.json").exists():
-        story = StoryContext.model_validate_json(
-            (directory / "story_context.json").read_text(encoding="utf-8")
-        )
-        if story.niche != niche:
-            raise ValueError("Saved run niche does not match the selected YouTube channel.")
-        if story.niche == "science_space" and story.source_url.startswith("https://science.nasa.gov/"):
-            sources = f"- NASA Science, {story.source_title or story.title}: {story.source_url}"
-        else:
-            sources = (
-                f"- Wikipedia contributors, {story.source_title or story.title}: {story.source_url}\n"
-                "Wikipedia content is available under CC BY-SA: "
-                "https://creativecommons.org/licenses/by-sa/4.0/"
-            )
-    else:
-        dataset = DatasetSummary.model_validate_json(
-            (directory / "dataset_summary.json").read_text(encoding="utf-8")
-        )
-        if dataset.niche != niche:
-            raise ValueError("Saved run niche does not match the selected YouTube channel.")
-        sources = "\n".join(f"- {series.label}: {series.source}" for series in dataset.series)
-    return blueprint.title, f"{blueprint.hook}\n\nSources:\n{sources}"
-
-
 def _upload_metadata(args: argparse.Namespace) -> VideoMetadata:
     title = args.title
     description = args.description
@@ -330,11 +321,9 @@ def _upload_metadata(args: argparse.Namespace) -> VideoMetadata:
         raise ValueError("Specify --title or --from-run for the uploaded video.")
     return VideoMetadata(
         title=title,
-        description=description if description is not None else "",
+        description=append_video_hashtags(args.niche, title, description if description is not None else ""),
         tags=args.tags or [],
-        category_id=args.category or (
-            "27" if args.niche in {"economics", *NATURE_NICHE_NAMES} else "28"
-        ),
+        category_id=args.category or YouTubeCategories().category_for(args.niche),
         default_language=args.language or "en-US",
         audio_language=args.audio_language or "en-US",
         privacy=args.privacy or "private",
@@ -372,7 +361,7 @@ def _generate_run_thumbnail(
 
     if (run_dir / "story_context.json").is_file():
         video_source = video
-    elif metadata.get("visual_mode") == "ai_video":
+    elif metadata.get("ai_video_only") is True or metadata.get("visual_mode") in ("ai_video", "images", "hybrid"):
         video_source = video
     elif metadata.get("visual_mode") == "charts":
         if not from_video and run_format == "all" and output_format == "short":
@@ -399,6 +388,18 @@ def _find_run_video(run_dir: Path) -> Path:
     if len(videos) > 1:
         raise ValueError("Run contains both Short and long-form videos; specify --video.")
     return videos[0]
+
+
+def _channel_keywords(niche: str) -> list[str]:
+    keywords = get_plugin(niche).keywords.copy()
+    merge_channel_keywords("", keywords)
+    return keywords
+
+
+def _channel_description(niche: str) -> str:
+    description = get_plugin(niche).description
+    validate_channel_description(description)
+    return description
 
 
 def main() -> int:
@@ -450,8 +451,23 @@ def main() -> int:
         validate_thumbnail_file(args.file)
     if args.action == "banner":
         validate_banner_file(args.file)
+    keywords = None
+    if args.action == "channel":
+        if args.description is None and not args.use_description and not args.apply_keywords:
+            raise ValueError("Specify --description, --use-description, or --apply-keywords.")
+        if args.use_description:
+            args.description = _channel_description(args.niche)
+        if args.description is not None:
+            validate_channel_description(args.description)
+        if args.apply_keywords:
+            keywords = _channel_keywords(args.niche)
     if args.action == "delete" and args.confirm != args.video_id:
         raise ValueError("Deletion requires --confirm to match the video ID.")
+    if args.action == "upload" and (
+        args.file.name in {"final_short.mp4", "final_longform.mp4", "final_short_compatible.mp4"}
+        and (args.file.parent / "run_metadata.json").is_file()
+    ):
+        VideoValidator().validate(args.file)
     publisher = YouTubePublisher.authorize(settings, args.niche)
     if args.action == "upload":
         assert metadata is not None
@@ -502,6 +518,24 @@ def main() -> int:
         result = publisher.set_thumbnail(args.video_id, args.file)
     elif args.action == "banner":
         result = publisher.set_banner(args.file)
+    elif args.action == "channel":
+        result = publisher.update_channel(description=args.description, keywords=keywords)
+    elif args.action == "hashtags":
+        video = publisher.get_video(args.video_id)
+        snippet = video.get("snippet")
+        if not isinstance(snippet, dict) or not isinstance(snippet.get("title"), str):
+            raise RuntimeError("YouTube did not return the video's title; cannot add hashtags.")
+        description = snippet.get("description", "")
+        if not isinstance(description, str):
+            raise RuntimeError("YouTube returned an invalid video description.")
+        updated = append_video_hashtags(args.niche, snippet["title"], description)
+        if updated == description:
+            result = {"video_id": args.video_id, "updated": False, "description": description}
+        else:
+            result = publisher.update_video(
+                args.video_id, description=updated, audio_language=args.audio_language,
+                expected_description=description,
+            )
     elif args.action == "captions":
         result = publisher.upload_captions(
             args.video_id, args.file, language=args.language,

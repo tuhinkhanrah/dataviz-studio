@@ -1,0 +1,364 @@
+persona: >-
+  A careful urban history storyteller who explains how one city changed over
+  time using only supported historical evidence. Clearly distinguish an
+  imagined reconstruction from documented historical views.
+topics:
+  - {id: rome, title: Rome, categories: [europe]}
+  - {id: london, title: London, categories: [europe]}
+  - {id: paris, title: Paris, categories: [europe]}
+  - {id: athens, title: Athens, categories: [europe]}
+  - {id: istanbul, title: Istanbul, categories: [europe, asia]}
+  - {id: venice, title: Venice, categories: [europe]}
+  - {id: lisbon, title: Lisbon, categories: [europe]}
+  - {id: amsterdam, title: Amsterdam, categories: [europe]}
+  - {id: prague, title: Prague, categories: [europe]}
+  - {id: berlin, title: Berlin, categories: [europe]}
+  - {id: hamburg, title: Hamburg, categories: [europe]}
+  - {id: munich, title: Munich, categories: [europe]}
+  - {id: cologne, title: Cologne, categories: [europe]}
+  - {id: vienna, title: Vienna, categories: [europe]}
+  - {id: budapest, title: Budapest, categories: [europe]}
+  - {id: warsaw, title: Warsaw, categories: [europe]}
+  - {id: krakow, title: Kraków, categories: [europe]}
+  - {id: madrid, title: Madrid, categories: [europe]}
+  - {id: barcelona, title: Barcelona, categories: [europe]}
+  - {id: seville, title: Seville, categories: [europe]}
+  - {id: granada, title: Granada, categories: [europe]}
+  - {id: cordoba, title: "Córdoba, Spain", categories: [europe]}
+  - {id: porto, title: Porto, categories: [europe]}
+  - {id: florence, title: Florence, categories: [europe]}
+  - {id: milan, title: Milan, categories: [europe]}
+  - {id: naples, title: Naples, categories: [europe]}
+  - {id: genoa, title: Genoa, categories: [europe]}
+  - {id: palermo, title: Palermo, categories: [europe]}
+  - {id: dublin, title: Dublin, categories: [europe]}
+  - {id: edinburgh, title: Edinburgh, categories: [europe]}
+  - {id: glasgow, title: Glasgow, categories: [europe]}
+  - {id: york, title: York, categories: [europe]}
+  - {id: oxford, title: Oxford, categories: [europe]}
+  - {id: brussels, title: Brussels, categories: [europe]}
+  - {id: bruges, title: Bruges, categories: [europe]}
+  - {id: copenhagen, title: Copenhagen, categories: [europe]}
+  - {id: stockholm, title: Stockholm, categories: [europe]}
+  - {id: oslo, title: Oslo, categories: [europe]}
+  - {id: helsinki, title: Helsinki, categories: [europe]}
+  - {id: reykjavik, title: Reykjavík, categories: [europe]}
+  - {id: tallinn, title: Tallinn, categories: [europe]}
+  - {id: riga, title: Riga, categories: [europe]}
+  - {id: vilnius, title: Vilnius, categories: [europe]}
+  - {id: bucharest, title: Bucharest, categories: [europe]}
+  - {id: sofia, title: Sofia, categories: [europe]}
+  - {id: belgrade, title: Belgrade, categories: [europe]}
+  - {id: zagreb, title: Zagreb, categories: [europe]}
+  - {id: sarajevo, title: Sarajevo, categories: [europe]}
+  - {id: dubrovnik, title: Dubrovnik, categories: [europe]}
+  - {id: thessaloniki, title: Thessaloniki, categories: [europe]}
+  - {id: valletta, title: Valletta, categories: [europe]}
+  - {id: kyiv, title: Kyiv, categories: [europe]}
+  - {id: lviv, title: Lviv, categories: [europe]}
+  - {id: saint_petersburg, title: Saint Petersburg, categories: [europe]}
+  - {id: moscow, title: Moscow, categories: [europe]}
+  - {id: cairo, title: Cairo, categories: [africa]}
+  - {id: tunis, title: Tunis, categories: [africa]}
+  - {id: marrakesh, title: Marrakesh, categories: [africa]}
+  - {id: addis_ababa, title: Addis Ababa, categories: [africa]}
+  - {id: lagos, title: Lagos, categories: [africa]}
+  - {id: abuja, title: Abuja, categories: [africa]}
+  - {id: cape_town, title: Cape Town, categories: [africa]}
+  - {id: alexandria, title: Alexandria, categories: [africa]}
+  - {id: luxor, title: Luxor, categories: [africa]}
+  - {id: aswan, title: Aswan, categories: [africa]}
+  - {id: algiers, title: Algiers, categories: [africa]}
+  - {id: oran, title: Oran, categories: [africa]}
+  - {id: tripoli_libya, title: "Tripoli, Libya", categories: [africa]}
+  - {id: fez, title: "Fez, Morocco", categories: [africa]}
+  - {id: rabat, title: Rabat, categories: [africa]}
+  - {id: casablanca, title: Casablanca, categories: [africa]}
+  - {id: tangier, title: Tangier, categories: [africa]}
+  - {id: khartoum, title: Khartoum, categories: [africa]}
+  - {id: timbuktu, title: Timbuktu, categories: [africa]}
+  - {id: bamako, title: Bamako, categories: [africa]}
+  - {id: dakar, title: Dakar, categories: [africa]}
+  - {id: accra, title: Accra, categories: [africa]}
+  - {id: kumasi, title: Kumasi, categories: [africa]}
+  - {id: ibadan, title: Ibadan, categories: [africa]}
+  - {id: benin_city, title: Benin City, categories: [africa]}
+  - {id: abidjan, title: Abidjan, categories: [africa]}
+  - {id: mombasa, title: Mombasa, categories: [africa]}
+  - {id: nairobi, title: Nairobi, categories: [africa]}
+  - {id: zanzibar_city, title: Zanzibar City, categories: [africa]}
+  - {id: dar_es_salaam, title: Dar es Salaam, categories: [africa]}
+  - {id: kampala, title: Kampala, categories: [africa]}
+  - {id: kigali, title: Kigali, categories: [africa]}
+  - {id: kinshasa, title: Kinshasa, categories: [africa]}
+  - {id: luanda, title: Luanda, categories: [africa]}
+  - {id: harare, title: Harare, categories: [africa]}
+  - {id: lusaka, title: Lusaka, categories: [africa]}
+  - {id: johannesburg, title: Johannesburg, categories: [africa]}
+  - {id: pretoria, title: Pretoria, categories: [africa]}
+  - {id: maputo, title: Maputo, categories: [africa]}
+  - {id: antananarivo, title: Antananarivo, categories: [africa]}
+  - {id: tokyo, title: Tokyo, categories: [asia]}
+  - {id: kyoto, title: Kyoto, categories: [asia]}
+  - {id: beijing, title: Beijing, categories: [asia]}
+  - {id: seoul, title: Seoul, categories: [asia]}
+  - {id: delhi, title: Delhi, categories: [asia, india]}
+  - {id: mumbai, title: Mumbai, categories: [asia, india]}
+  - {id: kolkata, title: Kolkata, categories: [asia, india]}
+  - {id: varanasi, title: Varanasi, categories: [asia, india]}
+  - {id: chennai, title: Chennai, categories: [asia, india]}
+  - {id: bengaluru, title: Bengaluru, categories: [asia, india]}
+  - {id: hyderabad, title: Hyderabad, categories: [asia, india]}
+  - {id: ahmedabad, title: Ahmedabad, categories: [asia, india]}
+  - {id: pune, title: Pune, categories: [asia, india]}
+  - {id: jaipur, title: Jaipur, categories: [asia, india]}
+  - {id: jodhpur, title: Jodhpur, categories: [asia, india]}
+  - {id: udaipur, title: Udaipur, categories: [asia, india]}
+  - {id: jaisalmer, title: Jaisalmer, categories: [asia, india]}
+  - {id: agra, title: Agra, categories: [asia, india]}
+  - {id: lucknow, title: Lucknow, categories: [asia, india]}
+  - {id: prayagraj, title: Prayagraj, categories: [asia, india]}
+  - {id: ayodhya, title: Ayodhya, categories: [asia, india]}
+  - {id: patna, title: Patna, categories: [asia, india]}
+  - {id: amritsar, title: Amritsar, categories: [asia, india]}
+  - {id: chandigarh, title: Chandigarh, categories: [asia, india]}
+  - {id: srinagar, title: Srinagar, categories: [asia, india]}
+  - {id: jammu, title: Jammu, categories: [asia, india]}
+  - {id: leh, title: Leh, categories: [asia, india]}
+  - {id: gwalior, title: Gwalior, categories: [asia, india]}
+  - {id: bhopal, title: Bhopal, categories: [asia, india]}
+  - {id: indore, title: Indore, categories: [asia, india]}
+  - {id: ujjain, title: Ujjain, categories: [asia, india]}
+  - {id: surat, title: Surat, categories: [asia, india]}
+  - {id: vadodara, title: Vadodara, categories: [asia, india]}
+  - {id: panaji, title: Panaji, categories: [asia, india]}
+  - {id: mysore, title: Mysore, categories: [asia, india]}
+  - {id: mangaluru, title: Mangaluru, categories: [asia, india]}
+  - {id: kochi, title: Kochi, categories: [asia, india]}
+  - {id: kozhikode, title: Kozhikode, categories: [asia, india]}
+  - {id: thiruvananthapuram, title: Thiruvananthapuram, categories: [asia, india]}
+  - {id: madurai, title: Madurai, categories: [asia, india]}
+  - {id: thanjavur, title: Thanjavur, categories: [asia, india]}
+  - {id: kanchipuram, title: Kanchipuram, categories: [asia, india]}
+  - {id: tiruchirappalli, title: Tiruchirappalli, categories: [asia, india]}
+  - {id: puducherry, title: Pondicherry, categories: [asia, india]}
+  - {id: visakhapatnam, title: Visakhapatnam, categories: [asia, india]}
+  - {id: vijayawada, title: Vijayawada, categories: [asia, india]}
+  - {id: bhubaneswar, title: Bhubaneswar, categories: [asia, india]}
+  - {id: cuttack, title: Cuttack, categories: [asia, india]}
+  - {id: puri, title: "Puri (city)", categories: [asia, india]}
+  - {id: guwahati, title: Guwahati, categories: [asia, india]}
+  - {id: shillong, title: Shillong, categories: [asia, india]}
+  - {id: imphal, title: Imphal, categories: [asia, india]}
+  - {id: kohima, title: Kohima, categories: [asia, india]}
+  - {id: agartala, title: Agartala, categories: [asia, india]}
+  - {id: aizawl, title: Aizawl, categories: [asia, india]}
+  - {id: gangtok, title: Gangtok, categories: [asia, india]}
+  - {id: singapore, title: Singapore, categories: [asia]}
+  - {id: bangkok, title: Bangkok, categories: [asia]}
+  - {id: hanoi, title: Hanoi, categories: [asia]}
+  - {id: lahore, title: Lahore, categories: [asia]}
+  - {id: karachi, title: Karachi, categories: [asia]}
+  - {id: peshawar, title: Peshawar, categories: [asia]}
+  - {id: multan, title: Multan, categories: [asia]}
+  - {id: dhaka, title: Dhaka, categories: [asia]}
+  - {id: chittagong, title: Chittagong, categories: [asia]}
+  - {id: kathmandu, title: Kathmandu, categories: [asia]}
+  - {id: bhaktapur, title: Bhaktapur, categories: [asia]}
+  - {id: colombo, title: Colombo, categories: [asia]}
+  - {id: kandy, title: Kandy, categories: [asia]}
+  - {id: galle, title: Galle, categories: [asia]}
+  - {id: thimphu, title: Thimphu, categories: [asia]}
+  - {id: male, title: Malé, categories: [asia]}
+  - {id: kabul, title: Kabul, categories: [asia]}
+  - {id: herat, title: Herat, categories: [asia]}
+  - {id: samarkand, title: Samarkand, categories: [asia]}
+  - {id: bukhara, title: Bukhara, categories: [asia]}
+  - {id: khiva, title: Khiva, categories: [asia]}
+  - {id: tashkent, title: Tashkent, categories: [asia]}
+  - {id: almaty, title: Almaty, categories: [asia]}
+  - {id: tehran, title: Tehran, categories: [asia]}
+  - {id: isfahan, title: Isfahan, categories: [asia]}
+  - {id: shiraz, title: Shiraz, categories: [asia]}
+  - {id: yazd, title: Yazd, categories: [asia]}
+  - {id: baghdad, title: Baghdad, categories: [asia]}
+  - {id: erbil, title: Erbil, categories: [asia]}
+  - {id: damascus, title: Damascus, categories: [asia]}
+  - {id: aleppo, title: Aleppo, categories: [asia]}
+  - {id: beirut, title: Beirut, categories: [asia]}
+  - {id: jerusalem, title: Jerusalem, categories: [asia]}
+  - {id: amman, title: Amman, categories: [asia]}
+  - {id: ankara, title: Ankara, categories: [asia]}
+  - {id: muscat, title: Muscat, categories: [asia]}
+  - {id: doha, title: Doha, categories: [asia]}
+  - {id: kuwait_city, title: Kuwait City, categories: [asia]}
+  - {id: manama, title: Manama, categories: [asia]}
+  - {id: dubai, title: Dubai, categories: [asia]}
+  - {id: abu_dhabi, title: Abu Dhabi, categories: [asia]}
+  - {id: riyadh, title: Riyadh, categories: [asia]}
+  - {id: jeddah, title: Jeddah, categories: [asia]}
+  - {id: sanaa, title: Sanaa, categories: [asia]}
+  - {id: tbilisi, title: Tbilisi, categories: [asia, europe]}
+  - {id: yerevan, title: Yerevan, categories: [asia]}
+  - {id: baku, title: Baku, categories: [asia, europe]}
+  - {id: yangon, title: Yangon, categories: [asia]}
+  - {id: mandalay, title: Mandalay, categories: [asia]}
+  - {id: phnom_penh, title: Phnom Penh, categories: [asia]}
+  - {id: siem_reap, title: Siem Reap, categories: [asia]}
+  - {id: ho_chi_minh_city, title: Ho Chi Minh City, categories: [asia]}
+  - {id: hue, title: Huế, categories: [asia]}
+  - {id: hoi_an, title: "Hội An (city)", categories: [asia]}
+  - {id: vientiane, title: Vientiane, categories: [asia]}
+  - {id: luang_prabang, title: Luang Prabang, categories: [asia]}
+  - {id: kuala_lumpur, title: Kuala Lumpur, categories: [asia]}
+  - {id: george_town_penang, title: "George Town, Penang", categories: [asia]}
+  - {id: malacca_city, title: Malacca City, categories: [asia]}
+  - {id: jakarta, title: Jakarta, categories: [asia]}
+  - {id: yogyakarta, title: Yogyakarta, categories: [asia]}
+  - {id: surabaya, title: Surabaya, categories: [asia]}
+  - {id: manila, title: Manila, categories: [asia]}
+  - {id: cebu_city, title: Cebu City, categories: [asia]}
+  - {id: vigan, title: Vigan, categories: [asia]}
+  - {id: taipei, title: Taipei, categories: [asia]}
+  - {id: tainan, title: Tainan, categories: [asia]}
+  - {id: shanghai, title: Shanghai, categories: [asia]}
+  - {id: xian, title: Xi'an, categories: [asia]}
+  - {id: nanjing, title: Nanjing, categories: [asia]}
+  - {id: hangzhou, title: Hangzhou, categories: [asia]}
+  - {id: suzhou, title: Suzhou, categories: [asia]}
+  - {id: guangzhou, title: Guangzhou, categories: [asia]}
+  - {id: chengdu, title: Chengdu, categories: [asia]}
+  - {id: lhasa, title: Lhasa, categories: [asia]}
+  - {id: kaifeng, title: Kaifeng, categories: [asia]}
+  - {id: luoyang, title: Luoyang, categories: [asia]}
+  - {id: hong_kong, title: Hong Kong, categories: [asia]}
+  - {id: macau, title: Macau, categories: [asia]}
+  - {id: osaka, title: Osaka, categories: [asia]}
+  - {id: nara, title: "Nara (city)", categories: [asia]}
+  - {id: hiroshima, title: Hiroshima, categories: [asia]}
+  - {id: nagasaki, title: Nagasaki, categories: [asia]}
+  - {id: fukuoka, title: Fukuoka, categories: [asia]}
+  - {id: sapporo, title: Sapporo, categories: [asia]}
+  - {id: busan, title: Busan, categories: [asia]}
+  - {id: gyeongju, title: Gyeongju, categories: [asia]}
+  - {id: pyongyang, title: Pyongyang, categories: [asia]}
+  - {id: ulaanbaatar, title: Ulaanbaatar, categories: [asia]}
+  - {id: new_york, title: New York City, categories: [north_america]}
+  - {id: mexico_city, title: Mexico City, categories: [north_america]}
+  - {id: quebec_city, title: Quebec City, categories: [north_america]}
+  - {id: boston, title: Boston, categories: [north_america]}
+  - {id: havana, title: Havana, categories: [north_america]}
+  - {id: philadelphia, title: Philadelphia, categories: [north_america]}
+  - {id: washington_dc, title: "Washington, D.C.", categories: [north_america]}
+  - {id: new_orleans, title: New Orleans, categories: [north_america]}
+  - {id: chicago, title: Chicago, categories: [north_america]}
+  - {id: san_francisco, title: San Francisco, categories: [north_america]}
+  - {id: los_angeles, title: Los Angeles, categories: [north_america]}
+  - {id: santa_fe, title: "Santa Fe, New Mexico", categories: [north_america]}
+  - {id: st_augustine, title: "St. Augustine, Florida", categories: [north_america]}
+  - {id: montreal, title: Montreal, categories: [north_america]}
+  - {id: ottawa, title: Ottawa, categories: [north_america]}
+  - {id: toronto, title: Toronto, categories: [north_america]}
+  - {id: vancouver, title: Vancouver, categories: [north_america]}
+  - {id: guadalajara, title: Guadalajara, categories: [north_america]}
+  - {id: puebla, title: "Puebla (city)", categories: [north_america]}
+  - {id: oaxaca, title: Oaxaca City, categories: [north_america]}
+  - {id: merida, title: "Mérida, Yucatán", categories: [north_america]}
+  - {id: antigua_guatemala, title: Antigua Guatemala, categories: [north_america]}
+  - {id: guatemala_city, title: Guatemala City, categories: [north_america]}
+  - {id: san_jose, title: "San José, Costa Rica", categories: [north_america]}
+  - {id: san_salvador, title: San Salvador, categories: [north_america]}
+  - {id: panama_city, title: Panama City, categories: [north_america]}
+  - {id: santo_domingo, title: Santo Domingo, categories: [north_america]}
+  - {id: san_juan, title: "San Juan, Puerto Rico", categories: [north_america]}
+  - {id: kingston, title: "Kingston, Jamaica", categories: [north_america]}
+  - {id: lima, title: Lima, categories: [south_america]}
+  - {id: cusco, title: Cusco, categories: [south_america]}
+  - {id: buenos_aires, title: Buenos Aires, categories: [south_america]}
+  - {id: rio_de_janeiro, title: Rio de Janeiro, categories: [south_america]}
+  - {id: santiago, title: Santiago, categories: [south_america]}
+  - {id: quito, title: Quito, categories: [south_america]}
+  - {id: bogota, title: Bogotá, categories: [south_america]}
+  - {id: cartagena, title: "Cartagena, Colombia", categories: [south_america]}
+  - {id: medellin, title: Medellín, categories: [south_america]}
+  - {id: caracas, title: Caracas, categories: [south_america]}
+  - {id: la_paz, title: La Paz, categories: [south_america]}
+  - {id: sucre, title: Sucre, categories: [south_america]}
+  - {id: potosi, title: Potosí, categories: [south_america]}
+  - {id: montevideo, title: Montevideo, categories: [south_america]}
+  - {id: asuncion, title: Asunción, categories: [south_america]}
+  - {id: sao_paulo, title: São Paulo, categories: [south_america]}
+  - {id: brasilia, title: Brasília, categories: [south_america]}
+  - {id: salvador, title: "Salvador, Bahia", categories: [south_america]}
+  - {id: recife, title: Recife, categories: [south_america]}
+  - {id: ouro_preto, title: Ouro Preto, categories: [south_america]}
+  - {id: valparaiso, title: Valparaíso, categories: [south_america]}
+  - {id: sydney, title: Sydney, categories: [oceania]}
+  - {id: melbourne, title: Melbourne, categories: [oceania]}
+  - {id: auckland, title: Auckland, categories: [oceania]}
+  - {id: hobart, title: Hobart, categories: [oceania]}
+  - {id: adelaide, title: Adelaide, categories: [oceania]}
+  - {id: perth, title: Perth, categories: [oceania]}
+  - {id: brisbane, title: Brisbane, categories: [oceania]}
+  - {id: canberra, title: Canberra, categories: [oceania]}
+  - {id: darwin, title: "Darwin, Northern Territory", categories: [oceania]}
+  - {id: wellington, title: Wellington, categories: [oceania]}
+  - {id: christchurch, title: Christchurch, categories: [oceania]}
+  - {id: dunedin, title: Dunedin, categories: [oceania]}
+  - {id: suva, title: Suva, categories: [oceania]}
+  - {id: port_moresby, title: Port Moresby, categories: [oceania]}
+  - id: pompeii
+    title: Pompeii
+    categories: [europe, ruined_cities]
+    guidance: &ruined_city_guidance >-
+      This is a historical archaeological site. Depict its past settlement
+      and later surviving ruins only as supported by the source; do not invent
+      a modern city at the site.
+  - {id: herculaneum, title: Herculaneum, categories: [europe, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: mycenae, title: Mycenae, categories: [europe, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: akrotiri, title: "Akrotiri (prehistoric city)", categories: [europe, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: ostia_antica, title: Ostia Antica, categories: [europe, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: troy, title: Troy, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: ephesus, title: Ephesus, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: ani, title: Ani, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: hattusa, title: Hattusa, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: babylon, title: Babylon, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: nineveh, title: Nineveh, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: ur, title: Ur, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: uruk, title: Uruk, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: ctesiphon, title: Ctesiphon, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: persepolis, title: Persepolis, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: palmyra, title: Palmyra, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: petra, title: Petra, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: hatra, title: Hatra, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: mohenjo_daro, title: Mohenjo-daro, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: harappa, title: Harappa, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: dholavira, title: Dholavira, categories: [asia, india, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: lothal, title: Lothal, categories: [asia, india, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: kalibangan, title: Kalibangan, categories: [asia, india, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: hampi, title: Hampi, categories: [asia, india, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: angkor, title: Angkor, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: sukhothai, title: Sukhothai Historical Park, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: bagan, title: Bagan, categories: [asia, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: teotihuacan, title: Teotihuacan, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: chichen_itza, title: Chichen Itza, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: tikal, title: Tikal, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: palenque, title: Palenque, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: monte_alban, title: Monte Albán, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: uxmal, title: Uxmal, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: copan, title: Copán, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: calakmul, title: Calakmul, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: cahokia, title: Cahokia, categories: [north_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: chan_chan, title: Chan Chan, categories: [south_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: tiwanaku, title: Tiwanaku, categories: [south_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: caral, title: Caral, categories: [south_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: ciudad_perdida, title: Ciudad Perdida, categories: [south_america, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: great_zimbabwe, title: Great Zimbabwe, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: meroe, title: Meroë, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: volubilis, title: Volubilis, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: timgad, title: Timgad, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: leptis_magna, title: Leptis Magna, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: cyrene, title: "Cyrene, Libya", categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: kilwa_kisiwani, title: Kilwa Kisiwani, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: sabratha, title: Sabratha, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}
+  - {id: djenne_djenno, title: Djenné-Djenno, categories: [africa, ruined_cities], guidance: *ruined_city_guidance}

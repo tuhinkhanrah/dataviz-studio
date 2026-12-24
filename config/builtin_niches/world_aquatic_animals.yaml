@@ -1,0 +1,38 @@
+adapter: story
+behavior: nature
+voice: en-US-AvaNeural
+category_id: '27'
+description: Dive into the lives of animals beneath the water. Discover their habitats,
+  behaviors, and adaptations across oceans, rivers, and lakes.
+keywords:
+- ocean animals
+- marine life
+- aquatic animals
+- sea creatures
+- freshwater animals
+- marine habitats
+- ocean wildlife
+- animal adaptations
+- underwater life
+hashtags:
+- '#AquaticLife'
+- '#AnimalFacts'
+- '#Wildlife'
+hashtag_topics:
+- tag: '#OceanAnimals'
+  terms:
+  - ocean
+  - marine
+- tag: '#Sharks'
+  terms:
+  - shark
+  - sharks
+- tag: '#Whales'
+  terms:
+  - whale
+  - whales
+- tag: '#Dolphins'
+  terms:
+  - dolphin
+  - dolphins
+catalog_ref: world_aquatic_animals

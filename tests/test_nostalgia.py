@@ -4,7 +4,7 @@ from unittest.mock import Mock
 import pytest
 import requests
 
-import main
+from cli import generate as main
 from config.settings import Settings
 from core.models import ScriptBlueprint, ScriptScene, Topic
 from niches.factory import NicheFactory
@@ -15,7 +15,7 @@ from niches.story_niche import ResearchSourceUnavailable
 from niches.story_rotation import StoryRotation
 from pipeline.story_pipeline import StoryPipeline
 from services.prompt_factory import PromptFactory
-from youtube import _run_metadata
+from services.run_metadata import run_metadata as _run_metadata
 
 
 def _niche(text: str, *, missing: bool = False) -> NostalgiaNiche:
@@ -187,7 +187,7 @@ def test_private_upload_configuration_and_paid_cli_gate(monkeypatch):
     assert settings.require_youtube_channel_id("nostalgia") == "channel"
     assert main.build_parser().parse_args(["nostalgia", "--story-category", "region_us"]).niche == "nostalgia"
     monkeypatch.setattr(main, "Settings", lambda: Settings(_env_file=None))
-    monkeypatch.setattr("sys.argv", ["main.py", "nostalgia"])
+    monkeypatch.setattr("sys.argv", ["cli.generate", "nostalgia"])
     with pytest.raises(ValueError, match="billable"):
         main.main()
 

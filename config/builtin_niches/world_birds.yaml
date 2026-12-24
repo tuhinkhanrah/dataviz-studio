@@ -1,0 +1,29 @@
+adapter: story
+behavior: nature
+voice: en-US-EmmaNeural
+category_id: '27'
+description: Explore the world of birds, their habitats, behaviors, and remarkable
+  adaptations. Discover the variety of life in the skies and beyond.
+keywords:
+- bird facts
+- wild birds
+- bird species
+- bird behavior
+- bird habitats
+- bird adaptations
+- birds of the world
+- wildlife facts
+hashtags:
+- '#Birds'
+- '#BirdFacts'
+- '#Wildlife'
+hashtag_topics:
+- tag: '#Owls'
+  terms:
+  - owl
+  - owls
+- tag: '#Eagles'
+  terms:
+  - eagle
+  - eagles
+catalog_ref: world_birds

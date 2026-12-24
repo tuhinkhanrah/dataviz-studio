@@ -7,7 +7,53 @@ import pytest
 
 from config.settings import Settings
 from core.models import ScriptScene
-from services.audio_engine import EdgeSpeechSynthesizer, _speech_text, validate_resume_voice
+from services.audio_engine import EdgeSpeechSynthesizer, _speech_text, prepare_narration, validate_resume_voice
+
+
+def test_prepare_narration_reuses_only_complete_saved_audio(tmp_path):
+    class Engine:
+        def __init__(self):
+            self.calls = 0
+
+        async def synthesize_scenes(self, scenes, destination):
+            self.calls += 1
+            destination.mkdir(exist_ok=True)
+            paths = [destination / f"scene_{index:02d}.mp3" for index in range(1, len(scenes) + 1)]
+            for path in paths:
+                path.write_bytes(b"audio")
+            return paths
+
+    engine = Engine()
+    scenes = [ScriptScene(title="One", narration="One"), ScriptScene(title="Two", narration="Two")]
+    first, timings = asyncio.run(prepare_narration(engine, scenes, tmp_path, timed=False, reuse_existing=True))
+    assert timings is None and engine.calls == 1
+    assert asyncio.run(prepare_narration(engine, scenes, tmp_path, timed=False, reuse_existing=True))[0] == first
+    assert engine.calls == 1
+    first[1].unlink()
+    asyncio.run(prepare_narration(engine, scenes, tmp_path, timed=False, reuse_existing=True))
+    assert engine.calls == 2
+    asyncio.run(prepare_narration(engine, scenes, tmp_path, timed=False, reuse_existing=False))
+    assert engine.calls == 3
+
+
+@pytest.mark.parametrize("saved", ["continuous_visuals", "scene_images", "image_story", "hybrid_visuals"])
+def test_prepare_narration_never_recreates_missing_timing_after_visual_planning(tmp_path, saved):
+    (tmp_path / saved).mkdir()
+    scenes = [ScriptScene(title="One", narration="One")]
+    with pytest.raises(ValueError, match="missing narration or timing files"):
+        asyncio.run(prepare_narration(object(), scenes, tmp_path, timed=True, reuse_existing=True))
+
+
+def test_prepare_narration_does_not_replace_partial_provenance_bound_audio(tmp_path):
+    audio = tmp_path / "audio"
+    audio.mkdir()
+    existing = audio / "scene_01.mp3"
+    existing.write_bytes(b"saved audio")
+    (tmp_path / "narration_provenance.json").write_text("{}")
+    scenes = [ScriptScene(title="One", narration="One"), ScriptScene(title="Two", narration="Two")]
+    with pytest.raises(ValueError, match="missing audio"):
+        asyncio.run(prepare_narration(object(), scenes, tmp_path, timed=False, reuse_existing=True))
+    assert existing.read_bytes() == b"saved audio"
 
 
 def test_configured_niche_voices_and_default_fallback() -> None:
@@ -19,6 +65,7 @@ def test_configured_niche_voices_and_default_fallback() -> None:
         "city_history": "en-US-BrianNeural", "world_land_animals": "en-US-AvaNeural",
         "world_aquatic_animals": "en-US-AvaNeural", "world_trees": "en-US-JennyNeural",
         "world_birds": "en-US-EmmaNeural", "world_flowers": "en-US-JennyNeural",
+        "world_insects": "en-US-AvaNeural",
     }
     assert {name: settings.voice_for_niche(name) for name in expected} == expected
     assert settings.voice_for_niche("unconfigured") == "en-US-FallbackNeural"

@@ -26,5 +26,13 @@ def test_subtitles_split_long_text_into_readable_lines() -> None:
     assert all(len(chunk) <= 84 for chunk in chunks)
 
 
+def test_subtitles_balance_final_short_fragment() -> None:
+    text = "That ranks at the 90th percentile across 60 prior weekly changes, extending a drop from 6.352 dollars per gallon on October 26."
+    chunks = FFmpegVideoAssembler._subtitle_chunks(text, max_characters=42)
+    assert " ".join(chunks) == text
+    assert all(len(chunk) <= 42 for chunk in chunks)
+    assert min(map(len, chunks)) >= 20
+
+
 def test_srt_time_formats_milliseconds() -> None:
     assert FFmpegVideoAssembler._srt_time(61.234) == "00:01:01,234"

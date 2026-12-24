@@ -1,0 +1,22 @@
+adapter: story
+behavior: standard
+voice: null
+category_id: '27'
+description: Discover the stories of companies, their innovations, changes, and legacies
+  through the evidence of their histories.
+keywords:
+- business history
+- company stories
+- corporate history
+- company origins
+- business documentaries
+hashtags:
+- '#BusinessHistory'
+- '#BusinessStories'
+- '#CompanyHistory'
+hashtag_topics:
+- tag: '#Business'
+  terms:
+  - company
+  - business
+catalog_ref: business_history

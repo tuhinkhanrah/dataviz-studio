@@ -19,20 +19,18 @@ logger = logging.getLogger(__name__)
 
 class TechSECNiche(BaseNiche, Niche):
     name = "tech_sec"
-    _catalog = load_catalog(name, TechCatalog)
-    title = _catalog.title
-    source = _catalog.source
-    persona = _catalog.persona
-    _companies = _catalog.companies
-    _tickers = _catalog.tickers
-    _metrics = _catalog.metrics
-    _derived_metrics = _catalog.derived_metrics
 
     def __init__(
         self,
         settings: Settings,
         session: requests.Session | None = None,
+        *, catalog: TechCatalog | None = None, name: str | None = None,
     ) -> None:
+        self.name = name or type(self).name
+        self._catalog = catalog or load_catalog(type(self).name, TechCatalog)
+        self.title, self.source, self.persona = self._catalog.title, self._catalog.source, self._catalog.persona
+        self._companies, self._tickers = self._catalog.companies, self._catalog.tickers
+        self._metrics, self._derived_metrics = self._catalog.metrics, self._catalog.derived_metrics
         self.settings = settings
         self._session = session if session is not None else create_http_session()
         self._facts_cache: OrderedDict[str, dict[str, Any]] = OrderedDict()

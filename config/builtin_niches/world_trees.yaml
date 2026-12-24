@@ -1,0 +1,30 @@
+adapter: story
+behavior: nature
+voice: en-US-JennyNeural
+category_id: '27'
+description: Discover the stories of trees around the world, from how they grow to
+  the habitats they support and the roles they play in nature.
+keywords:
+- tree facts
+- trees of the world
+- tree species
+- forests
+- tree biology
+- forest ecosystems
+- tree adaptations
+- nature facts
+- plant life
+hashtags:
+- '#Trees'
+- '#TreeFacts'
+- '#Nature'
+hashtag_topics:
+- tag: '#Baobab'
+  terms:
+  - baobab
+  - baobabs
+- tag: '#OakTrees'
+  terms:
+  - oak
+  - oaks
+catalog_ref: world_trees

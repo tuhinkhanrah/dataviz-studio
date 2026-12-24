@@ -3,6 +3,7 @@ import logging
 import math
 import os
 import random
+import shlex
 import tempfile
 import time
 from datetime import datetime, time as wall_time, timedelta, timezone
@@ -181,6 +182,38 @@ def validate_caption_file(captions: Path) -> None:
         raise ValueError("Caption file must be nonempty and no larger than 20 MiB.")
 
 
+def validate_channel_description(description: str) -> None:
+    if not description.strip() or len(description) > 1000:
+        raise ValueError("Channel description must be nonblank and at most 1,000 characters.")
+
+
+def merge_channel_keywords(existing: str, keywords: list[str]) -> str:
+    if not keywords or any(
+        not isinstance(keyword, str) or not keyword.strip() or keyword != keyword.strip()
+        or '"' in keyword or "\\" in keyword or any(char in keyword for char in "\r\n\t")
+        for keyword in keywords
+    ):
+        raise ValueError("Channel keywords must be nonblank strings without quotes or control whitespace.")
+    lexer = shlex.shlex(existing, posix=True)
+    lexer.whitespace_split = True
+    lexer.commenters = ""
+    lexer.quotes = '"'
+    lexer.escape = ""
+    try:
+        present = {keyword.casefold() for keyword in lexer}
+    except ValueError as error:
+        raise ValueError("Existing channel keywords are malformed; inspect them in YouTube Studio.") from error
+    additions = []
+    for keyword in keywords:
+        if keyword.casefold() not in present:
+            additions.append(f'"{keyword}"' if " " in keyword else keyword)
+            present.add(keyword.casefold())
+    combined = " ".join(part for part in (existing.strip(), *additions) if part)
+    if len(combined) > 500:
+        raise ValueError("Combined channel keywords exceed 500 characters; review them in YouTube Studio.")
+    return combined
+
+
 class YouTubePublisher:
     def __init__(self, service: Any, channel_id: str) -> None:
         if not channel_id.strip():
@@ -211,7 +244,7 @@ class YouTubePublisher:
             if not allow_interactive:
                 raise RuntimeError(
                     f"YouTube authorization is required for {niche}. Run "
-                    f"'python youtube.py --niche {niche} list' interactively first."
+                    f"'python -m cli.youtube --niche {niche} list' interactively first."
                 )
             if not settings.youtube_client_secrets_file.is_file():
                 raise FileNotFoundError(
@@ -343,13 +376,63 @@ class YouTubePublisher:
             arguments["pageToken"] = page_token
         return self.service.playlistItems().list(**arguments).execute(num_retries=3)
 
+    def update_channel(
+        self, *, description: str | None = None, keywords: list[str] | None = None,
+    ) -> dict[str, Any]:
+        if description is None and keywords is None:
+            raise ValueError("Specify a channel description or keywords to update.")
+        if description is not None:
+            validate_channel_description(description)
+        if keywords is not None:
+            merge_channel_keywords("", keywords)
+        self._channel_info()
+        response = self.service.channels().list(
+            part="snippet,brandingSettings", mine=True,
+        ).execute(num_retries=3)
+        items = response.get("items") if isinstance(response, dict) else None
+        if (not isinstance(items, list) or len(items) != 1
+                or not isinstance(items[0], dict) or items[0].get("id") != self.channel_id):
+            raise ValueError("YouTube returned a different or ambiguous channel.")
+        item = items[0]
+        branding = item.get("brandingSettings")
+        if not isinstance(branding, dict) or not isinstance(branding.get("channel"), dict):
+            raise RuntimeError("YouTube did not return channel branding settings; cannot safely update.")
+        current = branding["channel"]
+        writable = (
+            "description", "keywords", "trackingAnalyticsAccountId",
+            "unsubscribedTrailer", "defaultLanguage", "country",
+        )
+        channel = {key: current[key] for key in writable if key in current}
+        if not channel.get("defaultLanguage"):
+            snippet = item.get("snippet", {})
+            if not isinstance(snippet, dict) or not snippet.get("defaultLanguage"):
+                raise RuntimeError(
+                    "YouTube did not return the channel's default language; "
+                    "set it in YouTube Studio before updating branding."
+                )
+            channel["defaultLanguage"] = snippet["defaultLanguage"]
+        if description is not None:
+            channel["description"] = description
+        if keywords is not None:
+            existing = channel.get("keywords", "")
+            if not isinstance(existing, str):
+                raise RuntimeError("YouTube returned invalid channel keywords.")
+            channel["keywords"] = merge_channel_keywords(existing, keywords)
+        result = self.service.channels().update(
+            part="brandingSettings",
+            body={"id": self.channel_id, "brandingSettings": {"channel": channel}},
+        ).execute(num_retries=3)
+        if not isinstance(result, dict) or result.get("id") != self.channel_id:
+            raise RuntimeError("YouTube returned an unexpected channel response; check Studio before retrying.")
+        return result
+
     def update_video(
         self, video_id: str, *, title: str | None = None, description: str | None = None,
         tags: list[str] | None = None, category_id: str | None = None,
         default_language: str | None = None, audio_language: str | None = None,
         privacy: Privacy | None = None, publish_at: datetime | None = None,
         cancel_schedule: bool = False, made_for_kids: bool | None = None,
-        synthetic_media: bool | None = None,
+        synthetic_media: bool | None = None, expected_description: str | None = None,
     ) -> dict[str, Any]:
         snippet_changes = {
             "title": title, "description": description, "tags": tags,
@@ -371,6 +454,10 @@ class YouTubePublisher:
         if publish_at is not None:
             status_changes.update(privacyStatus="private", publishAt=_youtube_time(publish_at))
         existing = self.get_video(video_id)
+        if expected_description is not None:
+            current_snippet = existing.get("snippet", {})
+            if not isinstance(current_snippet, dict) or current_snippet.get("description", "") != expected_description:
+                raise RuntimeError("Video description changed; inspect it before retrying.")
         body: dict[str, Any] = {"id": video_id}
         if snippet_changes:
             current = existing.get("snippet", {})

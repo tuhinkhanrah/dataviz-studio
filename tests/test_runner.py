@@ -3,7 +3,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import MagicMock
 
-import runner
+from cli import runner
 from config.settings import Settings
 
 
@@ -46,7 +46,29 @@ def test_runner_reloads_poll_interval_and_launches_fresh_checks(tmp_path, monkey
 
     assert stop.waits == [5, 10]
     assert run.call_count == 2
+    assert run.call_args.args[0][:3] == [runner.sys.executable, "-m", "cli.schedule"]
     assert run.call_args.args[0][-2:] == ["--config", str(config)]
+
+
+def test_runner_launches_scheduler_module(tmp_path, monkeypatch):
+    config = tmp_path / "schedule.yaml"
+    write_config(config, 5)
+    monkeypatch.setenv("DATAVIZ_ENV_FILE", str(tmp_path / "missing.env"))
+    stop = ControlledStop(lambda event: setattr(event, "stopped", True))
+    subprocess_run = runner.subprocess.run
+    completed = []
+
+    def run(*args, **kwargs):
+        result = subprocess_run(*args, **kwargs, capture_output=True, text=True)
+        completed.append(result)
+        return result
+
+    monkeypatch.setattr(runner.subprocess, "run", run)
+    runner.run_loop(config, stop, Settings(_env_file=None, state_dir=tmp_path))
+
+    assert len(completed) == 1
+    assert completed[0].returncode == 0, completed[0].stderr
+    assert "No enabled schedule slots are due" in completed[0].stderr
 
 
 def test_runner_reports_invalid_config_and_recovers(tmp_path, monkeypatch, caplog):
@@ -138,3 +160,36 @@ def test_runner_retries_failed_notification(tmp_path, monkeypatch):
     monkeypatch.setattr(runner, "notify_failure", notify)
     runner.run_loop(config, stop)
     assert notify.call_count == 2
+
+
+def test_runner_persists_one_failure_event_until_recovery(tmp_path, monkeypatch):
+    config = tmp_path / "schedule.yaml"
+    write_config(config, 5)
+    stop = ControlledStop(lambda event: setattr(event, "stopped", len(event.waits) == 4))
+    monkeypatch.setattr(runner.subprocess, "run", MagicMock(side_effect=[
+        SimpleNamespace(returncode=1), SimpleNamespace(returncode=1),
+        SimpleNamespace(returncode=0), SimpleNamespace(returncode=1),
+    ]))
+    settings = Settings(_env_file=None, state_dir=tmp_path / "state", notifications_enabled=True)
+    runner.run_loop(config, stop, settings)
+    events = runner.NotificationStore(settings.state_dir).pending(
+        runner.datetime.now(runner.timezone.utc),
+    )
+    assert [(event.kind, event.stage) for event, _ in events] == [
+        ("runner_failed", "scheduler_failed"), ("runner_failed", "scheduler_failed"),
+    ]
+
+
+def test_main_keeps_heartbeat_active_while_running_checks(tmp_path, monkeypatch):
+    settings = Settings(_env_file=None, state_dir=tmp_path, notifications_enabled=True)
+    monkeypatch.setattr(runner, "Settings", lambda **kwargs: settings)
+    monkeypatch.setattr(runner.signal, "signal", lambda *args: None)
+    monkeypatch.setattr("sys.argv", ["cli.runner", "--config", "unused.yaml"])
+    heartbeat = tmp_path / "runner-heartbeat.json"
+
+    def check_heartbeat(*args):
+        assert json.loads(heartbeat.read_text())["stopped"] is False
+
+    monkeypatch.setattr(runner, "run_loop", check_heartbeat)
+    assert runner.main() == 0
+    assert json.loads(heartbeat.read_text())["stopped"] is True

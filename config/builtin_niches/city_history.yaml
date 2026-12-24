@@ -1,0 +1,25 @@
+adapter: story
+behavior: city_history
+voice: en-US-BrianNeural
+category_id: '27'
+description: Every city has a story. Discover how cities began, grew, and changed
+  through the people and events that shaped them.
+keywords:
+- history of cities
+- history of American cities
+- history of European cities
+- ancient cities
+- urban history
+- city origins
+- city development
+- historical places
+hashtags:
+- '#CityHistory'
+- '#UrbanHistory'
+- '#History'
+hashtag_topics:
+- tag: '#AncientCities'
+  terms:
+  - ancient city
+  - ancient cities
+catalog_ref: city_history

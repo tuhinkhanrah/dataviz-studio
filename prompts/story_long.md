@@ -1,3 +1,3 @@
 Create 25 to 30 scenes with 1,350 to 1,500 spoken words total.
 
-Establish the subject and a compelling, reference-supported detail or question early. Develop the story through clear sections and provide meaningful context and payoff as it progresses. End with a supported takeaway; do not delay the answer merely for suspense or exaggerate what the evidence supports.
+Begin the first scene's narration with a question supported by the reference. Establish the subject unless the persona explicitly requests a guessing format; in that case, provide clues without naming the answer until the final scene. Develop the story through clear sections and provide meaningful context and payoff as it progresses. End the final scene with a statement answering the opening question; do not delay the answer merely for suspense unless the persona explicitly requests a guessing format, and do not exaggerate what the evidence supports.

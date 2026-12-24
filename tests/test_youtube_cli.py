@@ -10,9 +10,134 @@ import httplib2
 from googleapiclient.errors import HttpError
 from PIL import Image
 
-import youtube
+from cli import youtube
 from config.settings import Settings
 from core.models import DatasetSummary, MetricSeries, Observation, ScriptBlueprint, ScriptScene
+from services.video_hashtags import append_video_hashtags
+
+
+@pytest.mark.parametrize("niche", youtube.NicheFactory.names())
+def test_configured_channel_keywords_are_valid_for_each_niche(niche: str) -> None:
+    assert youtube._channel_keywords(niche)
+
+
+@pytest.mark.parametrize("niche", youtube.NicheFactory.names())
+def test_channel_description_and_video_hashtags_exist_for_each_niche(niche: str) -> None:
+    assert 0 < len(youtube._channel_description(niche)) <= 1000
+    result = append_video_hashtags(niche, "A title", "A description")
+    assert result.startswith("A description\n\n")
+    assert len(result.splitlines()[-1].split()) == 3
+
+
+def test_video_hashtags_use_matching_topics_and_avoid_duplicate_existing_hashtags() -> None:
+    result = append_video_hashtags(
+        "economics", "Housing market and mortgage rates", "Prices changed. #economics",
+    )
+    assert result == "Prices changed. #economics\n\n#HousingMarket #MortgageRates"
+    assert append_video_hashtags("economics", "Housing market", result) == result
+
+
+def test_video_hashtags_reject_description_that_cannot_fit() -> None:
+    with pytest.raises(ValueError, match="5,000-character limit"):
+        append_video_hashtags("economics", "Housing", "x" * 5000)
+
+
+def test_video_hashtags_reject_unknown_niches() -> None:
+    with pytest.raises(ValueError, match="Unknown YouTube niche"):
+        append_video_hashtags("unknown", "Title", "Description")
+
+
+def test_channel_command_uses_saved_description(monkeypatch) -> None:
+    publisher = MagicMock()
+    publisher.update_channel.return_value = {"id": "channel-one"}
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "cli.youtube", "--niche", "economics", "channel", "--use-description",
+    ])
+
+    assert youtube.main() == 0
+    publisher.update_channel.assert_called_once_with(
+        description=youtube._channel_description("economics"), keywords=None,
+    )
+
+
+def test_hashtags_command_updates_existing_video_without_reuploading(monkeypatch) -> None:
+    publisher = MagicMock()
+    publisher.get_video.return_value = {"snippet": {
+        "title": "Housing market and mortgage rates", "description": "Original description",
+    }}
+    publisher.update_video.return_value = {"id": "video-one"}
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "cli.youtube", "--niche", "economics", "hashtags", "video-one", "--audio-language", "en-US",
+    ])
+
+    assert youtube.main() == 0
+    publisher.update_video.assert_called_once_with(
+        "video-one",
+        description="Original description\n\n#HousingMarket #MortgageRates #Economics",
+        audio_language="en-US", expected_description="Original description",
+    )
+    publisher.create_video.assert_not_called()
+
+
+def test_hashtags_command_does_not_update_video_with_three_existing_hashtags(monkeypatch) -> None:
+    publisher = MagicMock()
+    publisher.get_video.return_value = {"snippet": {
+        "title": "Housing", "description": "Description #One #Two #Three",
+    }}
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", ["cli.youtube", "--niche", "economics", "hashtags", "video-one"])
+
+    assert youtube.main() == 0
+    publisher.update_video.assert_not_called()
+
+
+def test_channel_command_applies_description_and_configured_keywords(monkeypatch, capsys) -> None:
+    publisher = MagicMock()
+    publisher.update_channel.return_value = {"id": "channel-one"}
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "cli.youtube", "--niche", "tech_sec", "channel",
+        "--description", "Channel description", "--apply-keywords",
+    ])
+
+    assert youtube.main() == 0
+
+    publisher.update_channel.assert_called_once_with(
+        description="Channel description", keywords=youtube._channel_keywords("tech_sec"),
+    )
+    assert json.loads(capsys.readouterr().out)["id"] == "channel-one"
+
+
+@pytest.mark.parametrize("args", [[], ["--description", ""], ["--description", "x" * 1001]])
+def test_invalid_channel_command_fails_before_authorization(monkeypatch, args) -> None:
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", ["cli.youtube", "--niche", "economics", "channel", *args])
+
+    with pytest.raises(ValueError):
+        youtube.main()
+    authorize.assert_not_called()
+
+
+def test_channel_command_rejects_invalid_keywords_before_authorization(monkeypatch) -> None:
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube, "get_plugin", lambda _: SimpleNamespace(keywords=['bad"keyword']))
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "cli.youtube", "--niche", "economics", "channel", "--apply-keywords",
+    ])
+
+    with pytest.raises(ValueError, match="Channel keywords"):
+        youtube.main()
+    authorize.assert_not_called()
 
 
 def test_upload_metadata_uses_saved_run_and_eastern_schedule(tmp_path: Path) -> None:
@@ -39,6 +164,7 @@ def test_upload_metadata_uses_saved_run_and_eastern_schedule(tmp_path: Path) -> 
 
     assert metadata.title == "A video title"
     assert "Mortgage rate: https://example.org" in metadata.description
+    assert "#MortgageRates" in metadata.description
     assert metadata.body()["status"]["publishAt"] == "2029-07-15T13:00:00Z"
     assert metadata.category_id == "27"
 
@@ -51,7 +177,7 @@ def test_upload_invalid_thumbnail_fails_before_authorization(
     authorize = MagicMock()
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--title", "Title", "--thumbnail", str(tmp_path / "missing.png"),
     ])
 
@@ -73,7 +199,7 @@ def test_upload_reports_video_id_when_thumbnail_fails(
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *a: publisher)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--title", "Title", "--thumbnail", str(thumbnail),
     ])
 
@@ -103,6 +229,40 @@ def _saved_data_run(path: Path, video_format: str, visual_mode: str) -> None:
     }))
 
 
+@pytest.mark.skipif(not shutil.which("ffmpeg") or not shutil.which("ffprobe"), reason="FFmpeg required")
+def test_upload_rejects_invalid_generated_video_before_authorization(tmp_path, monkeypatch):
+    _saved_data_run(tmp_path, "short", "ai_video")
+    video = tmp_path / "final_short.mp4"
+    video.write_bytes(b"not a video")
+    authorize = MagicMock()
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video), "--title", "Title",
+    ])
+    with pytest.raises(ValueError, match="Cannot inspect video"):
+        youtube.main()
+    authorize.assert_not_called()
+
+
+def test_upload_external_file_does_not_require_generated_video_format(tmp_path, monkeypatch):
+    _saved_data_run(tmp_path, "short", "ai_video")
+    video = tmp_path / "external.mp4"
+    video.write_bytes(b"external video")
+    publisher = MagicMock()
+    publisher.create_video.return_value = {"id": "video-one", "status": {"privacyStatus": "private"}}
+    validator = MagicMock()
+    monkeypatch.setattr(youtube, "VideoValidator", validator)
+    monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
+    monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
+    monkeypatch.setattr("sys.argv", [
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video), "--title", "Title",
+    ])
+    assert youtube.main() == 0
+    validator.assert_not_called()
+    publisher.create_video.assert_called_once()
+
+
 @pytest.mark.parametrize(
     ("filename", "expected_size", "expected_color"),
     [("final_short.mp4", (1080, 1920), "blue"),
@@ -123,6 +283,7 @@ def test_upload_generates_chart_thumbnail_before_upload(
     publisher.create_video.return_value = {"id": "video-one", "status": {"privacyStatus": "private"}}
     generator = MagicMock(wraps=youtube.create_thumbnail)
     monkeypatch.setattr(youtube, "create_thumbnail", generator)
+    monkeypatch.setattr(youtube, "VideoValidator", MagicMock())
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
 
     def authorize(*args):
@@ -131,7 +292,7 @@ def test_upload_generates_chart_thumbnail_before_upload(
 
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--from-run", str(tmp_path), "--title", "Custom title", "--generate-thumbnail",
     ])
 
@@ -151,8 +312,13 @@ def test_upload_generates_chart_thumbnail_before_upload(
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="FFmpeg is required for video thumbnails")
-def test_upload_generates_thumbnail_from_ai_video(tmp_path, monkeypatch) -> None:
+@pytest.mark.parametrize("legacy", [False, True])
+def test_upload_generates_thumbnail_from_ai_video(tmp_path, monkeypatch, legacy) -> None:
     _saved_data_run(tmp_path, "short", "ai_video")
+    if not legacy:
+        (tmp_path / "run_metadata.json").write_text(json.dumps({
+            "video_format": "short", "ai_video_only": True,
+        }))
     video = tmp_path / "final_short.mp4"
     subprocess.run([
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "lavfi", "-i",
@@ -160,10 +326,11 @@ def test_upload_generates_thumbnail_from_ai_video(tmp_path, monkeypatch) -> None
     ], check=True)
     publisher = MagicMock()
     publisher.create_video.return_value = {"id": "video-one", "status": {"privacyStatus": "private"}}
+    monkeypatch.setattr(youtube, "VideoValidator", MagicMock())
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--from-run", str(tmp_path), "--generate-thumbnail",
     ])
 
@@ -191,6 +358,20 @@ def test_story_thumbnail_uses_video_frame(tmp_path, monkeypatch) -> None:
     )
 
 
+@pytest.mark.parametrize("visual_mode", ["images", "hybrid"])
+def test_data_visual_thumbnail_uses_video_frame(tmp_path, monkeypatch, visual_mode) -> None:
+    (tmp_path / "run_metadata.json").write_text(json.dumps({
+        "video_format": "short", "visual_mode": visual_mode,
+    }))
+    video = tmp_path / "final_short.mp4"
+    create = MagicMock(return_value=tmp_path / "thumbnail.png")
+    monkeypatch.setattr(youtube, "create_thumbnail", create)
+    youtube._generate_run_thumbnail(tmp_path, video, "Data title")
+    create.assert_called_once_with(
+        tmp_path, "short", video_path=video, overwrite=False, title="Data title",
+    )
+
+
 def test_generated_thumbnail_does_not_overwrite_existing_file(tmp_path, monkeypatch) -> None:
     _saved_data_run(tmp_path, "short", "charts")
     video = tmp_path / "final_short.mp4"
@@ -201,7 +382,7 @@ def test_generated_thumbnail_does_not_overwrite_existing_file(tmp_path, monkeypa
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--from-run", str(tmp_path), "--generate-thumbnail",
     ])
 
@@ -218,7 +399,7 @@ def test_generated_thumbnail_requires_saved_run_before_authorization(tmp_path, m
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--title", "Title", "--generate-thumbnail",
     ])
 
@@ -235,7 +416,7 @@ def test_generated_thumbnail_requires_unambiguous_all_format_video(tmp_path, mon
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--from-run", str(tmp_path), "--generate-thumbnail",
     ])
 
@@ -257,7 +438,7 @@ def test_generated_short_thumbnail_requires_vertical_chart_for_all_format_run(
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--from-run", str(tmp_path), "--generate-thumbnail",
     ])
 
@@ -287,10 +468,11 @@ def test_generated_thumbnail_failure_after_upload_preserves_id_and_image(
     publisher = MagicMock()
     publisher.create_video.return_value = {"id": "video-one", "status": {"privacyStatus": "private"}}
     publisher.wait_for_processing.side_effect = TimeoutError("still processing")
+    monkeypatch.setattr(youtube, "VideoValidator", MagicMock())
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "upload", "--file", str(video),
+        "cli.youtube", "--niche", "economics", "upload", "--file", str(video),
         "--from-run", str(tmp_path), "--generate-thumbnail",
     ])
 
@@ -316,7 +498,7 @@ def test_existing_video_generates_and_sets_thumbnail_from_local_video(
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "cli.youtube", "--niche", "economics", "thumbnail", "video-one",
         "--generate-thumbnail", "--from-run", str(tmp_path),
     ])
 
@@ -352,7 +534,7 @@ def test_existing_video_can_select_local_output_from_all_format_run(tmp_path, mo
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "cli.youtube", "--niche", "economics", "thumbnail", "video-one",
         "--generate-thumbnail", "--from-run", str(tmp_path), "--video", str(short),
     ])
 
@@ -373,7 +555,7 @@ def test_existing_video_requires_explicit_choice_if_run_has_two_outputs(tmp_path
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "cli.youtube", "--niche", "economics", "thumbnail", "video-one",
         "--generate-thumbnail", "--from-run", str(tmp_path),
     ])
 
@@ -388,7 +570,7 @@ def test_existing_video_generated_thumbnail_requires_run(tmp_path, monkeypatch) 
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "cli.youtube", "--niche", "economics", "thumbnail", "video-one",
         "--generate-thumbnail",
     ])
 
@@ -406,7 +588,7 @@ def test_existing_video_generated_thumbnail_preserves_existing_image(tmp_path, m
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "cli.youtube", "--niche", "economics", "thumbnail", "video-one",
         "--generate-thumbnail", "--from-run", str(tmp_path),
     ])
 
@@ -424,7 +606,7 @@ def test_existing_video_still_accepts_thumbnail_file(tmp_path, monkeypatch) -> N
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", lambda *args: publisher)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "thumbnail", "video-one",
+        "cli.youtube", "--niche", "economics", "thumbnail", "video-one",
         "--file", str(thumbnail),
     ])
 
@@ -437,7 +619,7 @@ def test_delete_confirmation_is_checked_before_authorization(monkeypatch: pytest
     authorize = MagicMock()
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "tech_sec", "delete", "video-one", "--confirm", "other",
+        "cli.youtube", "--niche", "tech_sec", "delete", "video-one", "--confirm", "other",
     ])
     with pytest.raises(ValueError, match="--confirm"):
         youtube.main()
@@ -450,7 +632,7 @@ def test_banner_command_validates_before_authorizing_and_updates_channel(tmp_pat
     monkeypatch.setattr(youtube.YouTubePublisher, "authorize", authorize)
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr("sys.argv", [
-        "youtube.py", "--niche", "economics", "banner", "--file", str(banner),
+        "cli.youtube", "--niche", "economics", "banner", "--file", str(banner),
     ])
     with pytest.raises(ValueError, match="Banner"):
         youtube.main()
@@ -479,13 +661,34 @@ def test_new_niche_uploads_have_channel_settings_and_categories(niche: str, cate
 
 @pytest.mark.parametrize(
     "niche",
-    ["world_land_animals", "world_aquatic_animals", "world_trees", "world_birds", "world_flowers"],
+    ["world_land_animals", "world_aquatic_animals", "world_trees", "world_birds", "world_flowers",
+     "world_insects"],
 )
 def test_nature_manual_upload_defaults_to_education_category(niche: str) -> None:
     args = youtube.build_parser().parse_args([
         "--niche", niche, "upload", "--file", "video.mp4", "--title", "Title",
     ])
     assert youtube._upload_metadata(args).category_id == "27"
+
+
+def test_story_manual_upload_category_matches_scheduler_and_allows_override() -> None:
+    args = youtube.build_parser().parse_args([
+        "--niche", "world_history", "upload", "--file", "video.mp4", "--title", "Title",
+    ])
+    assert youtube._upload_metadata(args).category_id == "27"
+    args.category = "22"
+    assert youtube._upload_metadata(args).category_id == "22"
+
+
+def test_manual_upload_uses_configured_niche_category(monkeypatch) -> None:
+    categories = MagicMock()
+    categories.category_for.return_value = "22"
+    monkeypatch.setattr(youtube, "YouTubeCategories", lambda: categories)
+    args = youtube.build_parser().parse_args([
+        "--niche", "world_history", "upload", "--file", "video.mp4", "--title", "Title",
+    ])
+    assert youtube._upload_metadata(args).category_id == "22"
+    categories.category_for.assert_called_once_with("world_history")
 
 
 def test_trending_command_uses_public_api_key_and_chart_options(
@@ -624,7 +827,7 @@ def test_trend_options_are_validated_before_api_call(
 def test_trend_main_does_not_require_niche_or_oauth(
     monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture,
 ) -> None:
-    monkeypatch.setattr("sys.argv", ["youtube.py", "trending", "--region", "US"])
+    monkeypatch.setattr("sys.argv", ["cli.youtube", "trending", "--region", "US"])
     monkeypatch.setattr(youtube, "Settings", lambda: Settings(_env_file=None))
     monkeypatch.setattr(youtube, "_fetch_trending", lambda args, settings: {"videos": []})
     authorize = MagicMock()

@@ -9,7 +9,9 @@ import requests
 from config.settings import Settings
 from config.catalogs import SpaceStoryCatalog, SpaceStoryTopic, StoryCatalog, load_catalog, load_story_catalog
 from core.http import create_http_session
+from core.niche_policy import behavior_for
 from core.models import StoryContext, Topic
+from niches.food_content import cattle_meat_source_term
 from niches.story_rotation import StoryRotation
 
 
@@ -20,11 +22,32 @@ class ResearchSourceUnavailable(ValueError):
     pass
 
 
+def _prioritize_sections(text: str, pattern: re.Pattern) -> str:
+    sections = re.split(r"(?m)(?=^==\s*[^=\n].*?==\s*$)", text)
+    lead, body = sections[0], sections[1:]
+    relevant = [section for section in body if pattern.search(section.split("\n", 1)[0])]
+    if not relevant:
+        return text[:30000]
+    others = [section for section in body if section not in relevant]
+    intro = lead[:4000]
+    per_section = min(4000, max(1, (30000 - len(intro) - len(relevant)) // len(relevant)))
+    return "\n".join([intro, *(section[:per_section] for section in relevant),
+                      *(section[:4000] for section in others)])[:30000]
+
+
 class StoryNiche:
     story_kind: Literal["general", "nature"] = "general"
     catalog_name: str | None = None
 
-    def __init__(self, settings: Settings, session: requests.Session | None = None) -> None:
+    def __init__(
+        self, settings: Settings, session: requests.Session | None = None, *,
+        name: str | None = None, catalog: StoryCatalog | None = None, catalog_ref: str | None = None,
+    ) -> None:
+        if name is not None:
+            self.name = name
+        self._configured_catalog = catalog
+        if catalog_ref is not None:
+            self.catalog_name = catalog_ref
         self.settings = settings
         self._session = session if session is not None else create_http_session()
         self._catalog = self._load_catalog()
@@ -36,7 +59,7 @@ class StoryNiche:
         self._entries = {entry.id: entry for entry in self._catalog.topics}
 
     def _load_catalog(self) -> StoryCatalog:
-        return load_story_catalog(self.catalog_name or self.name)
+        return self._configured_catalog or load_story_catalog(self.catalog_name or self.name)
 
     def topics(self) -> list[Topic]:
         return list(self._topics.values())
@@ -117,7 +140,7 @@ class StoryNiche:
         )
 
     def _prepare_research(self, text: str, title: str) -> str:
-        if self.name == "city_history":
+        if behavior_for(self.name) == "city_history":
             heading = re.search(r"(?im)^==\s*(?:history|early history)\s*==$", text)
             if heading:
                 following = re.search(r"(?m)^==[^=].*?==\s*$", text[heading.end():])
@@ -138,6 +161,39 @@ class WorldHistoryNiche(StoryNiche):
 
 class CityHistoryNiche(StoryNiche):
     name = "city_history"
+
+
+class CityTimeMachineNiche(StoryNiche):
+    name = "city_time_machine"
+    _relevant_section = re.compile(r"\b(history|foundation|early|modern|development|growth)\b", re.IGNORECASE)
+
+    def _prepare_research(self, text: str, title: str) -> str:
+        return _prioritize_sections(text, self._relevant_section)
+
+
+class EngineeringNiche(StoryNiche):
+    name = "engineering"
+
+
+class BusinessHistoryNiche(StoryNiche):
+    name = "business_history"
+
+
+class FoodHistoryNiche(StoryNiche):
+    name = "food_history"
+    _relevant_section = re.compile(
+        r"\b(history|origins?|etymology|spread|migration|trade|cultural significance)\b",
+        re.IGNORECASE,
+    )
+
+    def _prepare_research(self, text: str, title: str) -> str:
+        term = cattle_meat_source_term(title, text)
+        if term:
+            raise ResearchSourceUnavailable(
+                f"Food-history source {title!r} mentions excluded cattle meat {term!r} in its introduction; "
+                "review or remove this candidate before retrying."
+            )
+        return _prioritize_sections(text, self._relevant_section)
 
 
 class ScienceSpaceStoryNiche(StoryNiche):
@@ -236,18 +292,7 @@ class NatureNiche(StoryNiche):
     )
 
     def _prepare_research(self, text: str, title: str) -> str:
-        sections = re.split(r"(?m)(?=^==\s*[^=\n].*?==\s*$)", text)
-        lead, body = sections[0], sections[1:]
-        relevant = [section for section in body
-                    if self._relevant_section.search(section.split("\n", 1)[0])]
-        if not relevant:
-            return text[:30000]
-        others = [section for section in body if section not in relevant]
-        intro = lead[:4000]
-        per_section = min(4000, max(1, (30000 - len(intro) - len(relevant)) // len(relevant)))
-        selected = [intro, *(section[:per_section] for section in relevant),
-                    *(section[:4000] for section in others)]
-        return "\n".join(selected)[:30000]
+        return _prioritize_sections(text, self._relevant_section)
 
 
 class WorldLandAnimalsNiche(NatureNiche):
@@ -270,9 +315,13 @@ class WorldFlowersNiche(NatureNiche):
     name = "world_flowers"
 
 
+class WorldInsectsNiche(NatureNiche):
+    name = "world_insects"
+
+
 NATURE_NICHE_NAMES = frozenset(
     niche.name for niche in (
         WorldLandAnimalsNiche, WorldAquaticAnimalsNiche, WorldTreesNiche,
-        WorldBirdsNiche, WorldFlowersNiche,
+        WorldBirdsNiche, WorldFlowersNiche, WorldInsectsNiche,
     )
 )

@@ -1,0 +1,40 @@
+adapter: sec
+behavior: standard
+voice: en-US-AndrewNeural
+category_id: '28'
+description: Go beyond the headlines with BigTechLedger. Explore how technology companies
+  grow, invest, and compete through their SEC filings and financial data.
+keywords:
+- big tech earnings
+- SEC filings
+- company financials
+- technology companies
+- revenue growth
+- net income
+- research and development
+- financial data
+- earnings analysis
+- SEC EDGAR
+hashtags:
+- '#TechCompanies'
+- '#CompanyFinancials'
+- '#SECFilings'
+hashtag_topics:
+- tag: '#Revenue'
+  terms:
+  - revenue
+  - revenues
+- tag: '#TechEarnings'
+  terms:
+  - earnings
+  - net income
+  - profits
+- tag: '#ResearchAndDevelopment'
+  terms:
+  - research and development
+  - r&d
+- tag: '#CompanyDebt'
+  terms:
+  - debt
+  - borrowing
+catalog_ref: tech_sec

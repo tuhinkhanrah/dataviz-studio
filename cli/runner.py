@@ -2,21 +2,27 @@ import argparse
 import logging
 import os
 import signal
+import sqlite3
 import subprocess
 import sys
+from contextlib import nullcontext
+from datetime import datetime, timezone
 from pathlib import Path
 from threading import Event
 from urllib.parse import urlsplit
+from uuid import uuid4
 
 import requests
 import yaml
 from pydantic import ValidationError
 
-from schedule import load_config
+from config.schedule import load_config
 from config.settings import Settings
+from services.notification_events import NotificationEvent
+from services.notification_store import NotificationStore
+from services.runner_heartbeat import RunnerHeartbeat
 
 logger = logging.getLogger(__name__)
-SCHEDULER = Path(__file__).resolve().with_name("schedule.py")
 
 
 def notify_failure(settings: Settings, event: str) -> bool:
@@ -41,15 +47,25 @@ def notify_failure(settings: Settings, event: str) -> bool:
         return False
 
 
-def run_loop(config_path: Path, stop: Event) -> None:
+def run_loop(config_path: Path, stop: Event, settings: Settings | None = None) -> None:
     poll_seconds = 900
-    settings = Settings(_env_file=os.environ.get("DATAVIZ_ENV_FILE", ".env"))
+    settings = settings or Settings(_env_file=os.environ.get("DATAVIZ_ENV_FILE", ".env"))
     last_failure = None
+    last_email_failure = None
 
     def report_failure(event: str) -> None:
-        nonlocal last_failure
+        nonlocal last_failure, last_email_failure
         if event != last_failure:
             last_failure = event if notify_failure(settings, event) else None
+        if settings.notifications_enabled and event != last_email_failure:
+            try:
+                NotificationStore(settings.state_dir).enqueue(NotificationEvent(
+                    event_id=f"runner_failed:{uuid4()}", kind="runner_failed",
+                    occurred_at=datetime.now(timezone.utc), stage=event,
+                ))
+                last_email_failure = event
+            except (OSError, sqlite3.Error):
+                logger.error("Could not save runner failure notification; will retry.")
 
     while not stop.is_set():
         try:
@@ -71,7 +87,7 @@ def run_loop(config_path: Path, stop: Event) -> None:
             break
         try:
             result = subprocess.run(
-                [sys.executable, str(SCHEDULER), "--config", str(config_path)],
+                [sys.executable, "-m", "cli.schedule", "--config", str(config_path)],
                 check=False,
             )
         except OSError as error:
@@ -83,6 +99,7 @@ def run_loop(config_path: Path, stop: Event) -> None:
                 report_failure("scheduler_failed")
             else:
                 last_failure = None
+                last_email_failure = None
         stop.wait(poll_seconds)
     logger.info("Runner stopped.")
 
@@ -99,7 +116,10 @@ def main() -> int:
 
     signal.signal(signal.SIGTERM, request_stop)
     signal.signal(signal.SIGINT, request_stop)
-    run_loop(args.config, stop)
+    settings = Settings(_env_file=os.environ.get("DATAVIZ_ENV_FILE", ".env"))
+    heartbeat = RunnerHeartbeat(settings.state_dir) if settings.notifications_enabled else nullcontext()
+    with heartbeat:
+        run_loop(args.config, stop, settings)
     return 0
 
 

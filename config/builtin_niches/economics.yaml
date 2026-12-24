@@ -1,0 +1,54 @@
+adapter: fred
+behavior: standard
+voice: en-US-ChristopherNeural
+category_id: '27'
+description: Explore the numbers shaping the US economy. Econ Charted breaks down
+  housing, inflation, wages, jobs, and more using data from trusted public sources.
+keywords:
+- US economy
+- economic data
+- housing market
+- home prices
+- inflation
+- interest rates
+- wages
+- jobs
+- cost of living
+- FRED data
+hashtags:
+- '#Economics'
+- '#USEconomy'
+- '#EconomicData'
+hashtag_topics:
+- tag: '#HousingMarket'
+  terms:
+  - housing
+  - home prices
+  - house prices
+- tag: '#MortgageRates'
+  terms:
+  - mortgage
+  - mortgages
+- tag: '#Inflation'
+  terms:
+  - inflation
+  - consumer prices
+- tag: '#Jobs'
+  terms:
+  - employment
+  - unemployment
+  - jobs
+- tag: '#Wages'
+  terms:
+  - wages
+  - wage growth
+- tag: '#InterestRates'
+  terms:
+  - interest rates
+  - federal funds
+- tag: '#CostOfLiving'
+  terms:
+  - cost of living
+  - rent
+  - rents
+catalog_ref: economics

@@ -6,7 +6,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 Frequency = Literal["weekly", "monthly", "quarterly", "annual", "irregular"]
 VideoFormat = Literal["all", "long", "short"]
-ChartMode = Literal["chart-only", "split", "ai-generated", "timed-overlay"]
+ChartMode = Literal["ai-generated", "timed-overlay"]
 ChartStyle = Literal["line", "bar_comparison", "dual_axis", "stat_card"]
 
 
@@ -108,7 +108,7 @@ class ScriptScene(BaseModel):
 class ScriptBlueprint(BaseModel):
     title: str = Field(min_length=1, max_length=120)
     hook: str = Field(min_length=1)
-    scenes: list[ScriptScene] = Field(min_length=1, max_length=30)
+    scenes: list[ScriptScene] = Field(min_length=1)
 
     @property
     def short_scene_index(self) -> int:

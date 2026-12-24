@@ -1,0 +1,26 @@
+adapter: story
+behavior: standard
+voice: null
+category_id: '27'
+description: Explore the structures, infrastructure, and engineering ideas that shape
+  the world, from bridges and tunnels to ambitious buildings.
+keywords:
+- engineering stories
+- megaprojects
+- bridges and tunnels
+- infrastructure
+- engineering history
+hashtags:
+- '#Engineering'
+- '#Megaprojects'
+- '#Infrastructure'
+hashtag_topics:
+- tag: '#Bridges'
+  terms:
+  - bridge
+  - bridges
+- tag: '#Architecture'
+  terms:
+  - building
+  - skyscraper
+catalog_ref: engineering

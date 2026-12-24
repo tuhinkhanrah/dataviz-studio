@@ -1,0 +1,20 @@
+adapter: story
+behavior: standard
+time_lapse: true
+timeline_question: Guess the port
+voice: en-US-BrianNeural
+category_id: "27"
+description: Guess the port from clues about its history and changing waterfront.
+  Explore river ports, seaports and ocean ports around the world.
+keywords:
+  - port time machine
+  - guess the port
+  - ports through time
+  - maritime history
+  - river ports
+  - harbor history
+hashtags:
+  - "#PortHistory"
+  - "#MaritimeHistory"
+  - "#History"
+catalog_ref: port_time_machine

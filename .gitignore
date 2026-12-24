@@ -4,27 +4,61 @@ runs/
 cache/
 state/
 config/schedule.yaml
+config/cleanup.yaml
+*.log
+*.pid
+*.pending
+*.tmp
+*.temp
+*.partial
+*.part
+*.sqlite
+*.sqlite3
+*.db
 *.mp4
 *.mp3
+!assets/music/morning-kevin-macleod.mp3
 *.srt
 *.png
 !branding/channel-logos/*.png
 
-# Block generated JSONs except test fixtures
+# Generated JSONs except test fixtures
 *.json
 !tests/fixtures/*.json
 
 # Secrets & Environment
 .env
+.env.*
+!.env.example
 secrets/
 client_secret*.json
 token_*.json
 *.pem
 
-# Python & VS Code
+# Python tooling & build artifacts
 .venv/
 venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+__pypackages__/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Editors & operating systems
 .vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~

@@ -2,8 +2,11 @@ import json
 import os
 from pathlib import Path
 
+from services.run_metadata import run_metadata as _run_metadata
+from services.video_hashtags import append_video_hashtags
+from services.video_validation import VideoValidator
+from services.youtube_categories import YouTubeCategories
 from services.youtube_publisher import VideoMetadata, YouTubePublisher, validate_video_file
-from youtube import _run_metadata
 
 
 def upload_story_outputs(
@@ -13,11 +16,14 @@ def upload_story_outputs(
     if not videos:
         raise ValueError("No story video is available to upload.")
     metadata_by_name = {}
+    validator = VideoValidator()
     for name, video in videos:
         validate_video_file(video)
+        validator.validate(video)
         title, description = _run_metadata(video.parent, niche)
         metadata_by_name[name] = VideoMetadata(
-            title=title, description=description, category_id="28" if niche == "science_space" else "27",
+            title=title, description=append_video_hashtags(niche, title, description),
+            category_id=YouTubeCategories().category_for(niche),
             privacy="private", synthetic_media=True,
         )
     uploaded = {}

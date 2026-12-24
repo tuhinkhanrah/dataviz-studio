@@ -4,8 +4,10 @@ from pathlib import Path
 import re
 
 import yaml
-from pydantic import BaseModel, ConfigDict, Field, SecretStr, ValidationError, model_validator
+from pydantic import BaseModel, ConfigDict, Field, SecretStr, ValidationError, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+from core.niche_policy import PLUGINS, SUPPORTED_NICHES
 
 
 logger = logging.getLogger(__name__)
@@ -43,19 +45,27 @@ class Settings(BaseSettings):
     state_dir: Path = Path("state")
     youtube_client_secrets_file: Path = Path("secrets/client_secret.json")
     youtube_token_dir: Path = Path("secrets")
+    youtube_channel_ids: dict[str, str] = Field(default_factory=dict)
     youtube_economics_channel_id: str | None = None
     youtube_tech_sec_channel_id: str | None = None
     youtube_science_space_channel_id: str | None = None
     youtube_mythology_channel_id: str | None = None
     youtube_world_history_channel_id: str | None = None
     youtube_city_history_channel_id: str | None = None
+    youtube_city_time_machine_channel_id: str | None = None
+    youtube_engineering_channel_id: str | None = None
+    youtube_business_history_channel_id: str | None = None
+    youtube_food_history_channel_id: str | None = None
     youtube_nostalgia_channel_id: str | None = None
     youtube_world_land_animals_channel_id: str | None = None
     youtube_world_aquatic_animals_channel_id: str | None = None
     youtube_world_trees_channel_id: str | None = None
     youtube_world_birds_channel_id: str | None = None
     youtube_world_flowers_channel_id: str | None = None
+    youtube_world_insects_channel_id: str | None = None
     gemini_model: str = "gemini-4-hydrogen"
+    gemini_character_image_model: str = "gemini-3.1-flash-image"
+    gemini_scene_image_model: str = "gemini-3.1-flash-image"
     video_provider: str = "gemini"
     gemini_video_model: str = "gemini-omni-1.2-flash"
     gemini_video_duration_seconds: int = Field(default=10, ge=3, le=15)
@@ -63,10 +73,21 @@ class Settings(BaseSettings):
     video_price_per_second_usd: Decimal | None = Field(default=None, gt=0, le=1000, allow_inf_nan=False)
     video_budget_model: str | None = None
     scheduler_failure_webhook_url: SecretStr | None = None
+    notifications_enabled: bool = False
     request_timeout_seconds: float = Field(default=30.0, gt=0)
     video_fps: int = Field(default=30, ge=1, le=60)
     video_motion: bool = False
     burn_captions: bool = False
+    continuity_ai_qa: bool = False
+
+    @field_validator("youtube_channel_ids")
+    @classmethod
+    def valid_channel_ids(cls, values: dict[str, str]) -> dict[str, str]:
+        if any(not re.fullmatch(r"[a-z][a-z0-9_]{0,63}", niche)
+               or not channel.strip() or channel != channel.strip()
+               for niche, channel in values.items()):
+            raise ValueError("YouTube channel IDs require lowercase niche IDs and nonblank, trimmed values.")
+        return values
 
     @model_validator(mode="after")
     def valid_video_budget(self) -> "Settings":
@@ -85,10 +106,11 @@ class Settings(BaseSettings):
             voices = VoiceConfig.model_validate(data).voices
         except (OSError, yaml.YAMLError, ValidationError) as error:
             raise ValueError(f"Invalid voice configuration {self.voice_config_file}: {error}") from error
-        voice = voices.get(niche, self.default_voice)
+        default = (PLUGINS[niche].voice or self.default_voice) if niche in PLUGINS else self.default_voice
+        voice = voices.get(niche, default)
         if not voice.strip() or voice != voice.strip():
             raise ValueError(f"Invalid voice for niche {niche!r}.")
-        if niche not in voices:
+        if niche not in voices and (niche not in PLUGINS or PLUGINS[niche].voice is None):
             logger.info("No voice configured for %s; using DEFAULT_VOICE %s", niche, voice)
         return voice
 
@@ -119,25 +141,22 @@ class Settings(BaseSettings):
         return value
 
     def require_youtube_channel_id(self, niche: str) -> str:
-        channels = {
-            "economics": self.youtube_economics_channel_id,
-            "tech_sec": self.youtube_tech_sec_channel_id,
-            "science_space": self.youtube_science_space_channel_id,
-            "mythology": self.youtube_mythology_channel_id,
-            "world_history": self.youtube_world_history_channel_id,
-            "city_history": self.youtube_city_history_channel_id,
-            "nostalgia": self.youtube_nostalgia_channel_id,
-            "world_land_animals": self.youtube_world_land_animals_channel_id,
-            "world_aquatic_animals": self.youtube_world_aquatic_animals_channel_id,
-            "world_trees": self.youtube_world_trees_channel_id,
-            "world_birds": self.youtube_world_birds_channel_id,
-            "world_flowers": self.youtube_world_flowers_channel_id,
-        }
-        if niche not in channels:
+        if niche not in SUPPORTED_NICHES:
             raise ValueError(f"Unknown YouTube niche: {niche}.")
-        channel_id = (channels[niche] or "").strip()
+        configured = PLUGINS[niche].channel_id if niche in PLUGINS else None
+        channel_id = (
+            getattr(self, f"youtube_{niche}_channel_id", None)
+            or self.youtube_channel_ids.get(niche)
+            or configured
+            or ""
+        ).strip()
         if not channel_id:
-            raise ValueError(f"Set YOUTUBE_{niche.upper()}_CHANNEL_ID in .env or the environment.")
+            if f"youtube_{niche}_channel_id" not in type(self).model_fields:
+                raise ValueError(f"Set channel_id in the {niche} niche configuration or YOUTUBE_CHANNEL_IDS.")
+            raise ValueError(
+                f"Set YOUTUBE_{niche.upper()}_CHANNEL_ID, YOUTUBE_CHANNEL_IDS, "
+                f"or channel_id in the {niche} niche configuration."
+            )
         return channel_id
 
     @staticmethod

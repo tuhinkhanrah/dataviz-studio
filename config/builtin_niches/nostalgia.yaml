@@ -1,0 +1,49 @@
+adapter: story
+behavior: nostalgia
+voice: en-US-JennyNeural
+category_id: '27'
+description: Step back into the everyday moments that made the past special. The Beautiful
+  Days revisits childhood, familiar places, and life across the US and Europe in decades
+  gone by.
+keywords:
+- nostalgia
+- 1950s nostalgia
+- 1960s nostalgia
+- 1970s nostalgia
+- 1980s nostalgia
+- 1990s nostalgia
+- childhood memories
+- everyday life
+- life before smartphones
+- vintage memories
+hashtags:
+- '#Nostalgia'
+- '#VintageMemories'
+- '#EverydayLife'
+hashtag_topics:
+- tag: '#1950s'
+  terms:
+  - 1950s
+  - fifties
+- tag: '#1960s'
+  terms:
+  - 1960s
+  - sixties
+- tag: '#1970s'
+  terms:
+  - 1970s
+  - seventies
+- tag: '#1980s'
+  terms:
+  - 1980s
+  - eighties
+- tag: '#1990s'
+  terms:
+  - 1990s
+  - nineties
+- tag: '#ChildhoodMemories'
+  terms:
+  - childhood
+  - playground
+  - toys
+catalog_ref: nostalgia

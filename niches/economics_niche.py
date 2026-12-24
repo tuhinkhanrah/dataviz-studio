@@ -17,18 +17,17 @@ logger = logging.getLogger(__name__)
 
 class EconomicsNiche(BaseNiche, Niche):
     name = "economics"
-    _catalog = load_catalog(name, EconomicsCatalog)
-    title = _catalog.title
-    source = _catalog.source
-    persona = _catalog.persona
-    _series_definitions = _catalog.series_definitions
-    _comparisons = _catalog.comparisons
 
     def __init__(
         self,
         settings: Settings,
         session: requests.Session | None = None,
+        *, catalog: EconomicsCatalog | None = None, name: str | None = None,
     ) -> None:
+        self.name = name or type(self).name
+        self._catalog = catalog or load_catalog(type(self).name, EconomicsCatalog)
+        self.title, self.source, self.persona = self._catalog.title, self._catalog.source, self._catalog.persona
+        self._series_definitions, self._comparisons = self._catalog.series_definitions, self._catalog.comparisons
         self.settings = settings
         self._session = session if session is not None else create_http_session()
         self._series_cache: dict[str, list[Observation]] = {}

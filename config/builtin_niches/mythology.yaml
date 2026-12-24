@@ -1,0 +1,34 @@
+adapter: story
+behavior: standard
+voice: en-US-GuyNeural
+category_id: '27'
+description: Explore the gods, heroes, and stories that have shaped cultures around
+  the world. Discover the history and traditions behind enduring myths and legends.
+keywords:
+- mythology explained
+- world mythology
+- myths and legends
+- ancient myths
+- Greek mythology
+- Norse mythology
+- Egyptian mythology
+- mythological stories
+- gods and heroes
+hashtags:
+- '#Mythology'
+- '#MythsAndLegends'
+- '#WorldMythology'
+hashtag_topics:
+- tag: '#GreekMythology'
+  terms:
+  - greek mythology
+  - greek myth
+- tag: '#NorseMythology'
+  terms:
+  - norse mythology
+  - norse myth
+- tag: '#EgyptianMythology'
+  terms:
+  - egyptian mythology
+  - egyptian myth
+catalog_ref: mythology

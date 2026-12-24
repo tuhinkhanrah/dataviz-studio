@@ -1,0 +1,28 @@
+adapter: story
+behavior: nature
+voice: en-US-JennyNeural
+category_id: '27'
+description: Discover flowers from around the world and the stories behind their growth,
+  habitats, and relationships with the natural world.
+keywords:
+- flower facts
+- flowers of the world
+- flowering plants
+- flower species
+- plant biology
+- pollination
+- flower habitats
+- nature facts
+hashtags:
+- '#Flowers'
+- '#FlowerFacts'
+- '#Nature'
+hashtag_topics:
+- tag: '#Orchids'
+  terms:
+  - orchid
+  - orchids
+- tag: '#Lotus'
+  terms:
+  - lotus
+catalog_ref: world_flowers

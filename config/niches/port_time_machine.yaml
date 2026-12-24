@@ -1,0 +1,260 @@
+persona: >-
+  A careful maritime history storyteller creating a Guess the Port guessing
+  format. Open by asking viewers to guess the port. Present distinctive,
+  source-supported clues about the port and its waterfront in chronological
+  order where possible, then reveal its name in the final scene as the answer.
+  Trace changes over time only as far as the reference supports; do not imply
+  that an abandoned or ancient port still operates. Do not name the answer in
+  narration or scene titles before the final scene, or in the video title or
+  hook. Use a neutral guessing title and do not put identifying names or
+  readable text in the visuals. Distinguish the port from its city and its
+  surrounding waters. Acknowledge uncertainty, clearly identify imagined
+  reconstructions, and do not invent dates, infrastructure, ships, trade
+  routes, visual details or events unsupported by the reference.
+topics:
+  - {id: kolkata, title: Port of Kolkata, categories: [asia, india, river_ports]}
+  - {id: haldia, title: Haldia Dock Complex, categories: [asia, india, river_ports]}
+  - {id: mumbai, title: Mumbai Port, categories: [asia, india, sea_ports]}
+  - {id: chennai, title: Chennai Port, categories: [asia, india, ocean_ports]}
+  - {id: kochi, title: Cochin Port, categories: [asia, india, sea_ports]}
+  - {id: visakhapatnam, title: Visakhapatnam Port, categories: [asia, india, ocean_ports]}
+  - {id: colombo, title: Port of Colombo, categories: [asia, ocean_ports]}
+  - {id: singapore, title: Port of Singapore, categories: [asia, sea_ports]}
+  - {id: busan, title: Port of Busan, categories: [asia, sea_ports]}
+  - {id: yokohama, title: Port of Yokohama, categories: [asia, ocean_ports]}
+  - {id: jeddah, title: Jeddah Islamic Port, categories: [asia, sea_ports]}
+  - {id: aden, title: Port of Aden, categories: [asia, ocean_ports]}
+  - {id: shanghai, title: Port of Shanghai, categories: [asia, river_ports, sea_ports]}
+  - {id: chongqing, title: Port of Chongqing, categories: [asia, river_ports]}
+  - {id: tianjin, title: Port of Tianjin, categories: [asia, river_ports, sea_ports]}
+  - {id: dhaka, title: Port of Dhaka, categories: [asia, river_ports]}
+  - id: lothal
+    title: Lothal
+    categories: [asia, india, historical_ports, ruined_ports]
+    guidance: &archaeological_port_guidance >-
+      Distinguish archaeological remains from any present-day settlement.
+      Acknowledge uncertainty about the site's identification and port
+      facilities. Depict only source-supported remains or reconstructions,
+      and do not invent modern port operations.
+  - {id: muziris, title: Muziris, categories: [asia, india, historical_ports, sea_ports]}
+  - {id: alexandria, title: Alexandria Port, categories: [africa, sea_ports]}
+  - {id: mombasa, title: Kilindini Harbour, categories: [africa, ocean_ports]}
+  - {id: durban, title: Port of Durban, categories: [africa, ocean_ports]}
+  - {id: cape_town, title: Port of Cape Town, categories: [africa, ocean_ports]}
+  - {id: dakar, title: Autonomous Port of Dakar, categories: [africa, ocean_ports]}
+  - {id: berenice, title: Berenice Troglodytica, categories: [africa, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: london, title: Port of London, categories: [europe, river_ports, sea_ports]}
+  - {id: hamburg, title: Port of Hamburg, categories: [europe, river_ports, sea_ports]}
+  - {id: rotterdam, title: Port of Rotterdam, categories: [europe, river_ports, sea_ports]}
+  - {id: antwerp, title: Port of Antwerp, categories: [europe, river_ports, sea_ports]}
+  - {id: amsterdam, title: Port of Amsterdam, categories: [europe, sea_ports]}
+  - {id: duisburg, title: Port of Duisburg, categories: [europe, river_ports]}
+  - {id: lisbon, title: Port of Lisbon, categories: [europe, river_ports, ocean_ports]}
+  - {id: trieste, title: Port of Trieste, categories: [europe, sea_ports]}
+  - {id: genoa, title: Port of Genoa, categories: [europe, sea_ports]}
+  - {id: barcelona, title: Port of Barcelona, categories: [europe, sea_ports]}
+  - {id: piraeus, title: Port of Piraeus, categories: [europe, sea_ports]}
+  - {id: ostia, title: Ostia Antica, categories: [europe, historical_ports, ruined_ports, river_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: new_orleans, title: Port of New Orleans, categories: [north_america, river_ports]}
+  - {id: montreal, title: Port of Montreal, categories: [north_america, river_ports]}
+  - {id: los_angeles, title: Port of Los Angeles, categories: [north_america, ocean_ports]}
+  - {id: long_beach, title: Port of Long Beach, categories: [north_america, ocean_ports]}
+  - {id: san_francisco, title: Port of San Francisco, categories: [north_america, ocean_ports]}
+  - {id: new_york_new_jersey, title: Port of New York and New Jersey, categories: [north_america, river_ports, ocean_ports]}
+  - {id: vancouver, title: Port of Vancouver, categories: [north_america, ocean_ports]}
+  - {id: manaus, title: Port of Manaus, categories: [south_america, river_ports]}
+  - {id: belem, title: Port of Belém, categories: [south_america, river_ports]}
+  - {id: santos, title: Port of Santos, categories: [south_america, ocean_ports]}
+  - {id: rio_de_janeiro, title: Port of Rio de Janeiro, categories: [south_america, ocean_ports]}
+  - {id: callao, title: Port of Callao, categories: [south_america, ocean_ports]}
+  - {id: buenos_aires, title: Port of Buenos Aires, categories: [south_america, river_ports, ocean_ports]}
+  - {id: auckland, title: Port of Auckland, categories: [oceania, ocean_ports]}
+  # Additional working ports.
+  - {id: kandla, title: Kandla Port, categories: [asia, india, sea_ports]}
+  - {id: mormugao, title: Mormugao Port, categories: [asia, india, sea_ports]}
+  - {id: new_mangalore, title: New Mangalore Port, categories: [asia, india, sea_ports]}
+  - {id: paradip, title: Paradip Port, categories: [asia, india, ocean_ports]}
+  - {id: thoothukudi, title: V. O. Chidambaranar Port, categories: [asia, india, ocean_ports]}
+  - {id: jawaharlal_nehru, title: Jawaharlal Nehru Port, categories: [asia, india, sea_ports]}
+  - {id: mundra, title: Mundra Port, categories: [asia, india, sea_ports]}
+  - {id: chittagong, title: Port of Chittagong, categories: [asia, river_ports, ocean_ports]}
+  - {id: mongla, title: Port of Mongla, categories: [asia, river_ports]}
+  - {id: karachi, title: Port of Karachi, categories: [asia, sea_ports]}
+  - {id: gwadar, title: Gwadar Port, categories: [asia, sea_ports]}
+  - {id: jebel_ali, title: Port of Jebel Ali, categories: [asia, sea_ports]}
+  - {id: salalah, title: Port of Salalah, categories: [asia, sea_ports]}
+  - {id: basra, title: Port of Basra, categories: [asia, river_ports]}
+  - {id: haifa, title: Port of Haifa, categories: [asia, sea_ports]}
+  - {id: ashdod, title: Port of Ashdod, categories: [asia, sea_ports]}
+  - {id: aqaba, title: Port of Aqaba, categories: [asia, sea_ports]}
+  - {id: mersin, title: Port of Mersin, categories: [asia, sea_ports]}
+  - {id: izmir, title: Port of İzmir, categories: [asia, sea_ports]}
+  - {id: beirut, title: Port of Beirut, categories: [asia, sea_ports]}
+  - {id: latakia, title: Port of Latakia, categories: [asia, sea_ports]}
+  - {id: ningbo_zhoushan, title: Port of Ningbo-Zhoushan, categories: [asia, sea_ports]}
+  - {id: guangzhou, title: Port of Guangzhou, categories: [asia, river_ports, sea_ports]}
+  - {id: shenzhen, title: Port of Shenzhen, categories: [asia, sea_ports]}
+  - {id: hong_kong, title: Port of Hong Kong, categories: [asia, sea_ports]}
+  - {id: qingdao, title: Qingdao Port, categories: [asia, sea_ports]}
+  - {id: dalian, title: Port of Dalian, categories: [asia, sea_ports]}
+  - {id: kaohsiung, title: Port of Kaohsiung, categories: [asia, sea_ports]}
+  - {id: keelung, title: Port of Keelung, categories: [asia, sea_ports]}
+  - {id: kobe, title: Port of Kobe, categories: [asia, sea_ports]}
+  - {id: nagoya, title: Port of Nagoya, categories: [asia, ocean_ports]}
+  - {id: tokyo, title: Port of Tokyo, categories: [asia, ocean_ports]}
+  - {id: ulsan, title: Port of Ulsan, categories: [asia, sea_ports]}
+  - {id: klang, title: Port Klang, categories: [asia, sea_ports]}
+  - {id: tanjung_pelepas, title: Port of Tanjung Pelepas, categories: [asia, sea_ports]}
+  - {id: penang, title: Port of Penang, categories: [asia, sea_ports]}
+  - {id: tanjung_priok, title: Port of Tanjung Priok, categories: [asia, sea_ports]}
+  - {id: manila, title: Port of Manila, categories: [asia, sea_ports]}
+  - {id: cebu, title: Port of Cebu, categories: [asia, sea_ports]}
+  - {id: dar_es_salaam, title: Port of Dar es Salaam, categories: [africa, ocean_ports]}
+  - {id: tanga, title: Port of Tanga, categories: [africa, ocean_ports]}
+  - {id: maputo, title: Port of Maputo, categories: [africa, ocean_ports]}
+  - {id: beira, title: Port of Beira, categories: [africa, river_ports, ocean_ports]}
+  - {id: nacala, title: Port of Nacala, categories: [africa, ocean_ports]}
+  - {id: luanda, title: Port of Luanda, categories: [africa, ocean_ports]}
+  - {id: lobito, title: Port of Lobito, categories: [africa, ocean_ports]}
+  - {id: casablanca, title: Port of Casablanca, categories: [africa, ocean_ports]}
+  - {id: oran, title: Port of Oran, categories: [africa, sea_ports]}
+  - {id: benghazi, title: Port of Benghazi, categories: [africa, sea_ports]}
+  - {id: southampton, title: Port of Southampton, categories: [europe, river_ports, sea_ports]}
+  - {id: liverpool, title: Port of Liverpool, categories: [europe, river_ports, sea_ports]}
+  - {id: bristol, title: Port of Bristol, categories: [europe, river_ports, sea_ports]}
+  - {id: felixstowe, title: Port of Felixstowe, categories: [europe, sea_ports]}
+  - {id: dover, title: Port of Dover, categories: [europe, sea_ports]}
+  - {id: hull, title: Port of Hull, categories: [europe, river_ports, sea_ports]}
+  - {id: dublin, title: Dublin Port, categories: [europe, river_ports, sea_ports]}
+  - {id: cork, title: Port of Cork, categories: [europe, river_ports, ocean_ports]}
+  - {id: belfast, title: Belfast Harbour, categories: [europe, sea_ports]}
+  - {id: le_havre, title: Port of Le Havre, categories: [europe, river_ports, sea_ports]}
+  - {id: bordeaux, title: Port of Bordeaux, categories: [europe, river_ports, ocean_ports]}
+  - {id: valencia, title: Port of Valencia, categories: [europe, sea_ports]}
+  - {id: algeciras, title: Port of Algeciras, categories: [europe, sea_ports]}
+  - {id: bilbao, title: Port of Bilbao, categories: [europe, river_ports, ocean_ports]}
+  - {id: malaga, title: Port of Málaga, categories: [europe, sea_ports]}
+  - {id: cadiz, title: Port of Cádiz Bay, categories: [europe, ocean_ports]}
+  - {id: sines, title: Port of Sines, categories: [europe, ocean_ports]}
+  - {id: leixoes, title: Leixões, categories: [europe, ocean_ports]}
+  - {id: naples, title: Port of Naples, categories: [europe, sea_ports]}
+  - {id: palermo, title: Port of Palermo, categories: [europe, sea_ports]}
+  - {id: livorno, title: Port of Livorno, categories: [europe, sea_ports]}
+  - {id: ravenna, title: Port of Ravenna, categories: [europe, sea_ports]}
+  - {id: gioia_tauro, title: Port of Gioia Tauro, categories: [europe, sea_ports]}
+  - {id: koper, title: Port of Koper, categories: [europe, sea_ports]}
+  - {id: rijeka, title: Port of Rijeka, categories: [europe, sea_ports]}
+  - {id: split, title: Port of Split, categories: [europe, sea_ports]}
+  - {id: thessaloniki, title: Port of Thessaloniki, categories: [europe, sea_ports]}
+  - {id: constanta, title: Port of Constanța, categories: [europe, sea_ports]}
+  - {id: odesa, title: Port of Odesa, categories: [europe, sea_ports]}
+  - {id: varna, title: Port of Varna, categories: [europe, sea_ports]}
+  - {id: gdansk, title: Port of Gdańsk, categories: [europe, sea_ports]}
+  - {id: gdynia, title: Port of Gdynia, categories: [europe, sea_ports]}
+  - {id: szczecin, title: Port of Szczecin, categories: [europe, river_ports, sea_ports]}
+  - {id: riga, title: Freeport of Riga, categories: [europe, river_ports, sea_ports]}
+  - {id: tallinn, title: Port of Tallinn, categories: [europe, sea_ports]}
+  - {id: helsinki, title: Port of Helsinki, categories: [europe, sea_ports]}
+  - {id: gothenburg, title: Port of Gothenburg, categories: [europe, river_ports, sea_ports]}
+  - {id: bergen, title: Bergen Port, categories: [europe, sea_ports]}
+  - {id: copenhagen, title: Port of Copenhagen, categories: [europe, sea_ports]}
+  - {id: aarhus, title: Port of Aarhus, categories: [europe, sea_ports]}
+  - {id: bremen, title: Ports of Bremen, categories: [europe, river_ports, sea_ports]}
+  - {id: kiel, title: Port of Kiel, categories: [europe, sea_ports]}
+  - {id: boston, title: Port of Boston, categories: [north_america, ocean_ports]}
+  - {id: baltimore, title: Port of Baltimore, categories: [north_america, ocean_ports]}
+  - {id: philadelphia, title: Port of Philadelphia, categories: [north_america, river_ports, ocean_ports]}
+  - {id: savannah, title: Port of Savannah, categories: [north_america, river_ports, ocean_ports]}
+  - {id: charleston, title: Port of Charleston, categories: [north_america, ocean_ports]}
+  - {id: miami, title: PortMiami, categories: [north_america, ocean_ports]}
+  - {id: everglades, title: Port Everglades, categories: [north_america, ocean_ports]}
+  - {id: tampa, title: Port Tampa Bay, categories: [north_america, ocean_ports]}
+  - {id: houston, title: Port of Houston, categories: [north_america, river_ports, ocean_ports]}
+  - {id: galveston, title: Port of Galveston, categories: [north_america, ocean_ports]}
+  - {id: corpus_christi, title: Port of Corpus Christi, categories: [north_america, ocean_ports]}
+  - {id: mobile, title: Port of Mobile, categories: [north_america, river_ports, ocean_ports]}
+  - {id: jacksonville, title: Port of Jacksonville, categories: [north_america, river_ports, ocean_ports]}
+  - {id: oakland, title: Port of Oakland, categories: [north_america, ocean_ports]}
+  - {id: seattle, title: Port of Seattle, categories: [north_america, ocean_ports]}
+  - {id: tacoma, title: Port of Tacoma, categories: [north_america, ocean_ports]}
+  - {id: san_diego, title: Port of San Diego, categories: [north_america, ocean_ports]}
+  - {id: honolulu, title: Honolulu Harbor, categories: [oceania, ocean_ports]}
+  - {id: halifax, title: Port of Halifax, categories: [north_america, ocean_ports]}
+  - {id: saint_john, title: Port of Saint John, categories: [north_america, ocean_ports]}
+  - {id: quebec, title: Port of Quebec, categories: [north_america, river_ports]}
+  - {id: prince_rupert, title: Port of Prince Rupert, categories: [north_america, ocean_ports]}
+  - {id: manzanillo, title: Port of Manzanillo, categories: [north_america, ocean_ports]}
+  - {id: lazaro_cardenas, title: Port of Lázaro Cárdenas, categories: [north_america, ocean_ports]}
+  - {id: havana, title: Havana Harbor, categories: [north_america, sea_ports]}
+  - {id: bridgetown, title: Port of Bridgetown, categories: [north_america, ocean_ports]}
+  - {id: san_juan, title: Port of San Juan, categories: [north_america, ocean_ports]}
+  - {id: cartagena, title: Port of Cartagena, categories: [europe, sea_ports]}
+  - {id: arica, title: Port of Arica, categories: [south_america, ocean_ports]}
+  - {id: montevideo, title: Port of Montevideo, categories: [south_america, river_ports, ocean_ports]}
+  - {id: paranagua, title: Port of Paranaguá, categories: [south_america, ocean_ports]}
+  - {id: rio_grande, title: Port of Rio Grande, categories: [south_america, ocean_ports]}
+  - {id: salvador, title: Port of Salvador, categories: [south_america, ocean_ports]}
+  - {id: recife, title: Port of Recife, categories: [south_america, ocean_ports]}
+  - {id: rosario, title: Port of Rosario, categories: [south_america, river_ports]}
+  - {id: melbourne, title: Port of Melbourne, categories: [oceania, ocean_ports]}
+  - {id: brisbane, title: Port of Brisbane, categories: [oceania, river_ports, ocean_ports]}
+  - {id: fremantle, title: Fremantle Harbour, categories: [oceania, river_ports, ocean_ports]}
+  - {id: darwin, title: Port Darwin, categories: [oceania, sea_ports]}
+  - {id: townsville, title: Port of Townsville, categories: [oceania, sea_ports]}
+  - {id: hobart, title: Port of Hobart, categories: [oceania, river_ports, ocean_ports]}
+  - {id: tauranga, title: Port of Tauranga, categories: [oceania, ocean_ports]}
+  - {id: wellington, title: CentrePort Wellington, categories: [oceania, ocean_ports]}
+  - {id: lyttelton, title: Lyttelton Harbour, categories: [oceania, ocean_ports]}
+  - {id: napier, title: Napier Port, categories: [oceania, ocean_ports]}
+  # Ancient and medieval ports and archaeological sites.
+  - {id: heracleion, title: Heracleion, categories: [africa, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: canopus, title: "Canopus, Egypt", categories: [africa, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: carthage, title: Carthage, categories: [africa, historical_ports, sea_ports]}
+  - {id: utica, title: "Utica, Tunisia", categories: [africa, historical_ports, ruined_ports], guidance: *archaeological_port_guidance}
+  - {id: leptis_magna, title: Leptis Magna, categories: [africa, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: sabratha, title: Sabratha, categories: [africa, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: lixus, title: Lixus (ancient city), categories: [africa, historical_ports, ruined_ports, river_ports], guidance: *archaeological_port_guidance}
+  - {id: adulis, title: Adulis, categories: [africa, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: kilwa_kisiwani, title: Kilwa Kisiwani, categories: [africa, historical_ports, medieval_ports, ruined_ports, ocean_ports], guidance: *archaeological_port_guidance}
+  - {id: songo_mnara, title: Songo Mnara, categories: [africa, historical_ports, medieval_ports, ruined_ports, ocean_ports], guidance: *archaeological_port_guidance}
+  - {id: sofala, title: Sofala, categories: [africa, historical_ports, medieval_ports, ocean_ports]}
+  - {id: mozambique_island, title: Island of Mozambique, categories: [africa, historical_ports, ocean_ports]}
+  - {id: suakin, title: Suakin, categories: [africa, historical_ports, medieval_ports, sea_ports]}
+  - {id: aydhab, title: ʿAydhab, categories: [africa, historical_ports, medieval_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: myos_hormos, title: Myos Hormos, categories: [africa, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: aquileia, title: Aquileia, categories: [europe, historical_ports, river_ports]}
+  - {id: caesarea_maritima, title: Caesarea Maritima, categories: [asia, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: tyre, title: "Tyre, Lebanon", categories: [asia, historical_ports, sea_ports]}
+  - {id: sidon, title: Sidon, categories: [asia, historical_ports, sea_ports]}
+  - {id: byblos, title: Byblos, categories: [asia, historical_ports, sea_ports]}
+  - {id: arwad, title: Arwad, categories: [asia, historical_ports, sea_ports]}
+  - {id: acre, title: "Acre, Israel", categories: [asia, historical_ports, medieval_ports, sea_ports]}
+  - {id: jaffa, title: Jaffa, categories: [asia, historical_ports, sea_ports]}
+  - {id: ephesus, title: Ephesus, categories: [asia, historical_ports, ruined_ports], guidance: *archaeological_port_guidance}
+  - {id: miletus, title: Miletus, categories: [asia, historical_ports, ruined_ports], guidance: *archaeological_port_guidance}
+  - {id: knidos, title: Knidos, categories: [asia, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: phaselis, title: Phaselis, categories: [asia, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: andriake, title: Andriake, categories: [asia, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: empuries, title: Empúries, categories: [europe, historical_ports, ruined_ports, sea_ports], guidance: *archaeological_port_guidance}
+  - {id: arikamedu, title: Arikamedu, categories: [asia, india, historical_ports, ruined_ports, river_ports], guidance: *archaeological_port_guidance}
+  - {id: poombuhar, title: Poombuhar, categories: [asia, india, historical_ports, ocean_ports]}
+  - {id: korkai, title: Korkai, categories: [asia, india, historical_ports]}
+  - {id: bharuch, title: Bharuch, categories: [asia, india, historical_ports, river_ports]}
+  - {id: nallasopara, title: Nallasopara, categories: [asia, india, historical_ports]}
+  - {id: tamluk, title: Tamluk, categories: [asia, india, historical_ports, river_ports]}
+  - {id: khambhat, title: Khambhāt, categories: [asia, india, historical_ports, medieval_ports, sea_ports]}
+  - {id: surat, title: Surat, categories: [asia, india, historical_ports, river_ports]}
+  - {id: mamallapuram, title: Mamallapuram, categories: [asia, india, historical_ports, ocean_ports]}
+  - {id: nagapattinam, title: Nagapattinam, categories: [asia, india, historical_ports, medieval_ports, ocean_ports]}
+  - {id: tharangambadi, title: Tharangambadi, categories: [asia, india, historical_ports, ocean_ports]}
+  - {id: pulicat, title: Pulicat, categories: [asia, india, historical_ports, ocean_ports]}
+  - {id: kozhikode, title: Kozhikode, categories: [asia, india, historical_ports, medieval_ports, sea_ports]}
+  - {id: kollam, title: Kollam, categories: [asia, india, historical_ports, medieval_ports, sea_ports]}
+  - {id: old_goa, title: Old Goa, categories: [asia, india, historical_ports, river_ports]}
+  - {id: oc_eo, title: Óc Eo, categories: [asia, historical_ports, ruined_ports], guidance: *archaeological_port_guidance}
+  - {id: malacca, title: Malacca City, categories: [asia, historical_ports, medieval_ports, sea_ports]}
+  - {id: banten, title: Banten (town), categories: [asia, historical_ports, sea_ports]}
+  - {id: sunda_kelapa, title: Sunda Kelapa, categories: [asia, historical_ports, medieval_ports, sea_ports]}
+  - {id: palembang, title: Palembang, categories: [asia, historical_ports, medieval_ports, river_ports]}
+  - {id: quanzhou, title: Quanzhou, categories: [asia, historical_ports, medieval_ports, sea_ports]}
+  - {id: ningbo, title: Ningbo, categories: [asia, historical_ports, medieval_ports, sea_ports]}

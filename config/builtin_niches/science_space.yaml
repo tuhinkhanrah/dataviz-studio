@@ -1,0 +1,36 @@
+adapter: space
+behavior: standard
+voice: en-US-EmmaNeural
+category_id: '28'
+description: Discover the universe through data and stories. Explore exoplanets, solar
+  activity, fireballs, and the science behind our changing view of space.
+keywords:
+- exoplanets
+- exoplanets explained
+- astronomy
+- space science
+- planet discoveries
+- NASA data
+- solar activity
+- sunspots
+- fireballs
+- universe explained
+hashtags:
+- '#Astronomy'
+- '#SpaceScience'
+- '#Space'
+hashtag_topics:
+- tag: '#Exoplanets'
+  terms:
+  - exoplanet
+  - exoplanets
+- tag: '#SolarActivity'
+  terms:
+  - sunspot
+  - sunspots
+  - solar activity
+- tag: '#Fireballs'
+  terms:
+  - fireball
+  - fireballs
+catalog_ref: science_space

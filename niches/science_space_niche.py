@@ -15,20 +15,22 @@ from niches.topic_rotation import TopicUnavailableError
 
 class ScienceSpaceNiche(BaseNiche, Niche):
     name = "science_space"
-    _catalog = load_catalog(name, SpaceCatalog)
-    title = _catalog.title
-    source = _catalog.source
-    persona = _catalog.persona
     _url = "https://exoplanetarchive.ipac.caltech.edu/TAP/sync"
     _query = (
         "select disc_year,discoverymethod,count(*) as planets from pscomppars "
         "where disc_year is not null group by disc_year,discoverymethod order by disc_year"
     )
-    _methods = _catalog.methods
     _solar_url = "https://services.swpc.noaa.gov/json/solar-cycle/observed-solar-cycle-indices.json"
     _fireball_url = "https://ssd-api.jpl.nasa.gov/fireball.api"
 
-    def __init__(self, settings: Settings, session: requests.Session | None = None) -> None:
+    def __init__(
+        self, settings: Settings, session: requests.Session | None = None, *,
+        catalog: SpaceCatalog | None = None, name: str | None = None,
+    ) -> None:
+        self.name = name or type(self).name
+        self._catalog = catalog or load_catalog(type(self).name, SpaceCatalog)
+        self.title, self.source, self.persona = self._catalog.title, self._catalog.source, self._catalog.persona
+        self._methods = self._catalog.methods
         self.settings = settings
         self._session = session if session is not None else create_http_session()
         self._rows: list[dict[str, Any]] | None = None

@@ -1,0 +1,3 @@
+Create a story targeting $seconds seconds of spoken narration, using approximately $min_words to $max_words spoken words including the application's final invitation. Choose as many scenes as the supported story needs, roughly one scene per 15 to 20 seconds. Do not invent facts or add repetition to fill time; if the source cannot support the requested duration, keep the story faithful to the source rather than padding it.
+
+Open the first scene with a question supported by the reference. Establish the subject unless the persona explicitly requests a guessing format; in that case, provide clues without naming the answer until the final scene. Develop the story clearly and end with a statement answering the question. Do not exaggerate what the evidence supports.

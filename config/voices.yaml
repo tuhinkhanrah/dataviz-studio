@@ -1,13 +1,1 @@
-voices:
-  economics: en-US-ChristopherNeural
-  tech_sec: en-US-AndrewNeural
-  science_space: en-US-EmmaNeural
-  nostalgia: en-US-JennyNeural
-  mythology: en-US-GuyNeural
-  world_history: en-US-SteffanNeural
-  city_history: en-US-BrianNeural
-  world_land_animals: en-US-AvaNeural
-  world_aquatic_animals: en-US-AvaNeural
-  world_trees: en-US-JennyNeural
-  world_birds: en-US-EmmaNeural
-  world_flowers: en-US-JennyNeural
+voices: {}

@@ -68,6 +68,30 @@ def test_budget_rejects_incomplete_or_wrong_model_configuration():
                  video_price_per_second_usd="0.1", video_budget_model="other")
 
 
+def test_image_to_video_requests_use_the_existing_video_budget(tmp_path):
+    settings = Settings(
+        _env_file=None, state_dir=tmp_path, gemini_video_model="test",
+        video_budget_model="test", video_price_per_second_usd="0.1",
+        video_monthly_budget_usd="1",
+    )
+    requests = []
+
+    def create(**kwargs):
+        requests.append(kwargs)
+        content = base64.b64encode(b"\x00\x00\x00\x18ftypisomtest").decode()
+        return SimpleNamespace(output_video=SimpleNamespace(data=content))
+
+    image = tmp_path / "reference.png"
+    image.write_bytes(b"fixture")
+    generator = GeminiVideoGenerator(settings, SimpleNamespace(interactions=SimpleNamespace(create=create)))
+    generator.generate_from_image("Prepared prompt", image, tmp_path / "out.mp4", vertical=False)
+    with pytest.raises(VideoBudgetExceeded):
+        generator.generate_from_image("Prepared prompt", image, tmp_path / "other.mp4", vertical=False)
+    assert len(requests) == 1
+    assert requests[0]["input"][0]["mime_type"] == "image/png"
+    assert Decimal(video_budget_summary(tmp_path, datetime.now(timezone.utc))["estimated_reserved_usd"]) == 1
+
+
 def test_continuous_budget_block_clears_unsubmitted_pending_marker(tmp_path):
     settings = Settings(
         _env_file=None, state_dir=tmp_path / "state", gemini_video_model="test",
@@ -84,7 +108,10 @@ def test_continuous_budget_block_clears_unsubmitted_pending_marker(tmp_path):
     generator = GeminiVideoGenerator(settings, SimpleNamespace(interactions=SimpleNamespace(create=create)))
 
     class Assembler:
-        def _media_duration(self, path):
+        def validate_narration(self, audio_files, video_format, *, flexible_duration=False):
+            return [20.0], None
+
+        def media_duration(self, path):
             return 20 if path.name == "audio.mp3" else 10
 
     audio = tmp_path / "audio.mp3"
@@ -92,6 +119,6 @@ def test_continuous_budget_block_clears_unsubmitted_pending_marker(tmp_path):
     renderer = ContinuousVideo(settings, Assembler(), generator)
     for _ in range(2):
         with pytest.raises(VideoBudgetExceeded):
-            renderer.render(["scene"], [audio], tmp_path, "short", 0, 2)
+            renderer.render(["scene"], [audio], tmp_path, "short", 0, 3)
         assert not list((tmp_path / "continuous_visuals").glob("*.pending"))
     assert len(calls) == 1

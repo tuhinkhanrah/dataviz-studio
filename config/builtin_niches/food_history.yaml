@@ -1,0 +1,25 @@
+adapter: story
+behavior: food_history
+voice: null
+category_id: '27'
+description: Explore the histories of dishes, ingredients, traditions, and food journeys
+  across cultures and around the world.
+keywords:
+- food history
+- culinary history
+- food origins
+- world food stories
+- food culture
+hashtags:
+- '#FoodHistory'
+- '#FoodStories'
+- '#FoodCulture'
+hashtag_topics:
+- tag: '#CoffeeHistory'
+  terms:
+  - coffee
+- tag: '#ChocolateHistory'
+  terms:
+  - chocolate
+  - cacao
+catalog_ref: food_history

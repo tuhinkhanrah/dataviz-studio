@@ -1,0 +1,20 @@
+adapter: story
+behavior: city_timeline
+time_lapse: true
+timeline_question: Guess the city
+voice: en-US-BrianNeural
+category_id: '27'
+description: Travel through the history of cities around the world with illustrated
+  reconstructions showing how places changed across the centuries.
+keywords:
+- city time machine
+- city history
+- urban transformation
+- cities through time
+- historical city reconstruction
+hashtags:
+- '#CityHistory'
+- '#CitiesThroughTime'
+- '#History'
+hashtag_topics: []
+catalog_ref: city_time_machine
